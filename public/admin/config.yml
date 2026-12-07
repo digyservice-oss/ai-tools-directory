@@ -1,0 +1,135 @@
+# Admin panel config (Sveltia CMS). Open /admin/ on the live site and sign in with a GitHub token.
+backend:
+  name: github
+  repo: digyservice-oss/ai-tools-directory
+  branch: main
+  commit_messages:
+    update: "Admin: update {{slug}}"
+media_folder: public/uploads
+public_folder: /uploads
+site_url: /
+collections:
+  - name: tools
+    label: "🧰 Tools"
+    files:
+      - name: tools
+        label: All tools
+        file: data/tools.json
+        format: json
+        fields:
+          - name: tools
+            label: Tools
+            widget: list
+            summary: "{{fields.name}} ({{fields.pricing}}, {{fields.category}})"
+            fields:
+              - {label: Name, name: name, widget: string}
+              - {label: "URL slug (lowercase, dashes, unique)", name: slug, widget: string, pattern: ['^[a-z0-9-]+$', 'Use lowercase letters, numbers and dashes']}
+              - {label: Website, name: url, widget: string}
+              - {label: Category, name: category, widget: select, options: [ai-assistants-agents, writing, design, video, voice-music, coding, business, finance, health, education, lifestyle, other]}
+              - {label: Pricing, name: pricing, widget: select, options: [free, freemium, paid], default: freemium}
+              - {label: Popular, name: popular, widget: boolean, default: false}
+              - {label: Featured (Editor's pick), name: featured, widget: boolean, default: false}
+              - {label: Short description, name: short, widget: string}
+              - {label: Long description, name: description, widget: text, required: false}
+              - {label: Tags, name: tags, widget: list, required: false}
+              - {label: Logo (optional, else website icon is used), name: logo, widget: image, required: false}
+              - {label: Screenshot (optional), name: image, widget: image, required: false}
+              - {label: Date added, name: added, widget: string, required: false}
+  - name: categories
+    label: "🗂 Categories"
+    files:
+      - name: categories
+        label: All categories
+        file: data/categories.json
+        format: json
+        fields:
+          - name: categories
+            label: Categories
+            widget: list
+            summary: "{{fields.icon}} {{fields.name}}"
+            fields:
+              - {label: Name, name: name, widget: string}
+              - {label: "URL slug (don't change for existing ones)", name: slug, widget: string}
+              - {label: Icon (emoji), name: icon, widget: string}
+              - {label: "Home page button text (e.g. Create videos)", name: intent, widget: string}
+              - {label: Description, name: desc, widget: text}
+  - name: settings
+    label: "⚙️ Site settings"
+    files:
+      - name: site
+        label: Name, header, menu, footer, colours, home text
+        file: site.config.json
+        format: json
+        fields:
+          - {label: Site name, name: name, widget: string}
+          - {label: Logo emoji, name: logoEmoji, widget: string}
+          - {label: Tagline, name: tagline, widget: string}
+          - {label: SEO description, name: description, widget: text}
+          - {label: GitHub repo (owner/name), name: githubRepo, widget: string}
+          - label: Colours
+            name: theme
+            widget: object
+            fields:
+              - {label: Background, name: bg, widget: color}
+              - {label: Card background, name: surface, widget: color}
+              - {label: Borders, name: line, widget: color}
+              - {label: Text, name: text, widget: color}
+              - {label: Soft text, name: muted, widget: color}
+              - {label: Main accent (buttons), name: primary, widget: color}
+              - {label: Second accent, name: secondary, widget: color}
+              - {label: Third accent, name: tertiary, widget: color}
+          - label: Home hero
+            name: hero
+            widget: object
+            fields:
+              - {label: Small badge text, name: badge, widget: string}
+              - {label: Title start, name: titleBefore, widget: string}
+              - {label: Title highlighted words, name: titleHighlight, widget: string}
+              - {label: Title end, name: titleAfter, widget: string}
+              - {label: Subtitle, name: subtitle, widget: text}
+              - {label: Search placeholder, name: searchPlaceholder, widget: string}
+              - {label: Search button, name: searchButton, widget: string}
+          - label: Home section titles
+            name: sections
+            widget: object
+            fields:
+              - {label: Categories, name: intents, widget: string}
+              - {label: Featured, name: featured, widget: string}
+              - {label: Popular, name: popular, widget: string}
+              - {label: GitHub, name: github, widget: string}
+              - {label: Recently added, name: latest, widget: string}
+              - {label: Bottom banner title, name: ctaTitle, widget: string}
+              - {label: Bottom banner text, name: ctaText, widget: string}
+              - {label: Bottom banner button, name: ctaButton, widget: string}
+          - label: Header menu
+            name: nav
+            widget: list
+            summary: "{{fields.label}}"
+            fields:
+          - {label: Label, name: label, widget: string}
+          - {label: Link (e.g. /tools/ or https://...), name: href, widget: string}
+          - label: Footer
+            name: footer
+            widget: object
+            fields:
+              - {label: About text, name: about, widget: text}
+              - label: Link columns
+                name: columns
+                widget: list
+                summary: "{{fields.title}}"
+                fields:
+                  - {label: Column title, name: title, widget: string}
+                  - label: Links
+                    name: links
+                    widget: list
+                    summary: "{{fields.label}}"
+                    fields:
+                      - {label: Label, name: label, widget: string}
+                      - {label: Link (e.g. /tools/ or https://...), name: href, widget: string}
+              - {label: Copyright text, name: copyright, widget: string}
+          - label: About page
+            name: about
+            widget: object
+            fields:
+              - {label: Title, name: title, widget: string}
+              - {label: Text, name: text, widget: text}

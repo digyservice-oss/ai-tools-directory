@@ -1,0 +1,13 @@
+{
+  "name": "ai-tools-directory",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "scan": "node scripts/scan-github.mjs",
+    "preview": "node scripts/build.mjs && npx --yes serve dist"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4"
+  }
+}

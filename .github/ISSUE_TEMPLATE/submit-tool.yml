@@ -1,0 +1,30 @@
+name: Submit an AI tool
+description: Suggest a tool for the directory. An admin adds the "approved" label to publish it.
+title: "Add tool: "
+labels: ["tool-submission"]
+body:
+  - type: input
+    id: name
+    attributes: { label: Tool name }
+    validations: { required: true }
+  - type: input
+    id: url
+    attributes: { label: Website URL }
+    validations: { required: true }
+  - type: input
+    id: category
+    attributes:
+      label: Category
+      description: "One of: ai-assistants-agents, writing, design, video, voice-music, coding, business, finance, health, education, lifestyle, other"
+    validations: { required: true }
+  - type: input
+    id: pricing
+    attributes: { label: Pricing, description: "free, freemium or paid" }
+    validations: { required: true }
+  - type: input
+    id: short
+    attributes: { label: Short description }
+    validations: { required: true }
+  - type: input
+    id: tags
+    attributes: { label: Tags, description: "Comma separated" }

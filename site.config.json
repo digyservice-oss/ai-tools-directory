@@ -1,0 +1,127 @@
+{
+  "name": "MatchMyAI",
+  "logoEmoji": "🎯",
+  "tagline": "Tell us the job. We'll match the AI tool.",
+  "description": "MatchMyAI matches you with the right AI tool for the job: writing, design, video, coding, business and more. Free, freemium and paid tools, plus the newest AI projects going viral on GitHub.",
+  "githubRepo": "digyservice-oss/ai-tools-directory",
+  "theme": {
+    "bg": "#0a0b14",
+    "surface": "#13152a",
+    "line": "#262a4a",
+    "text": "#f2f3fb",
+    "muted": "#a0a6c8",
+    "primary": "#c6ff3d",
+    "secondary": "#ff6b5b",
+    "tertiary": "#7b6bff"
+  },
+  "hero": {
+    "badge": "New AI repos added every hour",
+    "titleBefore": "What do you want",
+    "titleHighlight": "AI to do",
+    "titleAfter": "for you today?",
+    "subtitle": "Pick a job below or search. We match you with tools that actually fit, sorted by price and popularity.",
+    "searchPlaceholder": "e.g. make reels from long videos, write emails, build a website...",
+    "searchButton": "Match me"
+  },
+  "sections": {
+    "intents": "Start with what you need",
+    "featured": "Editor's picks",
+    "popular": "Everyone's using these",
+    "github": "Going viral on GitHub",
+    "latest": "Fresh arrivals",
+    "ctaTitle": "Made an AI tool?",
+    "ctaText": "Get matched with people who need it.",
+    "ctaButton": "Submit your tool"
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "All Tools",
+      "href": "/tools/"
+    },
+    {
+      "label": "Categories",
+      "href": "/categories/"
+    },
+    {
+      "label": "AI Agents",
+      "href": "/agents/"
+    },
+    {
+      "label": "GitHub Trending",
+      "href": "/github-trending/"
+    },
+    {
+      "label": "Submit",
+      "href": "/submit/"
+    }
+  ],
+  "footer": {
+    "about": "Your matchmaker for AI tools. Hand-picked tools plus an hourly feed of the newest AI projects on GitHub.",
+    "columns": [
+      {
+        "title": "Explore",
+        "links": [
+          {
+            "label": "All tools",
+            "href": "/tools/"
+          },
+          {
+            "label": "Free tools",
+            "href": "/tools/?f=free"
+          },
+          {
+            "label": "AI agents",
+            "href": "/agents/"
+          },
+          {
+            "label": "GitHub trending",
+            "href": "/github-trending/"
+          }
+        ]
+      },
+      {
+        "title": "Popular categories",
+        "links": [
+          {
+            "label": "Writing",
+            "href": "/category/writing/"
+          },
+          {
+            "label": "Design & Images",
+            "href": "/category/design/"
+          },
+          {
+            "label": "Video",
+            "href": "/category/video/"
+          },
+          {
+            "label": "Coding",
+            "href": "/category/coding/"
+          }
+        ]
+      },
+      {
+        "title": "Site",
+        "links": [
+          {
+            "label": "Submit a tool",
+            "href": "/submit/"
+          },
+          {
+            "label": "About",
+            "href": "/about/"
+          }
+        ]
+      }
+    ],
+    "copyright": "MatchMyAI. All rights reserved."
+  },
+  "about": {
+    "title": "About MatchMyAI",
+    "text": "There are thousands of AI tools and new ones launch every day. MatchMyAI cuts through the noise: tell us the job, and we show the tools that fit it, with honest pricing labels (free, freemium or paid).\n\nOur GitHub Trending page updates every hour with brand-new AI projects that developers are starring fast, each with a link and a QR code you can share."
+  }
+}
