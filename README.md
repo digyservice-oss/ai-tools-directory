@@ -35,3 +35,6 @@ npx serve dist
 ## Automation
 `.github/workflows/site.yml` runs on every push and every hour: scan GitHub → commit new data/QR codes → build → deploy to GitHub Pages.
 `.github/workflows/add-tool.yml` adds approved tool submissions.
+
+## 🤖 Growth agent team
+Six Claude agents (Jarvis lead, Tool Scout, Social Creator, SEO Writer, Newsletter Editor, Outreach Manager) run the growth roadmap on autopilot. Setup, channels and moving them to your own server: [agents/README.md](agents/README.md).

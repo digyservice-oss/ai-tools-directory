@@ -53,6 +53,36 @@ collections:
               - {label: Icon (emoji), name: icon, widget: string}
               - {label: "Home page button text (e.g. Create videos)", name: intent, widget: string}
               - {label: Description, name: desc, widget: text}
+  - name: agents
+    label: "🤖 Growth agents"
+    files:
+      - name: agents
+        label: Agent team settings (auto mode, model, limits)
+        file: growth/agents.config.json
+        format: json
+        fields:
+          - {label: Auto mode (agents publish by themselves), name: autoMode, widget: boolean}
+          - {label: Claude model, name: model, widget: string}
+          - {label: Effort (low / medium / high), name: effort, widget: select, options: [low, medium, high, xhigh]}
+          - {label: Language note, name: language, widget: string}
+          - label: Agents
+            name: agents
+            widget: object
+            fields:
+              - {label: Tool Scout, name: scout, widget: object, fields: [{label: On, name: enabled, widget: boolean}, {label: Max new tools per run, name: maxNewToolsPerRun, widget: number}]}
+              - {label: Social Creator, name: social, widget: object, fields: [{label: On, name: enabled, widget: boolean}, {label: Posts per run, name: postsPerRun, widget: number}]}
+              - {label: SEO Writer, name: seo, widget: object, fields: [{label: On, name: enabled, widget: boolean}, {label: Guides per run, name: guidesPerRun, widget: number}]}
+              - {label: Newsletter Editor, name: newsletter, widget: object, fields: [{label: On, name: enabled, widget: boolean}]}
+              - {label: Outreach Manager, name: outreach, widget: object, fields: [{label: On, name: enabled, widget: boolean}, {label: Max contacts per run, name: maxContactsPerRun, widget: number}]}
+              - {label: Jarvis (team lead), name: jarvis, widget: object, fields: [{label: On, name: enabled, widget: boolean}]}
+          - {label: Links, name: links, widget: object, fields: [{label: WhatsApp channel, name: whatsappChannel, widget: string, required: false}, {label: Telegram channel, name: telegramChannel, widget: string, required: false}, {label: Instagram, name: instagram, widget: string, required: false}, {label: X, name: x, widget: string, required: false}, {label: Newsletter signup, name: newsletterSignupUrl, widget: string, required: false}]}
+      - name: seo-topics
+        label: SEO guide topics queue
+        file: growth/seo-topics.json
+        format: json
+        fields:
+          - {label: Topics to write next, name: queue, widget: list}
+          - {label: Done, name: done, widget: list, required: false}
   - name: settings
     label: "⚙️ Site settings"
     files:
@@ -127,6 +157,19 @@ collections:
                       - {label: Label, name: label, widget: string}
                       - {label: Link (e.g. /tools/ or https://...), name: href, widget: string}
               - {label: Copyright text, name: copyright, widget: string}
+          - label: Community / follow box (leave a link empty to hide it)
+            name: community
+            widget: object
+            fields:
+              - {label: Box title, name: title, widget: string}
+              - {label: Box text, name: text, widget: string}
+              - {label: WhatsApp channel link, name: whatsapp, widget: string, required: false}
+              - {label: Telegram channel link, name: telegram, widget: string, required: false}
+              - {label: Instagram link, name: instagram, widget: string, required: false}
+              - {label: X (Twitter) link, name: x, widget: string, required: false}
+              - {label: LinkedIn link, name: linkedin, widget: string, required: false}
+              - {label: YouTube link, name: youtube, widget: string, required: false}
+              - {label: Newsletter signup link, name: newsletterUrl, widget: string, required: false}
           - label: About page
             name: about
             widget: object

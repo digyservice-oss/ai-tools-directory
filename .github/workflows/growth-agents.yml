@@ -1,0 +1,59 @@
+name: Growth agent team
+
+on:
+  schedule:
+    - cron: "30 3 * * *"   # daily 9:00 AM IST: Tool Scout + Social Creator
+    - cron: "30 4 * * 1"   # Mondays 10:00 AM IST: SEO, Newsletter, Outreach, Jarvis report
+  workflow_dispatch:
+    inputs:
+      team:
+        description: "daily, weekly, all, or one agent (scout, social, seo, newsletter, outreach, jarvis)"
+        default: daily
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: growth-agents
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - id: pages
+        uses: actions/configure-pages@v5
+        continue-on-error: true
+      - name: Run agents
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SITE_URL: ${{ vars.SITE_URL || steps.pages.outputs.base_url }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ vars.TELEGRAM_CHAT_ID }}
+          TELEGRAM_ADMIN_CHAT_ID: ${{ vars.TELEGRAM_ADMIN_CHAT_ID }}
+          PUBLISH_WEBHOOK_URL: ${{ secrets.PUBLISH_WEBHOOK_URL }}
+          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+        run: |
+          TEAM="${{ github.event.inputs.team }}"
+          if [ -z "$TEAM" ]; then
+            if [ "${{ github.event.schedule }}" = "30 4 * * 1" ]; then TEAM=weekly; else TEAM=daily; fi
+          fi
+          node agents/run.mjs "$TEAM"
+      - name: Save work and redeploy site
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "matchmyai-agents[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data growth public/social
+          if ! git diff --cached --quiet; then
+            git commit -m "Growth agents: ${{ github.event.inputs.team || 'scheduled run' }}"
+            git pull --rebase && git push
+            gh workflow run site.yml
+          fi

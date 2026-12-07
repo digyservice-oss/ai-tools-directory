@@ -16,6 +16,11 @@ const tools = read('data/tools.json').tools.map(t => ({ ...t, tags: t.tags || []
 const gh = read('data/github-qr.json');
 const repos = gh.repos || [];
 const catBySlug = Object.fromEntries(cats.map(c => [c.slug, c]));
+const toolBySlug = Object.fromEntries(tools.map(t => [t.slug, t]));
+const guideDir = path.join(ROOT, 'data', 'guides');
+const guides = fs.existsSync(guideDir) ? fs.readdirSync(guideDir).filter(f => f.endsWith('.json')).map(f => JSON.parse(fs.readFileSync(path.join(guideDir, f), 'utf8'))).sort((a, b) => (b.date || '').localeCompare(a.date || '')) : [];
+const C = cfg.community || {};
+const socials = [['whatsapp', 'WhatsApp'], ['telegram', 'Telegram'], ['instagram', 'Instagram'], ['x', 'X'], ['linkedin', 'LinkedIn'], ['youtube', 'YouTube']].filter(([k]) => C[k]);
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const u = p => (/^(https?:|mailto:|#)/.test(p) ? p : `${BASE}${p}`);
@@ -70,7 +75,7 @@ function layout({ title, desc, body, active = '' }) {
 <main>${body}</main>
 <footer class="footer">
   <div class="wrap footer-in">
-    <div class="f-brand"><a class="logo" href="${u('/')}"><span class="logo-mark">${mark}</span>${esc(cfg.name)}</a><p>${esc(cfg.footer?.about || cfg.tagline)}</p></div>
+    <div class="f-brand"><a class="logo" href="${u('/')}"><span class="logo-mark">${mark}</span>${esc(cfg.name)}</a><p>${esc(cfg.footer?.about || cfg.tagline)}</p>${socials.length ? `<div class="f-social">${socials.map(([k, l]) => `<a href="${esc(C[k])}" target="_blank" rel="noopener">${l}</a>`).join('')}</div>` : ''}</div>
     ${(cfg.footer?.columns || []).map(col => `<div><h4>${esc(col.title)}</h4>${(col.links || []).map(l => `<a href="${esc(u(l.href))}">${esc(l.label)}</a>`).join('')}</div>`).join('')}
   </div>
   <div class="wrap copy">© ${new Date().getFullYear()} ${esc(cfg.footer?.copyright || cfg.name)}</div>
@@ -96,6 +101,8 @@ const filterBar = () => `<div class="filters" id="filters">
   <span class="count" id="count"></span>
 </div>`;
 const head = (title, link, label = 'View all') => `<div class="sec-head reveal"><h2>${title}</h2>${link ? `<a href="${u(link)}">${label} →</a>` : ''}</div>`;
+
+const joinBox = () => (socials.length || C.newsletterUrl) ? `<section class="wrap sec"><div class="join reveal"><div><h2>${esc(C.title)}</h2><p>${esc(C.text)}</p></div><div class="join-links">${C.newsletterUrl ? `<a class="btn" href="${esc(C.newsletterUrl)}" target="_blank" rel="noopener">📩 Get the newsletter</a>` : ''}${socials.map(([k, l]) => `<a class="btn ghost" href="${esc(C[k])}" target="_blank" rel="noopener">${l}</a>`).join('')}</div></div></section>` : '';
 
 function repoCard(r) {
   return `<article class="card repo-card reveal" data-name="${esc((r.full_name + ' ' + (r.description || '')).toLowerCase())}">
@@ -142,6 +149,7 @@ ${repos.length ? `<div class="ticker" aria-label="Trending on GitHub"><div class
 ${repos.length ? `<section class="wrap sec">${head('🚀 ' + esc(S.github || 'Trending on GitHub'), '/github-trending/', `See all ${repos.length}`)}<div class="repo-grid">${repos.slice(0, 3).map(repoCard).join('')}</div></section>` : ''}
 <section class="wrap sec">${head('🔥 ' + esc(S.popular || 'Popular'), '/tools/?f=popular')}${grid(popular)}</section>
 <section class="wrap sec">${head('🆕 ' + esc(S.latest || 'Recently added'), '/tools/')}${grid(latest)}</section>
+${joinBox()}
 <section class="wrap sec"><div class="cta reveal"><h2>${esc(S.ctaTitle)}</h2><p>${esc(S.ctaText)}</p><a class="btn" href="${u('/submit/')}">${esc(S.ctaButton || 'Submit')}</a></div></section>
 `}));
 
@@ -243,6 +251,39 @@ write('submit/index.html', layout({
 <script>window.ISSUE_URL=${JSON.stringify(issueUrl)};</script>`
 }));
 
+// ---------- Guides (written weekly by the SEO agent) ----------
+write('guides/index.html', layout({
+  title: 'AI Tool Guides', active: '/guides/', desc: 'Plain-English guides and comparisons to help you pick the right AI tool.', body: `
+<section class="wrap sec page-head"><h1>📚 Guides</h1><p class="sub">Plain-English guides and comparisons to help you choose.</p>
+${guides.length ? `<div class="cat-grid">${guides.map(g => `<a class="card cat-card reveal" href="${u(`/guides/${g.slug}/`)}"><b>${esc(g.title)}</b><p>${esc(g.meta_description)}</p><small>${esc(g.date)} · ${g.picks.length} tools →</small></a>`).join('')}</div>` : '<p class="empty">The first guide is on its way.</p>'}</section>`
+}));
+for (const g of guides) {
+  const picks = g.picks.filter(x => toolBySlug[x.tool_slug]);
+  write(`guides/${g.slug}/index.html`, layout({
+    title: g.title, desc: g.meta_description, active: '/guides/', body: `
+<section class="wrap sec page-head narrow guide"><p class="crumbs"><a href="${u('/guides/')}">Guides</a> / ${esc(g.title)}</p><h1>${esc(g.title)}</h1><p class="count">Updated ${esc(g.date)}</p>
+<div class="prose">${paras(g.intro)}</div>
+<ol class="toc">${picks.map((x, i) => `<li><a href="#pick-${i + 1}">${esc(toolBySlug[x.tool_slug].name)}</a>: ${esc(x.best_for)}</li>`).join('')}</ol>
+${picks.map((x, i) => { const t = toolBySlug[x.tool_slug]; return `<div class="card pick reveal" id="pick-${i + 1}"><div class="tc-head"><span class="logo-box" data-l="${esc(t.name[0])}"><img src="${esc(favicon(t))}" alt="" width="36" height="36" onerror="this.remove()"></span><div class="tc-title"><h2>${i + 1}. ${esc(x.heading)}</h2><small>${badge(t)} · Best for: ${esc(x.best_for)}</small></div></div><div class="prose">${paras(x.why)}</div><a class="btn sm" href="${u(`/tool/${t.slug}/`)}">See ${esc(t.name)} →</a></div>`; }).join('')}
+<h2>How to choose</h2><div class="prose">${paras(g.comparison_note)}</div>
+<h2>FAQ</h2>${g.faq.map(f => `<details class="faq"><summary>${esc(f.q)}</summary><div class="prose">${paras(f.a)}</div></details>`).join('')}
+</section>
+<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: g.faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }).replace(/</g, '\\u003c')}</script>`
+  }));
+}
+
+// ---------- Featured badge for makers ----------
+const badgeUrl = `${process.env.SITE_URL || ''}${u('/badge/featured.svg')}`;
+const badgeLink = `${process.env.SITE_URL || ''}${u('/')}`;
+write('badge/index.html', layout({
+  title: `Featured on ${cfg.name} badge`, body: `
+<section class="wrap sec page-head narrow"><h1>Got featured? Show it off</h1><p class="sub">If your tool or repo is listed on ${esc(cfg.name)}, add this badge to your website or GitHub README.</p>
+<p><img src="${u('/badge/featured.svg')}" alt="Featured on ${esc(cfg.name)}" width="220" height="44"></p>
+<h3>Markdown (GitHub README)</h3><pre class="code">[![Featured on ${esc(cfg.name)}](${esc(badgeUrl)})](${esc(badgeLink)})</pre>
+<h3>HTML</h3><pre class="code">${esc(`<a href="${badgeLink}"><img src="${badgeUrl}" alt="Featured on ${cfg.name}" width="220" height="44"></a>`)}</pre>
+</section>`
+}));
+
 // ---------- About + 404 ----------
 write('about/index.html', layout({
   title: cfg.about?.title || 'About', body: `<section class="wrap sec page-head narrow"><h1>${esc(cfg.about?.title || 'About')}</h1><div class="prose">${paras(cfg.about?.text || cfg.description)}</div></section>`
@@ -250,7 +291,7 @@ write('about/index.html', layout({
 write('404.html', layout({ title: 'Page not found', body: `<section class="wrap sec page-head narrow"><h1>No match here</h1><p class="sub"><a href="${u('/')}">Go home</a> or <a href="${u('/tools/')}">browse all tools</a>.</p></section>` }));
 
 // ---------- Sitemap ----------
-const pages = ['/', '/tools/', '/categories/', '/agents/', '/github-trending/', '/submit/', '/about/',
+const pages = ['/', '/tools/', '/categories/', '/agents/', '/github-trending/', '/guides/', '/submit/', '/about/', '/badge/', ...guides.map(g => `/guides/${g.slug}/`),
   ...cats.map(c => `/category/${c.slug}/`), ...tools.map(t => `/tool/${t.slug}/`)];
 write('sitemap.txt', pages.map(p => (process.env.SITE_URL || '') + u(p)).join('\n') + '\n');
 console.log(`Built ${pages.length + 2} pages into dist/ (base "${BASE || '/'}")`);

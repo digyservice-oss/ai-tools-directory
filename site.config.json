@@ -51,6 +51,10 @@
       "href": "/agents/"
     },
     {
+      "label": "Guides",
+      "href": "/guides/"
+    },
+    {
       "label": "GitHub Trending",
       "href": "/github-trending/"
     },
@@ -112,6 +116,14 @@
             "href": "/submit/"
           },
           {
+            "label": "Featured badge",
+            "href": "/badge/"
+          },
+          {
+            "label": "Guides",
+            "href": "/guides/"
+          },
+          {
             "label": "About",
             "href": "/about/"
           }
@@ -123,5 +135,16 @@
   "about": {
     "title": "About MatchMyAI",
     "text": "There are thousands of AI tools and new ones launch every day. MatchMyAI cuts through the noise: tell us the job, and we show the tools that fit it, with honest pricing labels (free, freemium or paid).\n\nOur GitHub Trending page updates every hour with brand-new AI projects that developers are starring fast, each with a link and a QR code you can share."
+  },
+  "community": {
+    "title": "Get the hottest AI tools every week",
+    "text": "Top 10 viral GitHub AI repos + new tools, straight to your phone or inbox. Free.",
+    "whatsapp": "",
+    "telegram": "",
+    "instagram": "",
+    "x": "",
+    "linkedin": "",
+    "youtube": "",
+    "newsletterUrl": ""
   }
 }

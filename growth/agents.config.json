@@ -1,0 +1,21 @@
+{
+  "autoMode": true,
+  "model": "claude-opus-5-5",
+  "effort": "medium",
+  "language": "Hinglish for India-facing posts, English for the website",
+  "agents": {
+    "scout":      { "enabled": true, "maxNewToolsPerRun": 5 },
+    "social":     { "enabled": true, "postsPerRun": 1 },
+    "seo":        { "enabled": true, "guidesPerRun": 1 },
+    "newsletter": { "enabled": true },
+    "outreach":   { "enabled": true, "maxContactsPerRun": 10 },
+    "jarvis":     { "enabled": true }
+  },
+  "links": {
+    "whatsappChannel": "",
+    "telegramChannel": "",
+    "instagram": "",
+    "x": "",
+    "newsletterSignupUrl": ""
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "goal": "Make MatchMyAI the go-to AI tools directory for India and beyond",
+  "targets": { "month1Visitors": 5000, "month3Visitors": 50000, "month6Visitors": 200000, "newsletterSubscribers6m": 10000, "tools3m": 300 },
+  "phases": [
+    { "id": "p1", "name": "Pre-launch", "weeks": "1", "tasks": [
+      { "id": "domain", "owner": "human", "title": "Buy a custom domain and point it to GitHub Pages", "status": "todo" },
+      { "id": "search-console", "owner": "human", "title": "Submit site + sitemap.txt to Google Search Console", "status": "todo" },
+      { "id": "socials", "owner": "human", "title": "Create X, Instagram, LinkedIn, YouTube, WhatsApp channel, Telegram channel", "status": "todo" },
+      { "id": "tools-150", "owner": "scout", "title": "Grow directory to 150+ tools", "status": "doing" }
+    ] },
+    { "id": "p2", "name": "Launch", "weeks": "2-3", "tasks": [
+      { "id": "launch-kit", "owner": "outreach", "title": "Draft Product Hunt, Show HN and Reddit launch posts", "status": "todo" },
+      { "id": "launch-post", "owner": "human", "title": "Publish the launch posts (needs your accounts)", "status": "todo" }
+    ] },
+    { "id": "p3", "name": "Daily content engine", "weeks": "4-12", "tasks": [
+      { "id": "daily-post", "owner": "social", "title": "1 post a day: viral GitHub AI repo of the day with image card", "status": "doing" },
+      { "id": "weekly-newsletter", "owner": "newsletter", "title": "Weekly Top 10 repos + new tools digest", "status": "doing" },
+      { "id": "reels", "owner": "social", "title": "Write 30-second Hinglish reel scripts for top tools", "status": "doing" }
+    ] },
+    { "id": "p4", "name": "Growth loops", "weeks": "5-16", "tasks": [
+      { "id": "maker-tags", "owner": "outreach", "title": "Tell featured makers and share the 'Featured on MatchMyAI' badge", "status": "doing" },
+      { "id": "seo-guides", "owner": "seo", "title": "Publish 1 SEO guide or comparison page a week", "status": "doing" }
+    ] },
+    { "id": "p5", "name": "Monetize & scale", "weeks": "16-26", "tasks": [
+      { "id": "paid-featured", "owner": "human", "title": "Offer paid featured listings (₹999-₹4999)", "status": "todo" },
+      { "id": "affiliates", "owner": "human", "title": "Join AI tool affiliate programs and add links", "status": "todo" },
+      { "id": "sponsors", "owner": "human", "title": "Sell newsletter sponsorships", "status": "todo" }
+    ] }
+  ]
+}

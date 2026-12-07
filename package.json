@@ -5,9 +5,14 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "scan": "node scripts/scan-github.mjs",
-    "preview": "node scripts/build.mjs && npx --yes serve dist"
+    "preview": "node scripts/build.mjs && npx --yes serve dist",
+    "agents:daily": "node agents/run.mjs daily",
+    "agents:weekly": "node agents/run.mjs weekly"
   },
   "dependencies": {
-    "qrcode": "^1.5.4"
+    "@anthropic-ai/sdk": "^1.17.0",
+    "@resvg/resvg-js": "^2.6.2",
+    "qrcode": "^1.5.4",
+    "zod": "^4.6.7"
   }
 }
