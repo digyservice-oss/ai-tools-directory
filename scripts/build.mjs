@@ -131,7 +131,7 @@ write('index.html', layout({
   <h1>${esc(H.titleBefore)} <span class="grad">${esc(H.titleHighlight)}</span> ${esc(H.titleAfter)}</h1>
   <p class="sub">${esc(H.subtitle)}</p>
   <form class="hero-search" action="${u('/search/')}"><span class="si">⌕</span><input name="q" placeholder="${esc(H.searchPlaceholder)}" aria-label="Search tools"><button>${esc(H.searchButton || 'Search')}</button></form>
-  <div class="stats"><span><b data-count="${tools.length}">${tools.length}</b> tools</span><span><b data-count="${cats.length}">${cats.length}</b> categories</span><span><b data-count="${repos.length}">${repos.length}</b> GitHub repos this month</span></div>
+  <div class="stats"><span><b data-count="${tools.length}">${tools.length}</b> tools</span><span><b data-count="${cats.length}">${cats.length}</b> categories</span><span><b data-count="${repos.length}">${repos.length}</b> top GitHub repos</span></div>
 </div>
 ${repos.length ? `<div class="ticker" aria-label="Trending on GitHub"><div class="ticker-track">${[...repos.slice(0, 20), ...repos.slice(0, 20)].map(r => `<a href="${esc(r.url)}" target="_blank" rel="noopener">🔥 ${esc(r.full_name)} <b>⭐ ${r.stars.toLocaleString('en-US')}</b></a>`).join('')}</div></div>` : ''}
 </section>
@@ -139,7 +139,7 @@ ${repos.length ? `<div class="ticker" aria-label="Trending on GitHub"><div class
   <div class="intent-grid">${cats.map((c, i) => `<a class="intent reveal" style="--i:${i}" href="${u(`/category/${c.slug}/`)}"><span class="ci">${c.icon}</span><span><b>${esc(c.intent || c.name)}</b><small>${esc(c.name)} · ${tools.filter(t => t.category === c.slug).length} tools</small></span></a>`).join('')}</div>
 </section>
 <section class="wrap sec">${head('★ ' + esc(S.featured || 'Featured'), '/tools/?f=featured')}${grid(featured)}</section>
-${repos.length ? `<section class="wrap sec">${head('🚀 ' + esc(S.github || 'Trending on GitHub'), '/github-trending/', `All ${repos.length} repos`)}<div class="repo-grid">${repos.slice(0, 3).map(repoCard).join('')}</div></section>` : ''}
+${repos.length ? `<section class="wrap sec">${head('🚀 ' + esc(S.github || 'Trending on GitHub'), '/github-trending/', `See all ${repos.length}`)}<div class="repo-grid">${repos.slice(0, 3).map(repoCard).join('')}</div></section>` : ''}
 <section class="wrap sec">${head('🔥 ' + esc(S.popular || 'Popular'), '/tools/?f=popular')}${grid(popular)}</section>
 <section class="wrap sec">${head('🆕 ' + esc(S.latest || 'Recently added'), '/tools/')}${grid(latest)}</section>
 <section class="wrap sec"><div class="cta reveal"><h2>${esc(S.ctaTitle)}</h2><p>${esc(S.ctaText)}</p><a class="btn" href="${u('/submit/')}">${esc(S.ctaButton || 'Submit')}</a></div></section>
@@ -215,7 +215,7 @@ write('github-trending/index.html', layout({
   title: 'Trending AI repos on GitHub', active: '/github-trending/',
   desc: 'New AI repositories on GitHub that are going viral, updated every hour, each with a link and a QR code.', body: `
 <section class="wrap sec page-head"><h1>🚀 Going viral on GitHub</h1>
-<p class="sub">Updated every hour, automatically. New AI repos (ai, llm, agents, chatgpt, machine-learning) from the last 30 days with 100+ stars or stars climbing fast. Tap a card to open it, or grab its QR code.</p>
+<p class="sub">The top 10, updated every hour automatically. New AI repos (ai, llm, agents, chatgpt, machine-learning) from the last 30 days with 100+ stars or stars climbing fast. Tap a card to open it, or grab its QR code.</p>
 <div class="repo-tools"><input class="filter-input" id="repo-filter" placeholder="Filter repos..."><span class="count">Last update: ${gh.updated ? esc(gh.updated.replace('T', ' ').slice(0, 16)) + ' UTC' : 'not yet'} · ${repos.length} repos</span></div>
 ${repos.length ? `<div class="repo-grid">${repos.map(repoCard).join('')}</div>` : '<p class="empty">The first scan has not run yet.</p>'}
 </section>`
