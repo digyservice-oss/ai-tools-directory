@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T04:40:48.894Z",
+  "updated": "2026-12-07T06:35:11.672Z",
   "rules": {
     "topics": [
       "ai",
@@ -33,8 +33,8 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 997,
-      "stars_per_day": 997,
+      "stars": 1122,
+      "stars_per_day": 1061.1,
       "created_at": "2026-12-06T05:12:35Z",
       "viral": true,
       "qr": "HKUDS__Game-Anything.svg"
@@ -69,8 +69,8 @@
         "ollama",
         "opencode"
       ],
-      "stars": 1579,
-      "stars_per_day": 617.4,
+      "stars": 1580,
+      "stars_per_day": 599.2,
       "created_at": "2026-12-04T15:18:15Z",
       "viral": true,
       "qr": "okimesem1983__blender-ai-mcp-addon.svg"
@@ -99,8 +99,8 @@
         "transformer",
         "x86-64"
       ],
-      "stars": 6429,
-      "stars_per_day": 541,
+      "stars": 6450,
+      "stars_per_day": 539.2,
       "created_at": "2026-11-25T07:28:51Z",
       "viral": true,
       "qr": "alesha-pro__llm.asm.svg"
@@ -135,8 +135,8 @@
         "word",
         "xlsx"
       ],
-      "stars": 5091,
-      "stars_per_day": 192.5,
+      "stars": 5092,
+      "stars_per_day": 191.9,
       "created_at": "2026-11-10T17:54:07Z",
       "viral": true,
       "qr": "XinaTian__MROffice.svg"
@@ -171,8 +171,8 @@
         "test-automation",
         "ui-testing"
       ],
-      "stars": 3877,
-      "stars_per_day": 190.1,
+      "stars": 3889,
+      "stars_per_day": 189.9,
       "created_at": "2026-11-16T19:11:44Z",
       "viral": true,
       "qr": "pierridotite__mobile-agent-testers.svg"
@@ -193,8 +193,8 @@
         "llm",
         "speculative-decoding"
       ],
-      "stars": 3265,
-      "stars_per_day": 159.9,
+      "stars": 3267,
+      "stars_per_day": 159.4,
       "created_at": "2026-11-16T18:40:04Z",
       "viral": true,
       "qr": "sybil-solutions__inference-optimisation-skill.svg"
@@ -229,8 +229,8 @@
         "speculative-decoding",
         "ternary"
       ],
-      "stars": 3546,
-      "stars_per_day": 149.9,
+      "stars": 3548,
+      "stars_per_day": 149.4,
       "created_at": "2026-11-13T12:45:59Z",
       "viral": true,
       "qr": "opensetlabs__openset-llm.svg"
@@ -250,8 +250,8 @@
         "llm",
         "transformers"
       ],
-      "stars": 136,
-      "stars_per_day": 136,
+      "stars": 144,
+      "stars_per_day": 144,
       "created_at": "2026-12-06T10:39:07Z",
       "viral": true,
       "qr": "d3xvn__pawn.svg"
@@ -286,8 +286,8 @@
         "ux",
         "vibe-coding"
       ],
-      "stars": 3209,
-      "stars_per_day": 117.2,
+      "stars": 3214,
+      "stars_per_day": 117.1,
       "created_at": "2026-11-09T19:42:33Z",
       "viral": true,
       "qr": "erkamyaman__unslop-anything.svg"
@@ -313,8 +313,8 @@
         "prompt-engineering",
         "roleplay"
       ],
-      "stars": 104,
-      "stars_per_day": 104,
+      "stars": 111,
+      "stars_per_day": 111,
       "created_at": "2026-12-06T09:39:11Z",
       "viral": true,
       "qr": "Eas00000n__persona-loop.svg"
@@ -346,11 +346,42 @@
         "video-editing",
         "youtube-shorts"
       ],
-      "stars": 2246,
-      "stars_per_day": 98.2,
+      "stars": 2247,
+      "stars_per_day": 97.9,
       "created_at": "2026-11-14T07:38:20Z",
       "viral": true,
       "qr": "haziqahmedqasmi__PeakCut.svg"
+    },
+    {
+      "full_name": "EL4CTEO/rust-blender-mcp",
+      "name": "rust-blender-mcp",
+      "owner": "EL4CTEO",
+      "avatar": "https://avatars.githubusercontent.com/u/215285446?v=4",
+      "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+      "description": "Blender MCP, in Rust. 20x faster tool calls.",
+      "language": "Rust",
+      "topics": [
+        "3d",
+        "3d-modeling",
+        "ai-agents",
+        "blender",
+        "blender-addon",
+        "claude",
+        "claude-code",
+        "gamedev",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "pyo3",
+        "rendering",
+        "rust"
+      ],
+      "stars": 307,
+      "stars_per_day": 88.7,
+      "created_at": "2026-12-03T19:33:16Z",
+      "viral": true,
+      "qr": "EL4CTEO__rust-blender-mcp.svg"
     },
     {
       "full_name": "RoninJournal/Dify-Ai-Webui-x64",
@@ -383,7 +414,7 @@
         "x86-64"
       ],
       "stars": 112,
-      "stars_per_day": 94.3,
+      "stars_per_day": 88.3,
       "created_at": "2026-12-06T00:09:38Z",
       "viral": true,
       "qr": "RoninJournal__Dify-Ai-Webui-x64.svg"
@@ -419,7 +450,7 @@
         "x86-64"
       ],
       "stars": 112,
-      "stars_per_day": 94.2,
+      "stars_per_day": 88.3,
       "created_at": "2026-12-06T00:09:20Z",
       "viral": true,
       "qr": "Phasekruwrath__Dify-Ai-Webui-Portable.svg"
@@ -444,7 +475,7 @@
         "windows"
       ],
       "stars": 177,
-      "stars_per_day": 90.8,
+      "stars_per_day": 87.2,
       "created_at": "2026-12-05T05:53:18Z",
       "viral": true,
       "qr": "Oiltheexemplify__ai-crypto-signals.svg"
@@ -468,7 +499,7 @@
         "windows"
       ],
       "stars": 176,
-      "stars_per_day": 90.3,
+      "stars_per_day": 86.7,
       "created_at": "2026-12-05T05:53:18Z",
       "viral": true,
       "qr": "Onyxoacolander__ai-image-upscaler.svg"
@@ -492,7 +523,7 @@
         "transformer",
         "tutorial"
       ],
-      "stars": 496,
+      "stars": 503,
       "stars_per_day": 85.7,
       "created_at": "2026-12-01T09:45:30Z",
       "viral": true,
@@ -529,41 +560,10 @@
         "team-chat"
       ],
       "stars": 2232,
-      "stars_per_day": 79.3,
+      "stars_per_day": 79,
       "created_at": "2026-11-09T00:50:28Z",
       "viral": true,
       "qr": "agentes-chat__agentes-chat.svg"
-    },
-    {
-      "full_name": "EL4CTEO/rust-blender-mcp",
-      "name": "rust-blender-mcp",
-      "owner": "EL4CTEO",
-      "avatar": "https://avatars.githubusercontent.com/u/215285446?v=4",
-      "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-      "description": "Blender MCP, in Rust. 20x faster tool calls.",
-      "language": "Rust",
-      "topics": [
-        "3d",
-        "3d-modeling",
-        "ai-agents",
-        "blender",
-        "blender-addon",
-        "claude",
-        "claude-code",
-        "gamedev",
-        "llm",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "pyo3",
-        "rendering",
-        "rust"
-      ],
-      "stars": 268,
-      "stars_per_day": 79.3,
-      "created_at": "2026-12-03T19:33:16Z",
-      "viral": true,
-      "qr": "EL4CTEO__rust-blender-mcp.svg"
     },
     {
       "full_name": "sous-labs/songe",
@@ -582,11 +582,32 @@
         "lora",
         "mlx"
       ],
-      "stars": 1282,
-      "stars_per_day": 76.6,
+      "stars": 1283,
+      "stars_per_day": 76.3,
       "created_at": "2026-11-20T11:01:20Z",
       "viral": true,
       "qr": "sous-labs__songe.svg"
+    },
+    {
+      "full_name": "Fanch-hui/agy-lab",
+      "name": "agy-lab",
+      "owner": "Fanch-hui",
+      "avatar": "https://avatars.githubusercontent.com/u/261723985?v=4",
+      "url": "https://github.com/Fanch-hui/agy-lab",
+      "description": "将你的GPT订阅、第三方模型接入agy    Isolated local experiment harness for Antigravity on macOS (Apple Silicon and Intel), Windows x64, and Linux x64 with native third-party OpenAI-compatible models, ChatGPT subscription sign-in, mult",
+      "language": "JavaScript",
+      "topics": [
+        "antigravity",
+        "antigravity-cli",
+        "antigravity-plugin",
+        "antigravity-plugins",
+        "chatgpt"
+      ],
+      "stars": 721,
+      "stars_per_day": 65.9,
+      "created_at": "2026-11-26T08:04:30Z",
+      "viral": true,
+      "qr": "Fanch-hui__agy-lab.svg"
     },
     {
       "full_name": "ForceCarpenterHearth/freellmapi-hub",
@@ -610,31 +631,10 @@
         "typescript"
       ],
       "stars": 212,
-      "stars_per_day": 66.6,
+      "stars_per_day": 65,
       "created_at": "2026-12-04T00:15:51Z",
       "viral": true,
       "qr": "ForceCarpenterHearth__freellmapi-hub.svg"
-    },
-    {
-      "full_name": "Fanch-hui/agy-lab",
-      "name": "agy-lab",
-      "owner": "Fanch-hui",
-      "avatar": "https://avatars.githubusercontent.com/u/261723985?v=4",
-      "url": "https://github.com/Fanch-hui/agy-lab",
-      "description": "将你的GPT订阅、第三方模型接入agy    Isolated local experiment harness for Antigravity on macOS (Apple Silicon and Intel), Windows x64, and Linux x64 with native third-party OpenAI-compatible models, ChatGPT subscription sign-in, mult",
-      "language": "JavaScript",
-      "topics": [
-        "antigravity",
-        "antigravity-cli",
-        "antigravity-plugin",
-        "antigravity-plugins",
-        "chatgpt"
-      ],
-      "stars": 720,
-      "stars_per_day": 66.3,
-      "created_at": "2026-11-26T08:04:30Z",
-      "viral": true,
-      "qr": "Fanch-hui__agy-lab.svg"
     },
     {
       "full_name": "scarletdonorhovel/kiri-agent-extended",
@@ -655,7 +655,7 @@
         "tui"
       ],
       "stars": 208,
-      "stars_per_day": 65.3,
+      "stars_per_day": 63.7,
       "created_at": "2026-12-04T00:15:53Z",
       "viral": true,
       "qr": "scarletdonorhovel__kiri-agent-extended.svg"
@@ -683,7 +683,7 @@
         "ui-design"
       ],
       "stars": 1286,
-      "stars_per_day": 56.4,
+      "stars_per_day": 56.2,
       "created_at": "2026-11-14T09:48:23Z",
       "viral": true,
       "qr": "mankidev__antialgorithm.svg"
@@ -710,7 +710,7 @@
         "reproducible-research",
         "survival-game"
       ],
-      "stars": 684,
+      "stars": 688,
       "stars_per_day": 52.3,
       "created_at": "2026-11-24T02:39:01Z",
       "viral": true,
@@ -743,7 +743,7 @@
         "web-framework"
       ],
       "stars": 226,
-      "stars_per_day": 51.1,
+      "stars_per_day": 50.2,
       "created_at": "2026-12-02T18:35:13Z",
       "viral": true,
       "qr": "pihedy__laravel-cobol.svg"
@@ -773,7 +773,7 @@
         "writing"
       ],
       "stars": 1343,
-      "stars_per_day": 48.9,
+      "stars_per_day": 48.7,
       "created_at": "2026-11-09T17:18:59Z",
       "viral": true,
       "qr": "Dodaios__ste80-humanizer.svg"
@@ -809,7 +809,7 @@
         "windows"
       ],
       "stars": 208,
-      "stars_per_day": 48.6,
+      "stars_per_day": 47.7,
       "created_at": "2026-12-02T21:56:29Z",
       "viral": true,
       "qr": "BarrierPupa58__Upscayl.svg"
@@ -845,10 +845,35 @@
         "workflow"
       ],
       "stars": 208,
-      "stars_per_day": 48.6,
+      "stars_per_day": 47.7,
       "created_at": "2026-12-02T21:56:28Z",
       "viral": true,
       "qr": "PrivateInverter__ComfyUI.svg"
+    },
+    {
+      "full_name": "borealisalastor-byte/ai-vision-lab",
+      "name": "ai-vision-lab",
+      "owner": "borealisalastor-byte",
+      "avatar": "https://avatars.githubusercontent.com/u/254399535?v=4",
+      "url": "https://github.com/borealisalastor-byte/ai-vision-lab",
+      "description": "Vestra-MNIST apparel classification benchmarks - CNN vs classical ML baselines (TensorFlow/Keras)",
+      "language": "Python",
+      "topics": [
+        "cnn",
+        "deep-learning",
+        "fashion-mnist",
+        "image-classification",
+        "keras",
+        "machine-learning",
+        "neural-networks",
+        "tensorflow",
+        "vestra"
+      ],
+      "stars": 47,
+      "stars_per_day": 47,
+      "created_at": "2026-12-06T09:33:49Z",
+      "viral": true,
+      "qr": "borealisalastor-byte__ai-vision-lab.svg"
     },
     {
       "full_name": "mrnote-ai/MRNote",
@@ -880,8 +905,8 @@
         "workspace",
         "xlsx"
       ],
-      "stars": 198,
-      "stars_per_day": 42.5,
+      "stars": 209,
+      "stars_per_day": 44.1,
       "created_at": "2026-12-02T12:46:30Z",
       "viral": true,
       "qr": "mrnote-ai__MRNote.svg"
@@ -914,36 +939,11 @@
         "ui-design",
         "web-design"
       ],
-      "stars": 163,
-      "stars_per_day": 42.5,
+      "stars": 166,
+      "stars_per_day": 42.4,
       "created_at": "2026-12-03T08:39:35Z",
       "viral": true,
       "qr": "ethanplusai__designtaste.svg"
-    },
-    {
-      "full_name": "borealisalastor-byte/ai-vision-lab",
-      "name": "ai-vision-lab",
-      "owner": "borealisalastor-byte",
-      "avatar": "https://avatars.githubusercontent.com/u/254399535?v=4",
-      "url": "https://github.com/borealisalastor-byte/ai-vision-lab",
-      "description": "Vestra-MNIST apparel classification benchmarks - CNN vs classical ML baselines (TensorFlow/Keras)",
-      "language": "Python",
-      "topics": [
-        "cnn",
-        "deep-learning",
-        "fashion-mnist",
-        "image-classification",
-        "keras",
-        "machine-learning",
-        "neural-networks",
-        "tensorflow",
-        "vestra"
-      ],
-      "stars": 42,
-      "stars_per_day": 42,
-      "created_at": "2026-12-06T09:33:49Z",
-      "viral": true,
-      "qr": "borealisalastor-byte__ai-vision-lab.svg"
     },
     {
       "full_name": "Oathbreaker-AI/oathburn",
@@ -965,8 +965,8 @@
         "uncensored",
         "uncensored-llm"
       ],
-      "stars": 314,
-      "stars_per_day": 37.9,
+      "stars": 322,
+      "stars_per_day": 38.5,
       "created_at": "2026-11-28T22:02:02Z",
       "viral": true,
       "qr": "Oathbreaker-AI__oathburn.svg"
@@ -993,8 +993,8 @@
         "sparse-attention",
         "vllm"
       ],
-      "stars": 210,
-      "stars_per_day": 34,
+      "stars": 211,
+      "stars_per_day": 33.7,
       "created_at": "2026-12-01T00:32:11Z",
       "viral": true,
       "qr": "zellige-ai__basinkv.svg"
@@ -1017,7 +1017,7 @@
         "python-package"
       ],
       "stars": 160,
-      "stars_per_day": 32.8,
+      "stars_per_day": 32.3,
       "created_at": "2026-12-02T07:32:31Z",
       "viral": true,
       "qr": "NandhaKishorM__sthiti.svg"
@@ -1052,8 +1052,8 @@
         "weavon",
         "webassembly"
       ],
-      "stars": 797,
-      "stars_per_day": 29.2,
+      "stars": 803,
+      "stars_per_day": 29.3,
       "created_at": "2026-11-09T20:51:25Z",
       "viral": true,
       "qr": "weavon__weavon.svg"
@@ -1078,7 +1078,7 @@
         "ui-sdk",
         "vue"
       ],
-      "stars": 416,
+      "stars": 419,
       "stars_per_day": 27.9,
       "created_at": "2026-11-22T06:22:10Z",
       "viral": true,
@@ -1104,8 +1104,8 @@
         "notebook",
         "python"
       ],
-      "stars": 91,
-      "stars_per_day": 27.1,
+      "stars": 92,
+      "stars_per_day": 26.7,
       "created_at": "2026-12-03T20:01:52Z",
       "viral": true,
       "qr": "jwuthri-cloud__QuireAi.svg"
@@ -1132,10 +1132,31 @@
         "vue"
       ],
       "stars": 309,
-      "stars_per_day": 26.6,
+      "stars_per_day": 26.4,
       "created_at": "2026-11-25T13:43:01Z",
       "viral": true,
       "qr": "blanka-alt__-ai-thesis-writing-platform.svg"
+    },
+    {
+      "full_name": "google-deepmind/robotics-antigravity-plugin",
+      "name": "robotics-antigravity-plugin",
+      "owner": "google-deepmind",
+      "avatar": "https://avatars.githubusercontent.com/u/8596759?v=4",
+      "url": "https://github.com/google-deepmind/robotics-antigravity-plugin",
+      "description": "GDM Robotics Skills for agentic robotics workflows across simulation and real robots.",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "antigravity",
+        "gemini",
+        "mujoco",
+        "robotics"
+      ],
+      "stars": 526,
+      "stars_per_day": 25.7,
+      "created_at": "2026-11-16T18:50:28Z",
+      "viral": true,
+      "qr": "google-deepmind__robotics-antigravity-plugin.svg"
     },
     {
       "full_name": "logitcai/tinybrain",
@@ -1158,31 +1179,33 @@
         "reinforcement-learning"
       ],
       "stars": 617,
-      "stars_per_day": 25.8,
+      "stars_per_day": 25.7,
       "created_at": "2026-11-13T06:56:52Z",
       "viral": true,
       "qr": "logitcai__tinybrain.svg"
     },
     {
-      "full_name": "google-deepmind/robotics-antigravity-plugin",
-      "name": "robotics-antigravity-plugin",
-      "owner": "google-deepmind",
-      "avatar": "https://avatars.githubusercontent.com/u/8596759?v=4",
-      "url": "https://github.com/google-deepmind/robotics-antigravity-plugin",
-      "description": "GDM Robotics Skills for agentic robotics workflows across simulation and real robots.",
-      "language": "Python",
+      "full_name": "aporiafox/AI-Xue",
+      "name": "AI-Xue",
+      "owner": "aporiafox",
+      "avatar": "https://avatars.githubusercontent.com/u/323456258?v=4",
+      "url": "https://github.com/aporiafox/AI-Xue",
+      "description": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
+      "language": "Typst",
       "topics": [
         "ai",
-        "antigravity",
-        "gemini",
-        "mujoco",
-        "robotics"
+        "chinese",
+        "education",
+        "high-school",
+        "llm",
+        "textbook",
+        "typst"
       ],
-      "stars": 525,
-      "stars_per_day": 25.7,
-      "created_at": "2026-11-16T18:50:28Z",
+      "stars": 75,
+      "stars_per_day": 24.4,
+      "created_at": "2026-12-04T04:57:01Z",
       "viral": true,
-      "qr": "google-deepmind__robotics-antigravity-plugin.svg"
+      "qr": "aporiafox__AI-Xue.svg"
     },
     {
       "full_name": "Haruhi764/OmniCAD-Skill",
@@ -1214,8 +1237,8 @@
         "python",
         "technical-drawing"
       ],
-      "stars": 417,
-      "stars_per_day": 23.7,
+      "stars": 418,
+      "stars_per_day": 23.6,
       "created_at": "2026-11-19T13:54:57Z",
       "viral": true,
       "qr": "Haruhi764__OmniCAD-Skill.svg"
@@ -1250,7 +1273,7 @@
         "whiteboard-animation"
       ],
       "stars": 593,
-      "stars_per_day": 23.1,
+      "stars_per_day": 23,
       "created_at": "2026-11-11T11:22:21Z",
       "viral": true,
       "qr": "molly554__whiteboard-ai-tutor.svg"
@@ -1298,33 +1321,11 @@
         "productivity",
         "swift"
       ],
-      "stars": 348,
-      "stars_per_day": 21.8,
+      "stars": 349,
+      "stars_per_day": 21.7,
       "created_at": "2026-11-21T05:26:13Z",
       "viral": true,
       "qr": "genalyu__office-cursor.svg"
-    },
-    {
-      "full_name": "yanstd888/9routerx-vscode",
-      "name": "9routerx-vscode",
-      "owner": "yanstd888",
-      "avatar": "https://avatars.githubusercontent.com/u/259196357?v=4",
-      "url": "https://github.com/yanstd888/9routerx-vscode",
-      "description": "9RouterX VS Code extension - model picker, status bar, dashboard link",
-      "language": "TypeScript",
-      "topics": [
-        "ai",
-        "developer-tools",
-        "llm",
-        "model-router",
-        "openai-compatible",
-        "vscode-extension"
-      ],
-      "stars": 45,
-      "stars_per_day": 21.8,
-      "created_at": "2026-12-05T03:13:45Z",
-      "viral": true,
-      "qr": "yanstd888__9routerx-vscode.svg"
     },
     {
       "full_name": "beiwocaishijia/gezhi-sheets",
@@ -1401,11 +1402,33 @@
         "quota-monitor",
         "token-usage"
       ],
-      "stars": 482,
-      "stars_per_day": 21.3,
+      "stars": 483,
+      "stars_per_day": 21.2,
       "created_at": "2026-11-14T12:35:22Z",
       "viral": true,
       "qr": "Lumidarin__agy-capsule.svg"
+    },
+    {
+      "full_name": "yanstd888/9routerx-vscode",
+      "name": "9routerx-vscode",
+      "owner": "yanstd888",
+      "avatar": "https://avatars.githubusercontent.com/u/259196357?v=4",
+      "url": "https://github.com/yanstd888/9routerx-vscode",
+      "description": "9RouterX VS Code extension - model picker, status bar, dashboard link",
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "developer-tools",
+        "llm",
+        "model-router",
+        "openai-compatible",
+        "vscode-extension"
+      ],
+      "stars": 45,
+      "stars_per_day": 21,
+      "created_at": "2026-12-05T03:13:45Z",
+      "viral": true,
+      "qr": "yanstd888__9routerx-vscode.svg"
     },
     {
       "full_name": "846652073ab-eng/agent-event-hooks",
@@ -1432,8 +1455,8 @@
         "refusal",
         "sandbox"
       ],
-      "stars": 88,
-      "stars_per_day": 19,
+      "stars": 89,
+      "stars_per_day": 18.9,
       "created_at": "2026-12-02T13:22:59Z",
       "viral": true,
       "qr": "846652073ab-eng__agent-event-hooks.svg"
@@ -1461,7 +1484,7 @@
         "website-cloner"
       ],
       "stars": 121,
-      "stars_per_day": 18.9,
+      "stars_per_day": 18.6,
       "created_at": "2026-11-30T18:37:41Z",
       "viral": true,
       "qr": "ammarkassabli__ai-site-cloner.svg"
@@ -1495,7 +1518,7 @@
         "video-processing"
       ],
       "stars": 120,
-      "stars_per_day": 18.7,
+      "stars_per_day": 18.5,
       "created_at": "2026-11-30T18:41:15Z",
       "viral": true,
       "qr": "moveroot7-code__ai-video-editor-api.svg"
@@ -1530,7 +1553,7 @@
         "youtube-shorts"
       ],
       "stars": 120,
-      "stars_per_day": 18.7,
+      "stars_per_day": 18.5,
       "created_at": "2026-11-30T18:56:02Z",
       "viral": true,
       "qr": "B3D-Makers__openfang-auto-clip.svg"
@@ -1556,7 +1579,7 @@
         "speculative-decoding"
       ],
       "stars": 257,
-      "stars_per_day": 18.6,
+      "stars_per_day": 18.5,
       "created_at": "2026-11-23T08:48:17Z",
       "viral": true,
       "qr": "enwove__flyx.svg"
@@ -1582,7 +1605,7 @@
         "red-team"
       ],
       "stars": 203,
-      "stars_per_day": 18.4,
+      "stars_per_day": 18.3,
       "created_at": "2026-11-26T04:31:05Z",
       "viral": true,
       "qr": "superj0107__dsh-pojia.svg"
@@ -1601,7 +1624,7 @@
         "worktrees"
       ],
       "stars": 391,
-      "stars_per_day": 18,
+      "stars_per_day": 17.9,
       "created_at": "2026-11-15T11:12:07Z",
       "viral": true,
       "qr": "leostera__git-twig.svg"
@@ -1637,7 +1660,7 @@
         "vpn-2026"
       ],
       "stars": 392,
-      "stars_per_day": 17.8,
+      "stars_per_day": 17.7,
       "created_at": "2026-11-15T04:00:03Z",
       "viral": true,
       "qr": "zhaoyang51__vpn-tizi-fanqiang.svg"
@@ -1658,11 +1681,34 @@
         "llm",
         "prompt-engineering"
       ],
-      "stars": 482,
+      "stars": 483,
       "stars_per_day": 17.2,
       "created_at": "2026-11-09T03:29:27Z",
       "viral": true,
       "qr": "bookleme__bookleme.svg"
+    },
+    {
+      "full_name": "NVlabs/nanolize",
+      "name": "nanolize",
+      "owner": "NVlabs",
+      "avatar": "https://avatars.githubusercontent.com/u/2695301?v=4",
+      "url": "https://github.com/NVlabs/nanolize",
+      "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors. Discord: https://discord.com/invite/dfVuTAB4GD",
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "llm",
+        "mcp",
+        "token-efficiency"
+      ],
+      "stars": 43,
+      "stars_per_day": 16.5,
+      "created_at": "2026-12-04T16:03:58Z",
+      "viral": true,
+      "qr": "NVlabs__nanolize.svg"
     },
     {
       "full_name": "Xin-YuXiao/Awesome-AI-for-Astronomy",
@@ -1738,7 +1784,7 @@
         "streamlit"
       ],
       "stars": 164,
-      "stars_per_day": 16,
+      "stars_per_day": 15.9,
       "created_at": "2026-11-26T22:49:29Z",
       "viral": true,
       "qr": "titisseptian-SS__omniroute-explorer.svg"
@@ -1772,10 +1818,93 @@
         "vulnerability-scanner"
       ],
       "stars": 148,
-      "stars_per_day": 16,
+      "stars_per_day": 15.9,
       "created_at": "2026-11-27T23:11:28Z",
       "viral": true,
       "qr": "capture0x__redwitness.svg"
+    },
+    {
+      "full_name": "LIUFelix2004/dsh-workbuddy",
+      "name": "dsh-workbuddy",
+      "owner": "LIUFelix2004",
+      "avatar": "https://avatars.githubusercontent.com/u/238615551?v=4",
+      "url": "https://github.com/LIUFelix2004/dsh-workbuddy",
+      "description": "Import WorkBuddy accounts into DeepSeek Harness as model providers: one route per account, full model list, per-account credit balance, and an automatic workaround for the gateway 11128 channel check.",
+      "language": "JavaScript",
+      "topics": [
+        "codebuddy",
+        "deepseek-harness",
+        "dsh-plugin",
+        "llm",
+        "provider",
+        "workbuddy"
+      ],
+      "stars": 265,
+      "stars_per_day": 15.8,
+      "created_at": "2026-11-20T11:22:44Z",
+      "viral": true,
+      "qr": "LIUFelix2004__dsh-workbuddy.svg"
+    },
+    {
+      "full_name": "mouhaa221/supoclip-gateway-whisper",
+      "name": "supoclip-gateway-whisper",
+      "owner": "mouhaa221",
+      "avatar": "https://avatars.githubusercontent.com/u/207123546?v=4",
+      "url": "https://github.com/mouhaa221/supoclip-gateway-whisper",
+      "description": "Supoclip Gateway Whisper: Desktop Gateway and Whisper Transcription Engine",
+      "language": "HTML",
+      "topics": [
+        "ai-video",
+        "chatgpt",
+        "codex",
+        "docker",
+        "docker-compose",
+        "llm-gateway",
+        "openai-compatible",
+        "self-hosted",
+        "supoclip",
+        "video-clipping",
+        "whisper"
+      ],
+      "stars": 162,
+      "stars_per_day": 15.8,
+      "created_at": "2026-11-27T00:00:14Z",
+      "viral": true,
+      "qr": "mouhaa221__supoclip-gateway-whisper.svg"
+    },
+    {
+      "full_name": "thebodytheory01-commits/final-round-ai-desktop",
+      "name": "final-round-ai-desktop",
+      "owner": "thebodytheory01-commits",
+      "avatar": "https://avatars.githubusercontent.com/u/242163118?v=4",
+      "url": "https://github.com/thebodytheory01-commits/final-round-ai-desktop",
+      "description": "Final Round AI Desktop: Real-Time Interview Coaching, Speech Transcription, and Response Suggestions",
+      "language": "HTML",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "ai-tools",
+        "claude-code",
+        "claude-skills",
+        "cluely",
+        "cluely-alternative",
+        "cluely-clone",
+        "final-round-ai",
+        "interview",
+        "interviewcoder",
+        "llm",
+        "meeting-assistant",
+        "note-taking",
+        "notes",
+        "open-source",
+        "trending-repositories"
+      ],
+      "stars": 163,
+      "stars_per_day": 15.7,
+      "created_at": "2026-11-26T21:37:37Z",
+      "viral": true,
+      "qr": "thebodytheory01-commits__final-round-ai-desktop.svg"
     },
     {
       "full_name": "Birubhai1964/interview-copilot",
@@ -1802,7 +1931,7 @@
         "parakeet"
       ],
       "stars": 163,
-      "stars_per_day": 15.9,
+      "stars_per_day": 15.7,
       "created_at": "2026-11-26T21:57:38Z",
       "viral": true,
       "qr": "Birubhai1964__interview-copilot.svg"
@@ -1837,93 +1966,10 @@
         "public-apis"
       ],
       "stars": 162,
-      "stars_per_day": 15.9,
+      "stars_per_day": 15.7,
       "created_at": "2026-11-26T23:24:29Z",
       "viral": true,
       "qr": "Ndarrr07__pro-llm-api-hub.svg"
-    },
-    {
-      "full_name": "mouhaa221/supoclip-gateway-whisper",
-      "name": "supoclip-gateway-whisper",
-      "owner": "mouhaa221",
-      "avatar": "https://avatars.githubusercontent.com/u/207123546?v=4",
-      "url": "https://github.com/mouhaa221/supoclip-gateway-whisper",
-      "description": "Supoclip Gateway Whisper: Desktop Gateway and Whisper Transcription Engine",
-      "language": "HTML",
-      "topics": [
-        "ai-video",
-        "chatgpt",
-        "codex",
-        "docker",
-        "docker-compose",
-        "llm-gateway",
-        "openai-compatible",
-        "self-hosted",
-        "supoclip",
-        "video-clipping",
-        "whisper"
-      ],
-      "stars": 162,
-      "stars_per_day": 15.9,
-      "created_at": "2026-11-27T00:00:14Z",
-      "viral": true,
-      "qr": "mouhaa221__supoclip-gateway-whisper.svg"
-    },
-    {
-      "full_name": "thebodytheory01-commits/final-round-ai-desktop",
-      "name": "final-round-ai-desktop",
-      "owner": "thebodytheory01-commits",
-      "avatar": "https://avatars.githubusercontent.com/u/242163118?v=4",
-      "url": "https://github.com/thebodytheory01-commits/final-round-ai-desktop",
-      "description": "Final Round AI Desktop: Real-Time Interview Coaching, Speech Transcription, and Response Suggestions",
-      "language": "HTML",
-      "topics": [
-        "ai",
-        "ai-agent",
-        "ai-agents",
-        "ai-tools",
-        "claude-code",
-        "claude-skills",
-        "cluely",
-        "cluely-alternative",
-        "cluely-clone",
-        "final-round-ai",
-        "interview",
-        "interviewcoder",
-        "llm",
-        "meeting-assistant",
-        "note-taking",
-        "notes",
-        "open-source",
-        "trending-repositories"
-      ],
-      "stars": 163,
-      "stars_per_day": 15.8,
-      "created_at": "2026-11-26T21:37:37Z",
-      "viral": true,
-      "qr": "thebodytheory01-commits__final-round-ai-desktop.svg"
-    },
-    {
-      "full_name": "LIUFelix2004/dsh-workbuddy",
-      "name": "dsh-workbuddy",
-      "owner": "LIUFelix2004",
-      "avatar": "https://avatars.githubusercontent.com/u/238615551?v=4",
-      "url": "https://github.com/LIUFelix2004/dsh-workbuddy",
-      "description": "Import WorkBuddy accounts into DeepSeek Harness as model providers: one route per account, full model list, per-account credit balance, and an automatic workaround for the gateway 11128 channel check.",
-      "language": "JavaScript",
-      "topics": [
-        "codebuddy",
-        "deepseek-harness",
-        "dsh-plugin",
-        "llm",
-        "provider",
-        "workbuddy"
-      ],
-      "stars": 265,
-      "stars_per_day": 15.8,
-      "created_at": "2026-11-20T11:22:44Z",
-      "viral": true,
-      "qr": "LIUFelix2004__dsh-workbuddy.svg"
     },
     {
       "full_name": "hassaanua01-cpu/build-html-ppt-skill",
@@ -1950,7 +1996,7 @@
         "web-design"
       ],
       "stars": 163,
-      "stars_per_day": 15.8,
+      "stars_per_day": 15.7,
       "created_at": "2026-11-26T20:39:54Z",
       "viral": true,
       "qr": "hassaanua01-cpu__build-html-ppt-skill.svg"
@@ -1986,7 +2032,7 @@
         "text-to-image"
       ],
       "stars": 160,
-      "stars_per_day": 15.4,
+      "stars_per_day": 15.3,
       "created_at": "2026-11-26T19:49:58Z",
       "viral": true,
       "qr": "SenpaiSpide664__ai-visual-prompt-cookbook.svg"
@@ -2046,60 +2092,11 @@
         "webgl",
         "windows"
       ],
-      "stars": 218,
+      "stars": 219,
       "stars_per_day": 15,
       "created_at": "2026-11-22T15:40:42Z",
       "viral": true,
       "qr": "7wdn__7paws.svg"
-    },
-    {
-      "full_name": "gracelungu/cosprite",
-      "name": "cosprite",
-      "owner": "gracelungu",
-      "avatar": "https://avatars.githubusercontent.com/u/46924450?v=4",
-      "url": "https://github.com/gracelungu/cosprite",
-      "description": "Cooperative sprite making with AI",
-      "language": "TypeScript",
-      "topics": [
-        "ai",
-        "claude-code",
-        "gamedev",
-        "pixel-art",
-        "sprite-editor"
-      ],
-      "stars": 106,
-      "stars_per_day": 14.1,
-      "created_at": "2026-11-29T15:39:57Z",
-      "viral": false,
-      "qr": "gracelungu__cosprite.svg"
-    },
-    {
-      "full_name": "dualverse-ai/pocketrl",
-      "name": "pocketrl",
-      "owner": "dualverse-ai",
-      "avatar": "https://avatars.githubusercontent.com/u/242484720?v=4",
-      "url": "https://github.com/dualverse-ai/pocketrl",
-      "description": "Train LLMs with RLVR cheaply: 7B RL on one RTX 5090, 27B on four.",
-      "language": "Python",
-      "topics": [
-        "fine-tuning",
-        "grpo",
-        "llm",
-        "low-cost",
-        "math",
-        "memory-efficient",
-        "pytorch",
-        "qwen",
-        "reasoning",
-        "reinforcement-learning",
-        "rlvr",
-        "rtx-5090"
-      ],
-      "stars": 133,
-      "stars_per_day": 14,
-      "created_at": "2026-11-27T16:46:39Z",
-      "viral": false,
-      "qr": "dualverse-ai__pocketrl.svg"
     },
     {
       "full_name": "dayuwang401/VidRouteBench",
@@ -2130,28 +2127,53 @@
       "qr": "dayuwang401__VidRouteBench.svg"
     },
     {
-      "full_name": "piomin/ai-software-factory",
-      "name": "ai-software-factory",
-      "owner": "piomin",
-      "avatar": "https://avatars.githubusercontent.com/u/2892502?v=4",
-      "url": "https://github.com/piomin/ai-software-factory",
-      "description": "AI Software Factory running on Kubernetes / OpenShift with Tekton and vLLM",
-      "language": "Python",
+      "full_name": "gracelungu/cosprite",
+      "name": "cosprite",
+      "owner": "gracelungu",
+      "avatar": "https://avatars.githubusercontent.com/u/46924450?v=4",
+      "url": "https://github.com/gracelungu/cosprite",
+      "description": "Cooperative sprite making with AI",
+      "language": "TypeScript",
       "topics": [
         "ai",
         "claude-code",
-        "kubernetes",
-        "opencode",
-        "openshift",
-        "software-factory",
-        "tekton",
-        "vllm"
+        "gamedev",
+        "pixel-art",
+        "sprite-editor"
       ],
-      "stars": 242,
-      "stars_per_day": 13.3,
-      "created_at": "2026-11-18T22:42:16Z",
+      "stars": 106,
+      "stars_per_day": 13.9,
+      "created_at": "2026-11-29T15:39:57Z",
       "viral": false,
-      "qr": "piomin__ai-software-factory.svg"
+      "qr": "gracelungu__cosprite.svg"
+    },
+    {
+      "full_name": "dualverse-ai/pocketrl",
+      "name": "pocketrl",
+      "owner": "dualverse-ai",
+      "avatar": "https://avatars.githubusercontent.com/u/242484720?v=4",
+      "url": "https://github.com/dualverse-ai/pocketrl",
+      "description": "Train LLMs with RLVR cheaply: 7B RL on one RTX 5090, 27B on four.",
+      "language": "Python",
+      "topics": [
+        "fine-tuning",
+        "grpo",
+        "llm",
+        "low-cost",
+        "math",
+        "memory-efficient",
+        "pytorch",
+        "qwen",
+        "reasoning",
+        "reinforcement-learning",
+        "rlvr",
+        "rtx-5090"
+      ],
+      "stars": 133,
+      "stars_per_day": 13.9,
+      "created_at": "2026-11-27T16:46:39Z",
+      "viral": false,
+      "qr": "dualverse-ai__pocketrl.svg"
     },
     {
       "full_name": "phil-haderer/pxc",
@@ -2181,11 +2203,35 @@
         "text-to-image",
         "windows"
       ],
-      "stars": 260,
+      "stars": 261,
       "stars_per_day": 13.2,
       "created_at": "2026-11-17T11:03:38Z",
       "viral": false,
       "qr": "phil-haderer__pxc.svg"
+    },
+    {
+      "full_name": "piomin/ai-software-factory",
+      "name": "ai-software-factory",
+      "owner": "piomin",
+      "avatar": "https://avatars.githubusercontent.com/u/2892502?v=4",
+      "url": "https://github.com/piomin/ai-software-factory",
+      "description": "AI Software Factory running on Kubernetes / OpenShift with Tekton and vLLM",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "claude-code",
+        "kubernetes",
+        "opencode",
+        "openshift",
+        "software-factory",
+        "tekton",
+        "vllm"
+      ],
+      "stars": 242,
+      "stars_per_day": 13.2,
+      "created_at": "2026-11-18T22:42:16Z",
+      "viral": false,
+      "qr": "piomin__ai-software-factory.svg"
     },
     {
       "full_name": "ccarter01011/traxagent-claude-plugin",
@@ -2212,38 +2258,10 @@
         "openai"
       ],
       "stars": 249,
-      "stars_per_day": 12.8,
+      "stars_per_day": 12.7,
       "created_at": "2026-11-17T16:45:33Z",
       "viral": false,
       "qr": "ccarter01011__traxagent-claude-plugin.svg"
-    },
-    {
-      "full_name": "duzhenxun/pop-agent",
-      "name": "pop-agent",
-      "owner": "duzhenxun",
-      "avatar": "https://avatars.githubusercontent.com/u/4089622?v=4",
-      "url": "https://github.com/duzhenxun/pop-agent",
-      "description": "PopAgent local web UI for your coding agents: watch the reasoning stream, cut in with a correction mid-turn, manage models and tools. Works with pi, Codex, Claude Code, OpenCode and DSH. Sessions stay the engine's own fi",
-      "language": "TypeScript",
-      "topics": [
-        "agent-ui",
-        "agentweb",
-        "agentwebui",
-        "codex",
-        "coding-agent",
-        "llm",
-        "local-first",
-        "opencode",
-        "pi-agent",
-        "popagent",
-        "self-hosted",
-        "web-ui"
-      ],
-      "stars": 166,
-      "stars_per_day": 12.4,
-      "created_at": "2026-11-23T18:46:31Z",
-      "viral": false,
-      "qr": "duzhenxun__pop-agent.svg"
     },
     {
       "full_name": "w1ccc/sap-data-mcp",
@@ -2276,6 +2294,59 @@
       "qr": "w1ccc__sap-data-mcp.svg"
     },
     {
+      "full_name": "duzhenxun/pop-agent",
+      "name": "pop-agent",
+      "owner": "duzhenxun",
+      "avatar": "https://avatars.githubusercontent.com/u/4089622?v=4",
+      "url": "https://github.com/duzhenxun/pop-agent",
+      "description": "PopAgent local web UI for your coding agents: watch the reasoning stream, cut in with a correction mid-turn, manage models and tools. Works with pi, Codex, Claude Code, OpenCode and DSH. Sessions stay the engine's own fi",
+      "language": "TypeScript",
+      "topics": [
+        "agent-ui",
+        "agentweb",
+        "agentwebui",
+        "codex",
+        "coding-agent",
+        "llm",
+        "local-first",
+        "opencode",
+        "pi-agent",
+        "popagent",
+        "self-hosted",
+        "web-ui"
+      ],
+      "stars": 166,
+      "stars_per_day": 12.3,
+      "created_at": "2026-11-23T18:46:31Z",
+      "viral": false,
+      "qr": "duzhenxun__pop-agent.svg"
+    },
+    {
+      "full_name": "yungSNAT/reformed-agent",
+      "name": "reformed-agent",
+      "owner": "yungSNAT",
+      "avatar": "https://avatars.githubusercontent.com/u/333319867?v=4",
+      "url": "https://github.com/yungSNAT/reformed-agent",
+      "description": "Reformed Agent: a Rust port of Hermes Agent that runs without Python or Node.js.",
+      "language": "Rust",
+      "topics": [
+        "ai-agent",
+        "cli",
+        "coding-agents",
+        "developer-tools",
+        "hermes-agent",
+        "llm",
+        "mcp",
+        "rust",
+        "tui"
+      ],
+      "stars": 339,
+      "stars_per_day": 12.2,
+      "created_at": "2026-11-09T10:47:38Z",
+      "viral": false,
+      "qr": "yungSNAT__reformed-agent.svg"
+    },
+    {
       "full_name": "wynneceles/ai-boot-animations",
       "name": "ai-boot-animations",
       "owner": "wynneceles",
@@ -2302,69 +2373,11 @@
         "wallpaper-share",
         "windows"
       ],
-      "stars": 243,
+      "stars": 245,
       "stars_per_day": 12.2,
       "created_at": "2026-11-17T05:59:04Z",
       "viral": false,
       "qr": "wynneceles__ai-boot-animations.svg"
-    },
-    {
-      "full_name": "yungSNAT/reformed-agent",
-      "name": "reformed-agent",
-      "owner": "yungSNAT",
-      "avatar": "https://avatars.githubusercontent.com/u/333319867?v=4",
-      "url": "https://github.com/yungSNAT/reformed-agent",
-      "description": "Reformed Agent: a Rust port of Hermes Agent that runs without Python or Node.js.",
-      "language": "Rust",
-      "topics": [
-        "ai-agent",
-        "cli",
-        "coding-agents",
-        "developer-tools",
-        "hermes-agent",
-        "llm",
-        "mcp",
-        "rust",
-        "tui"
-      ],
-      "stars": 337,
-      "stars_per_day": 12.1,
-      "created_at": "2026-11-09T10:47:38Z",
-      "viral": false,
-      "qr": "yungSNAT__reformed-agent.svg"
-    },
-    {
-      "full_name": "YellowLaborerMarket/Gemini-Config-Checker-",
-      "name": "Gemini-Config-Checker-",
-      "owner": "YellowLaborerMarket",
-      "avatar": "https://avatars.githubusercontent.com/u/342271578?v=4",
-      "url": "https://github.com/YellowLaborerMarket/Gemini-Config-Checker-",
-      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "language": "Makefile",
-      "topics": [
-        "ai",
-        "ai-search",
-        "aichecker",
-        "chatgpt",
-        "cli",
-        "config-checker",
-        "gemeni",
-        "gemeni-checker",
-        "generative-ai",
-        "lim-seo",
-        "llm",
-        "mcp-server",
-        "nextjs",
-        "open-code",
-        "seo-checker",
-        "seo-tool",
-        "typescript"
-      ],
-      "stars": 255,
-      "stars_per_day": 11.9,
-      "created_at": "2026-11-15T16:48:18Z",
-      "viral": false,
-      "qr": "YellowLaborerMarket__Gemini-Config-Checker-.svg"
     },
     {
       "full_name": "sao-coding/locus",
@@ -2396,32 +2409,44 @@
         "windows-10",
         "windows-11"
       ],
-      "stars": 238,
-      "stars_per_day": 11.9,
+      "stars": 241,
+      "stars_per_day": 12,
       "created_at": "2026-11-17T03:22:55Z",
       "viral": false,
       "qr": "sao-coding__locus.svg"
     },
     {
-      "full_name": "TobyWang1996/animon",
-      "name": "animon",
-      "owner": "TobyWang1996",
-      "avatar": "https://avatars.githubusercontent.com/u/226036366?v=4",
-      "url": "https://github.com/TobyWang1996/animon",
-      "description": "A character-based AI companion prototype with local memory and optional voice interaction.",
-      "language": "Python",
+      "full_name": "YellowLaborerMarket/Gemini-Config-Checker-",
+      "name": "Gemini-Config-Checker-",
+      "owner": "YellowLaborerMarket",
+      "avatar": "https://avatars.githubusercontent.com/u/342271578?v=4",
+      "url": "https://github.com/YellowLaborerMarket/Gemini-Config-Checker-",
+      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "language": "Makefile",
       "topics": [
-        "agent",
-        "ai-companion",
+        "ai",
+        "ai-search",
+        "aichecker",
+        "chatgpt",
+        "cli",
+        "config-checker",
+        "gemeni",
+        "gemeni-checker",
+        "generative-ai",
+        "lim-seo",
         "llm",
-        "memory",
-        "python"
+        "mcp-server",
+        "nextjs",
+        "open-code",
+        "seo-checker",
+        "seo-tool",
+        "typescript"
       ],
-      "stars": 271,
-      "stars_per_day": 11.9,
-      "created_at": "2026-11-14T08:15:57Z",
+      "stars": 255,
+      "stars_per_day": 11.8,
+      "created_at": "2026-11-15T16:48:18Z",
       "viral": false,
-      "qr": "TobyWang1996__animon.svg"
+      "qr": "YellowLaborerMarket__Gemini-Config-Checker-.svg"
     },
     {
       "full_name": "weightcashiercupola/Gemini-Config-Checker-",
@@ -2457,40 +2482,25 @@
       "qr": "weightcashiercupola__Gemini-Config-Checker-.svg"
     },
     {
-      "full_name": "KIvanow/sessionly",
-      "name": "sessionly",
-      "owner": "KIvanow",
-      "avatar": "https://avatars.githubusercontent.com/u/541999?v=4",
-      "url": "https://github.com/KIvanow/sessionly",
-      "description": "Lab-neutral, local-first ledger for Claude Code, Codex, Cursor and Grok sessions: what they did, what it cost, what survived.",
-      "language": "TypeScript",
+      "full_name": "TobyWang1996/animon",
+      "name": "animon",
+      "owner": "TobyWang1996",
+      "avatar": "https://avatars.githubusercontent.com/u/226036366?v=4",
+      "url": "https://github.com/TobyWang1996/animon",
+      "description": "A character-based AI companion prototype with local memory and optional voice interaction.",
+      "language": "Python",
       "topics": [
-        "ai-agents",
-        "ai-coding",
-        "claude-code",
-        "cli",
-        "codex",
-        "coding-agents",
-        "cost-tracking",
-        "cursor",
-        "developer-tools",
-        "devtools",
-        "github-actions",
-        "grok",
+        "agent",
+        "ai-companion",
         "llm",
-        "llm-cost",
-        "local-first",
-        "observability",
-        "privacy",
-        "rust",
-        "self-hosted",
-        "sqlite"
+        "memory",
+        "python"
       ],
-      "stars": 277,
+      "stars": 271,
       "stars_per_day": 11.8,
-      "created_at": "2026-11-13T16:40:16Z",
+      "created_at": "2026-11-14T08:15:57Z",
       "viral": false,
-      "qr": "KIvanow__sessionly.svg"
+      "qr": "TobyWang1996__animon.svg"
     },
     {
       "full_name": "WingDataVacuum/Gemini-Config-Checker-",
@@ -2920,39 +2930,6 @@
       "created_at": "2026-11-15T16:48:15Z",
       "viral": false,
       "qr": "WireProvostPucker__Gemini-Config-Checker-.svg"
-    },
-    {
-      "full_name": "VortexHostFeel/Gemini-Config-Checker-",
-      "name": "Gemini-Config-Checker-",
-      "owner": "VortexHostFeel",
-      "avatar": "https://avatars.githubusercontent.com/u/342267030?v=4",
-      "url": "https://github.com/VortexHostFeel/Gemini-Config-Checker-",
-      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "language": "Makefile",
-      "topics": [
-        "ai",
-        "ai-search",
-        "aichecker",
-        "chatgpt",
-        "cli",
-        "config-checker",
-        "gemeni",
-        "gemeni-checker",
-        "generative-ai",
-        "lim-seo",
-        "llm",
-        "mcp-server",
-        "nextjs",
-        "open-code",
-        "seo-checker",
-        "seo-tool",
-        "typescript"
-      ],
-      "stars": 252,
-      "stars_per_day": 11.7,
-      "created_at": "2026-11-15T16:46:07Z",
-      "viral": false,
-      "qr": "VortexHostFeel__Gemini-Config-Checker-.svg"
     },
     {
       "full_name": "WindGatorRise37/Gemini-Config-Checker-",
