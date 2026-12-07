@@ -144,3 +144,4 @@ a.card:hover,.repo-card:hover{transform:translateY(-4px);border-color:color-mix(
 .banner-fallback{position:absolute;inset:0;display:grid;place-items:center;padding:20px;text-align:center;font-family:"Space Grotesk";font-weight:700;font-size:1.6rem;word-break:break-word;color:var(--text)}
 .repo-banner img{position:relative}
 .sec-head h2{line-height:1.25}
+.list-title{margin:34px 0 16px;font-size:1.5rem}.list-title small{font-size:.9rem;color:var(--muted);font-weight:500;margin-left:8px}

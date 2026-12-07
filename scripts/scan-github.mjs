@@ -9,7 +9,7 @@ import QRCode from 'qrcode';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const TOPICS = ['ai', 'llm', 'agents', 'chatgpt', 'machine-learning'];
-const DAYS = 30, MIN_STARS = 100, VIRAL_PER_DAY = 15, VIRAL_FLOOR = 30, MAX_REPOS = 10;
+const DAYS = 30, MIN_STARS = 100, VIRAL_PER_DAY = 15, VIRAL_FLOOR = 30, MAX_REPOS = 100;
 
 const token = process.env.GITHUB_TOKEN;
 const since = new Date(Date.now() - DAYS * 864e5).toISOString().slice(0, 10);

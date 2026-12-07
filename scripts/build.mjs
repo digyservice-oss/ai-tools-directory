@@ -131,7 +131,7 @@ write('index.html', layout({
   <h1>${esc(H.titleBefore)} <span class="grad">${esc(H.titleHighlight)}</span> ${esc(H.titleAfter)}</h1>
   <p class="sub">${esc(H.subtitle)}</p>
   <form class="hero-search" action="${u('/search/')}"><span class="si">⌕</span><input name="q" placeholder="${esc(H.searchPlaceholder)}" aria-label="Search tools"><button>${esc(H.searchButton || 'Search')}</button></form>
-  <div class="stats"><span><b data-count="${tools.length}">${tools.length}</b> tools</span><span><b data-count="${cats.length}">${cats.length}</b> categories</span><span><b data-count="${repos.length}">${repos.length}</b> top GitHub repos</span></div>
+  <div class="stats"><span><b data-count="${tools.length}">${tools.length}</b> tools</span><span><b data-count="${cats.length}">${cats.length}</b> categories</span><span><b data-count="${repos.length}">${repos.length}</b> trending GitHub repos</span></div>
 </div>
 ${repos.length ? `<div class="ticker" aria-label="Trending on GitHub"><div class="ticker-track">${[...repos.slice(0, 20), ...repos.slice(0, 20)].map(r => `<a href="${esc(r.url)}" target="_blank" rel="noopener">🔥 ${esc(r.full_name)} <b>⭐ ${r.stars.toLocaleString('en-US')}</b></a>`).join('')}</div></div>` : ''}
 </section>
@@ -215,9 +215,10 @@ write('github-trending/index.html', layout({
   title: 'Trending AI repos on GitHub', active: '/github-trending/',
   desc: 'New AI repositories on GitHub that are going viral, updated every hour, each with a link and a QR code.', body: `
 <section class="wrap sec page-head"><h1>🚀 Going viral on GitHub</h1>
-<p class="sub">The top 10, updated every hour automatically. New AI repos (ai, llm, agents, chatgpt, machine-learning) from the last 30 days with 100+ stars or stars climbing fast. Tap a card to open it, or grab its QR code.</p>
+<p class="sub">Updated every hour, automatically. The top 10 first, then up to 100 related new AI repos (ai, llm, agents, chatgpt, machine-learning) from the last 30 days with 100+ stars or stars climbing fast. Tap a card to open it, or grab its QR code.</p>
 <div class="repo-tools"><input class="filter-input" id="repo-filter" placeholder="Filter repos..."><span class="count">Last update: ${gh.updated ? esc(gh.updated.replace('T', ' ').slice(0, 16)) + ' UTC' : 'not yet'} · ${repos.length} repos</span></div>
-${repos.length ? `<div class="repo-grid">${repos.map(repoCard).join('')}</div>` : '<p class="empty">The first scan has not run yet.</p>'}
+${repos.length ? `<h2 class="list-title">🏆 Top 10 right now</h2><div class="repo-grid">${repos.slice(0, 10).map(repoCard).join('')}</div>` : '<p class="empty">The first scan has not run yet.</p>'}
+${repos.length > 10 ? `<h2 class="list-title">🔗 More related AI repos <small>${repos.length - 10} more</small></h2><div class="repo-grid">${repos.slice(10).map(repoCard).join('')}</div>` : ''}
 </section>`
 }));
 // Old URL kept working
