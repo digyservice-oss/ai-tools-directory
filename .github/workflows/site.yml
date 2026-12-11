@@ -19,6 +19,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      pages_ready: ${{ steps.pages.outcome == 'success' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -34,18 +36,27 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/github-qr.json public/qr
           git diff --cached --quiet || (git commit -m "Update trending GitHub repos [skip ci]" && git pull --rebase && git push)
+      # Until GitHub Pages is switched on (Settings > Pages > Source = GitHub Actions),
+      # skip the deploy part instead of failing the whole run. The hourly scan above still runs.
       - id: pages
         uses: actions/configure-pages@v5
+        continue-on-error: true
+      - name: Pages not enabled yet
+        if: steps.pages.outcome != 'success'
+        run: echo "::warning::GitHub Pages is not enabled for this repo, so the site was not deployed. Make the repo public (or use a paid plan) and set Settings > Pages > Source = GitHub Actions."
       - name: Build site
+        if: steps.pages.outcome == 'success'
         env:
           BASE_PATH: ${{ steps.pages.outputs.base_path }}
           SITE_URL: ${{ steps.pages.outputs.origin }}
         run: node scripts/build.mjs
       - uses: actions/upload-pages-artifact@v3
+        if: steps.pages.outcome == 'success'
         with: { path: dist }
 
   deploy:
     needs: build
+    if: needs.build.outputs.pages_ready == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
