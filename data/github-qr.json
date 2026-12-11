@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T15:23:29.090Z",
+  "updated": "2026-12-11T19:02:04.940Z",
   "rules": {
     "topics": [
       "ai",
@@ -36,8 +36,8 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 3827,
-      "stars_per_day": 3827,
+      "stars": 4588,
+      "stars_per_day": 4138,
       "created_at": "2026-12-10T16:25:28Z",
       "viral": true,
       "qr": "51bodila__all-uncensored-ai.svg"
@@ -62,8 +62,8 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 6136,
-      "stars_per_day": 1131.2,
+      "stars": 6190,
+      "stars_per_day": 1110.1,
       "created_at": "2026-12-06T05:12:35Z",
       "viral": true,
       "qr": "HKUDS__Game-Anything.svg"
@@ -92,8 +92,8 @@
         "transformer",
         "x86-64"
       ],
-      "stars": 7043,
-      "stars_per_day": 431.3,
+      "stars": 7048,
+      "stars_per_day": 427.6,
       "created_at": "2026-11-25T07:28:51Z",
       "viral": true,
       "qr": "alesha-pro__llm.asm.svg"
@@ -128,7 +128,7 @@
         "windows"
       ],
       "stars": 1434,
-      "stars_per_day": 312.5,
+      "stars_per_day": 302.5,
       "created_at": "2026-12-07T01:16:07Z",
       "viral": true,
       "qr": "liebridunin1973__meshmuse.svg"
@@ -157,11 +157,47 @@
         "rust",
         "tokens"
       ],
-      "stars": 799,
-      "stars_per_day": 251.4,
+      "stars": 838,
+      "stars_per_day": 251.7,
       "created_at": "2026-12-08T11:07:44Z",
       "viral": true,
       "qr": "erkamyaman__sleepytoken.svg"
+    },
+    {
+      "full_name": "mrnote-ai/MRNote",
+      "name": "MRNote",
+      "owner": "mrnote-ai",
+      "avatar": "https://avatars.githubusercontent.com/u/363962482?v=4",
+      "url": "https://github.com/mrnote-ai/MRNote",
+      "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source edito",
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "app",
+        "crdt",
+        "docx",
+        "editor",
+        "electron",
+        "knowledge-base",
+        "markdown",
+        "mcp",
+        "miro",
+        "notes",
+        "notion",
+        "notion-alternative",
+        "office-suite",
+        "pptx",
+        "table",
+        "whiteboard",
+        "wiki",
+        "workspace",
+        "xlsx"
+      ],
+      "stars": 1761,
+      "stars_per_day": 190.2,
+      "created_at": "2026-12-02T12:46:30Z",
+      "viral": true,
+      "qr": "mrnote-ai__MRNote.svg"
     },
     {
       "full_name": "DominikScholz/walzer",
@@ -182,8 +218,8 @@
         "wasm",
         "web-audio"
       ],
-      "stars": 705,
-      "stars_per_day": 191.2,
+      "stars": 712,
+      "stars_per_day": 185.4,
       "created_at": "2026-12-07T22:52:50Z",
       "viral": true,
       "qr": "DominikScholz__walzer.svg"
@@ -218,8 +254,8 @@
         "test-automation",
         "ui-testing"
       ],
-      "stars": 4340,
-      "stars_per_day": 174.7,
+      "stars": 4348,
+      "stars_per_day": 174,
       "created_at": "2026-11-16T19:11:44Z",
       "viral": true,
       "qr": "pierridotite__mobile-agent-testers.svg"
@@ -254,46 +290,10 @@
         "windows"
       ],
       "stars": 715,
-      "stars_per_day": 171.4,
+      "stars_per_day": 165.4,
       "created_at": "2026-12-07T11:16:52Z",
       "viral": true,
       "qr": "onuncapca1973__patchmind-free-api-for-blender.svg"
-    },
-    {
-      "full_name": "mrnote-ai/MRNote",
-      "name": "MRNote",
-      "owner": "mrnote-ai",
-      "avatar": "https://avatars.githubusercontent.com/u/363962482?v=4",
-      "url": "https://github.com/mrnote-ai/MRNote",
-      "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source edito",
-      "language": "TypeScript",
-      "topics": [
-        "ai",
-        "app",
-        "crdt",
-        "docx",
-        "editor",
-        "electron",
-        "knowledge-base",
-        "markdown",
-        "mcp",
-        "miro",
-        "notes",
-        "notion",
-        "notion-alternative",
-        "office-suite",
-        "pptx",
-        "table",
-        "whiteboard",
-        "wiki",
-        "workspace",
-        "xlsx"
-      ],
-      "stars": 1532,
-      "stars_per_day": 168.2,
-      "created_at": "2026-12-02T12:46:30Z",
-      "viral": true,
-      "qr": "mrnote-ai__MRNote.svg"
     },
     {
       "full_name": "EL4CTEO/rust-blender-mcp",
@@ -320,8 +320,8 @@
         "rendering",
         "rust"
       ],
-      "stars": 1253,
-      "stars_per_day": 160.1,
+      "stars": 1265,
+      "stars_per_day": 158.6,
       "created_at": "2026-12-03T19:33:16Z",
       "viral": true,
       "qr": "EL4CTEO__rust-blender-mcp.svg"
@@ -342,8 +342,8 @@
         "llm",
         "speculative-decoding"
       ],
-      "stars": 3352,
-      "stars_per_day": 134.8,
+      "stars": 3355,
+      "stars_per_day": 134.1,
       "created_at": "2026-11-16T18:40:04Z",
       "viral": true,
       "qr": "sybil-solutions__inference-optimisation-skill.svg"
@@ -365,8 +365,8 @@
         "mcp",
         "token-efficiency"
       ],
-      "stars": 940,
-      "stars_per_day": 134.8,
+      "stars": 948,
+      "stars_per_day": 133.1,
       "created_at": "2026-12-04T16:03:58Z",
       "viral": true,
       "qr": "NVlabs__nanolize.svg"
@@ -401,8 +401,8 @@
         "speculative-decoding",
         "ternary"
       ],
-      "stars": 3674,
-      "stars_per_day": 130.7,
+      "stars": 3676,
+      "stars_per_day": 130.1,
       "created_at": "2026-11-13T12:45:59Z",
       "viral": true,
       "qr": "opensetlabs__openset-llm.svg"
@@ -424,8 +424,8 @@
         "textbook",
         "typst"
       ],
-      "stars": 828,
-      "stars_per_day": 111.4,
+      "stars": 832,
+      "stars_per_day": 109.7,
       "created_at": "2026-12-04T04:57:01Z",
       "viral": true,
       "qr": "aporiafox__AI-Xue.svg"
@@ -443,8 +443,8 @@
         "gui",
         "vla-model"
       ],
-      "stars": 97,
-      "stars_per_day": 97,
+      "stars": 102,
+      "stars_per_day": 100.8,
       "created_at": "2026-12-10T18:44:38Z",
       "viral": true,
       "qr": "Steelman-Labs__dexter.svg"
@@ -476,8 +476,8 @@
         "video-editing",
         "youtube-shorts"
       ],
-      "stars": 2303,
-      "stars_per_day": 84.3,
+      "stars": 2306,
+      "stars_per_day": 83.9,
       "created_at": "2026-11-14T07:38:20Z",
       "viral": true,
       "qr": "haziqahmedqasmi__PeakCut.svg"
@@ -505,8 +505,8 @@
         "swift",
         "tensorfold"
       ],
-      "stars": 222,
-      "stars_per_day": 72.8,
+      "stars": 255,
+      "stars_per_day": 79.6,
       "created_at": "2026-12-08T14:10:39Z",
       "viral": true,
       "qr": "ThinkOffApp__tensorfold-iphone.svg"
@@ -526,8 +526,8 @@
         "llm",
         "transformers"
       ],
-      "stars": 362,
-      "stars_per_day": 69.6,
+      "stars": 363,
+      "stars_per_day": 67.9,
       "created_at": "2026-12-06T10:39:07Z",
       "viral": true,
       "qr": "d3xvn__pawn.svg"
@@ -551,8 +551,8 @@
         "transformer",
         "tutorial"
       ],
-      "stars": 704,
-      "stars_per_day": 68.8,
+      "stars": 705,
+      "stars_per_day": 67.9,
       "created_at": "2026-12-01T09:45:30Z",
       "viral": true,
       "qr": "l0K1ngg__how-to-train-your-gpt-zh.svg"
@@ -575,7 +575,7 @@
         "mlx"
       ],
       "stars": 1314,
-      "stars_per_day": 62,
+      "stars_per_day": 61.6,
       "created_at": "2026-11-20T11:01:20Z",
       "viral": true,
       "qr": "sous-labs__songe.svg"
@@ -611,10 +611,31 @@
         "voice-agents"
       ],
       "stars": 121,
-      "stars_per_day": 57.9,
+      "stars_per_day": 54,
       "created_at": "2026-12-09T13:15:21Z",
       "viral": true,
       "qr": "QuarkLocksmithDetect__AI-Engineering-Lab.svg"
+    },
+    {
+      "full_name": "Fanch-hui/agy-lab",
+      "name": "agy-lab",
+      "owner": "Fanch-hui",
+      "avatar": "https://avatars.githubusercontent.com/u/261723985?v=4",
+      "url": "https://github.com/Fanch-hui/agy-lab",
+      "description": "将你的GPT订阅、第三方模型接入agy    Isolated local experiment harness for Antigravity on macOS (Apple Silicon and Intel), Windows x64, and Linux x64 with native third-party OpenAI-compatible models, ChatGPT subscription sign-in, mult",
+      "language": "JavaScript",
+      "topics": [
+        "antigravity",
+        "antigravity-cli",
+        "antigravity-plugin",
+        "antigravity-plugins",
+        "chatgpt"
+      ],
+      "stars": 831,
+      "stars_per_day": 53.8,
+      "created_at": "2026-11-26T08:04:30Z",
+      "viral": true,
+      "qr": "Fanch-hui__agy-lab.svg"
     },
     {
       "full_name": "PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge",
@@ -647,7 +668,7 @@
         "website-crawling"
       ],
       "stars": 117,
-      "stars_per_day": 56,
+      "stars_per_day": 52.2,
       "created_at": "2026-12-09T13:15:11Z",
       "viral": true,
       "qr": "PolygonSwordsmanKink__GPT-Crawler-Site-Knowledge.svg"
@@ -683,7 +704,7 @@
         "vue"
       ],
       "stars": 116,
-      "stars_per_day": 55.5,
+      "stars_per_day": 51.8,
       "created_at": "2026-12-09T13:14:34Z",
       "viral": true,
       "qr": "Manevoappraise__TanStack-AI-SDK.svg"
@@ -719,7 +740,7 @@
         "vue"
       ],
       "stars": 116,
-      "stars_per_day": 55.5,
+      "stars_per_day": 51.8,
       "created_at": "2026-12-09T13:14:34Z",
       "viral": true,
       "qr": "MayorBurst81__TanStack-AI-Toolkit.svg"
@@ -755,7 +776,7 @@
         "voice-agents"
       ],
       "stars": 116,
-      "stars_per_day": 55.5,
+      "stars_per_day": 51.8,
       "created_at": "2026-12-09T13:15:27Z",
       "viral": true,
       "qr": "raingracklegive__AI-Engineering-Workshop.svg"
@@ -791,46 +812,10 @@
         "website-crawling"
       ],
       "stars": 116,
-      "stars_per_day": 55.5,
+      "stars_per_day": 51.8,
       "created_at": "2026-12-09T13:15:00Z",
       "viral": true,
       "qr": "PentagonHunterSpike__GPT-Crawler-Knowledge.svg"
-    },
-    {
-      "full_name": "NavyAccountant/AI-SDK-TypeScript-Toolkit",
-      "name": "AI-SDK-TypeScript-Toolkit",
-      "owner": "NavyAccountant",
-      "avatar": "https://avatars.githubusercontent.com/u/342877634?v=4",
-      "url": "https://github.com/NavyAccountant/AI-SDK-TypeScript-Toolkit",
-      "description": "AI SDK is a provider-agnostic TypeScript toolkit for building AI-powered applications and agents.",
-      "language": null,
-      "topics": [
-        "ai-agents",
-        "ai-sdk",
-        "angular",
-        "anthropic",
-        "artificial-intelligence",
-        "chatbot",
-        "gemini",
-        "generative-ai",
-        "generative-ui",
-        "javascript",
-        "language-model",
-        "llm",
-        "nextjs",
-        "nodejs",
-        "openai",
-        "react",
-        "svelte",
-        "typescript",
-        "vercel",
-        "vue"
-      ],
-      "stars": 116,
-      "stars_per_day": 55.5,
-      "created_at": "2026-12-09T13:14:37Z",
-      "viral": true,
-      "qr": "NavyAccountant__AI-SDK-TypeScript-Toolkit.svg"
     },
     {
       "full_name": "PatrolNinjaVelocity/AI-SDK-App-Toolkit",
@@ -863,31 +848,46 @@
         "vue"
       ],
       "stars": 116,
-      "stars_per_day": 55.5,
+      "stars_per_day": 51.8,
       "created_at": "2026-12-09T13:14:57Z",
       "viral": true,
       "qr": "PatrolNinjaVelocity__AI-SDK-App-Toolkit.svg"
     },
     {
-      "full_name": "Fanch-hui/agy-lab",
-      "name": "agy-lab",
-      "owner": "Fanch-hui",
-      "avatar": "https://avatars.githubusercontent.com/u/261723985?v=4",
-      "url": "https://github.com/Fanch-hui/agy-lab",
-      "description": "将你的GPT订阅、第三方模型接入agy    Isolated local experiment harness for Antigravity on macOS (Apple Silicon and Intel), Windows x64, and Linux x64 with native third-party OpenAI-compatible models, ChatGPT subscription sign-in, mult",
-      "language": "JavaScript",
+      "full_name": "NavyAccountant/AI-SDK-TypeScript-Toolkit",
+      "name": "AI-SDK-TypeScript-Toolkit",
+      "owner": "NavyAccountant",
+      "avatar": "https://avatars.githubusercontent.com/u/342877634?v=4",
+      "url": "https://github.com/NavyAccountant/AI-SDK-TypeScript-Toolkit",
+      "description": "AI SDK is a provider-agnostic TypeScript toolkit for building AI-powered applications and agents.",
+      "language": null,
       "topics": [
-        "antigravity",
-        "antigravity-cli",
-        "antigravity-plugin",
-        "antigravity-plugins",
-        "chatgpt"
+        "ai-agents",
+        "ai-sdk",
+        "angular",
+        "anthropic",
+        "artificial-intelligence",
+        "chatbot",
+        "gemini",
+        "generative-ai",
+        "generative-ui",
+        "javascript",
+        "language-model",
+        "llm",
+        "nextjs",
+        "nodejs",
+        "openai",
+        "react",
+        "svelte",
+        "typescript",
+        "vercel",
+        "vue"
       ],
-      "stars": 825,
-      "stars_per_day": 53.9,
-      "created_at": "2026-11-26T08:04:30Z",
+      "stars": 116,
+      "stars_per_day": 51.8,
+      "created_at": "2026-12-09T13:14:37Z",
       "viral": true,
-      "qr": "Fanch-hui__agy-lab.svg"
+      "qr": "NavyAccountant__AI-SDK-TypeScript-Toolkit.svg"
     },
     {
       "full_name": "mankidev/antialgorithm",
@@ -912,7 +912,7 @@
         "ui-design"
       ],
       "stars": 1347,
-      "stars_per_day": 49.5,
+      "stars_per_day": 49.2,
       "created_at": "2026-11-14T09:48:23Z",
       "viral": true,
       "qr": "mankidev__antialgorithm.svg"
@@ -941,8 +941,8 @@
         "reproducible-research",
         "survival-game"
       ],
-      "stars": 841,
-      "stars_per_day": 48,
+      "stars": 842,
+      "stars_per_day": 47.6,
       "created_at": "2026-11-24T02:39:01Z",
       "viral": true,
       "qr": "brainintelli__BioSignal-Guided-LLM-Reinforcement-Learning.svg"
@@ -977,8 +977,8 @@
         "ui-design",
         "web-design"
       ],
-      "stars": 334,
-      "stars_per_day": 40.3,
+      "stars": 335,
+      "stars_per_day": 39.7,
       "created_at": "2026-12-03T08:39:35Z",
       "viral": true,
       "qr": "ethanplusai__designtaste.svg"
@@ -1003,11 +1003,36 @@
         "uncensored",
         "uncensored-llm"
       ],
-      "stars": 426,
-      "stars_per_day": 33.5,
+      "stars": 430,
+      "stars_per_day": 33.4,
       "created_at": "2026-11-28T22:02:02Z",
       "viral": true,
       "qr": "Oathbreaker-AI__oathburn.svg"
+    },
+    {
+      "full_name": "MassLab-SII/WorldAAKit",
+      "name": "WorldAAKit",
+      "owner": "MassLab-SII",
+      "avatar": "https://avatars.githubusercontent.com/u/251617199?v=4",
+      "url": "https://github.com/MassLab-SII/WorldAAKit",
+      "description": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "benchmark",
+        "embodied-ai",
+        "evaluation",
+        "evaluation-framework",
+        "robotics",
+        "video-generation",
+        "vision-language-model",
+        "world-model"
+      ],
+      "stars": 116,
+      "stars_per_day": 32.6,
+      "created_at": "2026-12-08T05:36:00Z",
+      "viral": true,
+      "qr": "MassLab-SII__WorldAAKit.svg"
     },
     {
       "full_name": "Eas00000n/persona-loop",
@@ -1030,8 +1055,8 @@
         "prompt-engineering",
         "roleplay"
       ],
-      "stars": 174,
-      "stars_per_day": 33.2,
+      "stars": 175,
+      "stars_per_day": 32.5,
       "created_at": "2026-12-06T09:39:11Z",
       "viral": true,
       "qr": "Eas00000n__persona-loop.svg"
@@ -1056,36 +1081,11 @@
         "ui-sdk",
         "vue"
       ],
-      "stars": 628,
-      "stars_per_day": 32.4,
+      "stars": 630,
+      "stars_per_day": 32.3,
       "created_at": "2026-11-22T06:22:10Z",
       "viral": true,
       "qr": "wzc520pyfm__open-intelligent-ui.svg"
-    },
-    {
-      "full_name": "MassLab-SII/WorldAAKit",
-      "name": "WorldAAKit",
-      "owner": "MassLab-SII",
-      "avatar": "https://avatars.githubusercontent.com/u/251617199?v=4",
-      "url": "https://github.com/MassLab-SII/WorldAAKit",
-      "description": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",
-      "language": "Python",
-      "topics": [
-        "ai",
-        "benchmark",
-        "embodied-ai",
-        "evaluation",
-        "evaluation-framework",
-        "robotics",
-        "video-generation",
-        "vision-language-model",
-        "world-model"
-      ],
-      "stars": 110,
-      "stars_per_day": 32.3,
-      "created_at": "2026-12-08T05:36:00Z",
-      "viral": true,
-      "qr": "MassLab-SII__WorldAAKit.svg"
     },
     {
       "full_name": "pihedy/laravel-cobol",
@@ -1114,7 +1114,7 @@
         "web-framework"
       ],
       "stars": 271,
-      "stars_per_day": 30.6,
+      "stars_per_day": 30,
       "created_at": "2026-12-02T18:35:13Z",
       "viral": true,
       "qr": "pihedy__laravel-cobol.svg"
@@ -1141,8 +1141,8 @@
         "tensorfold",
         "vulkan"
       ],
-      "stars": 95,
-      "stars_per_day": 29,
+      "stars": 100,
+      "stars_per_day": 29.2,
       "created_at": "2026-12-08T08:49:38Z",
       "viral": true,
       "qr": "ThinkOffApp__tensorfold-android.svg"
@@ -1162,7 +1162,7 @@
         "robotics"
       ],
       "stars": 110,
-      "stars_per_day": 28.1,
+      "stars_per_day": 27.1,
       "created_at": "2026-12-07T17:26:25Z",
       "viral": true,
       "qr": "Luban-Agents__Luban.svg"
@@ -1189,7 +1189,7 @@
         "typescript"
       ],
       "stars": 210,
-      "stars_per_day": 27.5,
+      "stars_per_day": 27,
       "created_at": "2026-12-04T00:15:51Z",
       "viral": true,
       "qr": "ForceCarpenterHearth__freellmapi-hub.svg"
@@ -1225,7 +1225,7 @@
         "uv"
       ],
       "stars": 135,
-      "stars_per_day": 27.4,
+      "stars_per_day": 26.6,
       "created_at": "2026-12-06T17:03:52Z",
       "viral": true,
       "qr": "Future-Proof-DS__mlops-for-data-scientists.svg"
@@ -1248,8 +1248,8 @@
         "upscale",
         "windows"
       ],
-      "stars": 171,
-      "stars_per_day": 26.7,
+      "stars": 172,
+      "stars_per_day": 26.3,
       "created_at": "2026-12-05T05:53:18Z",
       "viral": true,
       "qr": "Onyxoacolander__ai-image-upscaler.svg"
@@ -1274,7 +1274,7 @@
         "windows"
       ],
       "stars": 171,
-      "stars_per_day": 26.7,
+      "stars_per_day": 26.1,
       "created_at": "2026-12-05T05:53:18Z",
       "viral": true,
       "qr": "Oiltheexemplify__ai-crypto-signals.svg"
@@ -1298,7 +1298,7 @@
         "tui"
       ],
       "stars": 199,
-      "stars_per_day": 26.1,
+      "stars_per_day": 25.6,
       "created_at": "2026-12-04T00:15:53Z",
       "viral": true,
       "qr": "scarletdonorhovel__kiri-agent-extended.svg"
@@ -1325,8 +1325,8 @@
         "voice-changer",
         "voice-conversion"
       ],
-      "stars": 567,
-      "stars_per_day": 25.1,
+      "stars": 580,
+      "stars_per_day": 25.5,
       "created_at": "2026-11-19T01:55:10Z",
       "viral": true,
       "qr": "Taocrypt__MicMask.svg"
@@ -1357,7 +1357,7 @@
         "streamable-http",
         "subagent"
       ],
-      "stars": 271,
+      "stars": 275,
       "stars_per_day": 24.3,
       "created_at": "2026-11-30T11:27:43Z",
       "viral": true,
@@ -1382,10 +1382,46 @@
         "swift"
       ],
       "stars": 478,
-      "stars_per_day": 23.4,
+      "stars_per_day": 23.2,
       "created_at": "2026-11-21T05:26:13Z",
       "viral": true,
       "qr": "genalyu__office-cursor.svg"
+    },
+    {
+      "full_name": "mirabase/mirabase",
+      "name": "mirabase",
+      "owner": "mirabase",
+      "avatar": "https://avatars.githubusercontent.com/u/358597430?v=4",
+      "url": "https://github.com/mirabase/mirabase",
+      "description": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
+      "language": "TypeScript",
+      "topics": [
+        "agent-memory",
+        "agentic-ai",
+        "ai-agents",
+        "ai-memory",
+        "claude-code",
+        "context-engineering",
+        "filesystem",
+        "knowledge-base",
+        "langchain",
+        "llm",
+        "llm-memory",
+        "long-term-memory",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "postgresql",
+        "rag",
+        "self-hosted",
+        "token-optimization",
+        "versioning"
+      ],
+      "stars": 100,
+      "stars_per_day": 22.8,
+      "created_at": "2026-12-07T09:34:39Z",
+      "viral": true,
+      "qr": "mirabase__mirabase.svg"
     },
     {
       "full_name": "ConnectChats/ConnectChats",
@@ -1408,46 +1444,10 @@
         "whatsapp"
       ],
       "stars": 196,
-      "stars_per_day": 23.1,
+      "stars_per_day": 22.7,
       "created_at": "2026-12-03T03:36:27Z",
       "viral": true,
       "qr": "ConnectChats__ConnectChats.svg"
-    },
-    {
-      "full_name": "blackurd/gemini-jailbreak",
-      "name": "gemini-jailbreak",
-      "owner": "blackurd",
-      "avatar": "https://avatars.githubusercontent.com/u/235459849?v=4",
-      "url": "https://github.com/blackurd/gemini-jailbreak",
-      "description": "A responsible educational guide to Gemini, the Gemini API, Google AI Studio, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.",
-      "language": null,
-      "topics": [
-        "adversarial-ai",
-        "ai-education",
-        "ai-jailbreak",
-        "ai-jailbreaks",
-        "ai-red-teaming",
-        "ai-safety",
-        "ai-security",
-        "gemini",
-        "gemini-ai",
-        "gemini-api",
-        "gemini-jailbreak",
-        "generative-ai",
-        "google-gemini",
-        "jailbreak",
-        "llm",
-        "llm-jailbreak",
-        "llm-security",
-        "prompt-injection",
-        "red-teaming",
-        "responsible-ai"
-      ],
-      "stars": 41,
-      "stars_per_day": 22.8,
-      "created_at": "2026-12-09T20:16:52Z",
-      "viral": true,
-      "qr": "blackurd__gemini-jailbreak.svg"
     },
     {
       "full_name": "google-deepmind/robotics-antigravity-plugin",
@@ -1465,7 +1465,7 @@
         "robotics"
       ],
       "stars": 561,
-      "stars_per_day": 22.6,
+      "stars_per_day": 22.4,
       "created_at": "2026-11-16T18:50:28Z",
       "viral": true,
       "qr": "google-deepmind__robotics-antigravity-plugin.svg"
@@ -1501,7 +1501,7 @@
         "windows"
       ],
       "stars": 197,
-      "stars_per_day": 22.6,
+      "stars_per_day": 22.2,
       "created_at": "2026-12-02T21:56:29Z",
       "viral": true,
       "qr": "BarrierPupa58__Upscayl.svg"
@@ -1537,46 +1537,102 @@
         "workflow"
       ],
       "stars": 197,
-      "stars_per_day": 22.6,
+      "stars_per_day": 22.2,
       "created_at": "2026-12-02T21:56:28Z",
       "viral": true,
       "qr": "PrivateInverter__ComfyUI.svg"
     },
     {
-      "full_name": "mirabase/mirabase",
-      "name": "mirabase",
-      "owner": "mirabase",
-      "avatar": "https://avatars.githubusercontent.com/u/358597430?v=4",
-      "url": "https://github.com/mirabase/mirabase",
-      "description": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
-      "language": "TypeScript",
+      "full_name": "logitcai/tinybrain",
+      "name": "tinybrain",
+      "owner": "logitcai",
+      "avatar": "https://avatars.githubusercontent.com/u/203930821?v=4",
+      "url": "https://github.com/logitcai/tinybrain",
+      "description": "A Chinese-first small language model built from scratch: open 60B-token dataset, tokenizer, mHC + Engram + MoE model, pretraining through RL, all in PyTorch. 从零做中文小模型，数据和代码全部开源",
+      "language": "Python",
       "topics": [
-        "agent-memory",
-        "agentic-ai",
-        "ai-agents",
-        "ai-memory",
-        "claude-code",
-        "context-engineering",
-        "filesystem",
-        "knowledge-base",
-        "langchain",
+        "chinese",
+        "dataset",
+        "from-scratch",
+        "language-model",
         "llm",
-        "llm-memory",
-        "long-term-memory",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "postgresql",
-        "rag",
-        "self-hosted",
-        "token-optimization",
-        "versioning"
+        "mixture-of-experts",
+        "muon",
+        "pretraining",
+        "pytorch",
+        "reinforcement-learning"
       ],
-      "stars": 96,
-      "stars_per_day": 22.6,
-      "created_at": "2026-12-07T09:34:39Z",
+      "stars": 631,
+      "stars_per_day": 22.1,
+      "created_at": "2026-11-13T06:56:52Z",
       "viral": true,
-      "qr": "mirabase__mirabase.svg"
+      "qr": "logitcai__tinybrain.svg"
+    },
+    {
+      "full_name": "banbanzhige/zeqi",
+      "name": "zeqi",
+      "owner": "banbanzhige",
+      "avatar": "https://avatars.githubusercontent.com/u/40385892?v=4",
+      "url": "https://github.com/banbanzhige/zeqi",
+      "description": "择栖 ZeQi · 面向普通人的免费本地 AI 求职决策工作台｜聚合 Boss直聘 / 智联 / 猎聘 / 51job/央国企/外聘网，打破市场信息不对称，查真实薪资与技能需求、量化筛岗推荐、自动蹲好岗即时推送抢先机，零代码零提示词一站搞定 AI 背调、专岗简历优化、面试备战与谈薪选 Offer。",
+      "language": "Java",
+      "topics": [
+        "51job",
+        "ai",
+        "boss-zhipin",
+        "career",
+        "desktop-app",
+        "interview",
+        "job-search",
+        "liepin",
+        "llm",
+        "local-first",
+        "resume",
+        "tauri",
+        "zeqi",
+        "zhilian"
+      ],
+      "stars": 245,
+      "stars_per_day": 21.9,
+      "created_at": "2026-11-30T14:04:57Z",
+      "viral": true,
+      "qr": "banbanzhige__zeqi.svg"
+    },
+    {
+      "full_name": "Haruhi764/OmniCAD-Skill",
+      "name": "OmniCAD-Skill",
+      "owner": "Haruhi764",
+      "avatar": "https://avatars.githubusercontent.com/u/287006545?v=4",
+      "url": "https://github.com/Haruhi764/OmniCAD-Skill",
+      "description": "Evidence-driven 2D CAD drafting and QA for editable DXF, AutoCAD DWG, and PDF",
+      "language": "Python",
+      "topics": [
+        "2d-cad",
+        "agent-skills",
+        "ai-agents",
+        "ai-cad",
+        "autocad",
+        "automated-drafting",
+        "cad",
+        "cad-automation",
+        "civil-engineering",
+        "codex",
+        "codex-skills",
+        "dwg",
+        "dxf",
+        "engineering",
+        "engineering-drawing",
+        "llm",
+        "mechanical-engineering",
+        "openai",
+        "python",
+        "technical-drawing"
+      ],
+      "stars": 481,
+      "stars_per_day": 21.7,
+      "created_at": "2026-11-19T13:54:57Z",
+      "viral": true,
+      "qr": "Haruhi764__OmniCAD-Skill.svg"
     },
     {
       "full_name": "Harsh0704H/unsloth-windows-local-ai-dalelor",
@@ -1609,7 +1665,7 @@
         "windows-x64"
       ],
       "stars": 80,
-      "stars_per_day": 22.5,
+      "stars_per_day": 21.6,
       "created_at": "2026-12-08T01:58:12Z",
       "viral": true,
       "qr": "Harsh0704H__unsloth-windows-local-ai-dalelor.svg"
@@ -1637,66 +1693,10 @@
         "stable-diffusion"
       ],
       "stars": 80,
-      "stars_per_day": 22.5,
+      "stars_per_day": 21.5,
       "created_at": "2026-12-08T01:52:29Z",
       "viral": true,
       "qr": "mehmoodmughal0019-gif__pinokio-local-ai.svg"
-    },
-    {
-      "full_name": "logitcai/tinybrain",
-      "name": "tinybrain",
-      "owner": "logitcai",
-      "avatar": "https://avatars.githubusercontent.com/u/203930821?v=4",
-      "url": "https://github.com/logitcai/tinybrain",
-      "description": "A Chinese-first small language model built from scratch: open 60B-token dataset, tokenizer, mHC + Engram + MoE model, pretraining through RL, all in PyTorch. 从零做中文小模型，数据和代码全部开源",
-      "language": "Python",
-      "topics": [
-        "chinese",
-        "dataset",
-        "from-scratch",
-        "language-model",
-        "llm",
-        "mixture-of-experts",
-        "muon",
-        "pretraining",
-        "pytorch",
-        "reinforcement-learning"
-      ],
-      "stars": 630,
-      "stars_per_day": 22.2,
-      "created_at": "2026-11-13T06:56:52Z",
-      "viral": true,
-      "qr": "logitcai__tinybrain.svg"
-    },
-    {
-      "full_name": "banbanzhige/zeqi",
-      "name": "zeqi",
-      "owner": "banbanzhige",
-      "avatar": "https://avatars.githubusercontent.com/u/40385892?v=4",
-      "url": "https://github.com/banbanzhige/zeqi",
-      "description": "择栖 ZeQi · 面向普通人的免费本地 AI 求职决策工作台｜聚合 Boss直聘 / 智联 / 猎聘 / 51job/央国企/外聘网，打破市场信息不对称，查真实薪资与技能需求、量化筛岗推荐、自动蹲好岗即时推送抢先机，零代码零提示词一站搞定 AI 背调、专岗简历优化、面试备战与谈薪选 Offer。",
-      "language": "Java",
-      "topics": [
-        "51job",
-        "ai",
-        "boss-zhipin",
-        "career",
-        "desktop-app",
-        "interview",
-        "job-search",
-        "liepin",
-        "llm",
-        "local-first",
-        "resume",
-        "tauri",
-        "zeqi",
-        "zhilian"
-      ],
-      "stars": 244,
-      "stars_per_day": 22.1,
-      "created_at": "2026-11-30T14:04:57Z",
-      "viral": true,
-      "qr": "banbanzhige__zeqi.svg"
     },
     {
       "full_name": "felipebossolani/roadmap-engenharia-ia",
@@ -1714,47 +1714,11 @@
         "rag",
         "roadmap"
       ],
-      "stars": 99,
-      "stars_per_day": 21.9,
+      "stars": 100,
+      "stars_per_day": 21.4,
       "created_at": "2026-12-07T02:56:34Z",
       "viral": true,
       "qr": "felipebossolani__roadmap-engenharia-ia.svg"
-    },
-    {
-      "full_name": "Haruhi764/OmniCAD-Skill",
-      "name": "OmniCAD-Skill",
-      "owner": "Haruhi764",
-      "avatar": "https://avatars.githubusercontent.com/u/287006545?v=4",
-      "url": "https://github.com/Haruhi764/OmniCAD-Skill",
-      "description": "Evidence-driven 2D CAD drafting and QA for editable DXF, AutoCAD DWG, and PDF",
-      "language": "Python",
-      "topics": [
-        "2d-cad",
-        "agent-skills",
-        "ai-agents",
-        "ai-cad",
-        "autocad",
-        "automated-drafting",
-        "cad",
-        "cad-automation",
-        "civil-engineering",
-        "codex",
-        "codex-skills",
-        "dwg",
-        "dxf",
-        "engineering",
-        "engineering-drawing",
-        "llm",
-        "mechanical-engineering",
-        "openai",
-        "python",
-        "technical-drawing"
-      ],
-      "stars": 480,
-      "stars_per_day": 21.8,
-      "created_at": "2026-11-19T13:54:57Z",
-      "viral": true,
-      "qr": "Haruhi764__OmniCAD-Skill.svg"
     },
     {
       "full_name": "zellige-ai/basinkv",
@@ -1779,36 +1743,46 @@
         "vllm"
       ],
       "stars": 227,
-      "stars_per_day": 21.4,
+      "stars_per_day": 21.1,
       "created_at": "2026-12-01T00:32:11Z",
       "viral": true,
       "qr": "zellige-ai__basinkv.svg"
     },
     {
-      "full_name": "Genesius001/touchbar-layers",
-      "name": "touchbar-layers",
-      "owner": "Genesius001",
-      "avatar": "https://avatars.githubusercontent.com/u/300435184?v=4",
-      "url": "https://github.com/Genesius001/touchbar-layers",
-      "description": "Your ChatGPT Codex and Claude usage limits, live on your MacBook Pro Touch Bar. Plus status, apps and stock layers via Fn.",
-      "language": "JavaScript",
+      "full_name": "blackurd/gemini-jailbreak",
+      "name": "gemini-jailbreak",
+      "owner": "blackurd",
+      "avatar": "https://avatars.githubusercontent.com/u/235459849?v=4",
+      "url": "https://github.com/blackurd/gemini-jailbreak",
+      "description": "A responsible educational guide to Gemini, the Gemini API, Google AI Studio, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.",
+      "language": null,
       "topics": [
-        "chatgpt",
-        "claude",
-        "claude-code",
-        "codex",
-        "macos",
-        "macos-app",
-        "productivity",
-        "swift",
-        "touch-bar",
-        "touchbar"
+        "adversarial-ai",
+        "ai-education",
+        "ai-jailbreak",
+        "ai-jailbreaks",
+        "ai-red-teaming",
+        "ai-safety",
+        "ai-security",
+        "gemini",
+        "gemini-ai",
+        "gemini-api",
+        "gemini-jailbreak",
+        "generative-ai",
+        "google-gemini",
+        "jailbreak",
+        "llm",
+        "llm-jailbreak",
+        "llm-security",
+        "prompt-injection",
+        "red-teaming",
+        "responsible-ai"
       ],
-      "stars": 46,
-      "stars_per_day": 20.4,
-      "created_at": "2026-12-09T09:18:26Z",
+      "stars": 41,
+      "stars_per_day": 21,
+      "created_at": "2026-12-09T20:16:52Z",
       "viral": true,
-      "qr": "Genesius001__touchbar-layers.svg"
+      "qr": "blackurd__gemini-jailbreak.svg"
     },
     {
       "full_name": "zhaoyang51/vpn-tizi-fanqiang",
@@ -1841,7 +1815,7 @@
         "vpn-2026"
       ],
       "stars": 538,
-      "stars_per_day": 20.3,
+      "stars_per_day": 20.2,
       "created_at": "2026-11-15T04:00:03Z",
       "viral": true,
       "qr": "zhaoyang51__vpn-tizi-fanqiang.svg"
@@ -1875,11 +1849,37 @@
         "whiteboard",
         "whiteboard-animation"
       ],
-      "stars": 603,
+      "stars": 605,
       "stars_per_day": 20,
       "created_at": "2026-11-11T11:22:21Z",
       "viral": true,
       "qr": "molly554__whiteboard-ai-tutor.svg"
+    },
+    {
+      "full_name": "Genesius001/touchbar-layers",
+      "name": "touchbar-layers",
+      "owner": "Genesius001",
+      "avatar": "https://avatars.githubusercontent.com/u/300435184?v=4",
+      "url": "https://github.com/Genesius001/touchbar-layers",
+      "description": "Your ChatGPT Codex and Claude usage limits, live on your MacBook Pro Touch Bar. Plus status, apps and stock layers via Fn.",
+      "language": "JavaScript",
+      "topics": [
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "macos",
+        "macos-app",
+        "productivity",
+        "swift",
+        "touch-bar",
+        "touchbar"
+      ],
+      "stars": 47,
+      "stars_per_day": 19.5,
+      "created_at": "2026-12-09T09:18:26Z",
+      "viral": true,
+      "qr": "Genesius001__touchbar-layers.svg"
     },
     {
       "full_name": "ysunyang4/Nexus",
@@ -1901,7 +1901,7 @@
         "webagent"
       ],
       "stars": 546,
-      "stars_per_day": 19.5,
+      "stars_per_day": 19.3,
       "created_at": "2026-11-13T13:46:21Z",
       "viral": true,
       "qr": "ysunyang4__Nexus.svg"
@@ -1923,8 +1923,8 @@
         "quota-monitor",
         "token-usage"
       ],
-      "stars": 506,
-      "stars_per_day": 18.7,
+      "stars": 508,
+      "stars_per_day": 18.6,
       "created_at": "2026-11-14T12:35:22Z",
       "viral": true,
       "qr": "Lumidarin__agy-capsule.svg"
@@ -1960,7 +1960,7 @@
         "trading-bot"
       ],
       "stars": 550,
-      "stars_per_day": 18.6,
+      "stars_per_day": 18.5,
       "created_at": "2026-11-12T02:29:31Z",
       "viral": true,
       "qr": "jackson-cmd__risk-aware-trading-agents.svg"
@@ -1983,7 +1983,7 @@
         "python-package"
       ],
       "stars": 171,
-      "stars_per_day": 18.3,
+      "stars_per_day": 18,
       "created_at": "2026-12-02T07:32:31Z",
       "viral": true,
       "qr": "NandhaKishorM__sthiti.svg"
@@ -2007,8 +2007,8 @@
         "transformer",
         "triton"
       ],
-      "stars": 65,
-      "stars_per_day": 17.9,
+      "stars": 68,
+      "stars_per_day": 18,
       "created_at": "2026-12-08T00:17:47Z",
       "viral": true,
       "qr": "Mr-Skeleton-Max__Ledger.svg"
@@ -2043,8 +2043,8 @@
         "prompts",
         "whatsapp"
       ],
-      "stars": 54,
-      "stars_per_day": 17.5,
+      "stars": 55,
+      "stars_per_day": 17,
       "created_at": "2026-12-08T13:32:10Z",
       "viral": true,
       "qr": "iamaanahmad__everything-muse.svg"
@@ -2063,7 +2063,7 @@
         "worktrees"
       ],
       "stars": 439,
-      "stars_per_day": 16.8,
+      "stars_per_day": 16.7,
       "created_at": "2026-11-15T11:12:07Z",
       "viral": true,
       "qr": "leostera__git-twig.svg"
@@ -2089,33 +2089,10 @@
         "red-team"
       ],
       "stars": 258,
-      "stars_per_day": 16.7,
+      "stars_per_day": 16.5,
       "created_at": "2026-11-26T04:31:05Z",
       "viral": true,
       "qr": "superj0107__dsh-pojia.svg"
-    },
-    {
-      "full_name": "bassignanaluca7002-rgb/coregold-usdt-vcc-apple-homeview-ios27-claude-chatgpt-voice-billing-guide",
-      "name": "coregold-usdt-vcc-apple-homeview-ios27-claude-chatgpt-voice-billing-guide",
-      "owner": "bassignanaluca7002-rgb",
-      "avatar": "https://avatars.githubusercontent.com/u/329000022?v=4",
-      "url": "https://github.com/bassignanaluca7002-rgb/coregold-usdt-vcc-apple-homeview-ios27-claude-chatgpt-voice-billing-guide",
-      "description": "苹果 iOS 27.3 RC 释放开放 HomeView 语音对话应用信号，继 CarPlay 之后，Claude、ChatGPT 等主力 AI 助手正加快进驻家庭中控与智能屏——深度拆解跨桌面、车载、家庭多终端高频调用海外 AI 会员时，怎么用 CoreGold 虚拟卡 稳过美区网关、绑定 Apple Pay 并防扣费断档",
-      "language": null,
-      "topics": [
-        "apple",
-        "chatgp",
-        "chatgpt",
-        "chatgpt-api",
-        "google",
-        "vcc",
-        "visa"
-      ],
-      "stars": 53,
-      "stars_per_day": 16.4,
-      "created_at": "2026-12-08T09:55:00Z",
-      "viral": true,
-      "qr": "bassignanaluca7002-rgb__coregold-usdt-vcc-apple-homeview-ios27-claude-chatgpt-voice-billing-guide.svg"
     },
     {
       "full_name": "woodti/noda",
@@ -2139,32 +2116,11 @@
         "swiftui",
         "whiteboard"
       ],
-      "stars": 81,
-      "stars_per_day": 16.2,
+      "stars": 82,
+      "stars_per_day": 15.9,
       "created_at": "2026-12-06T15:03:24Z",
       "viral": true,
       "qr": "woodti__noda.svg"
-    },
-    {
-      "full_name": "tumutuk979-cpu/coregold-usdt-vcc-mission-rock-ai-summit-visa-hq-stablecoin-payment-rails-guide",
-      "name": "coregold-usdt-vcc-mission-rock-ai-summit-visa-hq-stablecoin-payment-rails-guide",
-      "owner": "tumutuk979-cpu",
-      "avatar": "https://avatars.githubusercontent.com/u/364235442?v=4",
-      "url": "https://github.com/tumutuk979-cpu/coregold-usdt-vcc-mission-rock-ai-summit-visa-hq-stablecoin-payment-rails-guide",
-      "description": "On December 4, 2026, the AI Applied Consortium convened at Visa's global headquarters for the Mission Rock AI Summit—explore how CoreGold bridges on-chain USDT (TRC20) with US-issued Visa and Mastercard virtual cards for",
-      "language": null,
-      "topics": [
-        "ai",
-        "applepay",
-        "coregold",
-        "vcc",
-        "visa"
-      ],
-      "stars": 70,
-      "stars_per_day": 15.9,
-      "created_at": "2026-12-07T05:56:12Z",
-      "viral": true,
-      "qr": "tumutuk979-cpu__coregold-usdt-vcc-mission-rock-ai-summit-visa-hq-stablecoin-payment-rails-guide.svg"
     },
     {
       "full_name": "enwove/flyx",
@@ -2186,47 +2142,55 @@
         "openai-api",
         "speculative-decoding"
       ],
-      "stars": 288,
-      "stars_per_day": 15.8,
+      "stars": 290,
+      "stars_per_day": 15.7,
       "created_at": "2026-11-23T08:48:17Z",
       "viral": true,
       "qr": "enwove__flyx.svg"
     },
     {
-      "full_name": "superstresser/claude-jailbreak",
-      "name": "claude-jailbreak",
-      "owner": "superstresser",
-      "avatar": "https://avatars.githubusercontent.com/u/82613321?v=4",
-      "url": "https://github.com/superstresser/claude-jailbreak",
-      "description": "A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.",
+      "full_name": "bassignanaluca7002-rgb/coregold-usdt-vcc-apple-homeview-ios27-claude-chatgpt-voice-billing-guide",
+      "name": "coregold-usdt-vcc-apple-homeview-ios27-claude-chatgpt-voice-billing-guide",
+      "owner": "bassignanaluca7002-rgb",
+      "avatar": "https://avatars.githubusercontent.com/u/329000022?v=4",
+      "url": "https://github.com/bassignanaluca7002-rgb/coregold-usdt-vcc-apple-homeview-ios27-claude-chatgpt-voice-billing-guide",
+      "description": "苹果 iOS 27.3 RC 释放开放 HomeView 语音对话应用信号，继 CarPlay 之后，Claude、ChatGPT 等主力 AI 助手正加快进驻家庭中控与智能屏——深度拆解跨桌面、车载、家庭多终端高频调用海外 AI 会员时，怎么用 CoreGold 虚拟卡 稳过美区网关、绑定 Apple Pay 并防扣费断档",
       "language": null,
       "topics": [
-        "adversarial-ai",
-        "ai-education",
-        "ai-jailbreak",
-        "ai-jailbreaks",
-        "ai-red-teaming",
-        "ai-safety",
-        "ai-security",
-        "anthropic",
-        "claude",
-        "claude-ai",
-        "claude-jailbreak",
-        "generative-ai",
-        "jailbreak",
-        "llm",
-        "llm-jailbreak",
-        "llm-security",
-        "prompt-engineering",
-        "prompt-injection",
-        "red-teaming",
-        "responsible-ai"
+        "apple",
+        "chatgp",
+        "chatgpt",
+        "chatgpt-api",
+        "google",
+        "vcc",
+        "visa"
       ],
-      "stars": 44,
-      "stars_per_day": 15.8,
-      "created_at": "2026-12-08T20:22:37Z",
+      "stars": 53,
+      "stars_per_day": 15.7,
+      "created_at": "2026-12-08T09:55:00Z",
       "viral": true,
-      "qr": "superstresser__claude-jailbreak.svg"
+      "qr": "bassignanaluca7002-rgb__coregold-usdt-vcc-apple-homeview-ios27-claude-chatgpt-voice-billing-guide.svg"
+    },
+    {
+      "full_name": "tumutuk979-cpu/coregold-usdt-vcc-mission-rock-ai-summit-visa-hq-stablecoin-payment-rails-guide",
+      "name": "coregold-usdt-vcc-mission-rock-ai-summit-visa-hq-stablecoin-payment-rails-guide",
+      "owner": "tumutuk979-cpu",
+      "avatar": "https://avatars.githubusercontent.com/u/364235442?v=4",
+      "url": "https://github.com/tumutuk979-cpu/coregold-usdt-vcc-mission-rock-ai-summit-visa-hq-stablecoin-payment-rails-guide",
+      "description": "On December 4, 2026, the AI Applied Consortium convened at Visa's global headquarters for the Mission Rock AI Summit—explore how CoreGold bridges on-chain USDT (TRC20) with US-issued Visa and Mastercard virtual cards for",
+      "language": null,
+      "topics": [
+        "ai",
+        "applepay",
+        "coregold",
+        "vcc",
+        "visa"
+      ],
+      "stars": 70,
+      "stars_per_day": 15.4,
+      "created_at": "2026-12-07T05:56:12Z",
+      "viral": true,
+      "qr": "tumutuk979-cpu__coregold-usdt-vcc-mission-rock-ai-summit-visa-hq-stablecoin-payment-rails-guide.svg"
     },
     {
       "full_name": "Scorp1o117/plinth",
@@ -2248,8 +2212,8 @@
         "tauri",
         "windows"
       ],
-      "stars": 71,
-      "stars_per_day": 15.7,
+      "stars": 72,
+      "stars_per_day": 15.4,
       "created_at": "2026-12-07T02:58:57Z",
       "viral": true,
       "qr": "Scorp1o117__plinth.svg"
@@ -2285,7 +2249,7 @@
         "yara"
       ],
       "stars": 123,
-      "stars_per_day": 15.6,
+      "stars_per_day": 15.3,
       "created_at": "2026-12-03T17:54:20Z",
       "viral": true,
       "qr": "DanielSYN__SAFEAI.svg"
@@ -2313,7 +2277,7 @@
         "webgl",
         "windows"
       ],
-      "stars": 255,
+      "stars": 256,
       "stars_per_day": 13.4,
       "created_at": "2026-11-22T15:40:42Z",
       "viral": false,
@@ -2336,7 +2300,7 @@
         "workbuddy"
       ],
       "stars": 283,
-      "stars_per_day": 13.4,
+      "stars_per_day": 13.3,
       "created_at": "2026-11-20T11:22:44Z",
       "viral": false,
       "qr": "LIUFelix2004__dsh-workbuddy.svg"
@@ -2360,7 +2324,7 @@
         "vllm"
       ],
       "stars": 302,
-      "stars_per_day": 13.3,
+      "stars_per_day": 13.2,
       "created_at": "2026-11-18T22:42:16Z",
       "viral": false,
       "qr": "piomin__ai-software-factory.svg"
@@ -2393,7 +2357,7 @@
         "traditional-chinese"
       ],
       "stars": 109,
-      "stars_per_day": 13.2,
+      "stars_per_day": 13,
       "created_at": "2026-12-03T09:39:30Z",
       "viral": false,
       "qr": "iamvista__awesome-academic-map-tw.svg"
@@ -2421,7 +2385,7 @@
         "video-generation"
       ],
       "stars": 298,
-      "stars_per_day": 12.3,
+      "stars_per_day": 12.2,
       "created_at": "2026-11-17T10:32:34Z",
       "viral": false,
       "qr": "dayuwang401__VidRouteBench.svg"
@@ -2457,7 +2421,7 @@
         "windows-11"
       ],
       "stars": 299,
-      "stars_per_day": 12.2,
+      "stars_per_day": 12.1,
       "created_at": "2026-11-17T03:22:55Z",
       "viral": false,
       "qr": "sao-coding__locus.svg"
@@ -2490,7 +2454,7 @@
         "self-hosted",
         "vulnerability-scanner"
       ],
-      "stars": 166,
+      "stars": 167,
       "stars_per_day": 12.1,
       "created_at": "2026-11-27T23:11:28Z",
       "viral": false,
@@ -2524,7 +2488,7 @@
         "text-to-image",
         "windows"
       ],
-      "stars": 286,
+      "stars": 287,
       "stars_per_day": 11.8,
       "created_at": "2026-11-17T11:03:38Z",
       "viral": false,
@@ -2560,7 +2524,7 @@
         "telegram-bot",
         "whatsapp-bot"
       ],
-      "stars": 123,
+      "stars": 125,
       "stars_per_day": 11.6,
       "created_at": "2026-11-30T23:48:27Z",
       "viral": false,
@@ -2581,7 +2545,7 @@
         "memory",
         "python"
       ],
-      "stars": 318,
+      "stars": 319,
       "stars_per_day": 11.6,
       "created_at": "2026-11-14T08:15:57Z",
       "viral": false,
@@ -2615,33 +2579,10 @@
         "windows"
       ],
       "stars": 278,
-      "stars_per_day": 11.4,
+      "stars_per_day": 11.3,
       "created_at": "2026-11-17T05:59:04Z",
       "viral": false,
       "qr": "wynneceles__ai-boot-animations.svg"
-    },
-    {
-      "full_name": "titisseptian-SS/omniroute-explorer",
-      "name": "omniroute-explorer",
-      "owner": "titisseptian-SS",
-      "avatar": "https://avatars.githubusercontent.com/u/327038266?v=4",
-      "url": "https://github.com/titisseptian-SS/omniroute-explorer",
-      "description": "OmniRoute Explorer: Lightweight, Open-Access Routing Tool",
-      "language": "HTML",
-      "topics": [
-        "ai-gateway",
-        "generative-ai",
-        "llm",
-        "omniroute",
-        "openai",
-        "python",
-        "streamlit"
-      ],
-      "stars": 164,
-      "stars_per_day": 11.2,
-      "created_at": "2026-11-26T22:49:29Z",
-      "viral": false,
-      "qr": "titisseptian-SS__omniroute-explorer.svg"
     },
     {
       "full_name": "thebodytheory01-commits/final-round-ai-desktop",
@@ -2672,7 +2613,7 @@
         "trending-repositories"
       ],
       "stars": 164,
-      "stars_per_day": 11.1,
+      "stars_per_day": 11,
       "created_at": "2026-11-26T21:37:37Z",
       "viral": false,
       "qr": "thebodytheory01-commits__final-round-ai-desktop.svg"
@@ -2702,7 +2643,7 @@
         "parakeet"
       ],
       "stars": 163,
-      "stars_per_day": 11.1,
+      "stars_per_day": 11,
       "created_at": "2026-11-26T21:57:38Z",
       "viral": false,
       "qr": "Birubhai1964__interview-copilot.svg"
@@ -2730,45 +2671,33 @@
         "website-cloner"
       ],
       "stars": 121,
-      "stars_per_day": 11.1,
+      "stars_per_day": 11,
       "created_at": "2026-11-30T18:37:41Z",
       "viral": false,
       "qr": "ammarkassabli__ai-site-cloner.svg"
     },
     {
-      "full_name": "B3D-Makers/openfang-auto-clip",
-      "name": "openfang-auto-clip",
-      "owner": "B3D-Makers",
-      "avatar": "https://avatars.githubusercontent.com/u/216232583?v=4",
-      "url": "https://github.com/B3D-Makers/openfang-auto-clip",
-      "description": "OpenFang Auto Clip: Visual Media Slicing Streamlined Creative Workflows",
+      "full_name": "titisseptian-SS/omniroute-explorer",
+      "name": "omniroute-explorer",
+      "owner": "titisseptian-SS",
+      "avatar": "https://avatars.githubusercontent.com/u/327038266?v=4",
+      "url": "https://github.com/titisseptian-SS/omniroute-explorer",
+      "description": "OmniRoute Explorer: Lightweight, Open-Access Routing Tool",
       "language": "HTML",
       "topics": [
-        "ai",
-        "ai-video",
-        "automated-video-editing",
-        "automation",
-        "clips",
-        "content-creation",
-        "copyright-safe",
-        "instagram-reels",
-        "media-pipeline",
-        "openfang",
+        "ai-gateway",
+        "generative-ai",
+        "llm",
+        "omniroute",
+        "openai",
         "python",
-        "shorts",
-        "tiktok",
-        "video",
-        "video-editing",
-        "video-processing",
-        "video-tools",
-        "viral-content",
-        "youtube-shorts"
+        "streamlit"
       ],
-      "stars": 120,
-      "stars_per_day": 11.1,
-      "created_at": "2026-11-30T18:56:02Z",
+      "stars": 164,
+      "stars_per_day": 11,
+      "created_at": "2026-11-26T22:49:29Z",
       "viral": false,
-      "qr": "B3D-Makers__openfang-auto-clip.svg"
+      "qr": "titisseptian-SS__omniroute-explorer.svg"
     },
     {
       "full_name": "mouhaa221/supoclip-gateway-whisper",
@@ -2792,7 +2721,7 @@
         "whisper"
       ],
       "stars": 163,
-      "stars_per_day": 11.1,
+      "stars_per_day": 11,
       "created_at": "2026-11-27T00:00:14Z",
       "viral": false,
       "qr": "mouhaa221__supoclip-gateway-whisper.svg"
@@ -2826,10 +2755,45 @@
         "video-processing"
       ],
       "stars": 120,
-      "stars_per_day": 11,
+      "stars_per_day": 10.9,
       "created_at": "2026-11-30T18:41:15Z",
       "viral": false,
       "qr": "moveroot7-code__ai-video-editor-api.svg"
+    },
+    {
+      "full_name": "B3D-Makers/openfang-auto-clip",
+      "name": "openfang-auto-clip",
+      "owner": "B3D-Makers",
+      "avatar": "https://avatars.githubusercontent.com/u/216232583?v=4",
+      "url": "https://github.com/B3D-Makers/openfang-auto-clip",
+      "description": "OpenFang Auto Clip: Visual Media Slicing Streamlined Creative Workflows",
+      "language": "HTML",
+      "topics": [
+        "ai",
+        "ai-video",
+        "automated-video-editing",
+        "automation",
+        "clips",
+        "content-creation",
+        "copyright-safe",
+        "instagram-reels",
+        "media-pipeline",
+        "openfang",
+        "python",
+        "shorts",
+        "tiktok",
+        "video",
+        "video-editing",
+        "video-processing",
+        "video-tools",
+        "viral-content",
+        "youtube-shorts"
+      ],
+      "stars": 120,
+      "stars_per_day": 10.9,
+      "created_at": "2026-11-30T18:56:02Z",
+      "viral": false,
+      "qr": "B3D-Makers__openfang-auto-clip.svg"
     },
     {
       "full_name": "Ndarrr07/pro-llm-api-hub",
@@ -2861,7 +2825,7 @@
         "public-apis"
       ],
       "stars": 162,
-      "stars_per_day": 11,
+      "stars_per_day": 10.9,
       "created_at": "2026-11-26T23:24:29Z",
       "viral": false,
       "qr": "Ndarrr07__pro-llm-api-hub.svg"
@@ -2891,7 +2855,7 @@
         "web-design"
       ],
       "stars": 163,
-      "stars_per_day": 11,
+      "stars_per_day": 10.9,
       "created_at": "2026-11-26T20:39:54Z",
       "viral": false,
       "qr": "hassaanua01-cpu__build-html-ppt-skill.svg"
@@ -2927,7 +2891,7 @@
         "text-to-image"
       ],
       "stars": 161,
-      "stars_per_day": 10.9,
+      "stars_per_day": 10.8,
       "created_at": "2026-11-26T19:49:58Z",
       "viral": false,
       "qr": "SenpaiSpide664__ai-visual-prompt-cookbook.svg"
@@ -2955,10 +2919,30 @@
         "rtx-5090"
       ],
       "stars": 148,
-      "stars_per_day": 10.6,
+      "stars_per_day": 10.5,
       "created_at": "2026-11-27T16:46:39Z",
       "viral": false,
       "qr": "dualverse-ai__pocketrl.svg"
+    },
+    {
+      "full_name": "sunsky007007-tech/sky-memo",
+      "name": "sky-memo",
+      "owner": "sunsky007007-tech",
+      "avatar": "https://avatars.githubusercontent.com/u/299690741?v=4",
+      "url": "https://github.com/sunsky007007-tech/sky-memo",
+      "description": "SKY — pocket voice note for ESP32-S3 e-paper",
+      "language": "C",
+      "topics": [
+        "ai",
+        "esp32",
+        "esp32-s3",
+        "voicenote"
+      ],
+      "stars": 256,
+      "stars_per_day": 10.4,
+      "created_at": "2026-11-17T03:23:46Z",
+      "viral": false,
+      "qr": "sunsky007007-tech__sky-memo.svg"
     }
   ]
 }
