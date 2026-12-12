@@ -3,7 +3,7 @@
 "Tell us the job. Walk away with the right AI tool." A static AI tools directory built with plain Node (no framework), hosted free on GitHub Pages, with a GitHub Hub that makes a QR code for every new upload.
 
 ## What's inside
-- **322 AI tools** in 12 categories, each with its own page, pricing label, alternatives and a QR code of the tool link. All descriptions are our own words.
+- **300+ AI tools** in 12 categories, each with its own page, pricing label, alternatives and a QR code of the tool link. All descriptions are our own words.
 - **Pages:** home, all tools (+ Free, Freemium, Paid, Popular, Editor's picks, Just added), all categories + 12 category pages, AI agents + 7 agent collections (research, leads & sales, coding, automation, support, browser, content), search with a budget filter and "% fit", GitHub Hub, our uploads, viral on GitHub, leaderboard, free AI courses, articles & guides, community, submit, contact, about, privacy, featured badge, 404, sitemap.
 - **Design:** warm paper light mode and a deep green dark mode (visitors switch with the ☀/☾ button), typing hero ("I need an AI that can …"), budget picker, scrolling category marquee, bento category grid, mouse spotlight on cards, scroll reveal, reading progress bar, big outlined footer wordmark.
 

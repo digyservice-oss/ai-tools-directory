@@ -66,7 +66,7 @@
     {
       "slug": "microsoft-copilot",
       "name": "Microsoft Copilot",
-      "url": "https://copilot.microsoft.com",
+      "url": "https://copilot.com",
       "category": "ai-assistants-agents",
       "pricing": "freemium",
       "popular": false,
@@ -173,14 +173,15 @@
       "slug": "rytr",
       "name": "Rytr",
       "url": "https://rytr.me",
-      "category": "writing",
+      "category": "business",
       "pricing": "freemium",
       "popular": false,
       "featured": false,
-      "short": "Budget-friendly AI writer with many templates and tones.",
+      "short": "Keeps track of your contacts and drafts follow-up messages so leads don't go cold.",
       "tags": [
-        "copywriting",
-        "blog"
+        "follow-up",
+        "crm",
+        "email"
       ],
       "added": "2026-12-07"
     },
@@ -247,24 +248,9 @@
       "added": "2026-12-07"
     },
     {
-      "slug": "remove-bg",
-      "name": "Remove.bg",
-      "url": "https://www.remove.bg",
-      "category": "design",
-      "pricing": "freemium",
-      "popular": false,
-      "featured": false,
-      "short": "Remove image backgrounds automatically in seconds.",
-      "tags": [
-        "photo",
-        "editing"
-      ],
-      "added": "2026-12-07"
-    },
-    {
       "slug": "runway",
       "name": "Runway",
-      "url": "https://runwayml.com",
+      "url": "https://runway.com",
       "category": "video",
       "pricing": "freemium",
       "popular": true,
@@ -683,8 +669,8 @@
     },
     {
       "slug": "notebooklm",
-      "name": "NotebookLM",
-      "url": "https://notebooklm.google",
+      "name": "NotebookLM (Gemini Notebook)",
+      "url": "https://notebook.google",
       "category": "education",
       "pricing": "free",
       "popular": true,
@@ -1037,22 +1023,6 @@
       "added": "2026-12-12"
     },
     {
-      "slug": "agent-ai",
-      "name": "Agent.ai",
-      "url": "https://agent.ai",
-      "category": "ai-assistants-agents",
-      "pricing": "free",
-      "popular": false,
-      "featured": false,
-      "short": "Marketplace of ready-made agents for prospecting, research and content.",
-      "tags": [
-        "agent",
-        "marketplace",
-        "leads"
-      ],
-      "added": "2026-12-12"
-    },
-    {
       "slug": "crewai",
       "name": "CrewAI",
       "url": "https://www.crewai.com",
@@ -1170,7 +1140,7 @@
     {
       "slug": "microsoft-copilot-studio",
       "name": "Microsoft Copilot Studio",
-      "url": "https://www.microsoft.com/en-us/microsoft-copilot/microsoft-copilot-studio",
+      "url": "https://www.microsoft.com/en-us/copilot/products/copilot-studio",
       "category": "ai-assistants-agents",
       "pricing": "paid",
       "popular": false,
@@ -1325,12 +1295,12 @@
     {
       "slug": "surfer",
       "name": "Surfer",
-      "url": "https://surferseo.com",
+      "url": "https://surfer.ai",
       "category": "writing",
       "pricing": "paid",
       "popular": false,
       "featured": false,
-      "short": "Plans and scores your content so it can rank higher on Google.",
+      "short": "Helps your content rank on Google and get cited in AI search answers.",
       "tags": [
         "seo",
         "blog",
@@ -1396,21 +1366,6 @@
       "tags": [
         "ai-detector",
         "plagiarism"
-      ],
-      "added": "2026-12-12"
-    },
-    {
-      "slug": "lex",
-      "name": "Lex",
-      "url": "https://lex.page",
-      "category": "writing",
-      "pricing": "freemium",
-      "popular": false,
-      "featured": false,
-      "short": "Clean writing app with an AI editor that gives feedback as you draft.",
-      "tags": [
-        "editor",
-        "writing-app"
       ],
       "added": "2026-12-12"
     },
@@ -1605,7 +1560,7 @@
     {
       "slug": "playground",
       "name": "Playground",
-      "url": "https://playground.com",
+      "url": "https://playgroundai.com",
       "category": "design",
       "pricing": "freemium",
       "popular": false,
@@ -1631,22 +1586,6 @@
         "vector",
         "icons",
         "branding"
-      ],
-      "added": "2026-12-12"
-    },
-    {
-      "slug": "freepik-ai",
-      "name": "Freepik AI",
-      "url": "https://www.freepik.com/ai",
-      "category": "design",
-      "pricing": "freemium",
-      "popular": false,
-      "featured": false,
-      "short": "Image, video and icon generation next to a huge stock library.",
-      "tags": [
-        "images",
-        "stock",
-        "video"
       ],
       "added": "2026-12-12"
     },
@@ -1714,7 +1653,7 @@
     {
       "slug": "stitch-by-google",
       "name": "Stitch by Google",
-      "url": "https://stitch.withgoogle.com",
+      "url": "https://stitch.google.com",
       "category": "design",
       "pricing": "free",
       "popular": false,
@@ -1823,16 +1762,17 @@
     },
     {
       "slug": "magnific-ai",
-      "name": "Magnific AI",
-      "url": "https://magnific.ai",
+      "name": "Magnific (formerly Freepik)",
+      "url": "https://www.magnific.com",
       "category": "design",
-      "pricing": "paid",
+      "pricing": "freemium",
       "popular": false,
       "featured": false,
-      "short": "High-end upscaler that adds new detail while enlarging.",
+      "short": "Creative AI suite for images and video, including the well-known Magnific upscaler.",
       "tags": [
-        "upscale",
-        "photos"
+        "images",
+        "video",
+        "upscale"
       ],
       "added": "2026-12-12"
     },
@@ -2114,7 +2054,7 @@
     {
       "slug": "kling-ai",
       "name": "Kling AI",
-      "url": "https://klingai.com",
+      "url": "https://kling.ai",
       "category": "video",
       "pricing": "freemium",
       "popular": true,
@@ -2138,20 +2078,6 @@
       "tags": [
         "text-to-video",
         "audio"
-      ],
-      "added": "2026-12-12"
-    },
-    {
-      "slug": "sora",
-      "name": "Sora",
-      "url": "https://sora.com",
-      "category": "video",
-      "pricing": "freemium",
-      "popular": true,
-      "featured": false,
-      "short": "OpenAI's video generator for short cinematic clips.",
-      "tags": [
-        "text-to-video"
       ],
       "added": "2026-12-12"
     },
@@ -2187,24 +2113,9 @@
       "added": "2026-12-12"
     },
     {
-      "slug": "hedra",
-      "name": "Hedra",
-      "url": "https://www.hedra.com",
-      "category": "video",
-      "pricing": "freemium",
-      "popular": false,
-      "featured": false,
-      "short": "Make talking characters from a photo and a voice.",
-      "tags": [
-        "avatars",
-        "lipsync"
-      ],
-      "added": "2026-12-12"
-    },
-    {
       "slug": "ltx-studio",
       "name": "LTX Studio",
-      "url": "https://ltx.studio",
+      "url": "https://ltx.io/studio",
       "category": "video",
       "pricing": "freemium",
       "popular": false,
@@ -2524,13 +2435,13 @@
     },
     {
       "slug": "riffusion",
-      "name": "Riffusion",
-      "url": "https://www.riffusion.com",
+      "name": "Flow Music (formerly Riffusion)",
+      "url": "https://www.flowmusic.app",
       "category": "voice-music",
       "pricing": "freemium",
       "popular": false,
       "featured": false,
-      "short": "Create and remix songs with vocals from a prompt.",
+      "short": "Google's song maker, formerly Riffusion: create and remix tracks with vocals from a prompt.",
       "tags": [
         "music",
         "songs"
@@ -2613,24 +2524,9 @@
       "added": "2026-12-12"
     },
     {
-      "slug": "playht",
-      "name": "PlayHT",
-      "url": "https://play.ht",
-      "category": "voice-music",
-      "pricing": "freemium",
-      "popular": false,
-      "featured": false,
-      "short": "Realistic voice generation and cloning for creators.",
-      "tags": [
-        "text-to-speech",
-        "voice-cloning"
-      ],
-      "added": "2026-12-12"
-    },
-    {
       "slug": "wellsaid",
       "name": "WellSaid",
-      "url": "https://wellsaidlabs.com",
+      "url": "https://www.wellsaid.io",
       "category": "voice-music",
       "pricing": "paid",
       "popular": false,
@@ -2733,21 +2629,6 @@
       "added": "2026-12-12"
     },
     {
-      "slug": "lovo",
-      "name": "LOVO",
-      "url": "https://lovo.ai",
-      "category": "voice-music",
-      "pricing": "freemium",
-      "popular": false,
-      "featured": false,
-      "short": "Voiceovers and a simple video editor for marketers.",
-      "tags": [
-        "voiceover",
-        "text-to-speech"
-      ],
-      "added": "2026-12-12"
-    },
-    {
       "slug": "naturalreader",
       "name": "NaturalReader",
       "url": "https://www.naturalreaders.com",
@@ -2764,16 +2645,17 @@
     },
     {
       "slug": "podcastle",
-      "name": "Podcastle",
-      "url": "https://podcastle.ai",
+      "name": "Async (formerly Podcastle)",
+      "url": "https://async.com",
       "category": "voice-music",
       "pricing": "freemium",
       "popular": false,
       "featured": false,
-      "short": "Record, edit and polish podcasts in the browser.",
+      "short": "Record and edit podcasts and videos in the browser with AI help.",
       "tags": [
         "podcast",
-        "recording"
+        "recording",
+        "video"
       ],
       "added": "2026-12-12"
     },
@@ -2809,13 +2691,13 @@
     },
     {
       "slug": "windsurf",
-      "name": "Windsurf",
-      "url": "https://windsurf.com",
+      "name": "Devin Desktop (formerly Windsurf)",
+      "url": "https://devin.ai/desktop",
       "category": "coding",
       "pricing": "freemium",
       "popular": true,
       "featured": false,
-      "short": "AI code editor with an agent that edits across your project.",
+      "short": "AI code editor from Cognition with an agent that edits across your project.",
       "tags": [
         "ide",
         "coding-agent"
@@ -2951,21 +2833,6 @@
       "added": "2026-12-12"
     },
     {
-      "slug": "continue",
-      "name": "Continue",
-      "url": "https://www.continue.dev",
-      "category": "coding",
-      "pricing": "free",
-      "popular": false,
-      "featured": false,
-      "short": "Open-source assistant you can wire to any model in your IDE.",
-      "tags": [
-        "ide",
-        "open-source"
-      ],
-      "added": "2026-12-12"
-    },
-    {
       "slug": "amp",
       "name": "Amp",
       "url": "https://ampcode.com",
@@ -3028,16 +2895,16 @@
     },
     {
       "slug": "jetbrains-ai",
-      "name": "JetBrains AI",
-      "url": "https://www.jetbrains.com/ai/",
+      "name": "JetBrains Air",
+      "url": "https://www.jetbrains.com/air/",
       "category": "coding",
       "pricing": "paid",
       "popular": false,
       "featured": false,
-      "short": "AI assistant and agent inside IntelliJ, PyCharm and friends.",
+      "short": "JetBrains' workspace for building software with AI coding agents.",
       "tags": [
         "ide",
-        "assistant"
+        "coding-agent"
       ],
       "added": "2026-12-12"
     },
@@ -3069,21 +2936,6 @@
         "api",
         "prototyping",
         "app-builder"
-      ],
-      "added": "2026-12-12"
-    },
-    {
-      "slug": "firebase-studio",
-      "name": "Firebase Studio",
-      "url": "https://firebase.studio",
-      "category": "coding",
-      "pricing": "free",
-      "popular": false,
-      "featured": false,
-      "short": "Build full-stack apps in the browser with Gemini.",
-      "tags": [
-        "app-builder",
-        "full-stack"
       ],
       "added": "2026-12-12"
     },
@@ -3130,21 +2982,6 @@
         "ide",
         "coding-agent",
         "agent"
-      ],
-      "added": "2026-12-12"
-    },
-    {
-      "slug": "blackbox-ai",
-      "name": "Blackbox AI",
-      "url": "https://www.blackbox.ai",
-      "category": "coding",
-      "pricing": "freemium",
-      "popular": false,
-      "featured": false,
-      "short": "Code chat, autocomplete and agents for many editors.",
-      "tags": [
-        "assistant",
-        "autocomplete"
       ],
       "added": "2026-12-12"
     },
@@ -3600,7 +3437,7 @@
     {
       "slug": "durable",
       "name": "Durable",
-      "url": "https://durable.co",
+      "url": "https://durable.com",
       "category": "business",
       "pricing": "paid",
       "popular": false,
@@ -3813,7 +3650,7 @@
     {
       "slug": "spellbook",
       "name": "Spellbook",
-      "url": "https://www.spellbook.legal",
+      "url": "https://spellbook.com",
       "category": "business",
       "pricing": "paid",
       "popular": false,
@@ -3902,21 +3739,6 @@
       "added": "2026-12-12"
     },
     {
-      "slug": "perplexity-finance",
-      "name": "Perplexity Finance",
-      "url": "https://www.perplexity.ai/finance",
-      "category": "finance",
-      "pricing": "free",
-      "popular": false,
-      "featured": false,
-      "short": "Free market data with AI answers about stocks and earnings.",
-      "tags": [
-        "stocks",
-        "research"
-      ],
-      "added": "2026-12-12"
-    },
-    {
       "slug": "booke-ai",
       "name": "Booke AI",
       "url": "https://booke.ai",
@@ -3978,8 +3800,8 @@
     },
     {
       "slug": "monarch-money",
-      "name": "Monarch Money",
-      "url": "https://www.monarchmoney.com",
+      "name": "Monarch",
+      "url": "https://www.monarch.com",
       "category": "finance",
       "pricing": "paid",
       "popular": false,
@@ -4018,21 +3840,6 @@
       "tags": [
         "budgeting",
         "subscriptions"
-      ],
-      "added": "2026-12-12"
-    },
-    {
-      "slug": "youper",
-      "name": "Youper",
-      "url": "https://www.youper.ai",
-      "category": "health",
-      "pricing": "freemium",
-      "popular": false,
-      "featured": false,
-      "short": "Mood check-ins and CBT-style conversations for mental health.",
-      "tags": [
-        "mental-health",
-        "cbt"
       ],
       "added": "2026-12-12"
     },
@@ -4496,7 +4303,7 @@
       "pricing": "freemium",
       "popular": false,
       "featured": false,
-      "short": "Interactive lessons with polls and AI feedback for classrooms.",
+      "short": "Writing practice for classrooms with instant AI feedback for students.",
       "tags": [
         "teachers",
         "classroom"
@@ -4619,21 +4426,6 @@
       "tags": [
         "interior",
         "home"
-      ],
-      "added": "2026-12-12"
-    },
-    {
-      "slug": "wanderboat",
-      "name": "Wanderboat",
-      "url": "https://wanderboat.ai",
-      "category": "lifestyle",
-      "pricing": "free",
-      "popular": false,
-      "featured": false,
-      "short": "Find places to eat, stay and explore by chatting.",
-      "tags": [
-        "travel",
-        "local"
       ],
       "added": "2026-12-12"
     },
@@ -4791,7 +4583,7 @@
     },
     {
       "slug": "weights-and-biases",
-      "name": "Weights & Biases",
+      "name": "Weights & Biases (CoreWeave)",
       "url": "https://wandb.ai",
       "category": "other",
       "pricing": "freemium",
@@ -4895,8 +4687,8 @@
     },
     {
       "slug": "lmarena",
-      "name": "LMArena",
-      "url": "https://lmarena.ai",
+      "name": "Arena (LMArena)",
+      "url": "https://arena.ai",
       "category": "other",
       "pricing": "free",
       "popular": false,
