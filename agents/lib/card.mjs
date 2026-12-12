@@ -13,7 +13,7 @@ function wrap(text, max, lines) {
 }
 
 export function makeCard({ kicker, title, subtitle, description, stats = [], qrFile, footer, outRel }) {
-  const t = site.theme || {};
+  const t = site.theme?.dark || site.theme || {};
   const qr = qrFile && fs.existsSync(p('public/qr', qrFile)) ? fs.readFileSync(p('public/qr', qrFile), 'utf8') : '';
   const qrInner = qr.replace(/^[\s\S]*?<svg[^>]*viewBox="0 0 (\d+) (\d+)"[^>]*>/, (m, w, h) => `<svg x="800" y="800" width="200" height="${Math.round(200 * h / w)}" viewBox="0 0 ${w} ${h}">`);
   const titleLines = wrap(title, 22, 2), descLines = wrap(description, 44, 4);

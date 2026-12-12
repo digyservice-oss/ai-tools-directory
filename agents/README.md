@@ -1,4 +1,4 @@
-# 🤖 MatchMyAI growth agent team
+# 🤖 RightToolFor.Me growth agent team
 
 Six Claude-powered agents that run the growth roadmap (`growth/roadmap.json`) on autopilot.
 
@@ -19,7 +19,7 @@ Model: Claude Opus 5.5 (`claude-opus-5-5`) with server-side refusal fallback. Ch
 1. Get a Claude API key: https://platform.claude.com/settings/keys
 2. Repo → Settings → Secrets and variables → Actions → **New repository secret** `ANTHROPIC_API_KEY`.
 3. Optional channels:
-   - Telegram: secret `TELEGRAM_BOT_TOKEN` (from @BotFather), variable `TELEGRAM_CHAT_ID` (e.g. `@matchmyai`, bot must be channel admin), variable `TELEGRAM_ADMIN_CHAT_ID` (your own chat id, for Jarvis reports).
+   - Telegram: secret `TELEGRAM_BOT_TOKEN` (from @BotFather), variable `TELEGRAM_CHAT_ID` (e.g. `@righttoolforme`, bot must be channel admin), variable `TELEGRAM_ADMIN_CHAT_ID` (your own chat id, for Jarvis reports).
    - Instagram / X / LinkedIn / WhatsApp: secret `PUBLISH_WEBHOOK_URL` pointing to an n8n / Make / Zapier webhook. It receives `{agent, kind, title, text, platforms:{x, instagram, linkedin, whatsapp}, image}` and posts it.
    - Newsletter: secret `BUTTONDOWN_API_KEY` (issues are saved as drafts there).
    - Variable `SITE_URL` once you have a custom domain.
@@ -32,7 +32,7 @@ cp .env.example .env && nano .env          # add ANTHROPIC_API_KEY etc.
 npm ci && agents/jarvis-run.sh all          # test once
 crontab -e
 # 9:00 AM IST daily and 10:00 AM IST Mondays (server in UTC):
-30 3 * * *  /path/ai-tools-directory/agents/jarvis-run.sh daily  >> /var/log/matchmyai.log 2>&1
-30 4 * * 1  /path/ai-tools-directory/agents/jarvis-run.sh weekly >> /var/log/matchmyai.log 2>&1
+30 3 * * *  /path/ai-tools-directory/agents/jarvis-run.sh daily  >> /var/log/righttoolforme.log 2>&1
+30 4 * * 1  /path/ai-tools-directory/agents/jarvis-run.sh weekly >> /var/log/righttoolforme.log 2>&1
 ```
 The server needs push access (a deploy key with write access). Then disable the **Growth agent team** workflow in GitHub so the agents don't run twice. The hourly GitHub scan + site deploy keep running on GitHub.

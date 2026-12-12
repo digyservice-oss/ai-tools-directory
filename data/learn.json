@@ -1,0 +1,17 @@
+{
+  "intro": "Free courses and video series to learn AI, picked for beginners and builders. Every link goes to the official source.",
+  "items": [
+    { "title": "Neural Networks: Zero to Hero", "by": "Andrej Karpathy", "type": "Video series", "level": "Intermediate", "url": "https://karpathy.ai/zero-to-hero.html", "desc": "Build neural networks and a small GPT from scratch, one line of code at a time." },
+    { "title": "Neural networks, visually", "by": "3Blue1Brown", "type": "Video series", "level": "Beginner", "url": "https://www.3blue1brown.com/topics/neural-networks", "desc": "Beautiful animated explainers of how neural networks and transformers work." },
+    { "title": "Short courses", "by": "DeepLearning.AI", "type": "Course", "level": "All levels", "url": "https://www.deeplearning.ai/short-courses/", "desc": "One-hour courses on prompting, agents, RAG and more, taught with the companies that build the tools." },
+    { "title": "Hugging Face Learn", "by": "Hugging Face", "type": "Course", "level": "Intermediate", "url": "https://huggingface.co/learn", "desc": "Free courses on LLMs, agents, diffusion models and audio with hands-on notebooks." },
+    { "title": "Practical Deep Learning for Coders", "by": "fast.ai", "type": "Course", "level": "Intermediate", "url": "https://course.fast.ai", "desc": "A top-down course that gets you training real models from lesson one." },
+    { "title": "Machine Learning Crash Course", "by": "Google", "type": "Course", "level": "Beginner", "url": "https://developers.google.com/machine-learning/crash-course", "desc": "Google's fast-paced intro to machine learning with interactive visuals." },
+    { "title": "AI for Beginners", "by": "Microsoft", "type": "Course", "level": "Beginner", "url": "https://github.com/microsoft/AI-For-Beginners", "desc": "A 12-week, 24-lesson curriculum on GitHub covering the basics of AI." },
+    { "title": "Generative AI for Beginners", "by": "Microsoft", "type": "Course", "level": "Beginner", "url": "https://github.com/microsoft/generative-ai-for-beginners", "desc": "Lessons on building generative AI apps, from prompts to agents." },
+    { "title": "Anthropic courses", "by": "Anthropic", "type": "Course", "level": "Intermediate", "url": "https://github.com/anthropics/courses", "desc": "Notebooks on prompt engineering, tool use and working with the Claude API." },
+    { "title": "OpenAI Academy", "by": "OpenAI", "type": "Videos & workshops", "level": "All levels", "url": "https://academy.openai.com", "desc": "Free workshops and videos on using ChatGPT and building with OpenAI." },
+    { "title": "Kaggle Learn", "by": "Kaggle", "type": "Course", "level": "Beginner", "url": "https://www.kaggle.com/learn", "desc": "Bite-sized courses in Python, ML and data with free notebooks." },
+    { "title": "Elements of AI", "by": "University of Helsinki", "type": "Course", "level": "Beginner", "url": "https://www.elementsofai.com", "desc": "A free, non-technical intro to what AI is and what it can and can't do." }
+  ]
+}

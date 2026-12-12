@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// MatchMyAI growth agent team runner.
+// RightToolFor.Me growth agent team runner.
 //   node agents/run.mjs daily      -> scout + social
 //   node agents/run.mjs weekly     -> seo + newsletter + outreach + jarvis
 //   node agents/run.mjs <agent>    -> one agent: scout | social | seo | newsletter | outreach | jarvis

@@ -1,83 +1,145 @@
 (function () {
   const B = window.BASE || '';
+  const root = document.documentElement;
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Light / dark switch (remembered on this device)
+  document.querySelector('.mode-btn')?.addEventListener('click', () => {
+    const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    root.dataset.theme = next; localStorage.setItem('mode', next);
+  });
+
+  // Mobile menu + dropdowns on touch
+  const menuBtn = document.querySelector('.menu-btn');
+  menuBtn?.addEventListener('click', () => { root.style.setProperty('--nav-top', document.querySelector('.topbar').getBoundingClientRect().bottom + 'px'); const open = document.body.classList.toggle('nav-open'); menuBtn.setAttribute('aria-expanded', open); });
+  document.querySelectorAll('.has-menu > .nav-link').forEach(a => a.addEventListener('click', e => {
+    if (innerWidth > 960) return;
+    const item = a.parentElement; if (!item.classList.contains('open')) { e.preventDefault(); item.classList.add('open'); }
+  }));
+
+  // Sticky header shadow + reading progress bar
+  const bar = document.querySelector('.topbar'), prog = document.querySelector('.progress');
+  const onScroll = () => {
+    bar?.classList.toggle('scrolled', scrollY > 8);
+    const h = document.documentElement.scrollHeight - innerHeight;
+    prog?.style.setProperty('--p', h > 0 ? Math.min(1, scrollY / h) : 0);
+  };
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
 
   // Scroll reveal
   const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -40px 0px' }) : null;
-  const observe = root => root.querySelectorAll('.reveal:not(.in)').forEach(el => io ? io.observe(el) : el.classList.add('in'));
-  observe(document);
+  document.querySelectorAll('.reveal').forEach(el => io ? io.observe(el) : el.classList.add('in'));
 
-  // Mouse spotlight on cards
+  // Spotlight that follows the mouse on cards
   document.addEventListener('pointermove', e => {
     const c = e.target.closest && e.target.closest('.card'); if (!c) return;
     const r = c.getBoundingClientRect(); c.style.setProperty('--mx', (e.clientX - r.left) + 'px'); c.style.setProperty('--my', (e.clientY - r.top) + 'px');
   });
 
+  // Typewriter for the hero ("I need an AI that can ...")
+  const rot = document.querySelector('.rotator');
+  if (rot && !reduce) {
+    let words = []; try { words = JSON.parse(rot.dataset.words || '[]'); } catch {}
+    const out = rot.querySelector('.rot-text');
+    if (words.length > 1) {
+      let w = 0, i = words[0].length, del = true;
+      const tick = () => {
+        const word = words[w];
+        if (del) { i--; out.textContent = word.slice(0, i); if (i <= 0) { del = false; w = (w + 1) % words.length; } setTimeout(tick, 35); }
+        else { i++; out.textContent = words[w].slice(0, i); if (i >= words[w].length) { del = true; setTimeout(tick, 1900); } else setTimeout(tick, 60); }
+      };
+      setTimeout(tick, 2200);
+    }
+  }
+
   // Count-up stats
   document.querySelectorAll('[data-count]').forEach(el => {
-    const n = +el.dataset.count; if (!n) return; let i = 0; const step = Math.max(1, Math.ceil(n / 40));
+    const n = +el.dataset.count; if (!n || reduce) return; let i = 0; const step = Math.max(1, Math.ceil(n / 40));
     const t = setInterval(() => { i = Math.min(n, i + step); el.textContent = i + (i === n && n > 20 ? '+' : ''); if (i === n) clearInterval(t); }, 25);
   });
 
   // "/" focuses search
   document.addEventListener('keydown', e => {
-    if (e.key === '/' && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) { const i = document.querySelector('.hero-search input, .nav-search input'); if (i) { e.preventDefault(); i.focus(); } }
+    if (e.key === '/' && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) { const i = document.querySelector('.finder input[name=q], .nav-search input'); if (i) { e.preventDefault(); i.focus(); } }
+    if (e.key === 'Escape') document.body.classList.remove('nav-open');
   });
 
-  // Pricing / popular / featured filter chips
-  const bar = document.getElementById('filters');
-  if (bar) {
-    const cards = [...document.querySelectorAll('.grid .tool-card')];
-    const count = document.getElementById('count');
-    const apply = f => {
-      let n = 0;
-      bar.querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.f === f));
+  // Listing filters: price chips, category select, sort
+  const fbar = document.getElementById('filters');
+  if (fbar) {
+    const gridEl = fbar.nextElementSibling?.classList.contains('grid') ? fbar.nextElementSibling : document.querySelector('.grid');
+    const cards = [...gridEl.querySelectorAll('.tool-card')];
+    const count = document.getElementById('count'), catSel = document.getElementById('cat-filter'), sortSel = document.getElementById('sort');
+    let f = 'all';
+    const apply = () => {
+      let n = 0; const cat = catSel?.value || '';
+      fbar.querySelectorAll('.chips button').forEach(b => b.classList.toggle('on', b.dataset.f === f));
       cards.forEach(c => {
-        const show = f === 'all' || c.dataset.pricing === f || (f === 'popular' && c.dataset.popular === '1') || (f === 'featured' && c.dataset.featured === '1');
+        const okF = f === 'all' || c.dataset.pricing === f || (f === 'popular' && (c.dataset.popular === '1' || c.dataset.featured === '1')) || (f === 'featured' && c.dataset.featured === '1');
+        const show = okF && (!cat || c.dataset.cat === cat);
         c.style.display = show ? '' : 'none'; if (show) { n++; c.classList.add('in'); }
       });
-      count.textContent = n + ' tools';
+      const s = sortSel?.value || 'rank';
+      if (sortSel && sortSel.dataset.touched) {
+        const sorted = [...cards].sort((a, b) => s === 'az' ? a.dataset.name.localeCompare(b.dataset.name) : s === 'new' ? (b.dataset.added || '').localeCompare(a.dataset.added || '') : (+b.dataset.rank - +a.dataset.rank) || a.dataset.name.localeCompare(b.dataset.name));
+        sorted.forEach(c => gridEl.appendChild(c));
+      }
+      if (count) count.textContent = n + ' tools';
+      const p = new URLSearchParams(); if (f !== 'all') p.set('f', f); if (cat) p.set('cat', cat); if (s !== 'rank') p.set('sort', s);
+      history.replaceState(null, '', p.toString() ? '?' + p : location.pathname);
     };
-    bar.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; apply(b.dataset.f); history.replaceState(null, '', b.dataset.f === 'all' ? location.pathname : '?f=' + b.dataset.f); });
-    const p = new URLSearchParams(location.search);
-    apply(p.get('f') || p.get('pricing') || 'all');
+    fbar.addEventListener('click', e => { const b = e.target.closest('.chips button'); if (!b) return; f = b.dataset.f; apply(); });
+    catSel?.addEventListener('change', apply);
+    sortSel?.addEventListener('change', () => { sortSel.dataset.touched = 1; apply(); });
+    const q = new URLSearchParams(location.search);
+    f = q.get('f') || q.get('pricing') || 'all';
+    if (catSel && q.get('cat')) catSel.value = q.get('cat');
+    if (sortSel && q.get('sort')) { sortSel.value = q.get('sort'); sortSel.dataset.touched = 1; }
+    apply();
   }
 
-  // Search page
+  // Search page: plain-language matching with a budget filter
   if (window.TOOLS) {
-    const input = document.getElementById('q'), out = document.getElementById('results'), info = document.getElementById('search-info');
-    const STOP = new Set(['a', 'an', 'the', 'to', 'for', 'of', 'and', 'my', 'i', 'want', 'make', 'from', 'with', 'in', 'on', 'tool', 'tools', 'ai']);
-    const run = q => {
+    const form = document.getElementById('search-form'), input = document.getElementById('q'), out = document.getElementById('results'), info = document.getElementById('search-info');
+    const STOP = new Set(['a', 'an', 'the', 'to', 'for', 'of', 'and', 'my', 'me', 'i', 'want', 'need', 'make', 'from', 'with', 'in', 'on', 'tool', 'tools', 'ai', 'that', 'can', 'do', 'help', 'app', 'best', 'free', 'some', 'into', 'turn', 'get']);
+    const budget = () => form.querySelector('input[name=p]:checked')?.value || '';
+    const run = () => {
+      const q = input.value, p = budget();
       const terms = q.toLowerCase().split(/[^a-z0-9+#.-]+/).filter(w => w && !STOP.has(w));
-      const scored = window.TOOLS.map(t => {
-        const hay = [t.name, t.short, t.catName, t.intent, t.pricing, ...(t.tags || [])].join(' ').toLowerCase();
+      const scored = window.TOOLS.filter(t => !p || t.pricing === p).map(t => {
+        const hay = [t.name, t.short, t.catName, t.intent, ...(t.tags || [])].join(' ').toLowerCase();
         let s = 0, hit = 0;
         for (const w of terms) {
-          const stem = w.length > 4 ? w.replace(/(ing|es|s)$/, '') : w;
+          const stem = w.length > 4 ? w.replace(/(ing|ers|er|es|s)$/, '') : w;
           if (!hay.includes(stem)) continue; hit++;
-          if (t.name.toLowerCase().includes(stem)) s += 4; if ((t.tags || []).some(g => g.includes(stem))) s += 3; s += 1;
+          if (t.name.toLowerCase().includes(stem)) s += 5; if ((t.tags || []).some(g => g.includes(stem))) s += 3; if ((t.intent || '').toLowerCase().includes(stem)) s += 2; s += 1;
         }
         if (terms.length && !hit) return null;
-        return { t, s: s + hit * 2 + (t.popular ? 1 : 0) + (t.featured ? 1 : 0) };
+        return { t, s: s + hit * 3 + (t.popular ? 1 : 0) + (t.featured ? 1.5 : 0), hit };
       }).filter(Boolean).sort((a, b) => b.s - a.s);
-      info.textContent = terms.length ? `${scored.length} matches for "${q}"` : `All ${scored.length} tools`;
-      out.innerHTML = scored.map(({ t }) => `<a class="card tool-card in" href="${B}/tool/${t.slug}/"><div class="tc-head"><span class="logo-box" data-l="${esc(t.name[0])}"><img src="${esc(t.fav)}" alt="" width="36" height="36" onerror="this.remove()"></span><div class="tc-title"><h3>${esc(t.name)}</h3><small>${esc(t.dom)}</small></div></div><p>${esc(t.short)}</p><div class="tc-foot"><span class="badge b-${esc(t.pricing)}">${esc(t.pricing)}</span><span class="cat">${t.icon || ''} ${esc(t.catName || '')}</span><span class="go">→</span></div></a>`).join('') || '<p class="empty">No match yet. Try other words, like "video" or "logo".</p>';
+      const top = scored[0]?.s || 1;
+      info.textContent = terms.length ? `${scored.length} tools match "${q}"${p ? ` (${p})` : ''}` : `All ${scored.length} ${p || ''} tools`;
+      out.innerHTML = scored.map(({ t, s }) => `<a class="card tool-card in" style="--cc:${esc(t.cc || 'var(--primary)')}" href="${B}/tool/${t.slug}/"><div class="tc-head"><span class="logo-box" data-l="${esc(t.name[0])}"><img src="${esc(t.fav)}" alt="" width="40" height="40" onerror="this.remove()"></span><div class="tc-title"><h3>${esc(t.name)}</h3><small>${esc(t.dom)}</small></div>${terms.length ? `<span class="badge b-free" title="How well it matches your words">${Math.max(35, Math.round(100 * s / top))}% fit</span>` : ''}</div><p>${esc(t.short)}</p><div class="tc-foot"><span class="badge b-${esc(t.pricing)}">${esc(t.pricing[0].toUpperCase() + t.pricing.slice(1))}</span><span class="cat"><i></i>${esc(t.catName || '')}</span><span class="go">↗</span></div></a>`).join('') || '<p class="empty">No match yet. Try other words, like "video", "logo" or "emails".</p>';
     };
-    const q0 = new URLSearchParams(location.search).get('q') || '';
-    input.value = q0; run(q0);
-    input.addEventListener('input', () => run(input.value));
-    document.getElementById('search-form').addEventListener('submit', e => { e.preventDefault(); history.replaceState(null, '', '?q=' + encodeURIComponent(input.value)); run(input.value); });
+    const q0 = new URLSearchParams(location.search);
+    input.value = q0.get('q') || '';
+    const pv = q0.get('p') || ''; const r = form.querySelector(`input[name=p][value="${pv}"]`); if (r) r.checked = true;
+    run();
+    input.addEventListener('input', run);
+    form.addEventListener('change', run);
+    form.addEventListener('submit', e => { e.preventDefault(); const p = new URLSearchParams({ q: input.value }); if (budget()) p.set('p', budget()); history.replaceState(null, '', '?' + p); run(); });
   }
 
-  // GitHub repo filter
+  // Repo / upload filter
   const rf = document.getElementById('repo-filter');
-  if (rf) rf.addEventListener('input', () => { const v = rf.value.toLowerCase(); document.querySelectorAll('.repo-card').forEach(c => { const s = c.dataset.name.includes(v); c.style.display = s ? '' : 'none'; if (s) c.classList.add('in'); }); });
+  if (rf) rf.addEventListener('input', () => { const v = rf.value.toLowerCase(); document.querySelectorAll('.repo-card, .upload-card').forEach(c => { const s = c.dataset.name.includes(v); c.style.display = s ? '' : 'none'; if (s) c.classList.add('in'); }); });
 
-  // Share (native share sheet on phones, copy link elsewhere)
+  // Share (phone share sheet, or copy the link)
   document.addEventListener('click', async e => {
     const b = e.target.closest('.share'); if (!b) return;
     const data = { title: b.dataset.title, url: b.dataset.url };
-    try { if (navigator.share) await navigator.share(data); else { await navigator.clipboard.writeText(data.url); b.textContent = 'Link copied ✓'; setTimeout(() => b.textContent = 'Share', 1500); } } catch {}
+    try { if (navigator.share) await navigator.share(data); else { await navigator.clipboard.writeText(data.url); const t = b.textContent; b.textContent = 'Link copied ✓'; setTimeout(() => b.textContent = t, 1500); } } catch {}
   });
 
   // Submit form -> pre-filled GitHub issue

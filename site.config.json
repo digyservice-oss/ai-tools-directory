@@ -1,37 +1,85 @@
 {
-  "name": "MatchMyAI",
-  "logoEmoji": "🎯",
-  "tagline": "Tell us the job. We'll match the AI tool.",
-  "description": "MatchMyAI matches you with the right AI tool for the job: writing, design, video, coding, business and more. Free, freemium and paid tools, plus the newest AI projects going viral on GitHub.",
+  "name": "RightToolFor.Me",
+  "logoText": "RightToolFor",
+  "logoAccent": ".Me",
+  "logoEmoji": "🧩",
+  "tagline": "Tell us the job. Walk away with the right AI tool.",
+  "description": "RightToolFor.Me helps you find the right AI tool for your job: 300+ hand-picked tools for writing, design, video, coding, business, money and more, plus the newest AI projects from GitHub with a QR code for each.",
   "githubRepo": "digyservice-oss/ai-tools-directory",
+  "announcement": {
+    "show": true,
+    "text": "New: every GitHub upload now gets its own QR code and share card",
+    "linkLabel": "See the GitHub Hub",
+    "href": "/github/"
+  },
+  "fonts": {
+    "display": "Bricolage Grotesque",
+    "serif": "Instrument Serif",
+    "body": "Inter"
+  },
+  "defaultMode": "light",
   "theme": {
-    "bg": "#0a0b14",
-    "surface": "#13152a",
-    "line": "#262a4a",
-    "text": "#f2f3fb",
-    "muted": "#a0a6c8",
-    "primary": "#c6ff3d",
-    "secondary": "#ff6b5b",
-    "tertiary": "#7b6bff"
+    "light": {
+      "bg": "#f6f1e7",
+      "surface": "#fffdf8",
+      "surface2": "#efe7d6",
+      "line": "#e2d8c4",
+      "text": "#17130f",
+      "muted": "#6b6257",
+      "primary": "#ff5a1f",
+      "primaryText": "#ffffff",
+      "secondary": "#0f766e",
+      "tertiary": "#6d28d9",
+      "highlight": "#ffd23f"
+    },
+    "dark": {
+      "bg": "#0e1311",
+      "surface": "#151c19",
+      "surface2": "#1c2622",
+      "line": "#27332e",
+      "text": "#f3efe6",
+      "muted": "#a3aa9c",
+      "primary": "#ff6b2c",
+      "primaryText": "#140c06",
+      "secondary": "#2dd4bf",
+      "tertiary": "#a78bfa",
+      "highlight": "#ffd23f"
+    }
   },
   "hero": {
-    "badge": "New AI repos added every hour",
-    "titleBefore": "What do you want",
-    "titleHighlight": "AI to do",
-    "titleAfter": "for you today?",
-    "subtitle": "Pick a job below or search. We match you with tools that actually fit, sorted by price and popularity.",
-    "searchPlaceholder": "e.g. make reels from long videos, write emails, build a website...",
-    "searchButton": "Match me"
+    "kicker": "300+ AI tools, sorted by the job they do",
+    "titleBefore": "I need an AI that can",
+    "rotatingWords": [
+      "write my blog post",
+      "edit my reel",
+      "find me leads",
+      "build my website",
+      "clone my voice",
+      "do my bookkeeping",
+      "explain this PDF",
+      "make my logo"
+    ],
+    "subtitle": "Say what you need in plain words. We show the tools that fit, with honest Free, Freemium and Paid labels.",
+    "searchPlaceholder": "e.g. turn a long video into shorts, write cold emails, logo for my shop...",
+    "searchButton": "Find my tool",
+    "budgetLabel": "My budget"
   },
   "sections": {
-    "intents": "Start with what you need",
-    "featured": "Editor's picks",
-    "popular": "Everyone's using these",
-    "github": "Going viral on GitHub",
-    "latest": "Fresh arrivals",
-    "ctaTitle": "Made an AI tool?",
-    "ctaText": "Get matched with people who need it.",
+    "jobs": "Start with the job",
+    "featured": "Editor’s picks",
+    "popular": "Everyone’s using these",
+    "agents": "Agents that do the work for you",
+    "github": "Fresh from GitHub, with QR codes",
+    "uploads": "Our latest GitHub uploads",
+    "latest": "Just added",
+    "learn": "Learn AI for free",
+    "ctaTitle": "Built an AI tool?",
+    "ctaText": "List it free and reach people who are looking for exactly what you made.",
     "ctaButton": "Submit your tool"
+  },
+  "headerCta": {
+    "label": "Submit a tool",
+    "href": "/submit/"
   },
   "nav": [
     {
@@ -39,35 +87,94 @@
       "href": "/"
     },
     {
-      "label": "All Tools",
-      "href": "/tools/"
+      "label": "Tools",
+      "href": "/tools/",
+      "children": [
+        {
+          "label": "All tools",
+          "href": "/tools/"
+        },
+        {
+          "label": "Free",
+          "href": "/tools/free/"
+        },
+        {
+          "label": "Freemium",
+          "href": "/tools/freemium/"
+        },
+        {
+          "label": "Paid",
+          "href": "/tools/paid/"
+        },
+        {
+          "label": "Popular",
+          "href": "/tools/popular/"
+        },
+        {
+          "label": "Editor’s picks",
+          "href": "/tools/featured/"
+        },
+        {
+          "label": "Just added",
+          "href": "/tools/new/"
+        }
+      ]
     },
     {
       "label": "Categories",
-      "href": "/categories/"
+      "href": "/categories/",
+      "mega": true
     },
     {
       "label": "AI Agents",
       "href": "/agents/"
     },
     {
-      "label": "Guides",
-      "href": "/guides/"
+      "label": "GitHub Hub",
+      "href": "/github/",
+      "children": [
+        {
+          "label": "Hub overview",
+          "href": "/github/"
+        },
+        {
+          "label": "Viral on GitHub",
+          "href": "/github-trending/"
+        },
+        {
+          "label": "Our uploads + QR codes",
+          "href": "/github/uploads/"
+        }
+      ]
     },
     {
-      "label": "GitHub Trending",
-      "href": "/github-trending/"
+      "label": "Learn",
+      "href": "/learn/",
+      "children": [
+        {
+          "label": "Free AI courses",
+          "href": "/learn/"
+        },
+        {
+          "label": "Articles & guides",
+          "href": "/guides/"
+        },
+        {
+          "label": "Leaderboard",
+          "href": "/leaderboard/"
+        }
+      ]
     },
     {
-      "label": "Submit",
-      "href": "/submit/"
+      "label": "Community",
+      "href": "/community/"
     }
   ],
   "footer": {
-    "about": "Your matchmaker for AI tools. Hand-picked tools plus an hourly feed of the newest AI projects on GitHub.",
+    "about": "Your shortcut from “I need to…” to the right AI tool. Hand-picked tools, honest pricing labels and an hourly feed of new AI projects from GitHub.",
     "columns": [
       {
-        "title": "Explore",
+        "title": "Find tools",
         "links": [
           {
             "label": "All tools",
@@ -75,20 +182,24 @@
           },
           {
             "label": "Free tools",
-            "href": "/tools/?f=free"
+            "href": "/tools/free/"
+          },
+          {
+            "label": "Popular",
+            "href": "/tools/popular/"
           },
           {
             "label": "AI agents",
             "href": "/agents/"
           },
           {
-            "label": "GitHub trending",
-            "href": "/github-trending/"
+            "label": "Leaderboard",
+            "href": "/leaderboard/"
           }
         ]
       },
       {
-        "title": "Popular categories",
+        "title": "Top categories",
         "links": [
           {
             "label": "Writing",
@@ -105,40 +216,73 @@
           {
             "label": "Coding",
             "href": "/category/coding/"
+          },
+          {
+            "label": "Business",
+            "href": "/category/business/"
           }
         ]
       },
       {
-        "title": "Site",
+        "title": "GitHub Hub",
         "links": [
+          {
+            "label": "Viral on GitHub",
+            "href": "/github-trending/"
+          },
+          {
+            "label": "Our uploads + QR",
+            "href": "/github/uploads/"
+          },
+          {
+            "label": "Featured badge",
+            "href": "/badge/"
+          }
+        ]
+      },
+      {
+        "title": "Company",
+        "links": [
+          {
+            "label": "About",
+            "href": "/about/"
+          },
+          {
+            "label": "Contact",
+            "href": "/contact/"
+          },
           {
             "label": "Submit a tool",
             "href": "/submit/"
           },
           {
-            "label": "Featured badge",
-            "href": "/badge/"
-          },
-          {
-            "label": "Guides",
-            "href": "/guides/"
-          },
-          {
-            "label": "About",
-            "href": "/about/"
+            "label": "Privacy",
+            "href": "/privacy/"
           }
         ]
       }
     ],
-    "copyright": "MatchMyAI. All rights reserved."
+    "bigWordmark": true,
+    "copyright": "RightToolFor.Me. All rights reserved."
   },
   "about": {
-    "title": "About MatchMyAI",
-    "text": "There are thousands of AI tools and new ones launch every day. MatchMyAI cuts through the noise: tell us the job, and we show the tools that fit it, with honest pricing labels (free, freemium or paid).\n\nOur GitHub Trending page updates every hour with brand-new AI projects that developers are starring fast, each with a link and a QR code you can share."
+    "title": "About RightToolFor.Me",
+    "text": "New AI tools launch every day, and most lists just dump them on you. RightToolFor.Me starts from your job instead: tell us what you want to get done, and we show the tools that fit, with a plain Free, Freemium or Paid label.\n\nEvery listing is written in our own words. Our GitHub Hub updates every hour with new AI projects people are starring fast, and every new upload gets a QR code and a share card you can post anywhere."
+  },
+  "contact": {
+    "title": "Contact us",
+    "text": "Questions, corrections, partnerships or a tool we should add? Send us a note and we will get back to you.",
+    "email": "",
+    "whatsapp": "",
+    "useGithubIssues": true
+  },
+  "privacy": {
+    "title": "Privacy",
+    "text": "This site has no login and sets no tracking cookies of its own. Pages are served by GitHub Pages, which may log visits for security. Tool logos are loaded from Google’s favicon service and GitHub images from GitHub.\n\nWhen you submit a tool or contact us, you do it through GitHub, under GitHub’s own privacy terms."
   },
   "community": {
-    "title": "Get the hottest AI tools every week",
-    "text": "Top 10 viral GitHub AI repos + new tools, straight to your phone or inbox. Free.",
+    "title": "Get the best new AI tools every week",
+    "text": "Top viral GitHub AI repos and new tools, straight to your phone or inbox. Free.",
     "whatsapp": "",
     "telegram": "",
     "instagram": "",
@@ -146,5 +290,14 @@
     "linkedin": "",
     "youtube": "",
     "newsletterUrl": ""
+  },
+  "githubHub": {
+    "watch": [
+      "digyservice-oss"
+    ],
+    "extraRepos": [],
+    "includeForks": false,
+    "maxRepos": 60,
+    "newDays": 7
   }
 }
