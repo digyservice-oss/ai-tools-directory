@@ -314,6 +314,7 @@ for (const t of tools) {
       <dl><dt>Pricing</dt><dd>${badge(t)}</dd>
       <dt>Category</dt><dd>${c ? `<a href="${u(`/category/${c.slug}/`)}">${c.icon} ${esc(c.name)}</a>` : '-'}</dd>
       ${t.popular ? '<dt>Status</dt><dd>🔥 Popular</dd>' : ''}${t.featured ? '<dt>Pick</dt><dd>★ Editor\'s pick</dd>' : ''}
+      ${t.github ? `<dt>Open source</dt><dd><a href="https://github.com/${esc(t.github)}" target="_blank" rel="noopener">GitHub${t.stars ? ` ⭐ ${fmt(t.stars)}` : ''} ↗</a></dd>` : ''}
       <dt>Listed</dt><dd>${esc(t.added || '')}</dd></dl>
       <div class="qr-box"><img src="${u('/' + qrFile)}" alt="QR code that opens ${esc(t.name)}" width="120" height="129" loading="lazy"><div><b>Open on your phone</b><small>Scan it, or save it to share.</small><a class="btn sm ghost" href="${u('/' + qrFile)}" download="${esc(t.slug)}-qr.svg">Download QR</a><button type="button" class="btn sm ghost share" data-url="${esc(t.url)}" data-title="${esc(t.name)}">Share</button></div></div>
       <p class="fine">Prices and features change. Check the official site before you pay.</p>
@@ -355,6 +356,8 @@ page('search/index.html', {
 });
 
 // ---------- GitHub Hub ----------
+const discovered = tools.filter(t => t.source === 'github-discovery').sort(byNew);
+const disc = read('data/github-discovery.json', {});
 const watched = (cfg.githubHub?.watch || []).filter(Boolean);
 page('github/index.html', {
   title: 'GitHub Hub', desc: 'New AI projects from GitHub and our own uploads, each with a link, a QR code and a share image.', active: '/github/', body: `
@@ -367,7 +370,13 @@ page('github/index.html', {
   <li><b>The site updates itself.</b> The new card appears here, ready to download or share.</li></ol></div>
 </section>
 <section class="wrap sec">${head('📦 ' + esc(S.uploads || 'Our uploads'), '/github/uploads/', 'All uploads')}${uploads.length ? `<div class="upload-grid">${uploads.slice(0, 6).map(uploadCard).join('')}</div>` : `<p class="empty">No public repos found yet on the watched accounts. Make a repo public, or add accounts in the site settings, and it shows up here within the hour.</p>`}</section>
+<section class="wrap sec">${head('🧭 New AI tools found on GitHub', '/github/new-tools/', 'All found tools', 'Checked every day: real, active, open-source tools only, sorted into the right category.')}${discovered.length ? grid(discovered.slice(0, 8)) : '<p class="empty">The first daily search has not added a tool yet.</p>'}</section>
 ${repos.length ? `<section class="wrap sec">${head('🚀 Viral on GitHub', '/github-trending/', `All ${repos.length}`)}<div class="repo-grid">${repos.slice(0, 6).map(repoCard).join('')}</div></section>` : ''}`
+});
+page('github/new-tools/index.html', {
+  title: 'New AI tools found on GitHub', active: '/github/new-tools/', desc: 'Free, open-source AI tools found on GitHub every day, checked for spam and sorted by category.', body: `
+<section class="wrap sec">${pageHead('🧭 New AI tools found on GitHub', `Every day we search GitHub for new AI tools, skip spam, lists, courses and research code, and add the useful ones here and to their category. All are free and open source.${disc.lastRun ? ` Last search: ${esc(disc.lastRun.at.slice(0, 10))}, ${disc.lastRun.searched} repos looked at.` : ''}`, crumb('/github/', 'GitHub Hub') + 'New tools')}
+${discovered.length ? filterBar({ cats: true }) + grid(discovered) : '<p class="empty">The first daily search has not added a tool yet.</p>'}</section>`
 });
 page('github/uploads/index.html', {
   title: 'Our GitHub uploads with QR codes', active: '/github/uploads/', desc: 'Every new upload on our GitHub, with its link, a QR code named after the repo and a share image.', body: `

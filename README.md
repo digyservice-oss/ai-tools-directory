@@ -54,6 +54,15 @@ jobs:
 
 **Viral on GitHub:** `scripts/scan-github.mjs` also runs hourly and lists new AI repos (topics ai, llm, agents, chatgpt, machine-learning, last 30 days, 100+ stars or 15+ stars/day), each with a QR code in `public/qr/`.
 
+## Daily discovery of new AI tools on GitHub
+`scripts/discover-tools.mjs` runs every day (`.github/workflows/discover-tools.yml`, 7:15 AM IST, or by hand from the Actions tab). It:
+1. Searches GitHub by topic (ai-agent, llm, rag, text-to-speech, mcp-server and more) for repos created in the last 120 days, updated in the last 21 days, with 150+ stars. No forks, archived or template repos.
+2. Skips spam and non-tools: block words (jailbreak, cracked, vpn, awesome lists, courses, datasets...), research code, no English description, no real README, owner accounts younger than 90 days, too few forks for the stars (bought stars), names that copy a tool we already list.
+3. Ranks the rest by stars per day and adds up to 6 a day to `data/tools.json`, in the right category, marked Free and open source, with the GitHub link and star count.
+4. Removes earlier GitHub finds whose repo was deleted, archived, made private or not updated for 180 days.
+
+Listings are written fresh. With an `ANTHROPIC_API_KEY` repository secret, Claude also reviews each find (drops anything that is not a usable tool) and writes the one-line description; without it, a plain description is built from facts (kind of tool, language, stars). What was checked and why anything was skipped is in `data/github-discovery.json`. All limits are in `site.config.json` > `githubDiscovery` and the admin panel. Found tools show on `/github/new-tools/`, the GitHub Hub, their category and "Just added".
+
 ## Going live
 1. Make the repo public (GitHub Pages on a private repo needs a paid plan).
 2. Settings > Pages > Source: **GitHub Actions**.

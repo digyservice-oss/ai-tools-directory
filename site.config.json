@@ -142,6 +142,10 @@
           "href": "/github-trending/"
         },
         {
+          "label": "New tools from GitHub",
+          "href": "/github/new-tools/"
+        },
+        {
           "label": "Our uploads + QR codes",
           "href": "/github/uploads/"
         }
@@ -231,6 +235,10 @@
             "href": "/github-trending/"
           },
           {
+            "label": "New tools from GitHub",
+            "href": "/github/new-tools/"
+          },
+          {
             "label": "Our uploads + QR",
             "href": "/github/uploads/"
           },
@@ -299,5 +307,63 @@
     "includeForks": false,
     "maxRepos": 60,
     "newDays": 7
+  },
+  "githubDiscovery": {
+    "enabled": true,
+    "topics": [
+      "ai-tools",
+      "ai-agent",
+      "ai-agents",
+      "llm",
+      "generative-ai",
+      "rag",
+      "ai-assistant",
+      "chatgpt",
+      "text-to-speech",
+      "image-generation",
+      "mcp-server",
+      "local-llm",
+      "video-generation",
+      "speech-to-text"
+    ],
+    "minStars": 150,
+    "createdWithinDays": 120,
+    "activeWithinDays": 21,
+    "minOwnerAgeDays": 90,
+    "minForkRatio": 0.03,
+    "maxNewPerRun": 6,
+    "dropIdleDays": 180,
+    "blockWords": [
+      "jailbreak",
+      "uncensored",
+      "crack",
+      "keygen",
+      "cheat",
+      "nsfw",
+      "porn",
+      "nude",
+      "deepnude",
+      "undress",
+      "vpn",
+      "airdrop",
+      "casino",
+      "betting",
+      "awesome",
+      "tutorial",
+      "course",
+      "roadmap",
+      "interview",
+      "leetcode",
+      "homework",
+      "cookbook",
+      "book",
+      "survey",
+      "benchmark",
+      "dataset",
+      "free-premium",
+      "unlimited-free",
+      "bypass"
+    ],
+    "blockRepos": []
   }
 }

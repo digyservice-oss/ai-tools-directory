@@ -1,0 +1,44 @@
+name: Discover new AI tools on GitHub
+
+# Once a day: search GitHub for new AI tool repos, keep the useful ones, add them to
+# data/tools.json in the right category, remove listed GitHub tools that died, then rebuild.
+# Settings: site.config.json > githubDiscovery (also in the /admin/ panel).
+on:
+  schedule:
+    - cron: "45 1 * * *"   # 7:15 AM IST every day
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: discover-tools
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Find, check and add new tools
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # optional: better descriptions and a second review
+        run: node scripts/discover-tools.mjs | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Save and rebuild the site
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/tools.json data/github-discovery.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Discover new AI tools on GitHub"
+            git pull --rebase && git push
+            gh workflow run site.yml
+          fi
