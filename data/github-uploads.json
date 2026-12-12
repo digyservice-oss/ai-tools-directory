@@ -1,10 +1,31 @@
 {
-  "updated": "2026-12-12T21:21:17.303Z",
+  "updated": "2026-12-12T22:34:55.156Z",
   "watch": [
     "digyservice-oss"
   ],
   "extraRepos": [],
   "repos": [
+    {
+      "full_name": "digyservice-oss/ai-tools-directory",
+      "name": "ai-tools-directory",
+      "owner": "digyservice-oss",
+      "avatar": "https://avatars.githubusercontent.com/u/353706808?v=4",
+      "url": "https://github.com/digyservice-oss/ai-tools-directory",
+      "live_url": "https://digyservice-oss.github.io/ai-tools-directory/",
+      "description": "AI tools directory website with hourly trending GitHub AI repos + QR codes",
+      "language": "JavaScript",
+      "stars": 0,
+      "topics": [],
+      "created_at": "2026-12-07T01:10:01Z",
+      "pushed_at": "2026-12-12T22:10:53Z",
+      "release": null,
+      "first_seen": "2026-12-12T22:34:54.444Z",
+      "qr_png": "ai-tools-directory.png",
+      "qr_svg": "ai-tools-directory.svg",
+      "card": "ai-tools-directory.png",
+      "is_new": true,
+      "sig": "621722b37e00"
+    },
     {
       "full_name": "digyservice-oss/bolibridge",
       "name": "bolibridge",
