@@ -1,0 +1,6 @@
+Customer ID,Full Name,Mobile,Email,DOB,Gender,State,Business,Address,GST
+C001,Ramesh Kumar,9876543210,ramesh@example.com,15/08/1988,Male,Bihar,Retail Shop,"Main Road, Patna",Yes
+C002,Sunita Devi,9123456780,sunita@example.com,02/01/1992,Female,Uttar Pradesh,Services,"Civil Lines, Lucknow",No
+C003,Arjun Mehta,98765,arjun@example.com,1990-11-23,Male,Maharashtra,Trading,"Andheri, Mumbai",yes
+C004,Priya Sharma,9988776655,,1995-04-10,Female,Delhi,Manufacturing,"Okhla Phase 2, New Delhi",haan
+C005,,9090909090,blank@example.com,1985-07-07,Other,Karnataka,Services,"Koramangala, Bengaluru",no

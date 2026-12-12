@@ -82,3 +82,4 @@ npx serve dist
 - `.github/workflows/add-tool.yml`: add the `approved` label to a "Submit an AI tool" issue and the tool is published.
 - `.github/workflows/link-check.yml`: every Sunday, checks every tool link and lists broken ones in the run summary.
 - `.github/workflows/growth-agents.yml`: the growth agent team, see [agents/README.md](agents/README.md).
+- `data-entry-agent/`: separate tool that types rows from CSV / Excel / Google Sheet into any web form, govt portal, Tally or Zoho CRM, with a phone-friendly dashboard. See [data-entry-agent/README.md](data-entry-agent/README.md).

@@ -1,0 +1,94 @@
+{
+  "name": "demo-excel",
+  "source": {
+    "type": "excel",
+    "path": "../demo/customers.xlsx",
+    "sheet": "Customers"
+  },
+  "keyColumn": "Customer ID",
+  "required": [
+    "Full Name",
+    "Mobile"
+  ],
+  "retries": 1,
+  "browser": {
+    "headless": false,
+    "slowMo": 0
+  },
+  "perRow": {
+    "steps": [
+      {
+        "action": "goto",
+        "url": "../demo/form.html"
+      },
+      {
+        "action": "fill",
+        "label": "Full Name",
+        "value": "{{Full Name}}"
+      },
+      {
+        "action": "fill",
+        "selector": "#mobile",
+        "value": "{{Mobile|digits}}"
+      },
+      {
+        "action": "fill",
+        "selector": "#email",
+        "value": "{{Email|lower}}"
+      },
+      {
+        "action": "fill",
+        "selector": "#dob",
+        "value": "{{DOB|date:YYYY-MM-DD}}"
+      },
+      {
+        "action": "radio",
+        "name": "gender",
+        "value": "{{Gender}}"
+      },
+      {
+        "action": "select",
+        "selector": "#state",
+        "value": "{{State}}"
+      },
+      {
+        "action": "select",
+        "selector": "#business",
+        "value": "{{Business}}"
+      },
+      {
+        "action": "fill",
+        "selector": "#address",
+        "value": "{{Address}}"
+      },
+      {
+        "action": "check",
+        "selector": "#gst",
+        "value": "{{GST}}"
+      },
+      {
+        "action": "check",
+        "selector": "#agree"
+      },
+      {
+        "action": "click",
+        "selector": "#submit"
+      },
+      {
+        "action": "wait",
+        "selector": "#success, #error:not(:empty)",
+        "timeout": 5000
+      },
+      {
+        "action": "capture",
+        "selector": "#refNo",
+        "as": "Reference No"
+      }
+    ],
+    "success": {
+      "selector": "#success",
+      "errorSelector": "#error",
+      "timeout": 5000
+    }
+  }
+}

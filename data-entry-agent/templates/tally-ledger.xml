@@ -1,0 +1,25 @@
+<ENVELOPE>
+  <HEADER><TALLYREQUEST>Import Data</TALLYREQUEST></HEADER>
+  <BODY>
+    <IMPORTDATA>
+      <REQUESTDESC>
+        <REPORTNAME>All Masters</REPORTNAME>
+        <STATICVARIABLES><SVCURRENTCOMPANY>{{env.TALLY_COMPANY|xml}}</SVCURRENTCOMPANY></STATICVARIABLES>
+      </REQUESTDESC>
+      <REQUESTDATA>
+        <TALLYMESSAGE xmlns:UDF="TallyUDF">
+          <LEDGER NAME="{{Full Name|xml}}" ACTION="Create">
+            <NAME.LIST><NAME>{{Full Name|xml}}</NAME></NAME.LIST>
+            <PARENT>Sundry Debtors</PARENT>
+            <ISBILLWISEON>Yes</ISBILLWISEON>
+            <ADDRESS.LIST TYPE="String"><ADDRESS>{{Address|xml}}</ADDRESS></ADDRESS.LIST>
+            <LEDSTATENAME>{{State|xml}}</LEDSTATENAME>
+            <COUNTRYNAME>India</COUNTRYNAME>
+            <LEDGERMOBILE>{{Mobile|digits}}</LEDGERMOBILE>
+            <EMAIL>{{Email|xml}}</EMAIL>
+          </LEDGER>
+        </TALLYMESSAGE>
+      </REQUESTDATA>
+    </IMPORTDATA>
+  </BODY>
+</ENVELOPE>

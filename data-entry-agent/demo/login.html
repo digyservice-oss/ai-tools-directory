@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demo Govt Portal Login</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header>Demo Government Services Portal<small>Practice login with captcha (user: demo / pass: demo123)</small></header>
+<main><div class="card" style="max-width:420px;margin:auto">
+  <h1>Sign in</h1>
+  <form id="f">
+    <p><label for="user">User ID</label><input type="text" id="user"></p>
+    <p><label for="pass">Password</label><input type="password" id="pass"></p>
+    <p><label>Captcha</label><span class="captcha" id="cap"></span></p>
+    <p><label for="captcha">Type the captcha</label><input type="text" id="captcha" autocomplete="off"></p>
+    <div class="err" id="error"></div>
+    <p><button type="submit" id="login">Login</button></p>
+  </form>
+</div></main>
+<script>
+const cap = Math.random().toString(36).slice(2, 7).toUpperCase();
+document.getElementById('cap').textContent = cap;
+document.getElementById('f').addEventListener('submit', e => {
+  e.preventDefault();
+  const v = id => document.getElementById(id).value.trim();
+  if (v('user') !== 'demo' || v('pass') !== 'demo123') return document.getElementById('error').textContent = 'Wrong user ID or password';
+  if (v('captcha').toUpperCase() !== cap) return document.getElementById('error').textContent = 'Captcha does not match';
+  sessionStorage.setItem('demo-login', '1'); location.href = 'form.html?portal=1';
+});
+</script>
+</body></html>

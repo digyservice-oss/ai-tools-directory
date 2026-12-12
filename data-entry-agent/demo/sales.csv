@@ -1,0 +1,4 @@
+Invoice No,Date,Party,Amount,Sales Ledger,Narration
+INV-1001,01/12/2026,Ramesh Kumar,11800,Sales,Grocery supply
+INV-1002,02/12/2026,Sunita Devi,"4,500.00",,Service charge Dec
+INV-1003,03/12/2026,Priya Sharma,25000,Sales,Machine parts
