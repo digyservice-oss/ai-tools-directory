@@ -1,5 +1,5 @@
 {
-  "goal": "Make MatchMyAI the go-to AI tools directory for India and beyond",
+  "goal": "Make RightToolFor.Me the go-to AI tools directory for India and beyond",
   "targets": { "month1Visitors": 5000, "month3Visitors": 50000, "month6Visitors": 200000, "newsletterSubscribers6m": 10000, "tools3m": 300 },
   "phases": [
     { "id": "p1", "name": "Pre-launch", "weeks": "1", "tasks": [
@@ -18,7 +18,7 @@
       { "id": "reels", "owner": "social", "title": "Write 30-second Hinglish reel scripts for top tools", "status": "doing" }
     ] },
     { "id": "p4", "name": "Growth loops", "weeks": "5-16", "tasks": [
-      { "id": "maker-tags", "owner": "outreach", "title": "Tell featured makers and share the 'Featured on MatchMyAI' badge", "status": "doing" },
+      { "id": "maker-tags", "owner": "outreach", "title": "Tell featured makers and share the 'Featured on RightToolFor.Me' badge", "status": "doing" },
       { "id": "seo-guides", "owner": "seo", "title": "Publish 1 SEO guide or comparison page a week", "status": "doing" }
     ] },
     { "id": "p5", "name": "Monetize & scale", "weeks": "16-26", "tasks": [

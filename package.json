@@ -4,7 +4,8 @@
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",
-    "scan": "node scripts/scan-github.mjs",
+    "scan": "node scripts/scan-github.mjs && node scripts/scan-uploads.mjs",
+    "check-links": "node scripts/check-links.mjs",
     "preview": "node scripts/build.mjs && npx --yes serve dist",
     "agents:daily": "node agents/run.mjs daily",
     "agents:weekly": "node agents/run.mjs weekly"

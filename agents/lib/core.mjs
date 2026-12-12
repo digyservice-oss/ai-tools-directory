@@ -1,4 +1,4 @@
-// Shared helpers for the MatchMyAI growth agent team.
+// Shared helpers for the RightToolFor.Me growth agent team.
 // Works the same on GitHub Actions and on your own server (Jarvis VPS).
 import fs from 'node:fs';
 import path from 'node:path';
@@ -73,7 +73,7 @@ export async function publish({ agent, kind, text, image, title, draftText, plat
   const sent = [];
   if (!config.autoMode) { log(agent, `Draft saved (auto mode off): ${draft}`); return { draft, sent }; }
 
-  // Telegram channel (free): set TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_ID (e.g. @matchmyai)
+  // Telegram channel (free): set TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_ID (e.g. @righttoolforme)
   if (process.env.TELEGRAM_BOT_TOKEN && process.env.TELEGRAM_CHAT_ID && ['social', 'report'].includes(kind)) {
     try {
       const base = `https://api.telegram.org/bot${process.env.TELEGRAM_BOT_TOKEN}`;

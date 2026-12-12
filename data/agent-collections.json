@@ -1,0 +1,11 @@
+{
+  "collections": [
+    { "slug": "research", "icon": "🔎", "name": "Research agents", "desc": "Agents that search the web and papers, read the sources and hand you a cited answer.", "tags": ["research", "search", "papers"] },
+    { "slug": "leads-sales", "icon": "🎯", "name": "Leads & sales agents", "desc": "Find prospects, enrich contact data and run outreach on autopilot.", "tags": ["leads", "sales", "outreach", "crm"] },
+    { "slug": "coding", "icon": "👩‍💻", "name": "Coding agents", "desc": "Agents that read your codebase, write features, fix bugs and open pull requests.", "tags": ["coding-agent", "app-builder"] },
+    { "slug": "automation", "icon": "⚙️", "name": "Automation agents", "desc": "Connect your apps and let agents run repeat work on a schedule.", "tags": ["automation", "workflow", "no-code"] },
+    { "slug": "customer-support", "icon": "💬", "name": "Customer support agents", "desc": "Agents that answer customers on your website, WhatsApp and help desk.", "tags": ["support", "chatbot-builder"] },
+    { "slug": "browser", "icon": "🧭", "name": "Browser agents", "desc": "AI browsers and agents that click, read and fill in web pages for you.", "tags": ["browser"] },
+    { "slug": "content-social", "icon": "📣", "name": "Content & social agents", "desc": "Plan, write and schedule posts, carousels and shorts.", "tags": ["social", "content", "marketing"] }
+  ]
+}

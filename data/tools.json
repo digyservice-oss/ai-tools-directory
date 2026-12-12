@@ -783,6 +783,4145 @@
         "local"
       ],
       "added": "2026-12-07"
+    },
+    {
+      "slug": "grok",
+      "name": "Grok",
+      "url": "https://grok.com",
+      "category": "ai-assistants-agents",
+      "pricing": "freemium",
+      "popular": true,
+      "featured": false,
+      "short": "Chat assistant from xAI that can pull in live posts from X and the open web.",
+      "tags": [
+        "chatbot",
+        "assistant",
+        "research"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "meta-ai",
+      "name": "Meta AI",
+      "url": "https://www.meta.ai",
+      "category": "ai-assistants-agents",
+      "pricing": "free",
+      "popular": true,
+      "featured": false,
+      "short": "Free assistant built into WhatsApp, Instagram and the web for quick answers and images.",
+      "tags": [
+        "chatbot",
+        "assistant",
+        "images"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "deepseek",
+      "name": "DeepSeek",
+      "url": "https://chat.deepseek.com",
+      "category": "ai-assistants-agents",
+      "pricing": "free",
+      "popular": true,
+      "featured": false,
+      "short": "Free chat with strong reasoning and coding models, also released as open weights.",
+      "tags": [
+        "chatbot",
+        "reasoning",
+        "coding"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "le-chat-by-mistral",
+      "name": "Le Chat by Mistral",
+      "url": "https://chat.mistral.ai",
+      "category": "ai-assistants-agents",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Fast European assistant with web search, document reading and image generation.",
+      "tags": [
+        "chatbot",
+        "assistant",
+        "research"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "pi",
+      "name": "Pi",
+      "url": "https://pi.ai",
+      "category": "ai-assistants-agents",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "A calm, conversational companion made for talking things through.",
+      "tags": [
+        "chatbot",
+        "companion"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "poe",
+      "name": "Poe",
+      "url": "https://poe.com",
+      "category": "ai-assistants-agents",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "One app to chat with many top models and thousands of community bots.",
+      "tags": [
+        "chatbot",
+        "multi-model"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "huggingchat",
+      "name": "HuggingChat",
+      "url": "https://huggingface.co/chat",
+      "category": "ai-assistants-agents",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "Open-source chat that lets you switch between community models for free.",
+      "tags": [
+        "chatbot",
+        "open-source"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "character-ai",
+      "name": "Character.AI",
+      "url": "https://character.ai",
+      "category": "ai-assistants-agents",
+      "pricing": "freemium",
+      "popular": true,
+      "featured": false,
+      "short": "Chat and role-play with AI characters you create or discover.",
+      "tags": [
+        "chatbot",
+        "characters",
+        "fun"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "qwen-chat",
+      "name": "Qwen Chat",
+      "url": "https://chat.qwen.ai",
+      "category": "ai-assistants-agents",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "Alibaba's free assistant for chat, coding, images and long files.",
+      "tags": [
+        "chatbot",
+        "coding",
+        "images"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "kimi",
+      "name": "Kimi",
+      "url": "https://www.kimi.com",
+      "category": "ai-assistants-agents",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "Assistant known for very long context and deep research answers.",
+      "tags": [
+        "chatbot",
+        "research",
+        "long-context"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "you-com",
+      "name": "You.com",
+      "url": "https://you.com",
+      "category": "ai-assistants-agents",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Search-first assistant that cites sources and runs research tasks.",
+      "tags": [
+        "search",
+        "research",
+        "assistant"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "genspark",
+      "name": "Genspark",
+      "url": "https://www.genspark.ai",
+      "category": "ai-assistants-agents",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Super-agent that researches, builds slides and sheets, and even makes calls for you.",
+      "tags": [
+        "agent",
+        "research",
+        "slides"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "felo",
+      "name": "Felo",
+      "url": "https://felo.ai",
+      "category": "ai-assistants-agents",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Multilingual AI search that turns answers into mind maps and slides.",
+      "tags": [
+        "search",
+        "research"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "comet",
+      "name": "Comet",
+      "url": "https://www.perplexity.ai/comet",
+      "category": "ai-assistants-agents",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "Perplexity's AI browser that can read pages and do web tasks for you.",
+      "tags": [
+        "browser",
+        "agent",
+        "research"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "dia",
+      "name": "Dia",
+      "url": "https://www.diabrowser.com",
+      "category": "ai-assistants-agents",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "Browser with an assistant that works across your open tabs.",
+      "tags": [
+        "browser",
+        "agent"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "relevance-ai",
+      "name": "Relevance AI",
+      "url": "https://relevanceai.com",
+      "category": "ai-assistants-agents",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Build a team of AI agents for sales, research and operations without code.",
+      "tags": [
+        "agent",
+        "no-code",
+        "leads",
+        "sales"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "agent-ai",
+      "name": "Agent.ai",
+      "url": "https://agent.ai",
+      "category": "ai-assistants-agents",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "Marketplace of ready-made agents for prospecting, research and content.",
+      "tags": [
+        "agent",
+        "marketplace",
+        "leads"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "crewai",
+      "name": "CrewAI",
+      "url": "https://www.crewai.com",
+      "category": "ai-assistants-agents",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Framework and platform to run crews of agents that work together.",
+      "tags": [
+        "agent",
+        "framework",
+        "automation"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "dify",
+      "name": "Dify",
+      "url": "https://dify.ai",
+      "category": "ai-assistants-agents",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Open-source platform to design AI apps, chatbots and agent workflows visually.",
+      "tags": [
+        "agent",
+        "no-code",
+        "workflow",
+        "open-source"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "langflow",
+      "name": "Langflow",
+      "url": "https://www.langflow.org",
+      "category": "ai-assistants-agents",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "Drag-and-drop builder for AI agents and RAG pipelines.",
+      "tags": [
+        "agent",
+        "no-code",
+        "open-source"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "autogpt",
+      "name": "AutoGPT",
+      "url": "https://agpt.co",
+      "category": "ai-assistants-agents",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "One of the first autonomous agent projects, now a platform for long-running agents.",
+      "tags": [
+        "agent",
+        "open-source",
+        "automation"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "botpress",
+      "name": "Botpress",
+      "url": "https://botpress.com",
+      "category": "ai-assistants-agents",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Build support and sales chatbots for websites and WhatsApp.",
+      "tags": [
+        "chatbot-builder",
+        "support",
+        "agent"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "voiceflow",
+      "name": "Voiceflow",
+      "url": "https://www.voiceflow.com",
+      "category": "ai-assistants-agents",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Design, test and launch chat and voice agents as a team.",
+      "tags": [
+        "chatbot-builder",
+        "support",
+        "voice",
+        "agent"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "gumloop",
+      "name": "Gumloop",
+      "url": "https://www.gumloop.com",
+      "category": "ai-assistants-agents",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "No-code AI automations that connect your apps and run on a schedule.",
+      "tags": [
+        "automation",
+        "no-code",
+        "agent",
+        "workflow"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "microsoft-copilot-studio",
+      "name": "Microsoft Copilot Studio",
+      "url": "https://www.microsoft.com/en-us/microsoft-copilot/microsoft-copilot-studio",
+      "category": "ai-assistants-agents",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Make custom agents that plug into Microsoft 365 and business data.",
+      "tags": [
+        "agent",
+        "enterprise",
+        "no-code"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "writesonic",
+      "name": "Writesonic",
+      "url": "https://writesonic.com",
+      "category": "writing",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Writes SEO articles and tracks how your brand shows up in AI answers.",
+      "tags": [
+        "seo",
+        "blog",
+        "content",
+        "marketing"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "sudowrite",
+      "name": "Sudowrite",
+      "url": "https://www.sudowrite.com",
+      "category": "writing",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Co-writer for novelists: brainstorm, describe scenes and draft chapters.",
+      "tags": [
+        "fiction",
+        "story",
+        "creative"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "wordtune",
+      "name": "Wordtune",
+      "url": "https://www.wordtune.com",
+      "category": "writing",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Rewrites your sentences to sound clearer, shorter or more formal.",
+      "tags": [
+        "rewrite",
+        "editing"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "hemingway-editor",
+      "name": "Hemingway Editor",
+      "url": "https://hemingwayapp.com",
+      "category": "writing",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Highlights hard-to-read sentences and helps you write plainly.",
+      "tags": [
+        "editing",
+        "readability"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "prowritingaid",
+      "name": "ProWritingAid",
+      "url": "https://prowritingaid.com",
+      "category": "writing",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Grammar and style checker with deep reports for long-form writers.",
+      "tags": [
+        "grammar",
+        "editing"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "languagetool",
+      "name": "LanguageTool",
+      "url": "https://languagetool.org",
+      "category": "writing",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Grammar and spelling checker that works in over 30 languages.",
+      "tags": [
+        "grammar",
+        "multilingual"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "deepl-write",
+      "name": "DeepL Write",
+      "url": "https://www.deepl.com/write",
+      "category": "writing",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Polishes your text and suggests better word choices.",
+      "tags": [
+        "editing",
+        "rewrite"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "deepl-translator",
+      "name": "DeepL Translator",
+      "url": "https://www.deepl.com/translator",
+      "category": "writing",
+      "pricing": "freemium",
+      "popular": true,
+      "featured": false,
+      "short": "Natural-sounding translation for text and whole documents.",
+      "tags": [
+        "translation",
+        "multilingual"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "anyword",
+      "name": "Anyword",
+      "url": "https://www.anyword.com",
+      "category": "writing",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Marketing copy with predicted performance scores for each version.",
+      "tags": [
+        "marketing",
+        "ads",
+        "copywriting"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "surfer",
+      "name": "Surfer",
+      "url": "https://surferseo.com",
+      "category": "writing",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Plans and scores your content so it can rank higher on Google.",
+      "tags": [
+        "seo",
+        "blog",
+        "content"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "frase",
+      "name": "Frase",
+      "url": "https://www.frase.io",
+      "category": "writing",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Research what ranks, then draft SEO briefs and articles.",
+      "tags": [
+        "seo",
+        "content",
+        "research"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "neuronwriter",
+      "name": "NeuronWriter",
+      "url": "https://neuronwriter.com",
+      "category": "writing",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Budget-friendly SEO content editor with keyword suggestions.",
+      "tags": [
+        "seo",
+        "content"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "gptzero",
+      "name": "GPTZero",
+      "url": "https://gptzero.me",
+      "category": "writing",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Checks whether a piece of text was likely written by AI.",
+      "tags": [
+        "ai-detector",
+        "education"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "originality-ai",
+      "name": "Originality.ai",
+      "url": "https://originality.ai",
+      "category": "writing",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "AI-text and plagiarism checker for publishers and agencies.",
+      "tags": [
+        "ai-detector",
+        "plagiarism"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "lex",
+      "name": "Lex",
+      "url": "https://lex.page",
+      "category": "writing",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Clean writing app with an AI editor that gives feedback as you draft.",
+      "tags": [
+        "editor",
+        "writing-app"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "novelai",
+      "name": "NovelAI",
+      "url": "https://novelai.net",
+      "category": "writing",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Story-writing and anime image generation for fiction fans.",
+      "tags": [
+        "fiction",
+        "story",
+        "images"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "paperpal",
+      "name": "Paperpal",
+      "url": "https://paperpal.com",
+      "category": "writing",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Academic writing help for research papers and theses.",
+      "tags": [
+        "academic",
+        "grammar"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "taplio",
+      "name": "Taplio",
+      "url": "https://taplio.com",
+      "category": "writing",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Write, schedule and analyse LinkedIn posts in one place.",
+      "tags": [
+        "linkedin",
+        "social",
+        "content"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "typefully",
+      "name": "Typefully",
+      "url": "https://typefully.com",
+      "category": "writing",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Draft and schedule threads for X, LinkedIn and more.",
+      "tags": [
+        "social",
+        "content",
+        "x"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "hypotenuse-ai",
+      "name": "Hypotenuse AI",
+      "url": "https://www.hypotenuse.ai",
+      "category": "writing",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Bulk product descriptions and content for online stores.",
+      "tags": [
+        "ecommerce",
+        "product-descriptions"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "simplified",
+      "name": "Simplified",
+      "url": "https://simplified.com",
+      "category": "writing",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Writing, design and social scheduling in one marketing app.",
+      "tags": [
+        "marketing",
+        "social",
+        "content"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "writer",
+      "name": "Writer",
+      "url": "https://writer.com",
+      "category": "writing",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Enterprise writing platform that keeps teams on brand.",
+      "tags": [
+        "enterprise",
+        "brand",
+        "marketing"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "scalenut",
+      "name": "Scalenut",
+      "url": "https://www.scalenut.com",
+      "category": "writing",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "SEO research and long-form blog writing for marketers.",
+      "tags": [
+        "seo",
+        "blog"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "koala-ai",
+      "name": "Koala AI",
+      "url": "https://koala.sh",
+      "category": "writing",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Writes full SEO blog posts with real-time search data.",
+      "tags": [
+        "seo",
+        "blog"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "adobe-firefly",
+      "name": "Adobe Firefly",
+      "url": "https://firefly.adobe.com",
+      "category": "design",
+      "pricing": "freemium",
+      "popular": true,
+      "featured": false,
+      "short": "Adobe's image and video generator, safe for commercial use.",
+      "tags": [
+        "images",
+        "generative-fill",
+        "commercial"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "stability-ai",
+      "name": "Stability AI",
+      "url": "https://stability.ai",
+      "category": "design",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Makers of Stable Diffusion, with apps and APIs for images and 3D.",
+      "tags": [
+        "images",
+        "open-source",
+        "api"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "krea",
+      "name": "Krea",
+      "url": "https://www.krea.ai",
+      "category": "design",
+      "pricing": "freemium",
+      "popular": true,
+      "featured": false,
+      "short": "Real-time image generation, upscaling and video in one canvas.",
+      "tags": [
+        "images",
+        "realtime",
+        "upscale"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "playground",
+      "name": "Playground",
+      "url": "https://playground.com",
+      "category": "design",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Make posters, logos and social graphics from a text prompt.",
+      "tags": [
+        "images",
+        "graphics",
+        "logos"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "recraft",
+      "name": "Recraft",
+      "url": "https://www.recraft.ai",
+      "category": "design",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Generates vector art, icons and brand-consistent images.",
+      "tags": [
+        "vector",
+        "icons",
+        "branding"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "freepik-ai",
+      "name": "Freepik AI",
+      "url": "https://www.freepik.com/ai",
+      "category": "design",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Image, video and icon generation next to a huge stock library.",
+      "tags": [
+        "images",
+        "stock",
+        "video"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "flux-by-black-forest-labs",
+      "name": "Flux by Black Forest Labs",
+      "url": "https://bfl.ai",
+      "category": "design",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Top-quality image models from the team behind Stable Diffusion.",
+      "tags": [
+        "images",
+        "api"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "looka",
+      "name": "Looka",
+      "url": "https://looka.com",
+      "category": "design",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Designs a logo and full brand kit from your business name.",
+      "tags": [
+        "logo",
+        "branding"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "khroma",
+      "name": "Khroma",
+      "url": "https://www.khroma.co",
+      "category": "design",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "Learns the colours you like and builds palettes for you.",
+      "tags": [
+        "colors",
+        "palettes"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "uizard",
+      "name": "Uizard",
+      "url": "https://uizard.io",
+      "category": "design",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Turns sketches and prompts into app and web mockups.",
+      "tags": [
+        "ui",
+        "mockups",
+        "prototyping"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "stitch-by-google",
+      "name": "Stitch by Google",
+      "url": "https://stitch.withgoogle.com",
+      "category": "design",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "Describe an app screen and get a UI design plus front-end code.",
+      "tags": [
+        "ui",
+        "mockups",
+        "code"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "figma-ai",
+      "name": "Figma AI",
+      "url": "https://www.figma.com/ai/",
+      "category": "design",
+      "pricing": "freemium",
+      "popular": true,
+      "featured": false,
+      "short": "AI features inside Figma for drafting layouts, images and prototypes.",
+      "tags": [
+        "ui",
+        "design",
+        "prototyping"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "framer",
+      "name": "Framer",
+      "url": "https://www.framer.com",
+      "category": "design",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Design and publish a polished website, with AI to start the layout.",
+      "tags": [
+        "website",
+        "no-code",
+        "landing-page"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "photoroom",
+      "name": "Photoroom",
+      "url": "https://www.photoroom.com",
+      "category": "design",
+      "pricing": "freemium",
+      "popular": true,
+      "featured": false,
+      "short": "Product photos with clean backgrounds for online sellers.",
+      "tags": [
+        "background-removal",
+        "ecommerce",
+        "photos"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "clipdrop",
+      "name": "Clipdrop",
+      "url": "https://clipdrop.co",
+      "category": "design",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Quick photo tools: remove objects, relight, upscale and more.",
+      "tags": [
+        "photo-editing",
+        "upscale"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "let-s-enhance",
+      "name": "Let's Enhance",
+      "url": "https://letsenhance.io",
+      "category": "design",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Upscales and sharpens low-resolution images.",
+      "tags": [
+        "upscale",
+        "photos"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "upscayl",
+      "name": "Upscayl",
+      "url": "https://upscayl.org",
+      "category": "design",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "Free, open-source desktop app to upscale images on your own computer.",
+      "tags": [
+        "upscale",
+        "open-source",
+        "offline"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "magnific-ai",
+      "name": "Magnific AI",
+      "url": "https://magnific.ai",
+      "category": "design",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "High-end upscaler that adds new detail while enlarging.",
+      "tags": [
+        "upscale",
+        "photos"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "pixlr",
+      "name": "Pixlr",
+      "url": "https://pixlr.com",
+      "category": "design",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Browser photo editor with AI fill, cut-outs and generators.",
+      "tags": [
+        "photo-editing"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "picsart",
+      "name": "Picsart",
+      "url": "https://picsart.com",
+      "category": "design",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Mobile-first photo and video editor with many AI effects.",
+      "tags": [
+        "photo-editing",
+        "mobile",
+        "social"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "fotor",
+      "name": "Fotor",
+      "url": "https://www.fotor.com",
+      "category": "design",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Easy photo editing, retouching and AI image creation.",
+      "tags": [
+        "photo-editing",
+        "images"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "microsoft-designer",
+      "name": "Microsoft Designer",
+      "url": "https://designer.microsoft.com",
+      "category": "design",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "Make social posts, invites and graphics from a prompt.",
+      "tags": [
+        "graphics",
+        "social"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "lexica",
+      "name": "Lexica",
+      "url": "https://lexica.art",
+      "category": "design",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Search millions of AI images and their prompts, or make your own.",
+      "tags": [
+        "images",
+        "prompts"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "nightcafe",
+      "name": "NightCafe",
+      "url": "https://creator.nightcafe.studio",
+      "category": "design",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Community art generator with daily challenges.",
+      "tags": [
+        "images",
+        "art",
+        "community"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "tensor-art",
+      "name": "Tensor.Art",
+      "url": "https://tensor.art",
+      "category": "design",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Run community image models and styles in the browser.",
+      "tags": [
+        "images",
+        "models"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "comfyui",
+      "name": "ComfyUI",
+      "url": "https://www.comfy.org",
+      "category": "design",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "Node-based open-source workflow tool for image and video models.",
+      "tags": [
+        "images",
+        "video",
+        "open-source",
+        "workflow"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "spline",
+      "name": "Spline",
+      "url": "https://spline.design",
+      "category": "design",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Design interactive 3D for the web, with AI to generate objects.",
+      "tags": [
+        "3d",
+        "web"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "meshy",
+      "name": "Meshy",
+      "url": "https://www.meshy.ai",
+      "category": "design",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Turns text or an image into a textured 3D model.",
+      "tags": [
+        "3d",
+        "game-assets"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "tripo-ai",
+      "name": "Tripo AI",
+      "url": "https://www.tripo3d.ai",
+      "category": "design",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Fast image-to-3D and text-to-3D model generation.",
+      "tags": [
+        "3d",
+        "game-assets"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "interior-ai",
+      "name": "Interior AI",
+      "url": "https://interiorai.com",
+      "category": "design",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Redesign a room photo in a new interior style.",
+      "tags": [
+        "interior",
+        "home"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "visme",
+      "name": "Visme",
+      "url": "https://www.visme.co",
+      "category": "design",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Presentations, infographics and reports with AI help.",
+      "tags": [
+        "infographics",
+        "presentations"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "kittl",
+      "name": "Kittl",
+      "url": "https://www.kittl.com",
+      "category": "design",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Design t-shirts, logos and posters with AI text effects.",
+      "tags": [
+        "graphics",
+        "print",
+        "logos"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "vectorizer-ai",
+      "name": "Vectorizer.AI",
+      "url": "https://vectorizer.ai",
+      "category": "design",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Converts PNG and JPG images into clean SVG vectors.",
+      "tags": [
+        "vector",
+        "convert"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "napkin-ai",
+      "name": "Napkin AI",
+      "url": "https://www.napkin.ai",
+      "category": "design",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Turns plain text into diagrams and visuals for slides and posts.",
+      "tags": [
+        "diagrams",
+        "infographics"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "pika",
+      "name": "Pika",
+      "url": "https://pika.art",
+      "category": "video",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Fun text-to-video and effects for short social clips.",
+      "tags": [
+        "text-to-video",
+        "effects",
+        "social"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "luma-dream-machine",
+      "name": "Luma Dream Machine",
+      "url": "https://lumalabs.ai/dream-machine",
+      "category": "video",
+      "pricing": "freemium",
+      "popular": true,
+      "featured": false,
+      "short": "Realistic video from text or images with smooth camera motion.",
+      "tags": [
+        "text-to-video",
+        "image-to-video"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "kling-ai",
+      "name": "Kling AI",
+      "url": "https://klingai.com",
+      "category": "video",
+      "pricing": "freemium",
+      "popular": true,
+      "featured": false,
+      "short": "Popular video generator with long, lifelike clips.",
+      "tags": [
+        "text-to-video",
+        "image-to-video"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "google-veo",
+      "name": "Google Veo",
+      "url": "https://deepmind.google/models/veo/",
+      "category": "video",
+      "pricing": "paid",
+      "popular": true,
+      "featured": false,
+      "short": "Google's video model with sound, used in Gemini and Flow.",
+      "tags": [
+        "text-to-video",
+        "audio"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "sora",
+      "name": "Sora",
+      "url": "https://sora.com",
+      "category": "video",
+      "pricing": "freemium",
+      "popular": true,
+      "featured": false,
+      "short": "OpenAI's video generator for short cinematic clips.",
+      "tags": [
+        "text-to-video"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "hailuo-ai",
+      "name": "Hailuo AI",
+      "url": "https://hailuoai.video",
+      "category": "video",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "MiniMax video generation with strong motion and characters.",
+      "tags": [
+        "text-to-video",
+        "image-to-video"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "higgsfield",
+      "name": "Higgsfield",
+      "url": "https://higgsfield.ai",
+      "category": "video",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Cinematic camera moves and effects for creator videos.",
+      "tags": [
+        "text-to-video",
+        "effects",
+        "social"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "hedra",
+      "name": "Hedra",
+      "url": "https://www.hedra.com",
+      "category": "video",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Make talking characters from a photo and a voice.",
+      "tags": [
+        "avatars",
+        "lipsync"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "ltx-studio",
+      "name": "LTX Studio",
+      "url": "https://ltx.studio",
+      "category": "video",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Plan and generate whole video stories shot by shot.",
+      "tags": [
+        "storyboard",
+        "text-to-video"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "descript",
+      "name": "Descript",
+      "url": "https://www.descript.com",
+      "category": "video",
+      "pricing": "freemium",
+      "popular": true,
+      "featured": false,
+      "short": "Edit video and podcasts by editing the transcript like a doc.",
+      "tags": [
+        "editing",
+        "podcast",
+        "transcription"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "veed",
+      "name": "VEED",
+      "url": "https://www.veed.io",
+      "category": "video",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Online video editor with auto-subtitles and avatars.",
+      "tags": [
+        "editing",
+        "subtitles"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "invideo",
+      "name": "InVideo",
+      "url": "https://invideo.io",
+      "category": "video",
+      "pricing": "freemium",
+      "popular": true,
+      "featured": false,
+      "short": "Turns a prompt into a finished video with script, voice and stock footage.",
+      "tags": [
+        "text-to-video",
+        "youtube",
+        "marketing"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "pictory",
+      "name": "Pictory",
+      "url": "https://pictory.ai",
+      "category": "video",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Turns blog posts and scripts into short branded videos.",
+      "tags": [
+        "repurpose",
+        "marketing"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "fliki",
+      "name": "Fliki",
+      "url": "https://fliki.ai",
+      "category": "video",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Text to video with lifelike voiceovers in many languages.",
+      "tags": [
+        "voiceover",
+        "text-to-video"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "d-id",
+      "name": "D-ID",
+      "url": "https://www.d-id.com",
+      "category": "video",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Talking-head avatar videos from a photo and text.",
+      "tags": [
+        "avatars",
+        "presenter"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "colossyan",
+      "name": "Colossyan",
+      "url": "https://www.colossyan.com",
+      "category": "video",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Training videos with AI presenters for companies.",
+      "tags": [
+        "avatars",
+        "training"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "captions",
+      "name": "Captions",
+      "url": "https://www.captions.ai",
+      "category": "video",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Mobile app for talking videos with auto-captions and eye-contact fixes.",
+      "tags": [
+        "subtitles",
+        "mobile",
+        "social"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "submagic",
+      "name": "Submagic",
+      "url": "https://www.submagic.co",
+      "category": "video",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Eye-catching animated captions for Reels, Shorts and TikTok.",
+      "tags": [
+        "subtitles",
+        "shorts",
+        "social"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "vizard",
+      "name": "Vizard",
+      "url": "https://vizard.ai",
+      "category": "video",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Clips long videos into viral-ready shorts automatically.",
+      "tags": [
+        "clips",
+        "shorts",
+        "repurpose"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "klap",
+      "name": "Klap",
+      "url": "https://klap.app",
+      "category": "video",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Turns YouTube videos into vertical shorts in one click.",
+      "tags": [
+        "clips",
+        "shorts"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "quso-ai",
+      "name": "quso.ai",
+      "url": "https://quso.ai",
+      "category": "video",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Clip, caption and schedule short videos for social media.",
+      "tags": [
+        "clips",
+        "shorts",
+        "social"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "kapwing",
+      "name": "Kapwing",
+      "url": "https://www.kapwing.com",
+      "category": "video",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Collaborative online editor with smart cut and subtitles.",
+      "tags": [
+        "editing",
+        "subtitles"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "filmora",
+      "name": "Filmora",
+      "url": "https://filmora.wondershare.com",
+      "category": "video",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Desktop video editor with AI music, cut-outs and effects.",
+      "tags": [
+        "editing",
+        "desktop"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "topaz-labs",
+      "name": "Topaz Labs",
+      "url": "https://www.topazlabs.com",
+      "category": "video",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Upscales and restores video and photos to higher quality.",
+      "tags": [
+        "upscale",
+        "restore"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "lumen5",
+      "name": "Lumen5",
+      "url": "https://lumen5.com",
+      "category": "video",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Makes social videos from articles for marketing teams.",
+      "tags": [
+        "repurpose",
+        "marketing"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "udio",
+      "name": "Udio",
+      "url": "https://www.udio.com",
+      "category": "voice-music",
+      "pricing": "freemium",
+      "popular": true,
+      "featured": false,
+      "short": "Generates full songs with vocals from a short description.",
+      "tags": [
+        "music",
+        "songs"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "aiva",
+      "name": "AIVA",
+      "url": "https://www.aiva.ai",
+      "category": "voice-music",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Composes soundtracks and background music in many styles.",
+      "tags": [
+        "music",
+        "soundtrack"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "soundraw",
+      "name": "Soundraw",
+      "url": "https://soundraw.io",
+      "category": "voice-music",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Royalty-free music you can shape by mood, length and tempo.",
+      "tags": [
+        "music",
+        "royalty-free"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "mubert",
+      "name": "Mubert",
+      "url": "https://mubert.com",
+      "category": "voice-music",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Endless royalty-free music streams and tracks for creators.",
+      "tags": [
+        "music",
+        "royalty-free"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "riffusion",
+      "name": "Riffusion",
+      "url": "https://www.riffusion.com",
+      "category": "voice-music",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Create and remix songs with vocals from a prompt.",
+      "tags": [
+        "music",
+        "songs"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "lalal-ai",
+      "name": "LALAL.AI",
+      "url": "https://www.lalal.ai",
+      "category": "voice-music",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Splits songs into vocals, drums, bass and other stems.",
+      "tags": [
+        "stems",
+        "audio-editing"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "moises",
+      "name": "Moises",
+      "url": "https://moises.ai",
+      "category": "voice-music",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Practice app for musicians: remove instruments, change key and tempo.",
+      "tags": [
+        "stems",
+        "practice"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "adobe-podcast",
+      "name": "Adobe Podcast",
+      "url": "https://podcast.adobe.com",
+      "category": "voice-music",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Makes voice recordings sound studio-clean with one click.",
+      "tags": [
+        "audio-cleanup",
+        "podcast"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "krisp",
+      "name": "Krisp",
+      "url": "https://krisp.ai",
+      "category": "voice-music",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Removes background noise on calls and takes meeting notes.",
+      "tags": [
+        "noise-removal",
+        "meetings"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "speechify",
+      "name": "Speechify",
+      "url": "https://speechify.com",
+      "category": "voice-music",
+      "pricing": "freemium",
+      "popular": true,
+      "featured": false,
+      "short": "Reads any text, PDF or web page aloud in natural voices.",
+      "tags": [
+        "text-to-speech",
+        "reading"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "playht",
+      "name": "PlayHT",
+      "url": "https://play.ht",
+      "category": "voice-music",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Realistic voice generation and cloning for creators.",
+      "tags": [
+        "text-to-speech",
+        "voice-cloning"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "wellsaid",
+      "name": "WellSaid",
+      "url": "https://wellsaidlabs.com",
+      "category": "voice-music",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Studio-quality voiceovers for business and training content.",
+      "tags": [
+        "text-to-speech",
+        "voiceover"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "resemble-ai",
+      "name": "Resemble AI",
+      "url": "https://www.resemble.ai",
+      "category": "voice-music",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Voice cloning with deepfake detection for brands.",
+      "tags": [
+        "voice-cloning",
+        "security"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "voicemod",
+      "name": "Voicemod",
+      "url": "https://www.voicemod.net",
+      "category": "voice-music",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Real-time voice changer for gaming and streaming.",
+      "tags": [
+        "voice-changer",
+        "gaming"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "whisper",
+      "name": "Whisper",
+      "url": "https://github.com/openai/whisper",
+      "category": "voice-music",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "OpenAI's open-source speech-to-text model you can run yourself.",
+      "tags": [
+        "transcription",
+        "open-source"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "rev",
+      "name": "Rev",
+      "url": "https://www.rev.com",
+      "category": "voice-music",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Transcription and captions by AI with optional human checks.",
+      "tags": [
+        "transcription",
+        "captions"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "fish-audio",
+      "name": "Fish Audio",
+      "url": "https://fish.audio",
+      "category": "voice-music",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Large library of voices plus quick voice cloning.",
+      "tags": [
+        "text-to-speech",
+        "voice-cloning"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "cartesia",
+      "name": "Cartesia",
+      "url": "https://cartesia.ai",
+      "category": "voice-music",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Ultra-fast voices built for live voice agents.",
+      "tags": [
+        "text-to-speech",
+        "voice-agents"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "lovo",
+      "name": "LOVO",
+      "url": "https://lovo.ai",
+      "category": "voice-music",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Voiceovers and a simple video editor for marketers.",
+      "tags": [
+        "voiceover",
+        "text-to-speech"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "naturalreader",
+      "name": "NaturalReader",
+      "url": "https://www.naturalreaders.com",
+      "category": "voice-music",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Text-to-speech reader for documents and study.",
+      "tags": [
+        "text-to-speech",
+        "reading"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "podcastle",
+      "name": "Podcastle",
+      "url": "https://podcastle.ai",
+      "category": "voice-music",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Record, edit and polish podcasts in the browser.",
+      "tags": [
+        "podcast",
+        "recording"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "auphonic",
+      "name": "Auphonic",
+      "url": "https://auphonic.com",
+      "category": "voice-music",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Automatic levelling and cleanup for podcasts and audio.",
+      "tags": [
+        "audio-cleanup",
+        "podcast"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "wispr-flow",
+      "name": "Wispr Flow",
+      "url": "https://wisprflow.ai",
+      "category": "voice-music",
+      "pricing": "freemium",
+      "popular": true,
+      "featured": false,
+      "short": "Talk instead of type: dictation that writes clean text in any app.",
+      "tags": [
+        "dictation",
+        "productivity"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "windsurf",
+      "name": "Windsurf",
+      "url": "https://windsurf.com",
+      "category": "coding",
+      "pricing": "freemium",
+      "popular": true,
+      "featured": false,
+      "short": "AI code editor with an agent that edits across your project.",
+      "tags": [
+        "ide",
+        "coding-agent"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "tabnine",
+      "name": "Tabnine",
+      "url": "https://www.tabnine.com",
+      "category": "coding",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Private code completion that can run on your own servers.",
+      "tags": [
+        "autocomplete",
+        "privacy"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "amazon-q-developer",
+      "name": "Amazon Q Developer",
+      "url": "https://aws.amazon.com/q/developer/",
+      "category": "coding",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "AWS coding assistant for writing, testing and upgrading code.",
+      "tags": [
+        "assistant",
+        "aws"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "gemini-cli",
+      "name": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli",
+      "category": "coding",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "Open-source agent that brings Gemini into your terminal.",
+      "tags": [
+        "cli",
+        "coding-agent",
+        "open-source",
+        "agent"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "openai-codex",
+      "name": "OpenAI Codex",
+      "url": "https://openai.com/codex/",
+      "category": "coding",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Cloud and terminal coding agent that writes and reviews code.",
+      "tags": [
+        "coding-agent",
+        "cli",
+        "agent"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "v0",
+      "name": "v0",
+      "url": "https://v0.app",
+      "category": "coding",
+      "pricing": "freemium",
+      "popular": true,
+      "featured": false,
+      "short": "Describe an app or page and get working React code.",
+      "tags": [
+        "app-builder",
+        "react",
+        "ui"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "devin",
+      "name": "Devin",
+      "url": "https://devin.ai",
+      "category": "coding",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Autonomous software engineer that works through tickets.",
+      "tags": [
+        "coding-agent",
+        "agent"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "cline",
+      "name": "Cline",
+      "url": "https://cline.bot",
+      "category": "coding",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "Open-source coding agent inside VS Code.",
+      "tags": [
+        "coding-agent",
+        "vscode",
+        "open-source",
+        "agent"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "aider",
+      "name": "Aider",
+      "url": "https://aider.chat",
+      "category": "coding",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "Pair-program with AI in your terminal, with git built in.",
+      "tags": [
+        "cli",
+        "coding-agent",
+        "open-source",
+        "agent"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "continue",
+      "name": "Continue",
+      "url": "https://www.continue.dev",
+      "category": "coding",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "Open-source assistant you can wire to any model in your IDE.",
+      "tags": [
+        "ide",
+        "open-source"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "amp",
+      "name": "Amp",
+      "url": "https://ampcode.com",
+      "category": "coding",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Agentic coding tool for the terminal and editor.",
+      "tags": [
+        "coding-agent",
+        "cli",
+        "agent"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "qodo",
+      "name": "Qodo",
+      "url": "https://www.qodo.ai",
+      "category": "coding",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Generates tests and reviews pull requests for quality.",
+      "tags": [
+        "testing",
+        "code-review"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "coderabbit",
+      "name": "CodeRabbit",
+      "url": "https://www.coderabbit.ai",
+      "category": "coding",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "AI reviewer that comments on every pull request.",
+      "tags": [
+        "code-review",
+        "github"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "warp",
+      "name": "Warp",
+      "url": "https://www.warp.dev",
+      "category": "coding",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Modern terminal with built-in agents for dev tasks.",
+      "tags": [
+        "terminal",
+        "coding-agent"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "jetbrains-ai",
+      "name": "JetBrains AI",
+      "url": "https://www.jetbrains.com/ai/",
+      "category": "coding",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "AI assistant and agent inside IntelliJ, PyCharm and friends.",
+      "tags": [
+        "ide",
+        "assistant"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "zed",
+      "name": "Zed",
+      "url": "https://zed.dev",
+      "category": "coding",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Very fast code editor with AI editing built in.",
+      "tags": [
+        "ide",
+        "editor"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "google-ai-studio",
+      "name": "Google AI Studio",
+      "url": "https://aistudio.google.com",
+      "category": "coding",
+      "pricing": "free",
+      "popular": true,
+      "featured": false,
+      "short": "Try Gemini models for free and build apps from a prompt.",
+      "tags": [
+        "api",
+        "prototyping",
+        "app-builder"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "firebase-studio",
+      "name": "Firebase Studio",
+      "url": "https://firebase.studio",
+      "category": "coding",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "Build full-stack apps in the browser with Gemini.",
+      "tags": [
+        "app-builder",
+        "full-stack"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "base44",
+      "name": "Base44",
+      "url": "https://base44.com",
+      "category": "coding",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Build working apps with a database just by chatting.",
+      "tags": [
+        "app-builder",
+        "no-code"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "emergent",
+      "name": "Emergent",
+      "url": "https://emergent.sh",
+      "category": "coding",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Agent that builds and deploys full-stack apps for you.",
+      "tags": [
+        "app-builder",
+        "coding-agent"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "kiro",
+      "name": "Kiro",
+      "url": "https://kiro.dev",
+      "category": "coding",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Agentic IDE that plans with specs before writing code.",
+      "tags": [
+        "ide",
+        "coding-agent",
+        "agent"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "blackbox-ai",
+      "name": "Blackbox AI",
+      "url": "https://www.blackbox.ai",
+      "category": "coding",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Code chat, autocomplete and agents for many editors.",
+      "tags": [
+        "assistant",
+        "autocomplete"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "langchain",
+      "name": "LangChain",
+      "url": "https://www.langchain.com",
+      "category": "coding",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "Popular framework for building LLM apps and agents.",
+      "tags": [
+        "framework",
+        "agent",
+        "open-source"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "llamaindex",
+      "name": "LlamaIndex",
+      "url": "https://www.llamaindex.ai",
+      "category": "coding",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Connect your documents to LLMs for search and agents.",
+      "tags": [
+        "rag",
+        "framework"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "openrouter",
+      "name": "OpenRouter",
+      "url": "https://openrouter.ai",
+      "category": "coding",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "One API key to use hundreds of AI models.",
+      "tags": [
+        "api",
+        "multi-model"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "mintlify",
+      "name": "Mintlify",
+      "url": "https://www.mintlify.com",
+      "category": "coding",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Beautiful developer docs with an AI assistant built in.",
+      "tags": [
+        "docs",
+        "developer"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "ai-sdk",
+      "name": "AI SDK",
+      "url": "https://ai-sdk.dev",
+      "category": "coding",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "TypeScript toolkit for streaming AI into web apps.",
+      "tags": [
+        "framework",
+        "typescript",
+        "open-source"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "10web",
+      "name": "10Web",
+      "url": "https://10web.io",
+      "category": "coding",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "AI WordPress website builder and hosting.",
+      "tags": [
+        "website",
+        "wordpress"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "n8n",
+      "name": "n8n",
+      "url": "https://n8n.io",
+      "category": "business",
+      "pricing": "freemium",
+      "popular": true,
+      "featured": false,
+      "short": "Workflow automation with AI agents, self-hostable.",
+      "tags": [
+        "automation",
+        "workflow",
+        "agent",
+        "open-source"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "clickup-brain",
+      "name": "ClickUp Brain",
+      "url": "https://clickup.com/ai",
+      "category": "business",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "AI inside ClickUp for tasks, docs and project updates.",
+      "tags": [
+        "project-management",
+        "tasks"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "motion",
+      "name": "Motion",
+      "url": "https://www.usemotion.com",
+      "category": "business",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Plans your day by fitting tasks around your meetings.",
+      "tags": [
+        "calendar",
+        "planning"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "reclaim-ai",
+      "name": "Reclaim AI",
+      "url": "https://reclaim.ai",
+      "category": "business",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Protects focus time and habits on your Google Calendar.",
+      "tags": [
+        "calendar",
+        "planning"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "tl-dv",
+      "name": "tl;dv",
+      "url": "https://tldv.io",
+      "category": "business",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Records Zoom, Meet and Teams calls and writes the notes.",
+      "tags": [
+        "meetings",
+        "notes"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "fathom",
+      "name": "Fathom",
+      "url": "https://www.fathom.ai",
+      "category": "business",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Free meeting recorder with instant summaries.",
+      "tags": [
+        "meetings",
+        "notes"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "granola",
+      "name": "Granola",
+      "url": "https://www.granola.ai",
+      "category": "business",
+      "pricing": "freemium",
+      "popular": true,
+      "featured": false,
+      "short": "Meeting notepad that fills in your notes from the call audio.",
+      "tags": [
+        "meetings",
+        "notes"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "read-ai",
+      "name": "Read AI",
+      "url": "https://www.read.ai",
+      "category": "business",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Summaries and insights from meetings, email and chat.",
+      "tags": [
+        "meetings",
+        "notes"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "superhuman",
+      "name": "Superhuman",
+      "url": "https://superhuman.com",
+      "category": "business",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Fast email app that drafts replies and sorts your inbox.",
+      "tags": [
+        "email",
+        "inbox"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "shortwave",
+      "name": "Shortwave",
+      "url": "https://www.shortwave.com",
+      "category": "business",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Gmail client with an assistant that searches and writes for you.",
+      "tags": [
+        "email",
+        "inbox"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "microsoft-365-copilot",
+      "name": "Microsoft 365 Copilot",
+      "url": "https://www.microsoft.com/en-us/microsoft-365/copilot",
+      "category": "business",
+      "pricing": "paid",
+      "popular": true,
+      "featured": false,
+      "short": "AI across Word, Excel, PowerPoint, Outlook and Teams.",
+      "tags": [
+        "office",
+        "enterprise"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "gemini-for-workspace",
+      "name": "Gemini for Workspace",
+      "url": "https://workspace.google.com/solutions/ai/",
+      "category": "business",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Gemini inside Gmail, Docs, Sheets and Meet.",
+      "tags": [
+        "office",
+        "enterprise"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "beautiful-ai",
+      "name": "Beautiful.ai",
+      "url": "https://www.beautiful.ai",
+      "category": "business",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Slides that design themselves as you add content.",
+      "tags": [
+        "presentations",
+        "slides"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "pitch",
+      "name": "Pitch",
+      "url": "https://pitch.com",
+      "category": "business",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Collaborative presentations with AI first drafts.",
+      "tags": [
+        "presentations",
+        "slides"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "plus-ai",
+      "name": "Plus AI",
+      "url": "https://plusai.com",
+      "category": "business",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Makes and edits Google Slides and PowerPoint decks.",
+      "tags": [
+        "presentations",
+        "slides"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "apollo-io",
+      "name": "Apollo.io",
+      "url": "https://www.apollo.io",
+      "category": "business",
+      "pricing": "freemium",
+      "popular": true,
+      "featured": false,
+      "short": "Find leads, get contact data and run outreach sequences.",
+      "tags": [
+        "leads",
+        "sales",
+        "outreach",
+        "agent"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "clay",
+      "name": "Clay",
+      "url": "https://www.clay.com",
+      "category": "business",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Enrich lead lists from 100+ data sources with AI research.",
+      "tags": [
+        "leads",
+        "sales",
+        "data",
+        "agent"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "instantly",
+      "name": "Instantly",
+      "url": "https://instantly.ai",
+      "category": "business",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Cold email at scale with warm-up and lead database.",
+      "tags": [
+        "outreach",
+        "email",
+        "leads"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "lemlist",
+      "name": "lemlist",
+      "url": "https://www.lemlist.com",
+      "category": "business",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Personalised multichannel outreach for sales teams.",
+      "tags": [
+        "outreach",
+        "sales"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "hubspot-breeze",
+      "name": "HubSpot Breeze",
+      "url": "https://www.hubspot.com/products/artificial-intelligence",
+      "category": "business",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "AI agents and assistants across HubSpot's CRM.",
+      "tags": [
+        "crm",
+        "sales",
+        "marketing",
+        "agent"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "fin-by-intercom",
+      "name": "Fin by Intercom",
+      "url": "https://fin.ai",
+      "category": "business",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Customer service agent that answers and resolves tickets.",
+      "tags": [
+        "support",
+        "agent"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "tidio",
+      "name": "Tidio",
+      "url": "https://www.tidio.com",
+      "category": "business",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Live chat and an AI agent for small online stores.",
+      "tags": [
+        "support",
+        "chatbot-builder",
+        "ecommerce",
+        "agent"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "chatbase",
+      "name": "Chatbase",
+      "url": "https://www.chatbase.co",
+      "category": "business",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Train a support chatbot on your website and docs.",
+      "tags": [
+        "support",
+        "chatbot-builder",
+        "agent"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "durable",
+      "name": "Durable",
+      "url": "https://durable.co",
+      "category": "business",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Builds a small-business website, CRM and invoices in minutes.",
+      "tags": [
+        "website",
+        "small-business"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "adcreative-ai",
+      "name": "AdCreative.ai",
+      "url": "https://www.adcreative.ai",
+      "category": "business",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Generates ad banners and copy scored for conversions.",
+      "tags": [
+        "ads",
+        "marketing"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "predis-ai",
+      "name": "Predis.ai",
+      "url": "https://predis.ai",
+      "category": "business",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Creates and schedules social posts, carousels and reels.",
+      "tags": [
+        "social",
+        "marketing",
+        "content"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "buffer-ai-assistant",
+      "name": "Buffer AI Assistant",
+      "url": "https://buffer.com/ai-assistant",
+      "category": "business",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Write and repurpose social posts inside Buffer.",
+      "tags": [
+        "social",
+        "content"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "semrush",
+      "name": "Semrush",
+      "url": "https://www.semrush.com",
+      "category": "business",
+      "pricing": "paid",
+      "popular": true,
+      "featured": false,
+      "short": "SEO, ads and content research suite with AI features.",
+      "tags": [
+        "seo",
+        "marketing"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "airtable",
+      "name": "Airtable",
+      "url": "https://www.airtable.com",
+      "category": "business",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Build business apps on a spreadsheet-database with AI fields.",
+      "tags": [
+        "database",
+        "no-code"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "glean",
+      "name": "Glean",
+      "url": "https://www.glean.com",
+      "category": "business",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Work search and assistant across all company apps.",
+      "tags": [
+        "search",
+        "enterprise"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "taskade",
+      "name": "Taskade",
+      "url": "https://www.taskade.com",
+      "category": "business",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Tasks, docs and AI agents for small teams.",
+      "tags": [
+        "project-management",
+        "agent"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "miro-ai",
+      "name": "Miro AI",
+      "url": "https://miro.com/ai/",
+      "category": "business",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Whiteboard with AI for sticky notes, diagrams and summaries.",
+      "tags": [
+        "whiteboard",
+        "diagrams"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "whimsical",
+      "name": "Whimsical",
+      "url": "https://whimsical.com",
+      "category": "business",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Flowcharts, wireframes and mind maps with AI.",
+      "tags": [
+        "diagrams",
+        "mind-maps"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "julius-ai",
+      "name": "Julius AI",
+      "url": "https://julius.ai",
+      "category": "business",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Chat with spreadsheets to get charts and analysis.",
+      "tags": [
+        "data-analysis",
+        "spreadsheets"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "bardeen",
+      "name": "Bardeen",
+      "url": "https://www.bardeen.ai",
+      "category": "business",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Browser automation for sales and research tasks.",
+      "tags": [
+        "automation",
+        "browser",
+        "leads",
+        "agent"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "browse-ai",
+      "name": "Browse AI",
+      "url": "https://www.browse.ai",
+      "category": "business",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Scrape and monitor websites without code.",
+      "tags": [
+        "scraping",
+        "data"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "harvey",
+      "name": "Harvey",
+      "url": "https://www.harvey.ai",
+      "category": "business",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "AI platform for law firms and legal teams.",
+      "tags": [
+        "legal",
+        "enterprise"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "spellbook",
+      "name": "Spellbook",
+      "url": "https://www.spellbook.legal",
+      "category": "business",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Drafts and reviews contracts inside Microsoft Word.",
+      "tags": [
+        "legal",
+        "contracts"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "tickeron",
+      "name": "Tickeron",
+      "url": "https://tickeron.com",
+      "category": "finance",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Pattern recognition and AI trading signals for stocks.",
+      "tags": [
+        "trading",
+        "stocks",
+        "signals"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "trendspider",
+      "name": "TrendSpider",
+      "url": "https://trendspider.com",
+      "category": "finance",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Automated chart analysis and strategy testing for traders.",
+      "tags": [
+        "trading",
+        "charts"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "danelfin",
+      "name": "Danelfin",
+      "url": "https://danelfin.com",
+      "category": "finance",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Scores stocks with AI to help pick ideas.",
+      "tags": [
+        "stocks",
+        "investing"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "composer",
+      "name": "Composer",
+      "url": "https://www.composer.trade",
+      "category": "finance",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Build and automate trading strategies by describing them.",
+      "tags": [
+        "trading",
+        "automation"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "alphasense",
+      "name": "AlphaSense",
+      "url": "https://www.alpha-sense.com",
+      "category": "finance",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Market research across filings, transcripts and reports.",
+      "tags": [
+        "research",
+        "enterprise"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "perplexity-finance",
+      "name": "Perplexity Finance",
+      "url": "https://www.perplexity.ai/finance",
+      "category": "finance",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "Free market data with AI answers about stocks and earnings.",
+      "tags": [
+        "stocks",
+        "research"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "booke-ai",
+      "name": "Booke AI",
+      "url": "https://booke.ai",
+      "category": "finance",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Automates bookkeeping categorisation and reconciliations.",
+      "tags": [
+        "bookkeeping",
+        "accounting"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "docyt",
+      "name": "Docyt",
+      "url": "https://docyt.com",
+      "category": "finance",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "AI bookkeeping and back-office for multi-location businesses.",
+      "tags": [
+        "bookkeeping",
+        "accounting"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "vic-ai",
+      "name": "Vic.ai",
+      "url": "https://www.vic.ai",
+      "category": "finance",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Processes invoices and accounts payable automatically.",
+      "tags": [
+        "accounting",
+        "invoices"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "zeni",
+      "name": "Zeni",
+      "url": "https://www.zeni.ai",
+      "category": "finance",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "AI bookkeeping and finance team for startups.",
+      "tags": [
+        "bookkeeping",
+        "startups"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "monarch-money",
+      "name": "Monarch Money",
+      "url": "https://www.monarchmoney.com",
+      "category": "finance",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Budgeting app with an AI assistant for your money questions.",
+      "tags": [
+        "budgeting",
+        "personal-finance"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "copilot-money",
+      "name": "Copilot Money",
+      "url": "https://www.copilot.money",
+      "category": "finance",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Smart budgeting and spending insights for Apple users.",
+      "tags": [
+        "budgeting",
+        "personal-finance"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "rocket-money",
+      "name": "Rocket Money",
+      "url": "https://www.rocketmoney.com",
+      "category": "finance",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Finds and cancels subscriptions and tracks spending.",
+      "tags": [
+        "budgeting",
+        "subscriptions"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "youper",
+      "name": "Youper",
+      "url": "https://www.youper.ai",
+      "category": "health",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Mood check-ins and CBT-style conversations for mental health.",
+      "tags": [
+        "mental-health",
+        "cbt"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "headspace",
+      "name": "Headspace",
+      "url": "https://www.headspace.com",
+      "category": "health",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Meditation app with an AI companion for check-ins.",
+      "tags": [
+        "meditation",
+        "mental-health"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "noom",
+      "name": "Noom",
+      "url": "https://www.noom.com",
+      "category": "health",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Weight and health coaching built on psychology.",
+      "tags": [
+        "weight-loss",
+        "coaching"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "freeletics",
+      "name": "Freeletics",
+      "url": "https://www.freeletics.com",
+      "category": "health",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "AI coach that adapts bodyweight workouts to you.",
+      "tags": [
+        "fitness",
+        "workouts"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "k-health",
+      "name": "K Health",
+      "url": "https://khealth.com",
+      "category": "health",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Checks symptoms with AI and connects you to doctors.",
+      "tags": [
+        "symptoms",
+        "telehealth"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "symptomate",
+      "name": "Symptomate",
+      "url": "https://symptomate.com",
+      "category": "health",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "Free symptom checker that suggests next steps.",
+      "tags": [
+        "symptoms"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "openevidence",
+      "name": "OpenEvidence",
+      "url": "https://www.openevidence.com",
+      "category": "health",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "Medical answers with citations, made for clinicians.",
+      "tags": [
+        "clinicians",
+        "research"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "glass-health",
+      "name": "Glass Health",
+      "url": "https://glass.health",
+      "category": "health",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Clinical decision support and note drafting for doctors.",
+      "tags": [
+        "clinicians",
+        "notes"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "abridge",
+      "name": "Abridge",
+      "url": "https://www.abridge.com",
+      "category": "health",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Turns doctor-patient conversations into clinical notes.",
+      "tags": [
+        "clinicians",
+        "notes"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "cal-ai",
+      "name": "Cal AI",
+      "url": "https://www.calai.app",
+      "category": "health",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Counts calories from a photo of your meal.",
+      "tags": [
+        "nutrition",
+        "calories"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "rosebud",
+      "name": "Rosebud",
+      "url": "https://www.rosebud.app",
+      "category": "health",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Guided journaling with an AI that asks good questions.",
+      "tags": [
+        "journaling",
+        "mental-health"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "welltory",
+      "name": "Welltory",
+      "url": "https://welltory.com",
+      "category": "health",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Reads your heart-rate data to track stress and energy.",
+      "tags": [
+        "wearables",
+        "stress"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "finch",
+      "name": "Finch",
+      "url": "https://finchcare.com",
+      "category": "health",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Self-care pet that grows as you build healthy habits.",
+      "tags": [
+        "habits",
+        "self-care"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "quizlet",
+      "name": "Quizlet",
+      "url": "https://quizlet.com",
+      "category": "education",
+      "pricing": "freemium",
+      "popular": true,
+      "featured": false,
+      "short": "Flashcards and practice tests made from your notes.",
+      "tags": [
+        "flashcards",
+        "study"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "photomath",
+      "name": "Photomath",
+      "url": "https://photomath.com",
+      "category": "education",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Snap a math problem to see step-by-step solutions.",
+      "tags": [
+        "math",
+        "homework"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "brainly",
+      "name": "Brainly",
+      "url": "https://brainly.com",
+      "category": "education",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Homework help from AI and a student community.",
+      "tags": [
+        "homework",
+        "study"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "gauth",
+      "name": "Gauth",
+      "url": "https://www.gauthmath.com",
+      "category": "education",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Homework helper for math and science from a photo.",
+      "tags": [
+        "math",
+        "homework"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "wolfram-alpha",
+      "name": "Wolfram|Alpha",
+      "url": "https://www.wolframalpha.com",
+      "category": "education",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Computes answers for math, science and data questions.",
+      "tags": [
+        "math",
+        "science"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "consensus",
+      "name": "Consensus",
+      "url": "https://consensus.app",
+      "category": "education",
+      "pricing": "freemium",
+      "popular": true,
+      "featured": false,
+      "short": "Answers questions using peer-reviewed research papers.",
+      "tags": [
+        "research",
+        "papers",
+        "agent"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "scite",
+      "name": "Scite",
+      "url": "https://scite.ai",
+      "category": "education",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Shows how papers cite each other: supporting or disputing.",
+      "tags": [
+        "research",
+        "papers"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "scispace",
+      "name": "SciSpace",
+      "url": "https://scispace.com",
+      "category": "education",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Read, explain and review research papers with AI.",
+      "tags": [
+        "research",
+        "papers",
+        "agent"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "semantic-scholar",
+      "name": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org",
+      "category": "education",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "Free AI-powered search for scientific literature.",
+      "tags": [
+        "research",
+        "papers"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "connected-papers",
+      "name": "Connected Papers",
+      "url": "https://www.connectedpapers.com",
+      "category": "education",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Visual map of papers related to the one you are reading.",
+      "tags": [
+        "research",
+        "papers"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "researchrabbit",
+      "name": "ResearchRabbit",
+      "url": "https://www.researchrabbit.ai",
+      "category": "education",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "Discover and track research papers like a playlist.",
+      "tags": [
+        "research",
+        "papers"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "chatpdf",
+      "name": "ChatPDF",
+      "url": "https://www.chatpdf.com",
+      "category": "education",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Upload a PDF and ask questions about it.",
+      "tags": [
+        "pdf",
+        "study"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "humata",
+      "name": "Humata",
+      "url": "https://www.humata.ai",
+      "category": "education",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Ask questions across your long documents and files.",
+      "tags": [
+        "pdf",
+        "research"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "speak",
+      "name": "Speak",
+      "url": "https://www.speak.com",
+      "category": "education",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Speaking practice for new languages with an AI tutor.",
+      "tags": [
+        "languages",
+        "speaking"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "praktika",
+      "name": "Praktika",
+      "url": "https://praktika.ai",
+      "category": "education",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Learn English by talking with AI avatar tutors.",
+      "tags": [
+        "languages",
+        "english"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "elsa-speak",
+      "name": "ELSA Speak",
+      "url": "https://elsaspeak.com",
+      "category": "education",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Improves your English pronunciation with instant feedback.",
+      "tags": [
+        "languages",
+        "english",
+        "pronunciation"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "magicschool",
+      "name": "MagicSchool",
+      "url": "https://www.magicschool.ai",
+      "category": "education",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "AI toolkit for teachers: lesson plans, rubrics and more.",
+      "tags": [
+        "teachers",
+        "lesson-plans"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "brisk-teaching",
+      "name": "Brisk Teaching",
+      "url": "https://www.briskteaching.com",
+      "category": "education",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Chrome extension that helps teachers give feedback and make materials.",
+      "tags": [
+        "teachers",
+        "feedback"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "curipod",
+      "name": "Curipod",
+      "url": "https://curipod.com",
+      "category": "education",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Interactive lessons with polls and AI feedback for classrooms.",
+      "tags": [
+        "teachers",
+        "classroom"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "knowt",
+      "name": "Knowt",
+      "url": "https://knowt.com",
+      "category": "education",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Turns notes and lectures into flashcards and quizzes.",
+      "tags": [
+        "flashcards",
+        "study"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "replika",
+      "name": "Replika",
+      "url": "https://replika.com",
+      "category": "lifestyle",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "An AI friend to chat with any time of day.",
+      "tags": [
+        "companion",
+        "chat"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "sidechef",
+      "name": "SideChef",
+      "url": "https://www.sidechef.com",
+      "category": "lifestyle",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Step-by-step recipes and meal plans with AI help.",
+      "tags": [
+        "cooking",
+        "recipes"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "samsung-food",
+      "name": "Samsung Food",
+      "url": "https://samsungfood.com",
+      "category": "lifestyle",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Save recipes, plan meals and build shopping lists.",
+      "tags": [
+        "cooking",
+        "meal-planning"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "picturethis",
+      "name": "PictureThis",
+      "url": "https://www.picturethisai.com",
+      "category": "lifestyle",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Identify plants from a photo and get care tips.",
+      "tags": [
+        "plants",
+        "gardening"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "google-lens",
+      "name": "Google Lens",
+      "url": "https://lens.google",
+      "category": "lifestyle",
+      "pricing": "free",
+      "popular": true,
+      "featured": false,
+      "short": "Point your camera to search, translate or identify anything.",
+      "tags": [
+        "visual-search",
+        "translation"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "be-my-eyes",
+      "name": "Be My Eyes",
+      "url": "https://www.bemyeyes.com",
+      "category": "lifestyle",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "Describes the world for blind and low-vision people.",
+      "tags": [
+        "accessibility"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "roomgpt",
+      "name": "RoomGPT",
+      "url": "https://www.roomgpt.io",
+      "category": "lifestyle",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Take a photo of your room and see it redesigned.",
+      "tags": [
+        "interior",
+        "home"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "wanderboat",
+      "name": "Wanderboat",
+      "url": "https://wanderboat.ai",
+      "category": "lifestyle",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "Find places to eat, stay and explore by chatting.",
+      "tags": [
+        "travel",
+        "local"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "replicate",
+      "name": "Replicate",
+      "url": "https://replicate.com",
+      "category": "other",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Run thousands of open-source models with a simple API.",
+      "tags": [
+        "api",
+        "models"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "fal",
+      "name": "fal",
+      "url": "https://fal.ai",
+      "category": "other",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Fast API for image, video and audio generation models.",
+      "tags": [
+        "api",
+        "models"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "lm-studio",
+      "name": "LM Studio",
+      "url": "https://lmstudio.ai",
+      "category": "other",
+      "pricing": "free",
+      "popular": true,
+      "featured": false,
+      "short": "Download and run open models privately on your own computer.",
+      "tags": [
+        "local-ai",
+        "offline",
+        "open-source"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "jan",
+      "name": "Jan",
+      "url": "https://jan.ai",
+      "category": "other",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "Open-source ChatGPT-style app that runs offline.",
+      "tags": [
+        "local-ai",
+        "offline",
+        "open-source"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "gpt4all",
+      "name": "GPT4All",
+      "url": "https://www.nomic.ai/gpt4all",
+      "category": "other",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "Private chat with local models and your own documents.",
+      "tags": [
+        "local-ai",
+        "offline"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "open-webui",
+      "name": "Open WebUI",
+      "url": "https://openwebui.com",
+      "category": "other",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "Self-hosted chat interface for Ollama and other models.",
+      "tags": [
+        "self-hosted",
+        "open-source"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "together-ai",
+      "name": "Together AI",
+      "url": "https://www.together.ai",
+      "category": "other",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Cloud to run and fine-tune open-source models.",
+      "tags": [
+        "api",
+        "fine-tuning"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "groq",
+      "name": "Groq",
+      "url": "https://groq.com",
+      "category": "other",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Very fast inference for open models through an API.",
+      "tags": [
+        "api",
+        "fast"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "kaggle",
+      "name": "Kaggle",
+      "url": "https://www.kaggle.com",
+      "category": "other",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "Datasets, notebooks and ML competitions with free GPUs.",
+      "tags": [
+        "datasets",
+        "learning"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "google-colab",
+      "name": "Google Colab",
+      "url": "https://colab.research.google.com",
+      "category": "other",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Run Python notebooks in the cloud with GPUs.",
+      "tags": [
+        "notebooks",
+        "python"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "weights-and-biases",
+      "name": "Weights & Biases",
+      "url": "https://wandb.ai",
+      "category": "other",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Track experiments and evaluate models and agents.",
+      "tags": [
+        "mlops",
+        "evaluation"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "roboflow",
+      "name": "Roboflow",
+      "url": "https://roboflow.com",
+      "category": "other",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Build and deploy computer vision models.",
+      "tags": [
+        "computer-vision"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "runpod",
+      "name": "Runpod",
+      "url": "https://www.runpod.io",
+      "category": "other",
+      "pricing": "paid",
+      "popular": false,
+      "featured": false,
+      "short": "Rent GPUs by the hour for training and inference.",
+      "tags": [
+        "gpu",
+        "cloud"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "modal",
+      "name": "Modal",
+      "url": "https://modal.com",
+      "category": "other",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Run Python and AI workloads on serverless GPUs.",
+      "tags": [
+        "gpu",
+        "serverless"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "pinecone",
+      "name": "Pinecone",
+      "url": "https://www.pinecone.io",
+      "category": "other",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Vector database for search and AI memory.",
+      "tags": [
+        "vector-db",
+        "rag"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "unsloth",
+      "name": "Unsloth",
+      "url": "https://unsloth.ai",
+      "category": "other",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "Fine-tune open models faster on less GPU memory.",
+      "tags": [
+        "fine-tuning",
+        "open-source"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "civitai",
+      "name": "Civitai",
+      "url": "https://civitai.com",
+      "category": "other",
+      "pricing": "freemium",
+      "popular": false,
+      "featured": false,
+      "short": "Community hub for image models, styles and LoRAs.",
+      "tags": [
+        "models",
+        "community"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "lmarena",
+      "name": "LMArena",
+      "url": "https://lmarena.ai",
+      "category": "other",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "Compare AI models side by side and see the community leaderboard.",
+      "tags": [
+        "benchmarks",
+        "compare"
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "artificial-analysis",
+      "name": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai",
+      "category": "other",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "Independent benchmarks of model quality, speed and price.",
+      "tags": [
+        "benchmarks",
+        "compare"
+      ],
+      "added": "2026-12-12"
     }
   ]
 }

@@ -53,6 +53,7 @@ collections:
               - {label: Icon (emoji), name: icon, widget: string}
               - {label: "Home page button text (e.g. Create videos)", name: intent, widget: string}
               - {label: Description, name: desc, widget: text}
+              - {label: Colour, name: color, widget: color}
   - name: agents
     label: "🤖 Growth agents"
     files:
@@ -83,61 +84,154 @@ collections:
         fields:
           - {label: Topics to write next, name: queue, widget: list}
           - {label: Done, name: done, widget: list, required: false}
+  - name: collections
+    label: "🧭 Agent collections & courses"
+    files:
+      - name: agent-collections
+        label: Agent collections (pages under /agents/)
+        file: data/agent-collections.json
+        format: json
+        fields:
+          - name: collections
+            label: Collections
+            widget: list
+            summary: "{{fields.icon}} {{fields.name}}"
+            fields:
+              - {label: Name, name: name, widget: string}
+              - {label: "URL slug (lowercase, dashes)", name: slug, widget: string}
+              - {label: Icon (emoji), name: icon, widget: string}
+              - {label: Description, name: desc, widget: text}
+              - {label: "Tools with any of these tags are listed", name: tags, widget: list}
+      - name: learn
+        label: Free courses (Learn page)
+        file: data/learn.json
+        format: json
+        fields:
+          - {label: Intro text, name: intro, widget: text}
+          - name: items
+            label: Courses and videos
+            widget: list
+            summary: "{{fields.title}} ({{fields.by}})"
+            fields:
+              - {label: Title, name: title, widget: string}
+              - {label: By, name: by, widget: string}
+              - {label: "Type (Course, Video series...)", name: type, widget: string}
+              - {label: Level, name: level, widget: string}
+              - {label: Link, name: url, widget: string}
+              - {label: Description, name: desc, widget: text}
   - name: settings
     label: "⚙️ Site settings"
     files:
       - name: site
-        label: Name, header, menu, footer, colours, home text
+        label: Name, logo, colours, fonts, header menu, footer, home text, GitHub Hub
         file: site.config.json
         format: json
         fields:
           - {label: Site name, name: name, widget: string}
+          - {label: "Logo text (main part)", name: logoText, widget: string}
+          - {label: "Logo text (coloured italic end, e.g. .Me)", name: logoAccent, widget: string, required: false}
           - {label: Logo emoji, name: logoEmoji, widget: string}
           - {label: Tagline, name: tagline, widget: string}
           - {label: SEO description, name: description, widget: text}
           - {label: GitHub repo (owner/name), name: githubRepo, widget: string}
+          - label: Announcement bar (top strip)
+            name: announcement
+            widget: object
+            fields:
+              - {label: Show it, name: show, widget: boolean}
+              - {label: Text, name: text, widget: string}
+              - {label: Link text, name: linkLabel, widget: string, required: false}
+              - {label: Link, name: href, widget: string, required: false}
+          - label: Fonts (Google Fonts names)
+            name: fonts
+            widget: object
+            fields:
+              - {label: Headings, name: display, widget: string}
+              - {label: Italic highlight, name: serif, widget: string}
+              - {label: Body text, name: body, widget: string}
+          - {label: "Start in light, dark or auto mode", name: defaultMode, widget: select, options: [light, dark, auto]}
           - label: Colours
             name: theme
             widget: object
             fields:
-              - {label: Background, name: bg, widget: color}
-              - {label: Card background, name: surface, widget: color}
-              - {label: Borders, name: line, widget: color}
-              - {label: Text, name: text, widget: color}
-              - {label: Soft text, name: muted, widget: color}
-              - {label: Main accent (buttons), name: primary, widget: color}
-              - {label: Second accent, name: secondary, widget: color}
-              - {label: Third accent, name: tertiary, widget: color}
+              - label: Light mode
+                name: light
+                widget: object
+                fields:
+                  - {label: Background, name: bg, widget: color}
+                  - {label: Card background, name: surface, widget: color}
+                  - {label: Soft panels, name: surface2, widget: color}
+                  - {label: Borders, name: line, widget: color}
+                  - {label: Text, name: text, widget: color}
+                  - {label: Soft text, name: muted, widget: color}
+                  - {label: Main accent (buttons), name: primary, widget: color}
+                  - {label: Text on main accent, name: primaryText, widget: color}
+                  - {label: Second accent, name: secondary, widget: color}
+                  - {label: Third accent, name: tertiary, widget: color}
+                  - {label: Highlight (yellow marker), name: highlight, widget: color}
+              - label: Dark mode
+                name: dark
+                widget: object
+                fields:
+                  - {label: Background, name: bg, widget: color}
+                  - {label: Card background, name: surface, widget: color}
+                  - {label: Soft panels, name: surface2, widget: color}
+                  - {label: Borders, name: line, widget: color}
+                  - {label: Text, name: text, widget: color}
+                  - {label: Soft text, name: muted, widget: color}
+                  - {label: Main accent (buttons), name: primary, widget: color}
+                  - {label: Text on main accent, name: primaryText, widget: color}
+                  - {label: Second accent, name: secondary, widget: color}
+                  - {label: Third accent, name: tertiary, widget: color}
+                  - {label: Highlight (yellow marker), name: highlight, widget: color}
           - label: Home hero
             name: hero
             widget: object
             fields:
-              - {label: Small badge text, name: badge, widget: string}
-              - {label: Title start, name: titleBefore, widget: string}
-              - {label: Title highlighted words, name: titleHighlight, widget: string}
-              - {label: Title end, name: titleAfter, widget: string}
+              - {label: Small badge text, name: kicker, widget: string}
+              - {label: Title, name: titleBefore, widget: string}
+              - {label: "Typing words after the title (one per line)", name: rotatingWords, widget: list}
               - {label: Subtitle, name: subtitle, widget: text}
               - {label: Search placeholder, name: searchPlaceholder, widget: string}
               - {label: Search button, name: searchButton, widget: string}
+              - {label: Budget label, name: budgetLabel, widget: string}
           - label: Home section titles
             name: sections
             widget: object
             fields:
-              - {label: Categories, name: intents, widget: string}
-              - {label: Featured, name: featured, widget: string}
+              - {label: Categories, name: jobs, widget: string}
+              - {label: Editor's picks, name: featured, widget: string}
               - {label: Popular, name: popular, widget: string}
-              - {label: GitHub, name: github, widget: string}
+              - {label: Agents, name: agents, widget: string}
+              - {label: GitHub trending, name: github, widget: string}
+              - {label: Our GitHub uploads, name: uploads, widget: string}
               - {label: Recently added, name: latest, widget: string}
+              - {label: Learn, name: learn, widget: string}
               - {label: Bottom banner title, name: ctaTitle, widget: string}
               - {label: Bottom banner text, name: ctaText, widget: string}
               - {label: Bottom banner button, name: ctaButton, widget: string}
+          - label: Header button (right side)
+            name: headerCta
+            widget: object
+            fields:
+              - {label: Label, name: label, widget: string}
+              - {label: Link, name: href, widget: string}
           - label: Header menu
             name: nav
             widget: list
             summary: "{{fields.label}}"
             fields:
-          - {label: Label, name: label, widget: string}
-          - {label: Link (e.g. /tools/ or https://...), name: href, widget: string}
+              - {label: Label, name: label, widget: string}
+              - {label: Link (e.g. /tools/ or https://...), name: href, widget: string}
+              - {label: "Show all categories as a big dropdown", name: mega, widget: boolean, required: false, default: false}
+              - label: Dropdown links (optional)
+                name: children
+                widget: list
+                required: false
+                summary: "{{fields.label}}"
+                fields:
+                  - {label: Label, name: label, widget: string}
+                  - {label: Link, name: href, widget: string}
           - label: Footer
             name: footer
             widget: object
@@ -156,7 +250,17 @@ collections:
                     fields:
                       - {label: Label, name: label, widget: string}
                       - {label: Link (e.g. /tools/ or https://...), name: href, widget: string}
+              - {label: Big outlined site name at the bottom, name: bigWordmark, widget: boolean}
               - {label: Copyright text, name: copyright, widget: string}
+          - label: GitHub Hub (QR codes for new uploads)
+            name: githubHub
+            widget: object
+            fields:
+              - {label: "GitHub accounts to watch (users or orgs)", name: watch, widget: list}
+              - {label: "Extra single repos (owner/name)", name: extraRepos, widget: list, required: false}
+              - {label: Include forks, name: includeForks, widget: boolean}
+              - {label: Max repos shown, name: maxRepos, widget: number}
+              - {label: "Show NEW for this many days", name: newDays, widget: number}
           - label: Community / follow box (leave a link empty to hide it)
             name: community
             widget: object
@@ -172,6 +276,21 @@ collections:
               - {label: Newsletter signup link, name: newsletterUrl, widget: string, required: false}
           - label: About page
             name: about
+            widget: object
+            fields:
+              - {label: Title, name: title, widget: string}
+              - {label: Text, name: text, widget: text}
+          - label: Contact page
+            name: contact
+            widget: object
+            fields:
+              - {label: Title, name: title, widget: string}
+              - {label: Text, name: text, widget: text}
+              - {label: Email (optional), name: email, widget: string, required: false}
+              - {label: WhatsApp chat link (optional), name: whatsapp, widget: string, required: false}
+              - {label: Show "Message on GitHub", name: useGithubIssues, widget: boolean}
+          - label: Privacy page
+            name: privacy
             widget: object
             fields:
               - {label: Title, name: title, widget: string}

@@ -5,84 +5,96 @@
       "name": "AI Assistants & Agents",
       "icon": "🤖",
       "desc": "Chat assistants and autonomous agents that research, plan and act for you.",
-      "intent": "Get an AI assistant"
+      "intent": "Get an AI assistant",
+      "color": "#ff5a1f"
     },
     {
       "slug": "writing",
       "name": "Writing & Content",
       "icon": "✍️",
       "desc": "Write blogs, emails, ads and social posts faster.",
-      "intent": "Write content"
+      "intent": "Write content",
+      "color": "#e11d74"
     },
     {
       "slug": "design",
       "name": "Design & Images",
       "icon": "🎨",
       "desc": "Generate images, logos, UI designs and edit photos with AI.",
-      "intent": "Make images & designs"
+      "intent": "Make images & designs",
+      "color": "#7c3aed"
     },
     {
       "slug": "video",
       "name": "Video",
       "icon": "🎬",
       "desc": "Create, edit and repurpose videos, avatars and shorts.",
-      "intent": "Create videos"
+      "intent": "Create videos",
+      "color": "#dc2626"
     },
     {
       "slug": "voice-music",
       "name": "Voice & Music",
       "icon": "🎵",
       "desc": "Text to speech, voice cloning, music generation and transcription.",
-      "intent": "Make voice or music"
+      "intent": "Make voice or music",
+      "color": "#0891b2"
     },
     {
       "slug": "coding",
       "name": "Coding & Dev",
       "icon": "💻",
       "desc": "AI pair programmers, app builders and developer tools.",
-      "intent": "Build apps & code"
+      "intent": "Build apps & code",
+      "color": "#0f766e"
     },
     {
       "slug": "business",
       "name": "Business & Productivity",
       "icon": "📈",
       "desc": "Meetings, notes, sales, marketing and workflow automation.",
-      "intent": "Save time at work"
+      "intent": "Save time at work",
+      "color": "#2563eb"
     },
     {
       "slug": "finance",
       "name": "Finance",
       "icon": "💰",
       "desc": "Accounting, investing research and money management with AI.",
-      "intent": "Handle money"
+      "intent": "Handle money",
+      "color": "#15803d"
     },
     {
       "slug": "health",
       "name": "Health & Fitness",
       "icon": "🩺",
       "desc": "Wellness, fitness coaching and health information tools.",
-      "intent": "Stay healthy"
+      "intent": "Stay healthy",
+      "color": "#db2777"
     },
     {
       "slug": "education",
       "name": "Education & Learning",
       "icon": "🎓",
       "desc": "Study help, tutoring, language learning and research.",
-      "intent": "Learn something"
+      "intent": "Learn something",
+      "color": "#ca8a04"
     },
     {
       "slug": "lifestyle",
       "name": "Lifestyle",
       "icon": "🌿",
       "desc": "Travel planning, shopping, cooking and everyday life helpers.",
-      "intent": "Plan life & travel"
+      "intent": "Plan life & travel",
+      "color": "#ea580c"
     },
     {
       "slug": "other",
       "name": "Other",
       "icon": "🧩",
       "desc": "Useful AI tools that don't fit neatly elsewhere.",
-      "intent": "Explore more"
+      "intent": "Explore more",
+      "color": "#475569"
     }
   ]
 }

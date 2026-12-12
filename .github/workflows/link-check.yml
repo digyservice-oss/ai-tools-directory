@@ -1,0 +1,20 @@
+name: Check tool links
+
+# Weekly check that every tool's website still opens. It only reports: broken links are
+# listed in the run summary so you can fix or remove them in the admin panel.
+on:
+  schedule:
+    - cron: "0 5 * * 0"   # Sundays 10:30 AM IST
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/check-links.mjs >> "$GITHUB_STEP_SUMMARY"
