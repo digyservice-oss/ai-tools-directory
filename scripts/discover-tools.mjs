@@ -140,6 +140,7 @@ function categorize(r) {
   return best[0];
 }
 const kindOf = (r, cat) => { const w = words(r); return (KIND[cat] || KIND.other).find(([keys]) => !keys.length || keys.some(k => w.has(k)))[1]; };
+const ACR = new Set(['ai', 'mcp', 'llm', 'rag', 'tts', 'api', 'ui', 'pdf', 'gpt', 'cli', 'ocr', 'sql', 'seo', 'crm', '3d']);
 const prettyName = n => (/[A-Z]/.test(n) ? n : n.split(/[-_]+/).map(x => ACR.has(x) ? x.toUpperCase() : x ? x[0].toUpperCase() + x.slice(1) : x).join(' ')).slice(0, 50);
 const listingUrl = r => (/^https:\/\//.test(r.homepage || '') && !/github\.com\/[^/]+\/?$/.test(r.homepage) ? r.homepage.trim() : r.html_url);
 const fmt = n => Number(n).toLocaleString('en-US');
