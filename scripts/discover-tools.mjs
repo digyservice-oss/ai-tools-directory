@@ -108,8 +108,8 @@ checked.sort((a, b) => b.perDay - a.perDay);
 // ---------- 4. category, tags and fresh listing text ----------
 const CATS = [
   ['voice-music', ['tts', 'text-to-speech', 'speech', 'voice', 'audio', 'music', 'asr', 'whisper', 'transcription', 'speech-to-text', 'podcast', 'song']],
-  ['video', ['video', 'animation', 'avatar', 'lipsync', 'subtitle', 'subtitles', 'clips', 'youtube']],
-  ['design', ['image', 'images', 'diffusion', 'stable-diffusion', 'comfyui', 'design', 'svg', '3d', 'photo', 'upscale', 'art', 'drawing', 'flux']],
+  ['video', ['video', 'ai-video', 'video-generation', 'animation', 'avatar', 'lipsync', 'subtitle', 'subtitles', 'clips', 'youtube']],
+  ['design', ['image', 'images', 'diffusion', 'stable-diffusion', 'comfyui', 'design', 'svg', '3d', 'cad', 'photo', 'upscale', 'art', 'drawing', 'flux']],
   ['finance', ['finance', 'trading', 'stock', 'stocks', 'accounting', 'invoice', 'quant', 'investing', 'budget']],
   ['health', ['health', 'medical', 'fitness', 'mental-health', 'clinical', 'nutrition']],
   ['education', ['education', 'tutor', 'study', 'students', 'teacher', 'flashcards', 'quiz', 'research-assistant', 'arxiv']],
@@ -118,33 +118,37 @@ const CATS = [
   ['coding', ['code', 'coding', 'ide', 'vscode', 'cli', 'devtools', 'developer-tools', 'sdk', 'framework', 'mcp', 'mcp-server', 'copilot', 'programming', 'terminal', 'coding-agent', 'claude-code', 'github']],
   ['ai-assistants-agents', ['agent', 'agents', 'ai-agent', 'ai-agents', 'assistant', 'ai-assistant', 'chatbot', 'autonomous', 'multi-agent', 'browser-use', 'computer-use', 'chat']],
 ];
-const KIND = [
-  [['mcp', 'mcp-server'], 'MCP server that plugs into AI assistants'], [['coding-agent', 'claude-code'], 'AI coding agent'],
-  [['text-to-speech', 'tts'], 'text-to-speech tool'], [['speech-to-text', 'asr', 'transcription', 'whisper'], 'speech-to-text tool'],
-  [['music', 'song'], 'AI music tool'], [['video-generation', 'video'], 'AI video tool'], [['image-generation', 'stable-diffusion', 'diffusion', 'comfyui'], 'image generation tool'],
-  [['rag'], 'tool for chatting with your own documents'], [['browser-use', 'computer-use'], 'agent that works in the browser for you'],
-  [['ai-agent', 'ai-agents', 'agent', 'agents', 'multi-agent'], 'AI agent'], [['chatbot', 'ai-assistant', 'assistant'], 'AI assistant'],
-  [['cli', 'terminal'], 'command-line AI tool'], [['local-llm', 'ollama'], 'tool for running AI models on your own computer'],
-  [['automation', 'workflow'], 'AI automation tool'], [['llm'], 'LLM tool'],
-];
+// Kind of tool, per category: first entry whose keyword matches wins, else the category default.
+const KIND = {
+  'voice-music': [[['text-to-speech', 'tts'], 'text-to-speech tool'], [['speech-to-text', 'asr', 'transcription', 'whisper'], 'speech-to-text tool'], [['music', 'song'], 'AI music tool'], [[], 'AI voice and audio tool']],
+  video: [[['avatar', 'lipsync'], 'AI avatar video tool'], [['subtitle', 'subtitles'], 'AI subtitle tool'], [[], 'AI video tool']],
+  design: [[['3d', 'cad'], 'AI 3D modelling tool'], [['upscale'], 'AI image upscaler'], [['image-generation', 'stable-diffusion', 'diffusion', 'comfyui', 'flux'], 'image generation tool'], [[], 'AI design tool']],
+  finance: [[['trading', 'quant'], 'AI trading research tool'], [['accounting', 'invoice'], 'AI accounting tool'], [[], 'AI finance tool']],
+  health: [[[], 'AI health tool']],
+  education: [[[], 'AI learning tool']],
+  writing: [[['translation', 'translate'], 'AI translation tool'], [[], 'AI writing tool']],
+  business: [[['scraping', 'scraper'], 'AI web scraping tool'], [['meeting'], 'AI meeting assistant'], [['automation', 'workflow'], 'AI automation tool'], [['pdf', 'office', 'excel', 'spreadsheet'], 'AI document tool'], [[], 'AI productivity tool']],
+  coding: [[['coding-agent', 'claude-code'], 'AI coding agent'], [['mcp', 'mcp-server'], 'MCP server that plugs into AI assistants'], [['cli', 'terminal'], 'command-line AI tool'], [[], 'AI developer tool']],
+  'ai-assistants-agents': [[['browser-use', 'computer-use'], 'agent that works in the browser for you'], [['rag'], 'tool for chatting with your own documents'], [['chatbot', 'ai-assistant', 'assistant'], 'AI assistant'], [[], 'AI agent']],
+  lifestyle: [[[], 'AI lifestyle tool']],
+  other: [[['local-llm', 'ollama'], 'tool for running AI models on your own computer'], [['rag'], 'tool for chatting with your own documents'], [[], 'open AI project']],
+};
 const words = r => new Set([...(r.topics || []), ...`${r.name} ${r.description}`.toLowerCase().split(/[^a-z0-9-]+/)]);
 function categorize(r) {
-  const w = words(r); let best = ['other', 0];
-  for (const [slug, keys] of CATS) { const n = keys.filter(k => w.has(k)).length; if (n > best[1]) best = [slug, n]; }
+  const topics = new Set(r.topics || []), w = words(r); let best = ['other', 0];
+  for (const [slug, keys] of CATS) { const n = keys.reduce((s, k) => s + (topics.has(k) ? 2 : w.has(k) ? 1 : 0), 0); if (n > best[1]) best = [slug, n]; }
   return best[0];
 }
-const kindOf = r => { const w = words(r); return (KIND.find(([keys]) => keys.some(k => w.has(k))) || [[], 'AI tool'])[1]; };
-const ACR = new Set(['ai', 'mcp', 'llm', 'rag', 'tts', 'api', 'ui', 'pdf', 'gpt', 'cli', 'ocr', 'sql', 'seo', 'crm', '3d']);
+const kindOf = (r, cat) => { const w = words(r); return (KIND[cat] || KIND.other).find(([keys]) => !keys.length || keys.some(k => w.has(k)))[1]; };
 const prettyName = n => (/[A-Z]/.test(n) ? n : n.split(/[-_]+/).map(x => ACR.has(x) ? x.toUpperCase() : x ? x[0].toUpperCase() + x.slice(1) : x).join(' ')).slice(0, 50);
 const listingUrl = r => (/^https:\/\//.test(r.homepage || '') && !/github\.com\/[^/]+\/?$/.test(r.homepage) ? r.homepage.trim() : r.html_url);
 const fmt = n => Number(n).toLocaleString('en-US');
 function templateListing(r) {
-  const kind = kindOf(r);
-  const a = /^[aeiou]/i.test(kind) ? 'An' : 'A';
+  const category = categorize(r), kind = kindOf(r, category);
   return {
     name: prettyName(r.name),
-    short: `${a} free, open-source ${kind}. ${r.language ? `Built in ${r.language}, with` : 'It has'} ${fmt(r.stargazers_count)} stars on GitHub.`.slice(0, 160),
-    category: categorize(r),
+    short: `A free, open-source ${kind}. ${r.language ? `Built in ${r.language}, with` : 'It has'} ${fmt(r.stargazers_count)} stars on GitHub.`.slice(0, 160),
+    category,
     tags: [...new Set([...(r.topics || []).filter(t => t.length <= 20 && !blockRe.test(t)).slice(0, 4), 'open-source'])],
   };
 }
