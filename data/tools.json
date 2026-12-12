@@ -4714,6 +4714,132 @@
         "compare"
       ],
       "added": "2026-12-12"
+    },
+    {
+      "slug": "sculta",
+      "name": "Sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "category": "design",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "A free, open-source AI 3D modelling tool. Built in Rust, with 19,407 stars on GitHub.",
+      "tags": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "open-source"
+      ],
+      "added": "2026-12-12",
+      "source": "github-discovery",
+      "github": "wrong-nebula/sculta",
+      "stars": 19407
+    },
+    {
+      "slug": "artex",
+      "name": "ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "category": "ai-assistants-agents",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "A free, open-source AI agent. Built in Go, with 39,058 stars on GitHub.",
+      "tags": [
+        "ai",
+        "ai-agents",
+        "artex",
+        "autonomous-agents",
+        "open-source"
+      ],
+      "added": "2026-12-12",
+      "source": "github-discovery",
+      "github": "BaaRai/ARTEX",
+      "stars": 39058
+    },
+    {
+      "slug": "magpie",
+      "name": "Magpie",
+      "url": "https://usemagpie.ai",
+      "category": "coding",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "A free, open-source AI coding agent. Built in Go, with 48,138 stars on GitHub.",
+      "tags": [
+        "ai-agents",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "open-source"
+      ],
+      "added": "2026-12-12",
+      "source": "github-discovery",
+      "github": "yetone/magpie",
+      "stars": 48138
+    },
+    {
+      "slug": "freehand",
+      "name": "FreeHand",
+      "url": "https://microsoft.github.io/FreeHand/",
+      "category": "coding",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "A free, open-source AI coding agent. Built in Python, with 10,918 stars on GitHub.",
+      "tags": [
+        "agent-harness",
+        "agentopt",
+        "ai-agents",
+        "cli",
+        "open-source"
+      ],
+      "added": "2026-12-12",
+      "source": "github-discovery",
+      "github": "microsoft/FreeHand",
+      "stars": 10918
+    },
+    {
+      "slug": "rea-video",
+      "name": "Rea Video",
+      "url": "https://www.reavideo.ai/",
+      "category": "video",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "A free, open-source AI subtitle tool. Built in Python, with 18,470 stars on GitHub.",
+      "tags": [
+        "agent-skills",
+        "ai-video",
+        "aigc-detection",
+        "claude-code",
+        "open-source"
+      ],
+      "added": "2026-12-12",
+      "source": "github-discovery",
+      "github": "JuneYaooo/rea-video",
+      "stars": 18470
+    },
+    {
+      "slug": "llm-asm",
+      "name": "Llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "category": "other",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "A free, open-source open AI project. Built in Assembly, with 7,130 stars on GitHub.",
+      "tags": [
+        "assembly",
+        "avx2",
+        "bare-metal",
+        "gpu",
+        "open-source"
+      ],
+      "added": "2026-12-12",
+      "source": "github-discovery",
+      "github": "alesha-pro/llm.asm",
+      "stars": 7130
     }
   ]
 }
