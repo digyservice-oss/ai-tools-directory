@@ -131,7 +131,7 @@ const KIND = {
   coding: [[['coding-agent', 'claude-code'], 'AI coding agent'], [['mcp', 'mcp-server'], 'MCP server that plugs into AI assistants'], [['cli', 'terminal'], 'command-line AI tool'], [[], 'AI developer tool']],
   'ai-assistants-agents': [[['browser-use', 'computer-use'], 'agent that works in the browser for you'], [['rag'], 'tool for chatting with your own documents'], [['chatbot', 'ai-assistant', 'assistant'], 'AI assistant'], [[], 'AI agent']],
   lifestyle: [[[], 'AI lifestyle tool']],
-  other: [[['local-llm', 'ollama'], 'tool for running AI models on your own computer'], [['rag'], 'tool for chatting with your own documents'], [[], 'open AI project']],
+  other: [[['local-llm', 'ollama'], 'tool for running AI models on your own computer'], [['rag'], 'tool for chatting with your own documents'], [[], 'AI project']],
 };
 const words = r => new Set([...(r.topics || []), ...`${r.name} ${r.description}`.toLowerCase().split(/[^a-z0-9-]+/)]);
 function categorize(r) {

@@ -7,8 +7,6 @@ on:
   schedule:
     - cron: "45 1 * * *"   # 7:15 AM IST every day
   workflow_dispatch:
-  push:   # TEMP for the first test run on this branch
-    branches: [claude/github-tool-discovery]
 
 permissions:
   contents: write
@@ -20,7 +18,6 @@ concurrency:
 
 jobs:
   discover:
-    if: github.event_name != 'push' || contains(github.event.head_commit.message, '[discover]')
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -43,5 +40,5 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m "Discover new AI tools on GitHub"
             git pull --rebase && git push
-            if [ "${{ github.ref_name }}" = "main" ]; then gh workflow run site.yml; fi
+            gh workflow run site.yml
           fi
