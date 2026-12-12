@@ -7,20 +7,21 @@ import fs from 'node:fs';
 const tools = JSON.parse(fs.readFileSync(new URL('../data/tools.json', import.meta.url))).tools;
 const UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36';
 const host = u => { try { return new URL(u).hostname.replace(/^www\./, '').split('.').slice(-2).join('.'); } catch { return ''; } };
-const DEAD_WORDS = /(has shut down|is shutting down|we('| a)re shutting down|has been discontinued|is no longer available|no longer operating|sunsetting|has been sunset|we have closed|domain (is )?for sale|buy this domain|this domain may be for sale|parked free|hugedomains|dan\.com|sedo)/i;
+const DEAD_WORDS = /(shut(ting)? down|shutdown|discontinu|sunset|no longer (available|operating|supported|accepting|offered)|closing down|wind(ing)? down|end of life|we have closed|acquired by|domain (is )?for sale|buy this domain|may be for sale|parked free|hugedomains)/i;
 async function check(t) {
   try {
     const res = await fetch(t.url, { redirect: 'follow', headers: { 'User-Agent': UA, Accept: 'text/html,*/*' }, signal: AbortSignal.timeout(25000) });
     const html = (await res.text().catch(() => '')).slice(0, 200000);
     const title = (html.match(/<title[^>]*>([^<]{0,140})/i) || [])[1]?.replace(/\s+/g, ' ').trim() || '';
     const moved = host(res.url) && host(res.url) !== host(t.url);
-    const dead = DEAD_WORDS.test(html.replace(/<script[\s\S]*?<\/script>/gi, ''));
+    const text = html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+    const m = text.match(DEAD_WORDS); const dead = !!m; const snippet = m ? text.slice(Math.max(0, m.index - 90), m.index + 90) : '';
     let verdict = 'ok';
     if ([401, 403, 429].includes(res.status)) verdict = 'blocked-bot';
     else if (res.status >= 400) verdict = 'broken';
     else if (dead) verdict = 'maybe-dead';
     else if (moved) verdict = 'moved';
-    return { status: res.status, final: res.url, title, verdict };
+    return { status: res.status, final: res.url, title, verdict, snippet };
   } catch (e) { return { status: e.cause?.code || e.name, final: '', title: '', verdict: 'broken' }; }
 }
 const rows = [];
