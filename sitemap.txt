@@ -333,6 +333,12 @@ https://tools.zapplink.in/tool/magpie/
 https://tools.zapplink.in/tool/freehand/
 https://tools.zapplink.in/tool/rea-video/
 https://tools.zapplink.in/tool/llm-asm/
+https://tools.zapplink.in/tool/game-anything/
+https://tools.zapplink.in/tool/opengame/
+https://tools.zapplink.in/tool/lemo-opuscar/
+https://tools.zapplink.in/tool/fast-anything/
+https://tools.zapplink.in/tool/elephant-goldfish-model/
+https://tools.zapplink.in/tool/mika/
 https://tools.zapplink.in/agents/
 https://tools.zapplink.in/agents/research/
 https://tools.zapplink.in/agents/leads-sales/
