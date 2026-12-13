@@ -4734,7 +4734,7 @@
       "added": "2026-12-12",
       "source": "github-discovery",
       "github": "wrong-nebula/sculta",
-      "stars": 21455
+      "stars": 22446
     },
     {
       "slug": "artex",
@@ -4755,7 +4755,7 @@
       "added": "2026-12-12",
       "source": "github-discovery",
       "github": "BaaRai/ARTEX",
-      "stars": 39661
+      "stars": 39883
     },
     {
       "slug": "magpie",
@@ -4776,7 +4776,7 @@
       "added": "2026-12-12",
       "source": "github-discovery",
       "github": "yetone/magpie",
-      "stars": 48251
+      "stars": 48329
     },
     {
       "slug": "freehand",
@@ -4797,7 +4797,7 @@
       "added": "2026-12-12",
       "source": "github-discovery",
       "github": "microsoft/FreeHand",
-      "stars": 11110
+      "stars": 11223
     },
     {
       "slug": "rea-video",
@@ -4818,7 +4818,7 @@
       "added": "2026-12-12",
       "source": "github-discovery",
       "github": "JuneYaooo/rea-video",
-      "stars": 18643
+      "stars": 18717
     },
     {
       "slug": "llm-asm",
@@ -4839,7 +4839,7 @@
       "added": "2026-12-12",
       "source": "github-discovery",
       "github": "alesha-pro/llm.asm",
-      "stars": 7231
+      "stars": 7262
     },
     {
       "slug": "game-anything",
@@ -4860,7 +4860,7 @@
       "added": "2026-12-13",
       "source": "github-discovery",
       "github": "HKUDS/Game-Anything",
-      "stars": 6721
+      "stars": 6893
     },
     {
       "slug": "opengame",
@@ -4881,7 +4881,7 @@
       "added": "2026-12-13",
       "source": "github-discovery",
       "github": "nexu-io/opengame",
-      "stars": 6796
+      "stars": 6813
     },
     {
       "slug": "lemo-opuscar",
@@ -4902,7 +4902,7 @@
       "added": "2026-12-13",
       "source": "github-discovery",
       "github": "lemomo-ai/lemo-opuscar",
-      "stars": 29081
+      "stars": 29187
     },
     {
       "slug": "fast-anything",
@@ -4923,7 +4923,7 @@
       "added": "2026-12-13",
       "source": "github-discovery",
       "github": "EL4CTEO/fast-anything",
-      "stars": 7397
+      "stars": 7424
     },
     {
       "slug": "elephant-goldfish-model",
@@ -4944,7 +4944,7 @@
       "added": "2026-12-13",
       "source": "github-discovery",
       "github": "google/elephant-goldfish-model",
-      "stars": 26981
+      "stars": 27006
     },
     {
       "slug": "mika",
@@ -4965,7 +4965,133 @@
       "added": "2026-12-13",
       "source": "github-discovery",
       "github": "wangzan101/Mika",
-      "stars": 11336
+      "stars": 11346
+    },
+    {
+      "slug": "f-ck-data-brokers",
+      "name": "F Ck Data Brokers",
+      "url": "https://agent.garrettstimpson.ca/remove",
+      "category": "coding",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "A free, open-source MCP server that plugs into AI assistants. Built in Python, with 5,531 stars on GitHub.",
+      "tags": [
+        "ccpa",
+        "cli",
+        "data-brokers",
+        "data-deletion",
+        "open-source"
+      ],
+      "added": "2026-12-13",
+      "source": "github-discovery",
+      "github": "gary23w/f-ck_data_brokers",
+      "stars": 5531
+    },
+    {
+      "slug": "soduwork",
+      "name": "SoduWork",
+      "url": "https://www.soduwork.ai",
+      "category": "ai-assistants-agents",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "A free, open-source AI agent. Built in JavaScript, with 10,520 stars on GitHub.",
+      "tags": [
+        "agent-harness",
+        "agent-orchestration",
+        "agent-workflows",
+        "ai-agents",
+        "open-source"
+      ],
+      "added": "2026-12-13",
+      "source": "github-discovery",
+      "github": "mdiri-ai/SoduWork",
+      "stars": 10520
+    },
+    {
+      "slug": "agy-fast",
+      "name": "Agy Fast",
+      "url": "https://github.com/INK-Q/agy-fast",
+      "category": "coding",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "A free, open-source AI coding agent. Built in TypeScript, with 5,552 stars on GitHub.",
+      "tags": [
+        "ai-agent",
+        "ai-coding",
+        "antigravity",
+        "antigravity-cli",
+        "open-source"
+      ],
+      "added": "2026-12-13",
+      "source": "github-discovery",
+      "github": "INK-Q/agy-fast",
+      "stars": 5552
+    },
+    {
+      "slug": "linger",
+      "name": "Linger",
+      "url": "https://heylinger.com",
+      "category": "ai-assistants-agents",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "A free, open-source AI agent. Built in TypeScript, with 6,795 stars on GitHub.",
+      "tags": [
+        "agent-teams",
+        "ai-agent",
+        "desktop-app",
+        "local-ai",
+        "open-source"
+      ],
+      "added": "2026-12-13",
+      "source": "github-discovery",
+      "github": "simplexai-labs/linger",
+      "stars": 6795
+    },
+    {
+      "slug": "bla",
+      "name": "Bla",
+      "url": "https://bla.tools",
+      "category": "coding",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "A free, open-source AI coding agent. Built in TypeScript, with 8,767 stars on GitHub.",
+      "tags": [
+        "adversarial-ai",
+        "ai-security",
+        "android-security",
+        "binary-protection",
+        "open-source"
+      ],
+      "added": "2026-12-13",
+      "source": "github-discovery",
+      "github": "qybaihe/bla",
+      "stars": 8767
+    },
+    {
+      "slug": "exact",
+      "name": "Exact",
+      "url": "https://github.com/expo/exact",
+      "category": "ai-assistants-agents",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "A free, open-source AI agent. Built in Rust, with 6,153 stars on GitHub.",
+      "tags": [
+        "ai-agents",
+        "appkit",
+        "coding-agents",
+        "cross-platform",
+        "open-source"
+      ],
+      "added": "2026-12-13",
+      "source": "github-discovery",
+      "github": "expo/exact",
+      "stars": 6153
     }
   ]
 }

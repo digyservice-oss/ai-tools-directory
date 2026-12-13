@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T09:46:46.742Z",
+  "updated": "2026-12-13T15:01:36.077Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -100,19 +100,64 @@
       "status": "added",
       "slug": "mika",
       "at": "2026-12-13"
+    },
+    "onehumanbeing/esp32-iphone-agent": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-13"
+    },
+    "51bodila/all-uncensored-ai": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-13"
+    },
+    "arekejoker/qwen21-nsfw-pose-skill": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-13"
+    },
+    "gary23w/f-ck_data_brokers": {
+      "status": "added",
+      "slug": "f-ck-data-brokers",
+      "at": "2026-12-13"
+    },
+    "mdiri-ai/soduwork": {
+      "status": "added",
+      "slug": "soduwork",
+      "at": "2026-12-13"
+    },
+    "ink-q/agy-fast": {
+      "status": "added",
+      "slug": "agy-fast",
+      "at": "2026-12-13"
+    },
+    "simplexai-labs/linger": {
+      "status": "added",
+      "slug": "linger",
+      "at": "2026-12-13"
+    },
+    "qybaihe/bla": {
+      "status": "added",
+      "slug": "bla",
+      "at": "2026-12-13"
+    },
+    "expo/exact": {
+      "status": "added",
+      "slug": "exact",
+      "at": "2026-12-13"
     }
   },
   "lastRun": {
-    "at": "2026-12-13T09:46:46.742Z",
-    "searched": 470,
+    "at": "2026-12-13T15:01:36.077Z",
+    "searched": 466,
     "candidates": 24,
     "added": [
-      "Game-Anything (HKUDS/Game-Anything, ai-assistants-agents)",
-      "Opengame (nexu-io/opengame, coding)",
-      "Lemo Opuscar (lemomo-ai/lemo-opuscar, video)",
-      "Fast Anything (EL4CTEO/fast-anything, coding)",
-      "Elephant Goldfish Model (google/elephant-goldfish-model, ai-assistants-agents)",
-      "Mika (wangzan101/Mika, ai-assistants-agents)"
+      "F Ck Data Brokers (gary23w/f-ck_data_brokers, coding)",
+      "SoduWork (mdiri-ai/SoduWork, ai-assistants-agents)",
+      "Agy Fast (INK-Q/agy-fast, coding)",
+      "Linger (simplexai-labs/linger, ai-assistants-agents)",
+      "Bla (qybaihe/bla, coding)",
+      "Exact (expo/exact, ai-assistants-agents)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
