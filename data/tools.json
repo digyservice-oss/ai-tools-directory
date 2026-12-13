@@ -4734,7 +4734,7 @@
       "added": "2026-12-12",
       "source": "github-discovery",
       "github": "wrong-nebula/sculta",
-      "stars": 19407
+      "stars": 21455
     },
     {
       "slug": "artex",
@@ -4755,7 +4755,7 @@
       "added": "2026-12-12",
       "source": "github-discovery",
       "github": "BaaRai/ARTEX",
-      "stars": 39058
+      "stars": 39661
     },
     {
       "slug": "magpie",
@@ -4776,7 +4776,7 @@
       "added": "2026-12-12",
       "source": "github-discovery",
       "github": "yetone/magpie",
-      "stars": 48138
+      "stars": 48251
     },
     {
       "slug": "freehand",
@@ -4797,7 +4797,7 @@
       "added": "2026-12-12",
       "source": "github-discovery",
       "github": "microsoft/FreeHand",
-      "stars": 10918
+      "stars": 11110
     },
     {
       "slug": "rea-video",
@@ -4818,7 +4818,7 @@
       "added": "2026-12-12",
       "source": "github-discovery",
       "github": "JuneYaooo/rea-video",
-      "stars": 18470
+      "stars": 18643
     },
     {
       "slug": "llm-asm",
@@ -4839,7 +4839,133 @@
       "added": "2026-12-12",
       "source": "github-discovery",
       "github": "alesha-pro/llm.asm",
-      "stars": 7130
+      "stars": 7231
+    },
+    {
+      "slug": "game-anything",
+      "name": "Game-Anything",
+      "url": "https://agx.cool",
+      "category": "ai-assistants-agents",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "A free, open-source AI agent. Built in JavaScript, with 6,721 stars on GitHub.",
+      "tags": [
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech",
+        "open-source"
+      ],
+      "added": "2026-12-13",
+      "source": "github-discovery",
+      "github": "HKUDS/Game-Anything",
+      "stars": 6721
+    },
+    {
+      "slug": "opengame",
+      "name": "Opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "category": "coding",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "A free, open-source AI coding agent. Built in TypeScript, with 6,796 stars on GitHub.",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "ai-game-generator",
+        "claude-code",
+        "open-source"
+      ],
+      "added": "2026-12-13",
+      "source": "github-discovery",
+      "github": "nexu-io/opengame",
+      "stars": 6796
+    },
+    {
+      "slug": "lemo-opuscar",
+      "name": "Lemo Opuscar",
+      "url": "https://lemomo-ai.github.io/lemo-opuscar/",
+      "category": "video",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "A free, open-source AI video tool. Built in JavaScript, with 29,081 stars on GitHub.",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "ai-short-film",
+        "ai-video",
+        "open-source"
+      ],
+      "added": "2026-12-13",
+      "source": "github-discovery",
+      "github": "lemomo-ai/lemo-opuscar",
+      "stars": 29081
+    },
+    {
+      "slug": "fast-anything",
+      "name": "Fast Anything",
+      "url": "https://fastanything.com",
+      "category": "coding",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "A free, open-source AI coding agent. Built in Rust, with 7,397 stars on GitHub.",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "claude-code-plugin",
+        "open-source"
+      ],
+      "added": "2026-12-13",
+      "source": "github-discovery",
+      "github": "EL4CTEO/fast-anything",
+      "stars": 7397
+    },
+    {
+      "slug": "elephant-goldfish-model",
+      "name": "Elephant Goldfish Model",
+      "url": "https://egm.dev",
+      "category": "ai-assistants-agents",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "A free, open-source AI agent. Built in Python, with 26,981 stars on GitHub.",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "antigravity",
+        "claude-code",
+        "open-source"
+      ],
+      "added": "2026-12-13",
+      "source": "github-discovery",
+      "github": "google/elephant-goldfish-model",
+      "stars": 26981
+    },
+    {
+      "slug": "mika",
+      "name": "Mika",
+      "url": "https://mikaphone.com",
+      "category": "ai-assistants-agents",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "A free, open-source AI agent. Built in Kotlin, with 11,336 stars on GitHub.",
+      "tags": [
+        "accessibility",
+        "ai-agent",
+        "android",
+        "automation",
+        "open-source"
+      ],
+      "added": "2026-12-13",
+      "source": "github-discovery",
+      "github": "wangzan101/Mika",
+      "stars": 11336
     }
   ]
 }
