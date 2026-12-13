@@ -264,6 +264,13 @@ collections:
               - {label: Include forks, name: includeForks, widget: boolean}
               - {label: Max repos shown, name: maxRepos, widget: number}
               - {label: "Show NEW for this many days", name: newDays, widget: number}
+          - label: Hostinger copy of the site (updated after every build)
+            name: hostingerMirror
+            widget: object
+            fields:
+              - {label: Switched on, name: enabled, widget: boolean}
+              - {label: "Full address on Hostinger (e.g. https://tools.zapplink.in)", name: url, widget: string}
+              - {label: "Branch Hostinger deploys from", name: branch, widget: string}
           - label: GitHub tool discovery (adds new AI tools from GitHub by itself)
             name: githubDiscovery
             widget: object
