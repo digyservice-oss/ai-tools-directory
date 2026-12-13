@@ -1,0 +1,13 @@
+# Used only on the Hostinger copy (see .github/workflows/site.yml).
+# Turning the rewrite engine on here stops a parent WordPress .htaccess from
+# sending this site's pages to WordPress.
+RewriteEngine On
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+Options -Indexes
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.(css|js|svg|png|jpg|jpeg|webp|woff2?)$">
+    Header set Cache-Control "public, max-age=86400"
+  </FilesMatch>
+</IfModule>

@@ -61,6 +61,40 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         if: steps.pages.outcome == 'success'
         with: { path: dist }
+      # Second copy for Hostinger (site.config.json > hostingerMirror). It is built for the
+      # subdomain's own address and pushed to its own branch; Hostinger's Git auto-deploy
+      # pulls that branch on every push. No FTP password or other secret is needed.
+      - name: Build copy for Hostinger
+        id: hmirror
+        run: |
+          URL=$(node -e "const h=require('./site.config.json').hostingerMirror||{};process.stdout.write(h.enabled&&h.url?h.url.replace(/\/$/,''):'')")
+          BRANCH=$(node -e "process.stdout.write((require('./site.config.json').hostingerMirror||{}).branch||'hostinger-site')")
+          echo "url=$URL" >> "$GITHUB_OUTPUT"
+          echo "branch=$BRANCH" >> "$GITHUB_OUTPUT"
+          if [ -z "$URL" ]; then echo "Hostinger copy is switched off."; exit 0; fi
+          BASE_PATH="" SITE_URL="$URL" node scripts/build.mjs
+          cp scripts/hostinger.htaccess dist/.htaccess
+      - name: Push Hostinger copy to its branch
+        if: steps.hmirror.outputs.url != ''
+        env:
+          BRANCH: ${{ steps.hmirror.outputs.branch }}
+          REMOTE: https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
+        run: |
+          OUT="$RUNNER_TEMP/hostinger-site"
+          if git ls-remote --exit-code --heads "$REMOTE" "$BRANCH" >/dev/null; then
+            git clone -q --depth 1 -b "$BRANCH" "$REMOTE" "$OUT"
+          else
+            mkdir -p "$OUT" && git -C "$OUT" init -q -b "$BRANCH" && git -C "$OUT" remote add origin "$REMOTE"
+          fi
+          find "$OUT" -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -a dist/. "$OUT"/
+          cd "$OUT"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Hostinger copy unchanged."; exit 0; fi
+          git commit -qm "Site build for ${{ steps.hmirror.outputs.url }} from ${GITHUB_SHA::7}"
+          git push -q origin "$BRANCH"
 
   deploy:
     needs: build

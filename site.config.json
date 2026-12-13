@@ -308,6 +308,11 @@
     "maxRepos": 60,
     "newDays": 7
   },
+  "hostingerMirror": {
+    "enabled": true,
+    "url": "https://tools.zapplink.in",
+    "branch": "hostinger-site"
+  },
   "githubDiscovery": {
     "enabled": true,
     "topics": [
