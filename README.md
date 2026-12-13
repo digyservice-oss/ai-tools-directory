@@ -69,6 +69,14 @@ Listings are written fresh. With an `ANTHROPIC_API_KEY` repository secret, Claud
 3. Run the "Scan GitHub and deploy site" workflow once (Actions tab). Until Pages is on, the hourly scans still run and only the deploy step is skipped.
 4. Optional: set a repository variable `SITE_URL` if you use a custom domain.
 
+## Hostinger copy (tools.zapplink.in)
+
+Every site build also makes a copy for the address in `site.config.json > hostingerMirror`
+(or the admin panel's "Hostinger copy" setting) and pushes it to the `hostinger-site` branch.
+Hostinger's Git auto-deploy for the subdomain pulls that branch on every push, so new tools and
+QR codes reach the Hostinger copy by themselves. No FTP password or GitHub secret is used.
+Switch it off with `"enabled": false`.
+
 ## Run locally
 ```bash
 npm install
@@ -82,11 +90,3 @@ npx serve dist
 - `.github/workflows/add-tool.yml`: add the `approved` label to a "Submit an AI tool" issue and the tool is published.
 - `.github/workflows/link-check.yml`: every Sunday, checks every tool link and lists broken ones in the run summary.
 - `.github/workflows/growth-agents.yml`: the growth agent team, see [agents/README.md](agents/README.md).
-
-## Hostinger copy (tools.zapplink.in)
-
-Every site build also makes a copy for the address in `site.config.json > hostingerMirror`
-(or the admin panel's "Hostinger copy" setting) and pushes it to the `hostinger-site` branch.
-Hostinger's Git auto-deploy for the subdomain pulls that branch on every push, so new tools and
-QR codes reach the Hostinger copy by themselves. No FTP password or GitHub secret is used.
-Switch it off with `"enabled": false`.
