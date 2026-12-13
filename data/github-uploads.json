@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T12:30:52.317Z",
+  "updated": "2026-12-13T13:34:03.403Z",
   "watch": [
     "digyservice-oss"
   ],
@@ -32,14 +32,14 @@
         "web-utilities"
       ],
       "created_at": "2026-12-07T01:10:01Z",
-      "pushed_at": "2026-12-13T12:30:22Z",
+      "pushed_at": "2026-12-13T12:30:57Z",
       "release": null,
       "first_seen": "2026-12-12T22:34:54.444Z",
       "qr_png": "ai-tools-directory.png",
       "qr_svg": "ai-tools-directory.svg",
       "card": "ai-tools-directory.png",
       "is_new": true,
-      "sig": "da56c1101c7a"
+      "sig": "1727c7bb4b3b"
     },
     {
       "full_name": "digyservice-oss/bolibridge",
