@@ -1,0 +1,19 @@
+{
+  "name": "tally-ledgers",
+  "mode": "api",
+  "source": { "type": "excel", "path": "../demo/customers.xlsx", "sheet": "Customers" },
+  "keyColumn": "Customer ID",
+  "required": ["Full Name"],
+  "retries": 1,
+  "env": { "TALLY_URL": "http://localhost:9000", "TALLY_COMPANY": "My Company" },
+  "perRow": {
+    "steps": [
+      {
+        "action": "http", "method": "POST", "url": "{{env.TALLY_URL}}",
+        "bodyType": "xml", "bodyFile": "../templates/tally-ledger.xml",
+        "failIfMatches": ["<LINEERROR>", "<ERRORS>[1-9]"],
+        "capture": [{ "as": "Created", "regex": "<CREATED>(\\d+)</CREATED>" }]
+      }
+    ]
+  }
+}

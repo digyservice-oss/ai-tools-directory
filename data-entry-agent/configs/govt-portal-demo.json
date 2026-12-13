@@ -1,0 +1,41 @@
+{
+  "name": "govt-portal-demo",
+  "source": { "type": "excel", "path": "../demo/customers.xlsx", "sheet": "Customers" },
+  "keyColumn": "Customer ID",
+  "required": ["Full Name", "Mobile"],
+  "retries": 1,
+  "delayBetweenRowsMs": 1500,
+  "env": { "PORTAL_USER": "demo", "PORTAL_PASS": "demo123" },
+  "browser": { "headless": false, "userDataDir": "../runs/govt-portal-demo/browser-profile" },
+  "login": {
+    "alreadyLoggedIn": { "url": "../demo/form.html?portal=1", "selector": "#fullName" },
+    "steps": [
+      { "action": "goto", "url": "../demo/login.html" },
+      { "action": "fill", "selector": "#user", "value": "{{env.PORTAL_USER}}" },
+      { "action": "fill", "selector": "#pass", "value": "{{env.PORTAL_PASS}}", "secret": true },
+      { "action": "pause", "message": "Browser mein captcha type karein (Login mat dabayein)" },
+      { "action": "click", "selector": "#login" }
+    ],
+    "success": { "selector": "#fullName", "errorSelector": "#error", "timeout": 10000 }
+  },
+  "perRow": {
+    "steps": [
+      { "action": "goto", "url": "../demo/form.html?portal=1" },
+      { "action": "fill", "label": "Full Name", "value": "{{Full Name|upper}}" },
+      { "action": "fill", "selector": "#mobile", "value": "{{Mobile|digits}}" },
+      { "action": "fill", "selector": "#email", "value": "{{Email|lower}}" },
+      { "action": "fill", "selector": "#dob", "value": "{{DOB|date:YYYY-MM-DD}}" },
+      { "action": "radio", "name": "gender", "value": "{{Gender}}" },
+      { "action": "select", "selector": "#state", "value": "{{State}}" },
+      { "action": "select", "selector": "#business", "value": "{{Business}}" },
+      { "action": "fill", "selector": "#address", "value": "{{Address}}" },
+      { "action": "check", "selector": "#gst", "value": "{{GST}}" },
+      { "action": "check", "selector": "#agree" },
+      { "action": "click", "selector": "#submit" },
+      { "action": "wait", "selector": "#success, #error:not(:empty)", "timeout": 8000 },
+      { "action": "capture", "selector": "#refNo", "as": "Application No" },
+      { "action": "screenshot", "as": "receipt" }
+    ],
+    "success": { "selector": "#success", "errorSelector": "#error", "timeout": 8000 }
+  }
+}

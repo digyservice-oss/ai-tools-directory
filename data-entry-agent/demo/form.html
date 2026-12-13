@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demo Registration Form</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header>Demo Business Registration Portal<small>Practice form for the Data Entry Agent</small></header>
+<main><div class="card">
+  <h1>New Customer Registration</h1>
+  <form id="f" novalidate>
+    <div class="grid">
+      <div><label for="fullName">Full Name *</label><input type="text" id="fullName" name="fullName" placeholder="As per Aadhaar"></div>
+      <div><label for="mobile">Mobile Number *</label><input type="tel" id="mobile" name="mobile" placeholder="10 digit mobile"></div>
+      <div><label for="email">Email</label><input type="email" id="email" name="email"></div>
+      <div><label for="dob">Date of Birth</label><input type="date" id="dob" name="dob"></div>
+      <div class="full"><label>Gender</label><div class="inline">
+        <label><input type="radio" name="gender" value="Male"> Male</label>
+        <label><input type="radio" name="gender" value="Female"> Female</label>
+        <label><input type="radio" name="gender" value="Other"> Other</label></div></div>
+      <div><label for="state">State *</label><select id="state" name="state">
+        <option value="">-- Select --</option><option value="BR">Bihar</option><option value="DL">Delhi</option>
+        <option value="MH">Maharashtra</option><option value="UP">Uttar Pradesh</option><option value="KA">Karnataka</option>
+        <option value="WB">West Bengal</option></select></div>
+      <div><label for="business">Business Type</label><select id="business" name="business">
+        <option value="">-- Select --</option><option>Retail Shop</option><option>Manufacturing</option><option>Services</option><option>Trading</option></select></div>
+      <div class="full"><label for="address">Address</label><textarea id="address" name="address"></textarea></div>
+      <div class="full inline"><label><input type="checkbox" id="gst" name="gst"> GST registered</label></div>
+      <div class="full inline"><label><input type="checkbox" id="agree" name="agree"> I confirm the details are correct *</label></div>
+    </div>
+    <div class="err" id="error" role="alert"></div>
+    <p><button type="submit" id="submit">Submit Application</button></p>
+  </form>
+  <div id="success" class="ok" hidden><b>Application submitted successfully.</b><br>Reference No: <span id="refNo"></span>
+    <p><a href="form.html">+ New entry</a></p></div>
+</div>
+<div class="card" style="margin-top:16px"><h1>Submitted entries (this browser)</h1><table id="list"><thead><tr><th>Ref</th><th>Name</th><th>Mobile</th><th>State</th></tr></thead><tbody></tbody></table></div>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const KEY = 'demo-entries';
+const list = () => JSON.parse(localStorage.getItem(KEY) || '[]');
+function draw(){ $('list').tBodies[0].innerHTML = list().map(e => `<tr><td>${e.ref}</td><td>${e.fullName}</td><td>${e.mobile}</td><td>${e.state}</td></tr>`).join(''); }
+draw();
+if (new URLSearchParams(location.search).has('portal') && !sessionStorage.getItem('demo-login')) location.href = 'login.html';
+$('f').addEventListener('submit', ev => {
+  ev.preventDefault();
+  const d = Object.fromEntries(new FormData($('f')));
+  const errs = [];
+  if (!d.fullName?.trim()) errs.push('Full Name is required');
+  if (!/^[6-9]\d{9}$/.test(d.mobile || '')) errs.push('Enter a valid 10 digit mobile number');
+  if (d.email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)) errs.push('Email is not valid');
+  if (!d.state) errs.push('Select a State');
+  if (!$('agree').checked) errs.push('Please tick the confirmation box');
+  if (list().some(e => e.mobile === d.mobile)) errs.push('This mobile number is already registered');
+  if (errs.length) { $('error').textContent = errs.join(' · '); return; }
+  $('submit').disabled = true; $('submit').textContent = 'Submitting…';
+  setTimeout(() => {   // pretend server delay
+    const ref = 'APP-' + Date.now().toString().slice(-6) + Math.floor(Math.random()*90+10);
+    localStorage.setItem(KEY, JSON.stringify([...list(), { ref, ...d }]));
+    $('f').hidden = true; $('refNo').textContent = ref; $('success').hidden = false; draw();
+  }, 600);
+});
+</script>
+</body></html>

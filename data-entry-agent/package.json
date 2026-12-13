@@ -1,0 +1,21 @@
+{
+  "name": "data-entry-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reads rows from CSV / Excel / Google Sheet and types them into any web form with Playwright. Tracks done / failed rows and resumes.",
+  "bin": {
+    "data-entry-agent": "src/agent.mjs"
+  },
+  "scripts": {
+    "dashboard": "node src/dashboard.mjs",
+    "start": "node src/agent.mjs",
+    "demo": "node src/agent.mjs --config configs/demo-csv.json",
+    "demo:excel": "node src/agent.mjs --config configs/demo-excel.json",
+    "setup": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "playwright": "^1.50.0"
+  }
+}
