@@ -4734,7 +4734,7 @@
       "added": "2026-12-12",
       "source": "github-discovery",
       "github": "wrong-nebula/sculta",
-      "stars": 22446
+      "stars": 23625
     },
     {
       "slug": "artex",
@@ -4755,7 +4755,7 @@
       "added": "2026-12-12",
       "source": "github-discovery",
       "github": "BaaRai/ARTEX",
-      "stars": 39883
+      "stars": 40390
     },
     {
       "slug": "magpie",
@@ -4776,7 +4776,7 @@
       "added": "2026-12-12",
       "source": "github-discovery",
       "github": "yetone/magpie",
-      "stars": 48329
+      "stars": 48431
     },
     {
       "slug": "freehand",
@@ -4797,7 +4797,7 @@
       "added": "2026-12-12",
       "source": "github-discovery",
       "github": "microsoft/FreeHand",
-      "stars": 11223
+      "stars": 11375
     },
     {
       "slug": "rea-video",
@@ -4818,7 +4818,7 @@
       "added": "2026-12-12",
       "source": "github-discovery",
       "github": "JuneYaooo/rea-video",
-      "stars": 18717
+      "stars": 18846
     },
     {
       "slug": "llm-asm",
@@ -4839,7 +4839,7 @@
       "added": "2026-12-12",
       "source": "github-discovery",
       "github": "alesha-pro/llm.asm",
-      "stars": 7262
+      "stars": 7539
     },
     {
       "slug": "game-anything",
@@ -4860,7 +4860,7 @@
       "added": "2026-12-13",
       "source": "github-discovery",
       "github": "HKUDS/Game-Anything",
-      "stars": 6893
+      "stars": 7053
     },
     {
       "slug": "opengame",
@@ -4881,7 +4881,7 @@
       "added": "2026-12-13",
       "source": "github-discovery",
       "github": "nexu-io/opengame",
-      "stars": 6813
+      "stars": 6837
     },
     {
       "slug": "lemo-opuscar",
@@ -4902,7 +4902,7 @@
       "added": "2026-12-13",
       "source": "github-discovery",
       "github": "lemomo-ai/lemo-opuscar",
-      "stars": 29187
+      "stars": 29419
     },
     {
       "slug": "fast-anything",
@@ -4923,7 +4923,7 @@
       "added": "2026-12-13",
       "source": "github-discovery",
       "github": "EL4CTEO/fast-anything",
-      "stars": 7424
+      "stars": 7485
     },
     {
       "slug": "elephant-goldfish-model",
@@ -4944,7 +4944,7 @@
       "added": "2026-12-13",
       "source": "github-discovery",
       "github": "google/elephant-goldfish-model",
-      "stars": 27006
+      "stars": 27052
     },
     {
       "slug": "mika",
@@ -4965,7 +4965,7 @@
       "added": "2026-12-13",
       "source": "github-discovery",
       "github": "wangzan101/Mika",
-      "stars": 11346
+      "stars": 11359
     },
     {
       "slug": "f-ck-data-brokers",
@@ -4986,7 +4986,7 @@
       "added": "2026-12-13",
       "source": "github-discovery",
       "github": "gary23w/f-ck_data_brokers",
-      "stars": 5531
+      "stars": 6200
     },
     {
       "slug": "soduwork",
@@ -5007,7 +5007,7 @@
       "added": "2026-12-13",
       "source": "github-discovery",
       "github": "mdiri-ai/SoduWork",
-      "stars": 10520
+      "stars": 10526
     },
     {
       "slug": "agy-fast",
@@ -5028,7 +5028,7 @@
       "added": "2026-12-13",
       "source": "github-discovery",
       "github": "INK-Q/agy-fast",
-      "stars": 5552
+      "stars": 5569
     },
     {
       "slug": "linger",
@@ -5049,7 +5049,7 @@
       "added": "2026-12-13",
       "source": "github-discovery",
       "github": "simplexai-labs/linger",
-      "stars": 6795
+      "stars": 6860
     },
     {
       "slug": "bla",
@@ -5070,7 +5070,7 @@
       "added": "2026-12-13",
       "source": "github-discovery",
       "github": "qybaihe/bla",
-      "stars": 8767
+      "stars": 8791
     },
     {
       "slug": "exact",
@@ -5091,7 +5091,133 @@
       "added": "2026-12-13",
       "source": "github-discovery",
       "github": "expo/exact",
-      "stars": 6153
+      "stars": 6159
+    },
+    {
+      "slug": "mroffice",
+      "name": "MROffice",
+      "url": "https://mr-note.com",
+      "category": "coding",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "A free, open-source AI coding agent. Built in TypeScript, with 5,023 stars on GitHub.",
+      "tags": [
+        "ai",
+        "ai-agent",
+        "claude-code",
+        "codex",
+        "open-source"
+      ],
+      "added": "2026-12-14",
+      "source": "github-discovery",
+      "github": "XinaTian/MROffice",
+      "stars": 5023
+    },
+    {
+      "slug": "tokeneconomizer",
+      "name": "TokenEconomizer",
+      "url": "https://github.com/microsoft/TokenEconomizer",
+      "category": "coding",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "A free, open-source AI coding agent. Built in Python, with 9,078 stars on GitHub.",
+      "tags": [
+        "agentic-ai",
+        "agentic-coding",
+        "ai-coding",
+        "ai-coding-assistant",
+        "open-source"
+      ],
+      "added": "2026-12-14",
+      "source": "github-discovery",
+      "github": "microsoft/TokenEconomizer",
+      "stars": 9078
+    },
+    {
+      "slug": "yogurt",
+      "name": "Yogurt",
+      "url": "https://yogurt.so",
+      "category": "voice-music",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "A free, open-source speech-to-text tool. Built in TypeScript, with 4,792 stars on GitHub.",
+      "tags": [
+        "ai-meeting-assistant",
+        "ai-notetaker",
+        "electron",
+        "granola-alternative",
+        "open-source"
+      ],
+      "added": "2026-12-14",
+      "source": "github-discovery",
+      "github": "FrigadeHQ/yogurt",
+      "stars": 4792
+    },
+    {
+      "slug": "openbot",
+      "name": "OpenBot",
+      "url": "https://open.bot",
+      "category": "ai-assistants-agents",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "A free, open-source AI agent. Built in TypeScript, with 15,716 stars on GitHub.",
+      "tags": [
+        "ag-ui",
+        "agent-governance",
+        "ai-agents",
+        "browser-automation",
+        "open-source"
+      ],
+      "added": "2026-12-14",
+      "source": "github-discovery",
+      "github": "CopilotKit/OpenBot",
+      "stars": 15716
+    },
+    {
+      "slug": "raea",
+      "name": "Raea",
+      "url": "https://raea.io",
+      "category": "video",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "A free, open-source AI video tool. Built in TypeScript, with 6,329 stars on GitHub.",
+      "tags": [
+        "3d",
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "open-source"
+      ],
+      "added": "2026-12-14",
+      "source": "github-discovery",
+      "github": "shinyobjectz/raea",
+      "stars": 6329
+    },
+    {
+      "slug": "open-seo-mcp-claude-skills",
+      "name": "Open SEO MCP Claude Skills",
+      "url": "https://www.get-ryze.ai/how-to-connect-claude-to-google-meta-ads-mcp",
+      "category": "coding",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "A free, open-source AI coding agent. Built in Shell, with 11,784 stars on GitHub.",
+      "tags": [
+        "ai-seo",
+        "ai-visibility",
+        "backlinks",
+        "claude",
+        "open-source"
+      ],
+      "added": "2026-12-14",
+      "source": "github-discovery",
+      "github": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+      "stars": 11784
     }
   ]
 }
