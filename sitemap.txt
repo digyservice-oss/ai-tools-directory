@@ -351,6 +351,12 @@ https://tools.zapplink.in/tool/yogurt/
 https://tools.zapplink.in/tool/openbot/
 https://tools.zapplink.in/tool/raea/
 https://tools.zapplink.in/tool/open-seo-mcp-claude-skills/
+https://tools.zapplink.in/tool/clipy/
+https://tools.zapplink.in/tool/neonclipping/
+https://tools.zapplink.in/tool/inference-optimisation-skill/
+https://tools.zapplink.in/tool/coucou/
+https://tools.zapplink.in/tool/geo-sleuth/
+https://tools.zapplink.in/tool/blender-skills/
 https://tools.zapplink.in/agents/
 https://tools.zapplink.in/agents/research/
 https://tools.zapplink.in/agents/leads-sales/
