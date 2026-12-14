@@ -345,6 +345,12 @@ https://tools.zapplink.in/tool/agy-fast/
 https://tools.zapplink.in/tool/linger/
 https://tools.zapplink.in/tool/bla/
 https://tools.zapplink.in/tool/exact/
+https://tools.zapplink.in/tool/mroffice/
+https://tools.zapplink.in/tool/tokeneconomizer/
+https://tools.zapplink.in/tool/yogurt/
+https://tools.zapplink.in/tool/openbot/
+https://tools.zapplink.in/tool/raea/
+https://tools.zapplink.in/tool/open-seo-mcp-claude-skills/
 https://tools.zapplink.in/agents/
 https://tools.zapplink.in/agents/research/
 https://tools.zapplink.in/agents/leads-sales/
