@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T01:51:19.603Z",
+  "updated": "2026-12-14T16:23:22.345Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -190,19 +190,54 @@
       "status": "added",
       "slug": "open-seo-mcp-claude-skills",
       "at": "2026-12-14"
+    },
+    "nanaism/yomiyasu": {
+      "status": "skipped",
+      "reason": "too few forks for its stars",
+      "at": "2026-12-14"
+    },
+    "clipy-recorder/clipy": {
+      "status": "added",
+      "slug": "clipy",
+      "at": "2026-12-14"
+    },
+    "iamajmeena/neonclipping": {
+      "status": "added",
+      "slug": "neonclipping",
+      "at": "2026-12-14"
+    },
+    "sybil-solutions/inference-optimisation-skill": {
+      "status": "added",
+      "slug": "inference-optimisation-skill",
+      "at": "2026-12-14"
+    },
+    "louis-cfm/coucou": {
+      "status": "added",
+      "slug": "coucou",
+      "at": "2026-12-14"
+    },
+    "oldcircle/geo-sleuth": {
+      "status": "added",
+      "slug": "geo-sleuth",
+      "at": "2026-12-14"
+    },
+    "el4cteo/blender-skills": {
+      "status": "added",
+      "slug": "blender-skills",
+      "at": "2026-12-14"
     }
   },
   "lastRun": {
-    "at": "2026-12-14T01:51:19.603Z",
-    "searched": 466,
+    "at": "2026-12-14T16:23:22.345Z",
+    "searched": 473,
     "candidates": 24,
     "added": [
-      "MROffice (XinaTian/MROffice, coding)",
-      "TokenEconomizer (microsoft/TokenEconomizer, coding)",
-      "Yogurt (FrigadeHQ/yogurt, voice-music)",
-      "OpenBot (CopilotKit/OpenBot, ai-assistants-agents)",
-      "Raea (shinyobjectz/raea, video)",
-      "Open SEO MCP Claude Skills (Ryze-AI-Adgent/open-seo-mcp-claude-skills, coding)"
+      "Clipy (clipy-recorder/clipy, coding)",
+      "Neonclipping (iamajmeena/neonclipping, video)",
+      "Inference Optimisation Skill (sybil-solutions/inference-optimisation-skill, coding)",
+      "Coucou (Louis-CFM/coucou, coding)",
+      "Geo Sleuth (Oldcircle/geo-sleuth, coding)",
+      "Blender Skills (EL4CTEO/blender-skills, coding)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
