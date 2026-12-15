@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T01:51:25.031Z",
+  "updated": "2026-12-15T20:54:38.830Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -260,19 +260,64 @@
       "status": "added",
       "slug": "dossier",
       "at": "2026-12-15"
+    },
+    "minglink/dsh-jailbreak-workflow": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-15"
+    },
+    "learnprompt/awesome-seedance": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-15"
+    },
+    "freestylefly/wechatbridge": {
+      "status": "skipped",
+      "reason": "no clear English description",
+      "at": "2026-12-15"
+    },
+    "walidboulanouar/freefall": {
+      "status": "added",
+      "slug": "freefall",
+      "at": "2026-12-15"
+    },
+    "t8y2/motty": {
+      "status": "added",
+      "slug": "motty",
+      "at": "2026-12-15"
+    },
+    "human-agent-society/reef": {
+      "status": "added",
+      "slug": "reef",
+      "at": "2026-12-15"
+    },
+    "xiaoduoya/codex-with-chatgpt": {
+      "status": "added",
+      "slug": "codex-with-chatgpt",
+      "at": "2026-12-15"
+    },
+    "flashml-org/freevideo": {
+      "status": "added",
+      "slug": "freevideo",
+      "at": "2026-12-15"
+    },
+    "n1neman/sapper-v2": {
+      "status": "added",
+      "slug": "sapper-v2",
+      "at": "2026-12-15"
     }
   },
   "lastRun": {
-    "at": "2026-12-15T01:51:25.031Z",
-    "searched": 473,
+    "at": "2026-12-15T20:54:38.830Z",
+    "searched": 478,
     "candidates": 24,
     "added": [
-      "Openset LLM (opensetlabs/openset-llm, other)",
-      "Answer Me With Html (QingYunA/answer-me-with-html, coding)",
-      "Nod (n8n-io/nod, ai-assistants-agents)",
-      "Pinky (DIYgod/pinky, coding)",
-      "Vapi Network (vAPI-Network/vapi-network, coding)",
-      "Dossier (AienTech/dossier, other)"
+      "Freefall (walidboulanouar/freefall, ai-assistants-agents)",
+      "Motty (t8y2/motty, coding)",
+      "Reef (Human-Agent-Society/reef, ai-assistants-agents)",
+      "Codex With Chatgpt (XiaoDuoYa/codex-with-chatgpt, coding)",
+      "FreeVideo (FlashML-org/FreeVideo, video)",
+      "Sapper V2 (N1nEmAn/sapper-v2, ai-assistants-agents)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
