@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T16:23:22.345Z",
+  "updated": "2026-12-15T01:51:25.031Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -225,19 +225,54 @@
       "status": "added",
       "slug": "blender-skills",
       "at": "2026-12-14"
+    },
+    "misakago/langcore-live2d-studio": {
+      "status": "skipped",
+      "reason": "no clear English description",
+      "at": "2026-12-15"
+    },
+    "opensetlabs/openset-llm": {
+      "status": "added",
+      "slug": "openset-llm",
+      "at": "2026-12-15"
+    },
+    "qingyuna/answer-me-with-html": {
+      "status": "added",
+      "slug": "answer-me-with-html",
+      "at": "2026-12-15"
+    },
+    "n8n-io/nod": {
+      "status": "added",
+      "slug": "nod",
+      "at": "2026-12-15"
+    },
+    "diygod/pinky": {
+      "status": "added",
+      "slug": "pinky",
+      "at": "2026-12-15"
+    },
+    "vapi-network/vapi-network": {
+      "status": "added",
+      "slug": "vapi-network",
+      "at": "2026-12-15"
+    },
+    "aientech/dossier": {
+      "status": "added",
+      "slug": "dossier",
+      "at": "2026-12-15"
     }
   },
   "lastRun": {
-    "at": "2026-12-14T16:23:22.345Z",
+    "at": "2026-12-15T01:51:25.031Z",
     "searched": 473,
     "candidates": 24,
     "added": [
-      "Clipy (clipy-recorder/clipy, coding)",
-      "Neonclipping (iamajmeena/neonclipping, video)",
-      "Inference Optimisation Skill (sybil-solutions/inference-optimisation-skill, coding)",
-      "Coucou (Louis-CFM/coucou, coding)",
-      "Geo Sleuth (Oldcircle/geo-sleuth, coding)",
-      "Blender Skills (EL4CTEO/blender-skills, coding)"
+      "Openset LLM (opensetlabs/openset-llm, other)",
+      "Answer Me With Html (QingYunA/answer-me-with-html, coding)",
+      "Nod (n8n-io/nod, ai-assistants-agents)",
+      "Pinky (DIYgod/pinky, coding)",
+      "Vapi Network (vAPI-Network/vapi-network, coding)",
+      "Dossier (AienTech/dossier, other)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
