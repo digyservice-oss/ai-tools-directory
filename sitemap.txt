@@ -357,6 +357,12 @@ https://tools.zapplink.in/tool/inference-optimisation-skill/
 https://tools.zapplink.in/tool/coucou/
 https://tools.zapplink.in/tool/geo-sleuth/
 https://tools.zapplink.in/tool/blender-skills/
+https://tools.zapplink.in/tool/openset-llm/
+https://tools.zapplink.in/tool/answer-me-with-html/
+https://tools.zapplink.in/tool/nod/
+https://tools.zapplink.in/tool/pinky/
+https://tools.zapplink.in/tool/vapi-network/
+https://tools.zapplink.in/tool/dossier/
 https://tools.zapplink.in/agents/
 https://tools.zapplink.in/agents/research/
 https://tools.zapplink.in/agents/leads-sales/
