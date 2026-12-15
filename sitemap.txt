@@ -363,6 +363,12 @@ https://tools.zapplink.in/tool/nod/
 https://tools.zapplink.in/tool/pinky/
 https://tools.zapplink.in/tool/vapi-network/
 https://tools.zapplink.in/tool/dossier/
+https://tools.zapplink.in/tool/freefall/
+https://tools.zapplink.in/tool/motty/
+https://tools.zapplink.in/tool/reef/
+https://tools.zapplink.in/tool/codex-with-chatgpt/
+https://tools.zapplink.in/tool/freevideo/
+https://tools.zapplink.in/tool/sapper-v2/
 https://tools.zapplink.in/agents/
 https://tools.zapplink.in/agents/research/
 https://tools.zapplink.in/agents/leads-sales/
