@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T01:51:31.915Z",
+  "updated": "2026-12-16T12:54:35.596Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -340,19 +340,69 @@
       "status": "added",
       "slug": "project-maya",
       "at": "2026-12-16"
+    },
+    "fengyiqicoder/awesome-fable-5.2": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-16"
+    },
+    "morluto/awesome-reverse-engineering": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-16"
+    },
+    "datawhalechina/zero-to-sglang": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-16"
+    },
+    "sixtysevenlf/dsh-blender-plugin": {
+      "status": "skipped",
+      "reason": "no clear English description",
+      "at": "2026-12-16"
+    },
+    "tarpetos/mimvox": {
+      "status": "added",
+      "slug": "mimvox",
+      "at": "2026-12-16"
+    },
+    "goodnight000/api-anything": {
+      "status": "added",
+      "slug": "api-anything",
+      "at": "2026-12-16"
+    },
+    "nano-muse/nanomuse": {
+      "status": "added",
+      "slug": "nanomuse",
+      "at": "2026-12-16"
+    },
+    "openmoss/moss-image": {
+      "status": "added",
+      "slug": "moss-image",
+      "at": "2026-12-16"
+    },
+    "monid-ai/monid": {
+      "status": "added",
+      "slug": "monid",
+      "at": "2026-12-16"
+    },
+    "totec448-spec/chat-on-steroids": {
+      "status": "added",
+      "slug": "chat-on-steroids",
+      "at": "2026-12-16"
     }
   },
   "lastRun": {
-    "at": "2026-12-16T01:51:31.915Z",
-    "searched": 475,
+    "at": "2026-12-16T12:54:35.596Z",
+    "searched": 476,
     "candidates": 24,
     "added": [
-      "Vork (voyager-so/vork, ai-assistants-agents)",
-      "Poki (JosssphZhou/poki, ai-assistants-agents)",
-      "Sand3d (Sandflow-ai/sand3d, design)",
-      "Muse4ai (andrew-babo/muse4ai, coding)",
-      "Posewear (atuizz/posewear, design)",
-      "Project Maya (mw00/project-maya, other)"
+      "Mimvox (tarpetos/mimvox, voice-music)",
+      "API Anything (goodnight000/api-anything, coding)",
+      "nanoMuse (nano-muse/nanoMuse, ai-assistants-agents)",
+      "MOSS-Image (OpenMOSS/MOSS-Image, other)",
+      "Monid (monid-ai/monid, ai-assistants-agents)",
+      "Chat On Steroids (totec448-spec/chat-on-steroids, business)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
