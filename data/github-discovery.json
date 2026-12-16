@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T20:54:38.830Z",
+  "updated": "2026-12-16T01:51:31.915Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -305,19 +305,54 @@
       "status": "added",
       "slug": "sapper-v2",
       "at": "2026-12-15"
+    },
+    "yibie/awesome-jev": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-16"
+    },
+    "voyager-so/vork": {
+      "status": "added",
+      "slug": "vork",
+      "at": "2026-12-16"
+    },
+    "josssphzhou/poki": {
+      "status": "added",
+      "slug": "poki",
+      "at": "2026-12-16"
+    },
+    "sandflow-ai/sand3d": {
+      "status": "added",
+      "slug": "sand3d",
+      "at": "2026-12-16"
+    },
+    "andrew-babo/muse4ai": {
+      "status": "added",
+      "slug": "muse4ai",
+      "at": "2026-12-16"
+    },
+    "atuizz/posewear": {
+      "status": "added",
+      "slug": "posewear",
+      "at": "2026-12-16"
+    },
+    "mw00/project-maya": {
+      "status": "added",
+      "slug": "project-maya",
+      "at": "2026-12-16"
     }
   },
   "lastRun": {
-    "at": "2026-12-15T20:54:38.830Z",
-    "searched": 478,
+    "at": "2026-12-16T01:51:31.915Z",
+    "searched": 475,
     "candidates": 24,
     "added": [
-      "Freefall (walidboulanouar/freefall, ai-assistants-agents)",
-      "Motty (t8y2/motty, coding)",
-      "Reef (Human-Agent-Society/reef, ai-assistants-agents)",
-      "Codex With Chatgpt (XiaoDuoYa/codex-with-chatgpt, coding)",
-      "FreeVideo (FlashML-org/FreeVideo, video)",
-      "Sapper V2 (N1nEmAn/sapper-v2, ai-assistants-agents)"
+      "Vork (voyager-so/vork, ai-assistants-agents)",
+      "Poki (JosssphZhou/poki, ai-assistants-agents)",
+      "Sand3d (Sandflow-ai/sand3d, design)",
+      "Muse4ai (andrew-babo/muse4ai, coding)",
+      "Posewear (atuizz/posewear, design)",
+      "Project Maya (mw00/project-maya, other)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
