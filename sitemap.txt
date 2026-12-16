@@ -369,6 +369,12 @@ https://tools.zapplink.in/tool/reef/
 https://tools.zapplink.in/tool/codex-with-chatgpt/
 https://tools.zapplink.in/tool/freevideo/
 https://tools.zapplink.in/tool/sapper-v2/
+https://tools.zapplink.in/tool/vork/
+https://tools.zapplink.in/tool/poki/
+https://tools.zapplink.in/tool/sand3d/
+https://tools.zapplink.in/tool/muse4ai/
+https://tools.zapplink.in/tool/posewear/
+https://tools.zapplink.in/tool/project-maya/
 https://tools.zapplink.in/agents/
 https://tools.zapplink.in/agents/research/
 https://tools.zapplink.in/agents/leads-sales/
