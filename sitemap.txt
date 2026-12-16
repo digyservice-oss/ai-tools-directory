@@ -375,6 +375,12 @@ https://tools.zapplink.in/tool/sand3d/
 https://tools.zapplink.in/tool/muse4ai/
 https://tools.zapplink.in/tool/posewear/
 https://tools.zapplink.in/tool/project-maya/
+https://tools.zapplink.in/tool/mimvox/
+https://tools.zapplink.in/tool/api-anything/
+https://tools.zapplink.in/tool/nanomuse/
+https://tools.zapplink.in/tool/moss-image/
+https://tools.zapplink.in/tool/monid/
+https://tools.zapplink.in/tool/chat-on-steroids/
 https://tools.zapplink.in/agents/
 https://tools.zapplink.in/agents/research/
 https://tools.zapplink.in/agents/leads-sales/
