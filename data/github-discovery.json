@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T12:54:35.596Z",
+  "updated": "2026-12-17T01:51:33.008Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -390,19 +390,54 @@
       "status": "added",
       "slug": "chat-on-steroids",
       "at": "2026-12-16"
+    },
+    "sqfcyily/deva": {
+      "status": "skipped",
+      "reason": "no clear English description",
+      "at": "2026-12-17"
+    },
+    "saadkamal/opensky": {
+      "status": "added",
+      "slug": "opensky",
+      "at": "2026-12-17"
+    },
+    "doorlessai/explainer-video": {
+      "status": "added",
+      "slug": "explainer-video",
+      "at": "2026-12-17"
+    },
+    "popostai/popost": {
+      "status": "added",
+      "slug": "popost",
+      "at": "2026-12-17"
+    },
+    "agentes-chat/agentes-chat": {
+      "status": "added",
+      "slug": "agentes-chat",
+      "at": "2026-12-17"
+    },
+    "kuafuai/andee": {
+      "status": "added",
+      "slug": "andee",
+      "at": "2026-12-17"
+    },
+    "shaongitbd/doory": {
+      "status": "added",
+      "slug": "doory",
+      "at": "2026-12-17"
     }
   },
   "lastRun": {
-    "at": "2026-12-16T12:54:35.596Z",
-    "searched": 476,
+    "at": "2026-12-17T01:51:33.008Z",
+    "searched": 472,
     "candidates": 24,
     "added": [
-      "Mimvox (tarpetos/mimvox, voice-music)",
-      "API Anything (goodnight000/api-anything, coding)",
-      "nanoMuse (nano-muse/nanoMuse, ai-assistants-agents)",
-      "MOSS-Image (OpenMOSS/MOSS-Image, other)",
-      "Monid (monid-ai/monid, ai-assistants-agents)",
-      "Chat On Steroids (totec448-spec/chat-on-steroids, business)"
+      "Opensky (saadkamal/opensky, ai-assistants-agents)",
+      "Explainer Video (doorlessai/explainer-video, video)",
+      "Popost (PopostAI/popost, video)",
+      "Agentes Chat (agentes-chat/agentes-chat, ai-assistants-agents)",
+      "Andee (kuafuai/andee, ai-assistants-agents)",
+      "Doory (shaongitbd/doory, coding)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
