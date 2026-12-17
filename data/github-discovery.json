@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T01:51:33.008Z",
+  "updated": "2026-12-17T07:46:59.325Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -425,19 +425,54 @@
       "status": "added",
       "slug": "doory",
       "at": "2026-12-17"
+    },
+    "ebony-vinyl/eac-design-world": {
+      "status": "skipped",
+      "reason": "no clear English description",
+      "at": "2026-12-17"
+    },
+    "aaryan1524/visualize": {
+      "status": "added",
+      "slug": "visualize",
+      "at": "2026-12-17"
+    },
+    "kubai087/kubai-icons": {
+      "status": "added",
+      "slug": "kubai-icons",
+      "at": "2026-12-17"
+    },
+    "apodexai/frontieragent": {
+      "status": "added",
+      "slug": "frontieragent",
+      "at": "2026-12-17"
+    },
+    "dozentwelve/papermorph": {
+      "status": "added",
+      "slug": "papermorph",
+      "at": "2026-12-17"
+    },
+    "vincentwei1021/anything2explainer": {
+      "status": "added",
+      "slug": "anything2explainer",
+      "at": "2026-12-17"
+    },
+    "claude-guardian/claude-guardian": {
+      "status": "added",
+      "slug": "claude-guardian",
+      "at": "2026-12-17"
     }
   },
   "lastRun": {
-    "at": "2026-12-17T01:51:33.008Z",
+    "at": "2026-12-17T07:46:59.325Z",
     "searched": 472,
     "candidates": 24,
     "added": [
-      "Opensky (saadkamal/opensky, ai-assistants-agents)",
-      "Explainer Video (doorlessai/explainer-video, video)",
-      "Popost (PopostAI/popost, video)",
-      "Agentes Chat (agentes-chat/agentes-chat, ai-assistants-agents)",
-      "Andee (kuafuai/andee, ai-assistants-agents)",
-      "Doory (shaongitbd/doory, coding)"
+      "Visualize (Aaryan1524/Visualize, design)",
+      "Kubai Icons (kubai087/kubai-icons, ai-assistants-agents)",
+      "FrontierAgent (ApodexAI/FrontierAgent, ai-assistants-agents)",
+      "Papermorph (DozenTwelve/Papermorph, video)",
+      "Anything2explainer (Vincentwei1021/anything2explainer, video)",
+      "Claude-Guardian (Claude-Guardian/Claude-Guardian, coding)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
