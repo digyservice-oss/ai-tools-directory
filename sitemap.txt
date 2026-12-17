@@ -381,6 +381,12 @@ https://tools.zapplink.in/tool/nanomuse/
 https://tools.zapplink.in/tool/moss-image/
 https://tools.zapplink.in/tool/monid/
 https://tools.zapplink.in/tool/chat-on-steroids/
+https://tools.zapplink.in/tool/opensky/
+https://tools.zapplink.in/tool/explainer-video/
+https://tools.zapplink.in/tool/popost/
+https://tools.zapplink.in/tool/agentes-chat/
+https://tools.zapplink.in/tool/andee/
+https://tools.zapplink.in/tool/doory/
 https://tools.zapplink.in/agents/
 https://tools.zapplink.in/agents/research/
 https://tools.zapplink.in/agents/leads-sales/
