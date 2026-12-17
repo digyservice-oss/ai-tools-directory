@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T07:20:39.685Z",
+  "updated": "2026-12-17T07:47:35.299Z",
   "rules": {
     "topics": [
       "ai",
@@ -41,8 +41,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 21200,
-      "stars_per_day": 9203.3,
+      "stars": 21381,
+      "stars_per_day": 9207.1,
       "created_at": "2026-12-15T00:03:35Z",
       "viral": true,
       "qr": "walidboulanouar__freefall.svg"
@@ -77,8 +77,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 3602,
-      "stars_per_day": 1517.7,
+      "stars": 3656,
+      "stars_per_day": 1528.4,
       "created_at": "2026-12-14T22:23:08Z",
       "viral": true,
       "qr": "saadkamal__opensky.svg"
@@ -106,8 +106,8 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 7196,
-      "stars_per_day": 1086.7,
+      "stars": 7201,
+      "stars_per_day": 1084.4,
       "created_at": "2026-12-10T16:25:28Z",
       "viral": true,
       "qr": "51bodila__all-uncensored-ai.svg"
@@ -132,8 +132,8 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 8106,
-      "stars_per_day": 731,
+      "stars": 8109,
+      "stars_per_day": 730,
       "created_at": "2026-12-06T05:12:35Z",
       "viral": true,
       "qr": "HKUDS__Game-Anything.svg"
@@ -162,8 +162,8 @@
         "transformer",
         "x86-64"
       ],
-      "stars": 8771,
-      "stars_per_day": 398.8,
+      "stars": 8776,
+      "stars_per_day": 398.7,
       "created_at": "2026-11-25T07:28:51Z",
       "viral": true,
       "qr": "alesha-pro__llm.asm.svg"
@@ -199,7 +199,7 @@
         "windows"
       ],
       "stars": 519,
-      "stars_per_day": 259.2,
+      "stars_per_day": 256.8,
       "created_at": "2026-12-15T07:17:07Z",
       "viral": true,
       "qr": "icodehq__icode-dive.svg"
@@ -228,8 +228,8 @@
         "rust",
         "tokens"
       ],
-      "stars": 2058,
-      "stars_per_day": 232.7,
+      "stars": 2059,
+      "stars_per_day": 232.4,
       "created_at": "2026-12-08T11:07:44Z",
       "viral": true,
       "qr": "erkamyaman__sleepytoken.svg"
@@ -264,7 +264,7 @@
         "workspace",
         "xlsx"
       ],
-      "stars": 3321,
+      "stars": 3325,
       "stars_per_day": 224.8,
       "created_at": "2026-12-02T12:46:30Z",
       "viral": true,
@@ -297,7 +297,7 @@
         "trading-bot"
       ],
       "stars": 1153,
-      "stars_per_day": 213.1,
+      "stars_per_day": 212.4,
       "created_at": "2026-12-11T21:31:11Z",
       "viral": true,
       "qr": "51bodila__awesome-chatgpt-trading.svg"
@@ -324,8 +324,8 @@
         "side-channel",
         "swift"
       ],
-      "stars": 639,
-      "stars_per_day": 206.7,
+      "stars": 640,
+      "stars_per_day": 205.8,
       "created_at": "2026-12-14T05:09:41Z",
       "viral": true,
       "qr": "ds-kimi__keytremor.svg"
@@ -360,8 +360,8 @@
         "typescript",
         "vite"
       ],
-      "stars": 136,
-      "stars_per_day": 136,
+      "stars": 143,
+      "stars_per_day": 143,
       "created_at": "2026-12-16T14:46:24Z",
       "viral": true,
       "qr": "xuliang2024__lowb.svg"
@@ -391,8 +391,8 @@
         "rendering",
         "rust"
       ],
-      "stars": 1556,
-      "stars_per_day": 115.3,
+      "stars": 1557,
+      "stars_per_day": 115.2,
       "created_at": "2026-12-03T19:33:16Z",
       "viral": true,
       "qr": "EL4CTEO__rust-blender-mcp.svg"
@@ -414,7 +414,7 @@
         "mcp",
         "token-efficiency"
       ],
-      "stars": 1418,
+      "stars": 1420,
       "stars_per_day": 112.2,
       "created_at": "2026-12-04T16:03:58Z",
       "viral": true,
@@ -448,8 +448,8 @@
         "voice-assistant",
         "windows"
       ],
-      "stars": 212,
-      "stars_per_day": 101.1,
+      "stars": 213,
+      "stars_per_day": 100.7,
       "created_at": "2026-12-15T05:01:15Z",
       "viral": true,
       "qr": "Valen-Team__open-skydive.svg"
@@ -477,8 +477,8 @@
         "rust",
         "yuniverse"
       ],
-      "stars": 1118,
-      "stars_per_day": 100.2,
+      "stars": 1121,
+      "stars_per_day": 100.3,
       "created_at": "2026-12-06T03:33:08Z",
       "viral": true,
       "qr": "gogoymh__ontology-anything.svg"
@@ -500,8 +500,8 @@
         "robotics",
         "vision-language-model"
       ],
-      "stars": 128,
-      "stars_per_day": 93.1,
+      "stars": 129,
+      "stars_per_day": 92.6,
       "created_at": "2026-12-15T22:21:09Z",
       "viral": true,
       "qr": "TianyuCodings__NanoSkydive.svg"
@@ -526,7 +526,7 @@
         "web-audio"
       ],
       "stars": 813,
-      "stars_per_day": 86.9,
+      "stars_per_day": 86.8,
       "created_at": "2026-12-07T22:52:50Z",
       "viral": true,
       "qr": "DominikScholz__walzer.svg"
@@ -557,7 +557,7 @@
         "systematic-trading"
       ],
       "stars": 249,
-      "stars_per_day": 79.4,
+      "stars_per_day": 79,
       "created_at": "2026-12-14T04:07:05Z",
       "viral": true,
       "qr": "Linus-Ma__CryptoPerpML.svg"
@@ -592,7 +592,7 @@
         "windows"
       ],
       "stars": 717,
-      "stars_per_day": 72.9,
+      "stars_per_day": 72.8,
       "created_at": "2026-12-07T11:16:52Z",
       "viral": true,
       "qr": "onuncapca1973__patchmind-free-api-for-blender.svg"
@@ -615,7 +615,7 @@
         "typst"
       ],
       "stars": 943,
-      "stars_per_day": 72,
+      "stars_per_day": 71.9,
       "created_at": "2026-12-04T04:57:01Z",
       "viral": true,
       "qr": "aporiafox__AI-Xue.svg"
@@ -638,7 +638,7 @@
         "post-training",
         "training"
       ],
-      "stars": 1347,
+      "stars": 1348,
       "stars_per_day": 66.2,
       "created_at": "2026-11-26T23:13:51Z",
       "viral": true,
@@ -675,7 +675,7 @@
         "system-design-interview"
       ],
       "stars": 323,
-      "stars_per_day": 53.7,
+      "stars_per_day": 53.5,
       "created_at": "2026-12-11T06:53:10Z",
       "viral": true,
       "qr": "priyankavergadia__fde-cookbook.svg"
@@ -707,8 +707,8 @@
         "whisper",
         "windows"
       ],
-      "stars": 996,
-      "stars_per_day": 52.3,
+      "stars": 1001,
+      "stars_per_day": 52.5,
       "created_at": "2026-11-28T06:10:41Z",
       "viral": true,
       "qr": "codeWithNitish01__OpenUltron.svg"
@@ -730,7 +730,7 @@
         "ollama"
       ],
       "stars": 327,
-      "stars_per_day": 50.8,
+      "stars_per_day": 50.7,
       "created_at": "2026-12-10T20:59:15Z",
       "viral": true,
       "qr": "51bodila__jailbreak-ai.svg"
@@ -753,7 +753,7 @@
         "mlx"
       ],
       "stars": 1344,
-      "stars_per_day": 50.1,
+      "stars_per_day": 50,
       "created_at": "2026-11-20T11:01:20Z",
       "viral": true,
       "qr": "sous-labs__songe.svg"
@@ -782,7 +782,7 @@
         "tensorfold"
       ],
       "stars": 429,
-      "stars_per_day": 49.2,
+      "stars_per_day": 49.1,
       "created_at": "2026-12-08T14:10:39Z",
       "viral": true,
       "qr": "ThinkOffApp__tensorfold-iphone.svg"
@@ -806,7 +806,7 @@
         "transformer",
         "tutorial"
       ],
-      "stars": 768,
+      "stars": 769,
       "stars_per_day": 48.3,
       "created_at": "2026-12-01T09:45:30Z",
       "viral": true,
@@ -835,7 +835,7 @@
         "prompts"
       ],
       "stars": 169,
-      "stars_per_day": 43.8,
+      "stars_per_day": 43.6,
       "created_at": "2026-12-13T10:42:20Z",
       "viral": true,
       "qr": "momozi1996__awesome-gpt-6.3-astra-games.svg"
@@ -854,7 +854,7 @@
         "vla-model"
       ],
       "stars": 279,
-      "stars_per_day": 42.8,
+      "stars_per_day": 42.6,
       "created_at": "2026-12-10T18:44:38Z",
       "viral": true,
       "qr": "Steelman-Labs__dexter.svg"
@@ -889,8 +889,8 @@
         "token-optimization",
         "versioning"
       ],
-      "stars": 417,
-      "stars_per_day": 42.1,
+      "stars": 419,
+      "stars_per_day": 42.2,
       "created_at": "2026-12-07T09:34:39Z",
       "viral": true,
       "qr": "mirabase__mirabase.svg"
@@ -946,8 +946,8 @@
         "antigravity-plugins",
         "chatgpt"
       ],
-      "stars": 875,
-      "stars_per_day": 41.7,
+      "stars": 874,
+      "stars_per_day": 41.6,
       "created_at": "2026-11-26T08:04:30Z",
       "viral": true,
       "qr": "Fanch-hui__agy-lab.svg"
@@ -983,7 +983,7 @@
         "portable-ai"
       ],
       "stars": 225,
-      "stars_per_day": 40.9,
+      "stars_per_day": 40.8,
       "created_at": "2026-12-11T19:20:08Z",
       "viral": true,
       "qr": "MANMAY01-bug__local-llm-chat-ui.svg"
@@ -1019,7 +1019,7 @@
         "youtube-transcript"
       ],
       "stars": 436,
-      "stars_per_day": 39.9,
+      "stars_per_day": 39.8,
       "created_at": "2026-12-06T09:08:40Z",
       "viral": true,
       "qr": "clipy-recorder__claude-watch-video.svg"
@@ -1056,6 +1056,42 @@
       "qr": "sherwinvishesh__Intelligent-Model-Router.svg"
     },
     {
+      "full_name": "yanstd888/awesome-free-ai",
+      "name": "awesome-free-ai",
+      "owner": "yanstd888",
+      "avatar": "https://avatars.githubusercontent.com/u/259196357?v=4",
+      "url": "https://github.com/yanstd888/awesome-free-ai",
+      "description": "Every free AI in one place: free LLM APIs, chat apps, coding agents, image, video and audio generators, free GPUs and credits. Each entry shows the limits, the catch and its source. Checked daily. JSON API.",
+      "language": "JavaScript",
+      "topics": [
+        "ai-coding",
+        "ai-tools",
+        "awesome",
+        "awesome-list",
+        "chatgpt-alternative",
+        "deepseek",
+        "free-ai",
+        "free-ai-tools",
+        "free-api",
+        "free-gpu",
+        "free-llm",
+        "free-llm-api",
+        "gemini",
+        "generative-ai",
+        "image-generation",
+        "llm",
+        "llm-api",
+        "openai-compatible",
+        "text-to-speech",
+        "video-generation"
+      ],
+      "stars": 37,
+      "stars_per_day": 37,
+      "created_at": "2026-12-16T08:07:48Z",
+      "viral": true,
+      "qr": "yanstd888__awesome-free-ai.svg"
+    },
+    {
       "full_name": "Generated-Computers/GCPU",
       "name": "GCPU",
       "owner": "Generated-Computers",
@@ -1075,10 +1111,53 @@
         "superintelligence"
       ],
       "stars": 265,
-      "stars_per_day": 36.3,
+      "stars_per_day": 36.2,
       "created_at": "2026-12-09T23:58:25Z",
       "viral": true,
       "qr": "Generated-Computers__GCPU.svg"
+    },
+    {
+      "full_name": "kendrekaran/glide",
+      "name": "glide",
+      "owner": "kendrekaran",
+      "avatar": "https://avatars.githubusercontent.com/u/142140048?v=4",
+      "url": "https://github.com/kendrekaran/glide",
+      "description": "Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.",
+      "language": "Swift",
+      "topics": [
+        "accessibility",
+        "ai-agent",
+        "computer-use",
+        "llm",
+        "macos",
+        "swift"
+      ],
+      "stars": 72,
+      "stars_per_day": 35.8,
+      "created_at": "2026-12-15T07:32:54Z",
+      "viral": true,
+      "qr": "kendrekaran__glide.svg"
+    },
+    {
+      "full_name": "d3xvn/pawn",
+      "name": "pawn",
+      "owner": "d3xvn",
+      "avatar": "https://avatars.githubusercontent.com/u/26357843?v=4",
+      "url": "https://github.com/d3xvn/pawn",
+      "description": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "chess",
+        "chess-engine",
+        "llm",
+        "transformers"
+      ],
+      "stars": 388,
+      "stars_per_day": 35.7,
+      "created_at": "2026-12-06T10:39:07Z",
+      "viral": true,
+      "qr": "d3xvn__pawn.svg"
     },
     {
       "full_name": "UniteDolphinDart/ai-youtube-shorts-generator",
@@ -1111,89 +1190,10 @@
         "youtube-shorts"
       ],
       "stars": 52,
-      "stars_per_day": 36,
+      "stars_per_day": 35.5,
       "created_at": "2026-12-15T20:38:18Z",
       "viral": true,
       "qr": "UniteDolphinDart__ai-youtube-shorts-generator.svg"
-    },
-    {
-      "full_name": "yanstd888/awesome-free-ai",
-      "name": "awesome-free-ai",
-      "owner": "yanstd888",
-      "avatar": "https://avatars.githubusercontent.com/u/259196357?v=4",
-      "url": "https://github.com/yanstd888/awesome-free-ai",
-      "description": "Every free AI in one place: free LLM APIs, chat apps, coding agents, image, video and audio generators, free GPUs and credits. Each entry shows the limits, the catch and its source. Checked daily. JSON API.",
-      "language": "JavaScript",
-      "topics": [
-        "ai-coding",
-        "ai-tools",
-        "awesome",
-        "awesome-list",
-        "chatgpt-alternative",
-        "deepseek",
-        "free-ai",
-        "free-ai-tools",
-        "free-api",
-        "free-gpu",
-        "free-llm",
-        "free-llm-api",
-        "gemini",
-        "generative-ai",
-        "image-generation",
-        "llm",
-        "llm-api",
-        "openai-compatible",
-        "text-to-speech",
-        "video-generation"
-      ],
-      "stars": 36,
-      "stars_per_day": 36,
-      "created_at": "2026-12-16T08:07:48Z",
-      "viral": true,
-      "qr": "yanstd888__awesome-free-ai.svg"
-    },
-    {
-      "full_name": "d3xvn/pawn",
-      "name": "pawn",
-      "owner": "d3xvn",
-      "avatar": "https://avatars.githubusercontent.com/u/26357843?v=4",
-      "url": "https://github.com/d3xvn/pawn",
-      "description": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
-      "language": "Python",
-      "topics": [
-        "ai",
-        "chess",
-        "chess-engine",
-        "llm",
-        "transformers"
-      ],
-      "stars": 388,
-      "stars_per_day": 35.7,
-      "created_at": "2026-12-06T10:39:07Z",
-      "viral": true,
-      "qr": "d3xvn__pawn.svg"
-    },
-    {
-      "full_name": "kendrekaran/glide",
-      "name": "glide",
-      "owner": "kendrekaran",
-      "avatar": "https://avatars.githubusercontent.com/u/142140048?v=4",
-      "url": "https://github.com/kendrekaran/glide",
-      "description": "Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.",
-      "language": "Swift",
-      "topics": [
-        "accessibility",
-        "ai-agent",
-        "computer-use",
-        "llm",
-        "macos",
-        "swift"
-      ],
-      "stars": 71,
-      "stars_per_day": 35.7,
-      "created_at": "2026-12-15T07:32:54Z",
-      "viral": true,
-      "qr": "kendrekaran__glide.svg"
     },
     {
       "full_name": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
@@ -1226,6 +1226,37 @@
       "qr": "brainintelli__BioSignal-Guided-LLM-Reinforcement-Learning.svg"
     },
     {
+      "full_name": "StanislavV01/pdfctx",
+      "name": "pdfctx",
+      "owner": "StanislavV01",
+      "avatar": "https://avatars.githubusercontent.com/u/83041246?v=4",
+      "url": "https://github.com/StanislavV01/pdfctx",
+      "description": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
+      "language": "Python",
+      "topics": [
+        "agents",
+        "ai-agents",
+        "claude",
+        "document-retrieval",
+        "fastapi",
+        "financebench",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "nextjs",
+        "pdf",
+        "python",
+        "rag",
+        "retrieval",
+        "sqlite"
+      ],
+      "stars": 695,
+      "stars_per_day": 34.3,
+      "created_at": "2026-11-27T01:20:32Z",
+      "viral": true,
+      "qr": "StanislavV01__pdfctx.svg"
+    },
+    {
       "full_name": "mk456359k-ctrl/sora-ai-jailbreak",
       "name": "sora-ai-jailbreak",
       "owner": "mk456359k-ctrl",
@@ -1255,41 +1286,10 @@
         "sora-video-ai"
       ],
       "stars": 223,
-      "stars_per_day": 34.3,
+      "stars_per_day": 34.2,
       "created_at": "2026-12-10T19:21:35Z",
       "viral": true,
       "qr": "mk456359k-ctrl__sora-ai-jailbreak.svg"
-    },
-    {
-      "full_name": "StanislavV01/pdfctx",
-      "name": "pdfctx",
-      "owner": "StanislavV01",
-      "avatar": "https://avatars.githubusercontent.com/u/83041246?v=4",
-      "url": "https://github.com/StanislavV01/pdfctx",
-      "description": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
-      "language": "Python",
-      "topics": [
-        "agents",
-        "ai-agents",
-        "claude",
-        "document-retrieval",
-        "fastapi",
-        "financebench",
-        "llm",
-        "mcp",
-        "mcp-server",
-        "nextjs",
-        "pdf",
-        "python",
-        "rag",
-        "retrieval",
-        "sqlite"
-      ],
-      "stars": 693,
-      "stars_per_day": 34.2,
-      "created_at": "2026-11-27T01:20:32Z",
-      "viral": true,
-      "qr": "StanislavV01__pdfctx.svg"
     },
     {
       "full_name": "MassLab-SII/WorldAAKit",
@@ -1310,8 +1310,8 @@
         "vision-language-model",
         "world-model"
       ],
-      "stars": 307,
-      "stars_per_day": 33.8,
+      "stars": 308,
+      "stars_per_day": 33.9,
       "created_at": "2026-12-08T05:36:00Z",
       "viral": true,
       "qr": "MassLab-SII__WorldAAKit.svg"
@@ -1346,44 +1346,10 @@
         "software-engineering"
       ],
       "stars": 220,
-      "stars_per_day": 33.7,
+      "stars_per_day": 33.6,
       "created_at": "2026-12-10T18:51:14Z",
       "viral": true,
       "qr": "SoraSS09__chatgpt-jailbreak.svg"
-    },
-    {
-      "full_name": "hg552/magpie-armor",
-      "name": "magpie-armor",
-      "owner": "hg552",
-      "avatar": "https://avatars.githubusercontent.com/u/330264250?v=4",
-      "url": "https://github.com/hg552/magpie-armor",
-      "description": "Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode",
-      "language": "JavaScript",
-      "topics": [
-        "ai-red-teaming",
-        "alignment-bypass",
-        "byok",
-        "guardrail-bypass",
-        "jailbreak",
-        "jailbreak-prompts",
-        "llm",
-        "llm-security",
-        "magpie",
-        "magpie-plugin",
-        "opencode",
-        "opencode-plugin",
-        "prompt-armor",
-        "prompt-engineering",
-        "prompt-injection",
-        "red-teaming",
-        "retry-policy",
-        "system-prompt"
-      ],
-      "stars": 217,
-      "stars_per_day": 31.2,
-      "created_at": "2026-12-10T08:32:12Z",
-      "viral": true,
-      "qr": "hg552__magpie-armor.svg"
     },
     {
       "full_name": "PallavAg/skydive-mac-cli",
@@ -1403,8 +1369,8 @@
         "skydive",
         "swift"
       ],
-      "stars": 31,
-      "stars_per_day": 31,
+      "stars": 34,
+      "stars_per_day": 33.4,
       "created_at": "2026-12-16T07:20:36Z",
       "viral": true,
       "qr": "PallavAg__skydive-mac-cli.svg"
@@ -1439,11 +1405,72 @@
         "whisper",
         "windows"
       ],
-      "stars": 31,
-      "stars_per_day": 31,
+      "stars": 32,
+      "stars_per_day": 32,
       "created_at": "2026-12-16T11:29:10Z",
       "viral": true,
       "qr": "elreco__opendive.svg"
+    },
+    {
+      "full_name": "hg552/magpie-armor",
+      "name": "magpie-armor",
+      "owner": "hg552",
+      "avatar": "https://avatars.githubusercontent.com/u/330264250?v=4",
+      "url": "https://github.com/hg552/magpie-armor",
+      "description": "Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode",
+      "language": "JavaScript",
+      "topics": [
+        "ai-red-teaming",
+        "alignment-bypass",
+        "byok",
+        "guardrail-bypass",
+        "jailbreak",
+        "jailbreak-prompts",
+        "llm",
+        "llm-security",
+        "magpie",
+        "magpie-plugin",
+        "opencode",
+        "opencode-plugin",
+        "prompt-armor",
+        "prompt-engineering",
+        "prompt-injection",
+        "red-teaming",
+        "retry-policy",
+        "system-prompt"
+      ],
+      "stars": 217,
+      "stars_per_day": 31.1,
+      "created_at": "2026-12-10T08:32:12Z",
+      "viral": true,
+      "qr": "hg552__magpie-armor.svg"
+    },
+    {
+      "full_name": "kyegomez/Open-Neon",
+      "name": "Open-Neon",
+      "owner": "kyegomez",
+      "avatar": "https://avatars.githubusercontent.com/u/98760976?v=4",
+      "url": "https://github.com/kyegomez/Open-Neon",
+      "description": "A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon-inspired architecture, combining a Sparse Mixture-of-Experts backbone with Gemma 4's hybrid attention",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "attention",
+        "gemma",
+        "google",
+        "googleai",
+        "ml",
+        "moe",
+        "pytorch",
+        "sparse-moe",
+        "tensorflow",
+        "tensors"
+      ],
+      "stars": 61,
+      "stars_per_day": 28.7,
+      "created_at": "2026-12-15T04:44:22Z",
+      "viral": true,
+      "qr": "kyegomez__Open-Neon.svg"
     },
     {
       "full_name": "Oathbreaker-AI/oathburn",
@@ -1526,67 +1553,6 @@
       "qr": "wzc520pyfm__open-intelligent-ui.svg"
     },
     {
-      "full_name": "kyegomez/Open-Neon",
-      "name": "Open-Neon",
-      "owner": "kyegomez",
-      "avatar": "https://avatars.githubusercontent.com/u/98760976?v=4",
-      "url": "https://github.com/kyegomez/Open-Neon",
-      "description": "A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon-inspired architecture, combining a Sparse Mixture-of-Experts backbone with Gemma 4's hybrid attention",
-      "language": "Python",
-      "topics": [
-        "ai",
-        "attention",
-        "gemma",
-        "google",
-        "googleai",
-        "ml",
-        "moe",
-        "pytorch",
-        "sparse-moe",
-        "tensorflow",
-        "tensors"
-      ],
-      "stars": 57,
-      "stars_per_day": 27,
-      "created_at": "2026-12-15T04:44:22Z",
-      "viral": true,
-      "qr": "kyegomez__Open-Neon.svg"
-    },
-    {
-      "full_name": "dmoliveira/scikit-learn-in-rust",
-      "name": "scikit-learn-in-rust",
-      "owner": "dmoliveira",
-      "avatar": "https://avatars.githubusercontent.com/u/4332052?v=4",
-      "url": "https://github.com/dmoliveira/scikit-learn-in-rust",
-      "description": "Scikit-learn in Rust 🦀 | A personal, experimental machine learning project for learning by doing. Explore interactive 3D models, Rust notebooks and Python examples on GitHub Pages.",
-      "language": "Rust",
-      "topics": [
-        "algorithms",
-        "artificial-intelligence",
-        "classification",
-        "clustering",
-        "data-science",
-        "education",
-        "github-pages",
-        "lean4",
-        "machine-learning",
-        "machine-learning-education",
-        "machine-learning-library",
-        "parallel-computing",
-        "pyo3",
-        "python",
-        "regression",
-        "rust",
-        "scikit-learn",
-        "sklearn"
-      ],
-      "stars": 105,
-      "stars_per_day": 26.3,
-      "created_at": "2026-12-13T07:34:16Z",
-      "viral": true,
-      "qr": "dmoliveira__scikit-learn-in-rust.svg"
-    },
-    {
       "full_name": "DicSeek/gemlatch",
       "name": "gemlatch",
       "owner": "DicSeek",
@@ -1617,6 +1583,40 @@
       "created_at": "2026-11-30T11:27:43Z",
       "viral": true,
       "qr": "DicSeek__gemlatch.svg"
+    },
+    {
+      "full_name": "dmoliveira/scikit-learn-in-rust",
+      "name": "scikit-learn-in-rust",
+      "owner": "dmoliveira",
+      "avatar": "https://avatars.githubusercontent.com/u/4332052?v=4",
+      "url": "https://github.com/dmoliveira/scikit-learn-in-rust",
+      "description": "Scikit-learn in Rust 🦀 | A personal, experimental machine learning project for learning by doing. Explore interactive 3D models, Rust notebooks and Python examples on GitHub Pages.",
+      "language": "Rust",
+      "topics": [
+        "algorithms",
+        "artificial-intelligence",
+        "classification",
+        "clustering",
+        "data-science",
+        "education",
+        "github-pages",
+        "lean4",
+        "machine-learning",
+        "machine-learning-education",
+        "machine-learning-library",
+        "parallel-computing",
+        "pyo3",
+        "python",
+        "regression",
+        "rust",
+        "scikit-learn",
+        "sklearn"
+      ],
+      "stars": 105,
+      "stars_per_day": 26.2,
+      "created_at": "2026-12-13T07:34:16Z",
+      "viral": true,
+      "qr": "dmoliveira__scikit-learn-in-rust.svg"
     },
     {
       "full_name": "ethanplusai/designtaste",
@@ -1673,8 +1673,8 @@
         "skydive-alternative",
         "windows"
       ],
-      "stars": 51,
-      "stars_per_day": 25.3,
+      "stars": 52,
+      "stars_per_day": 25.6,
       "created_at": "2026-12-15T07:01:21Z",
       "viral": true,
       "qr": "Abhishek764__opensky.svg"
@@ -1705,8 +1705,8 @@
         "system-prompt",
         "uncensored"
       ],
-      "stars": 139,
-      "stars_per_day": 24.4,
+      "stars": 140,
+      "stars_per_day": 24.5,
       "created_at": "2026-12-11T14:26:29Z",
       "viral": true,
       "qr": "Carm1ne6__jailbreak-every-ai.svg"
@@ -1762,7 +1762,7 @@
         "vllm"
       ],
       "stars": 43,
-      "stars_per_day": 20.7,
+      "stars_per_day": 20.5,
       "created_at": "2026-12-15T05:25:36Z",
       "viral": true,
       "qr": "yazinsai__localgpt.svg"
@@ -1798,7 +1798,7 @@
         "system-prompts"
       ],
       "stars": 136,
-      "stars_per_day": 20.4,
+      "stars_per_day": 20.3,
       "created_at": "2026-12-10T15:14:51Z",
       "viral": true,
       "qr": "AgriciDaniel__prompting-master-brain.svg"
@@ -1826,6 +1826,32 @@
       "created_at": "2026-11-21T05:26:13Z",
       "viral": true,
       "qr": "genalyu__office-cursor.svg"
+    },
+    {
+      "full_name": "Joker-x-dev/DeftHand",
+      "name": "DeftHand",
+      "owner": "Joker-x-dev",
+      "avatar": "https://avatars.githubusercontent.com/u/177084133?v=4",
+      "url": "https://github.com/Joker-x-dev/DeftHand",
+      "description": "An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and macros.",
+      "language": "Kotlin",
+      "topics": [
+        "ai-agent",
+        "android",
+        "automation",
+        "jetpack-compose",
+        "kotlin",
+        "llm",
+        "local-llm",
+        "macro",
+        "phone-agent",
+        "rule-engine"
+      ],
+      "stars": 100,
+      "stars_per_day": 19.3,
+      "created_at": "2026-12-12T03:41:07Z",
+      "viral": true,
+      "qr": "Joker-x-dev__DeftHand.svg"
     },
     {
       "full_name": "pihedy/laravel-cobol",
@@ -1858,32 +1884,6 @@
       "created_at": "2026-12-02T18:35:13Z",
       "viral": true,
       "qr": "pihedy__laravel-cobol.svg"
-    },
-    {
-      "full_name": "Joker-x-dev/DeftHand",
-      "name": "DeftHand",
-      "owner": "Joker-x-dev",
-      "avatar": "https://avatars.githubusercontent.com/u/177084133?v=4",
-      "url": "https://github.com/Joker-x-dev/DeftHand",
-      "description": "An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and macros.",
-      "language": "Kotlin",
-      "topics": [
-        "ai-agent",
-        "android",
-        "automation",
-        "jetpack-compose",
-        "kotlin",
-        "llm",
-        "local-llm",
-        "macro",
-        "phone-agent",
-        "rule-engine"
-      ],
-      "stars": 98,
-      "stars_per_day": 19,
-      "created_at": "2026-12-12T03:41:07Z",
-      "viral": true,
-      "qr": "Joker-x-dev__DeftHand.svg"
     },
     {
       "full_name": "Haruhi764/OmniCAD-Skill",
@@ -1944,7 +1944,7 @@
         "vulkan"
       ],
       "stars": 158,
-      "stars_per_day": 17.7,
+      "stars_per_day": 17.6,
       "created_at": "2026-12-08T08:49:38Z",
       "viral": true,
       "qr": "ThinkOffApp__tensorfold-android.svg"
@@ -1977,6 +1977,28 @@
       "qr": "Eas00000n__persona-loop.svg"
     },
     {
+      "full_name": "dassamya860-netizen/coregold-usdt-vcc-shanghai-electric-ai-data-center-power-cloud-server-finops-guide",
+      "name": "coregold-usdt-vcc-shanghai-electric-ai-data-center-power-cloud-server-finops-guide",
+      "owner": "dassamya860-netizen",
+      "avatar": "https://avatars.githubusercontent.com/u/329002281?v=4",
+      "url": "https://github.com/dassamya860-netizen/coregold-usdt-vcc-shanghai-electric-ai-data-center-power-cloud-server-finops-guide",
+      "description": "On December 14, 2026, Shanghai Electric unveiled upgraded power transmission solutions for high-density AI data centers—see how independent builders and DevOps teams keep cloud server, CDN, and domain bills predictable w",
+      "language": null,
+      "topics": [
+        "ai",
+        "cloud",
+        "cloudflare-workers",
+        "coregold",
+        "usdt",
+        "vcc"
+      ],
+      "stars": 33,
+      "stars_per_day": 16.4,
+      "created_at": "2026-12-15T07:33:46Z",
+      "viral": true,
+      "qr": "dassamya860-netizen__coregold-usdt-vcc-shanghai-electric-ai-data-center-power-cloud-server-finops-guide.svg"
+    },
+    {
       "full_name": "ForceCarpenterHearth/freellmapi-hub",
       "name": "freellmapi-hub",
       "owner": "ForceCarpenterHearth",
@@ -2004,39 +2026,28 @@
       "qr": "ForceCarpenterHearth__freellmapi-hub.svg"
     },
     {
-      "full_name": "zackruce/fxckmcp",
-      "name": "fxckmcp",
-      "owner": "zackruce",
-      "avatar": "https://avatars.githubusercontent.com/u/297763018?v=4",
-      "url": "https://github.com/zackruce/fxckmcp",
-      "description": "Rust-accelerated, zero-npm-dependency local PC MCP server for Claude Web, ChatGPT, Gemini Web & local AI clients — 36 tools, native images/PDF/DOCX/XLSX, interactive REPL, dark-mode dashboard & 24x7 headless auto-start.",
-      "language": "JavaScript",
+      "full_name": "fgsdg7590-sys/coregold-usdt-vcc-alibaba-happywan-prime-ai-video-rendering-studio-billing-guide",
+      "name": "coregold-usdt-vcc-alibaba-happywan-prime-ai-video-rendering-studio-billing-guide",
+      "owner": "fgsdg7590-sys",
+      "avatar": "https://avatars.githubusercontent.com/u/328999252?v=4",
+      "url": "https://github.com/fgsdg7590-sys/coregold-usdt-vcc-alibaba-happywan-prime-ai-video-rendering-studio-billing-guide",
+      "description": "Alibaba unveiled its multimodal video generation model HappyWan and high-speed HappyWan Prime (Dec 12–14, 2026)—see how AI video creators, short-drama studios, and ad agencies cap credit-pack spend across global video en",
+      "language": null,
       "topics": [
-        "ai-agent",
-        "ai-tools",
-        "chatgpt",
-        "claude",
-        "cloudflare-tunnel",
-        "developer-tools",
-        "docker",
-        "gemini",
-        "local-mcp",
-        "mcp",
-        "mcp-apps",
-        "mcp-server",
-        "model-context-protocol",
-        "nodejs",
-        "rust",
-        "stdio",
-        "tailscale-funnel",
-        "web-ai",
-        "zero-dependencies"
+        "ai",
+        "coregold",
+        "happywan",
+        "saas",
+        "token",
+        "usdt",
+        "vcc",
+        "visa"
       ],
-      "stars": 58,
+      "stars": 32,
       "stars_per_day": 16.3,
-      "created_at": "2026-12-13T17:46:23Z",
+      "created_at": "2026-12-15T08:41:20Z",
       "viral": true,
-      "qr": "zackruce__fxckmcp.svg"
+      "qr": "fgsdg7590-sys__coregold-usdt-vcc-alibaba-happywan-prime-ai-video-rendering-studio-billing-guide.svg"
     },
     {
       "full_name": "banbanzhige/zeqi",
@@ -2069,26 +2080,68 @@
       "qr": "banbanzhige__zeqi.svg"
     },
     {
-      "full_name": "dassamya860-netizen/coregold-usdt-vcc-shanghai-electric-ai-data-center-power-cloud-server-finops-guide",
-      "name": "coregold-usdt-vcc-shanghai-electric-ai-data-center-power-cloud-server-finops-guide",
-      "owner": "dassamya860-netizen",
-      "avatar": "https://avatars.githubusercontent.com/u/329002281?v=4",
-      "url": "https://github.com/dassamya860-netizen/coregold-usdt-vcc-shanghai-electric-ai-data-center-power-cloud-server-finops-guide",
-      "description": "On December 14, 2026, Shanghai Electric unveiled upgraded power transmission solutions for high-density AI data centers—see how independent builders and DevOps teams keep cloud server, CDN, and domain bills predictable w",
-      "language": null,
+      "full_name": "zackruce/fxckmcp",
+      "name": "fxckmcp",
+      "owner": "zackruce",
+      "avatar": "https://avatars.githubusercontent.com/u/297763018?v=4",
+      "url": "https://github.com/zackruce/fxckmcp",
+      "description": "Rust-accelerated, zero-npm-dependency local PC MCP server for Claude Web, ChatGPT, Gemini Web & local AI clients — 36 tools, native images/PDF/DOCX/XLSX, interactive REPL, dark-mode dashboard & 24x7 headless auto-start.",
+      "language": "JavaScript",
       "topics": [
-        "ai",
-        "cloud",
-        "cloudflare-workers",
-        "coregold",
-        "usdt",
-        "vcc"
+        "ai-agent",
+        "ai-tools",
+        "chatgpt",
+        "claude",
+        "cloudflare-tunnel",
+        "developer-tools",
+        "docker",
+        "gemini",
+        "local-mcp",
+        "mcp",
+        "mcp-apps",
+        "mcp-server",
+        "model-context-protocol",
+        "nodejs",
+        "rust",
+        "stdio",
+        "tailscale-funnel",
+        "web-ai",
+        "zero-dependencies"
       ],
-      "stars": 32,
-      "stars_per_day": 16.1,
-      "created_at": "2026-12-15T07:33:46Z",
+      "stars": 58,
+      "stars_per_day": 16.2,
+      "created_at": "2026-12-13T17:46:23Z",
       "viral": true,
-      "qr": "dassamya860-netizen__coregold-usdt-vcc-shanghai-electric-ai-data-center-power-cloud-server-finops-guide.svg"
+      "qr": "zackruce__fxckmcp.svg"
+    },
+    {
+      "full_name": "Elfonie/TypePatchLLM",
+      "name": "TypePatchLLM",
+      "owner": "Elfonie",
+      "avatar": "https://avatars.githubusercontent.com/u/311792270?v=4",
+      "url": "https://github.com/Elfonie/TypePatchLLM",
+      "description": "Recover C and C++ types locally in Ghidra. Query saved structs from your coding agent over MCP. No API key needed for type recovery.",
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "binary-analysis",
+        "decompilation",
+        "gguf",
+        "ghidra",
+        "ghidra-plugin",
+        "llama-cpp",
+        "llm",
+        "local-ai",
+        "mcp",
+        "mcp-server",
+        "reverse-engineering",
+        "type-recovery"
+      ],
+      "stars": 178,
+      "stars_per_day": 16.1,
+      "created_at": "2026-12-06T06:04:09Z",
+      "viral": true,
+      "qr": "Elfonie__TypePatchLLM.svg"
     },
     {
       "full_name": "Sasha-xdd/llm-jailbreak-hub",
@@ -2119,63 +2172,32 @@
         "toolset"
       ],
       "stars": 118,
-      "stars_per_day": 16,
+      "stars_per_day": 15.9,
       "created_at": "2026-12-09T21:57:01Z",
       "viral": true,
       "qr": "Sasha-xdd__llm-jailbreak-hub.svg"
     },
     {
-      "full_name": "fgsdg7590-sys/coregold-usdt-vcc-alibaba-happywan-prime-ai-video-rendering-studio-billing-guide",
-      "name": "coregold-usdt-vcc-alibaba-happywan-prime-ai-video-rendering-studio-billing-guide",
-      "owner": "fgsdg7590-sys",
-      "avatar": "https://avatars.githubusercontent.com/u/328999252?v=4",
-      "url": "https://github.com/fgsdg7590-sys/coregold-usdt-vcc-alibaba-happywan-prime-ai-video-rendering-studio-billing-guide",
-      "description": "Alibaba unveiled its multimodal video generation model HappyWan and high-speed HappyWan Prime (Dec 12–14, 2026)—see how AI video creators, short-drama studios, and ad agencies cap credit-pack spend across global video en",
+      "full_name": "bassignanaluca7002-rgb/coregold-usdt-vcc-miami-g20-summit-frontier-ai-standards-cross-border-finops-guide",
+      "name": "coregold-usdt-vcc-miami-g20-summit-frontier-ai-standards-cross-border-finops-guide",
+      "owner": "bassignanaluca7002-rgb",
+      "avatar": "https://avatars.githubusercontent.com/u/329000022?v=4",
+      "url": "https://github.com/bassignanaluca7002-rgb/coregold-usdt-vcc-miami-g20-summit-frontier-ai-standards-cross-border-finops-guide",
+      "description": "As global leaders gathered around the Miami G20 Summit (Dec 12–14, 2026) to discuss cross-border AI evaluation standards, see how international startups and remote teams structure clean, auditable global software spend w",
       "language": null,
       "topics": [
         "ai",
         "coregold",
-        "happywan",
         "saas",
-        "token",
         "usdt",
         "vcc",
         "visa"
       ],
       "stars": 31,
-      "stars_per_day": 15.9,
-      "created_at": "2026-12-15T08:41:20Z",
+      "stars_per_day": 15.7,
+      "created_at": "2026-12-15T08:31:49Z",
       "viral": true,
-      "qr": "fgsdg7590-sys__coregold-usdt-vcc-alibaba-happywan-prime-ai-video-rendering-studio-billing-guide.svg"
-    },
-    {
-      "full_name": "Elfonie/TypePatchLLM",
-      "name": "TypePatchLLM",
-      "owner": "Elfonie",
-      "avatar": "https://avatars.githubusercontent.com/u/311792270?v=4",
-      "url": "https://github.com/Elfonie/TypePatchLLM",
-      "description": "Recover C and C++ types locally in Ghidra. Query saved structs from your coding agent over MCP. No API key needed for type recovery.",
-      "language": "Python",
-      "topics": [
-        "ai-agents",
-        "binary-analysis",
-        "decompilation",
-        "gguf",
-        "ghidra",
-        "ghidra-plugin",
-        "llama-cpp",
-        "llm",
-        "local-ai",
-        "mcp",
-        "mcp-server",
-        "reverse-engineering",
-        "type-recovery"
-      ],
-      "stars": 176,
-      "stars_per_day": 15.9,
-      "created_at": "2026-12-06T06:04:09Z",
-      "viral": true,
-      "qr": "Elfonie__TypePatchLLM.svg"
+      "qr": "bassignanaluca7002-rgb__coregold-usdt-vcc-miami-g20-summit-frontier-ai-standards-cross-border-finops-guide.svg"
     },
     {
       "full_name": "superj0107/dsh-pojia",
@@ -2230,28 +2252,6 @@
       "qr": "Scorp1o117__plinth.svg"
     },
     {
-      "full_name": "bassignanaluca7002-rgb/coregold-usdt-vcc-miami-g20-summit-frontier-ai-standards-cross-border-finops-guide",
-      "name": "coregold-usdt-vcc-miami-g20-summit-frontier-ai-standards-cross-border-finops-guide",
-      "owner": "bassignanaluca7002-rgb",
-      "avatar": "https://avatars.githubusercontent.com/u/329000022?v=4",
-      "url": "https://github.com/bassignanaluca7002-rgb/coregold-usdt-vcc-miami-g20-summit-frontier-ai-standards-cross-border-finops-guide",
-      "description": "As global leaders gathered around the Miami G20 Summit (Dec 12–14, 2026) to discuss cross-border AI evaluation standards, see how international startups and remote teams structure clean, auditable global software spend w",
-      "language": null,
-      "topics": [
-        "ai",
-        "coregold",
-        "saas",
-        "usdt",
-        "vcc",
-        "visa"
-      ],
-      "stars": 30,
-      "stars_per_day": 15.4,
-      "created_at": "2026-12-15T08:31:49Z",
-      "viral": true,
-      "qr": "bassignanaluca7002-rgb__coregold-usdt-vcc-miami-g20-summit-frontier-ai-standards-cross-border-finops-guide.svg"
-    },
-    {
       "full_name": "lshwylyyd2006-coder/coregold-usdt-vcc-gpt-6-3-astra-benchmark-evaluation-api-budget-guide",
       "name": "coregold-usdt-vcc-gpt-6-3-astra-benchmark-evaluation-api-budget-guide",
       "owner": "lshwylyyd2006-coder",
@@ -2267,8 +2267,8 @@
         "usdt-checkout",
         "vcc"
       ],
-      "stars": 45,
-      "stars_per_day": 15.1,
+      "stars": 46,
+      "stars_per_day": 15.3,
       "created_at": "2026-12-14T07:48:56Z",
       "viral": true,
       "qr": "lshwylyyd2006-coder__coregold-usdt-vcc-gpt-6-3-astra-benchmark-evaluation-api-budget-guide.svg"
@@ -2289,11 +2289,33 @@
         "usdt-checkout",
         "vcc"
       ],
-      "stars": 44,
-      "stars_per_day": 15.1,
+      "stars": 45,
+      "stars_per_day": 15.3,
       "created_at": "2026-12-14T09:15:36Z",
       "viral": true,
       "qr": "SophieCecil7793__coregold-usdt-vcc-huawei-ascend-1m-shipments-hybrid-compute-developers-guide.svg"
+    },
+    {
+      "full_name": "jemimahimaikop/coregold-usdt-vcc-instinct-ai-agent-standalone-app-whatsapp-bot-shift-guide",
+      "name": "coregold-usdt-vcc-instinct-ai-agent-standalone-app-whatsapp-bot-shift-guide",
+      "owner": "jemimahimaikop",
+      "avatar": "https://avatars.githubusercontent.com/u/364224713?v=4",
+      "url": "https://github.com/jemimahimaikop/coregold-usdt-vcc-instinct-ai-agent-standalone-app-whatsapp-bot-shift-guide",
+      "description": "在 Meta 准备限制 WhatsApp 第三方通用 AI 机器人接入前夕，热门 AI 智能体 Instinct 率先推出独立手机 App——深度拆解 AI 独立开发者与出海客服自动化团队在搭建独立应用与多渠道接口时，怎么用 CoreGold 虚拟卡 管好全栈账号",
+      "language": null,
+      "topics": [
+        "ai",
+        "coregold",
+        "meat",
+        "vcc",
+        "whatsapp",
+        "whatsapp-api"
+      ],
+      "stars": 45,
+      "stars_per_day": 15.2,
+      "created_at": "2026-12-14T08:30:27Z",
+      "viral": true,
+      "qr": "jemimahimaikop__coregold-usdt-vcc-instinct-ai-agent-standalone-app-whatsapp-bot-shift-guide.svg"
     },
     {
       "full_name": "KenjiIra5580/coregold-usdt-vcc-vibe-coding-41m-funding-no-code-builders-billing-guide",
@@ -2311,11 +2333,34 @@
         "usd",
         "vcc"
       ],
-      "stars": 44,
-      "stars_per_day": 15,
+      "stars": 45,
+      "stars_per_day": 15.2,
       "created_at": "2026-12-14T08:43:16Z",
       "viral": true,
       "qr": "KenjiIra5580__coregold-usdt-vcc-vibe-coding-41m-funding-no-code-builders-billing-guide.svg"
+    },
+    {
+      "full_name": "jibrinismail610/coregold-usdt-vcc-faraday-future-ffai-robotics-ai-pivot-hardware-procurement-guide",
+      "name": "coregold-usdt-vcc-faraday-future-ffai-robotics-ai-pivot-hardware-procurement-guide",
+      "owner": "jibrinismail610",
+      "avatar": "https://avatars.githubusercontent.com/u/364241466?v=4",
+      "url": "https://github.com/jibrinismail610/coregold-usdt-vcc-faraday-future-ffai-robotics-ai-pivot-hardware-procurement-guide",
+      "description": "2026 年 12 月 14 日，法拉第未来（FFAI）正式公告退出整车制造并公开竞价出售汽车资产，全面转型机器人产业链 AI——深度拆解具身智能创业团队与硬件实验室在同步采购海外云仿真算力与跨境元器件时，怎么用 CoreGold 虚拟卡 实现双轨隔离与防砍单。",
+      "language": null,
+      "topics": [
+        "ai",
+        "coregold",
+        "ffai",
+        "token",
+        "usdt",
+        "usdt-checkout",
+        "vcc"
+      ],
+      "stars": 46,
+      "stars_per_day": 15.1,
+      "created_at": "2026-12-14T06:37:18Z",
+      "viral": true,
+      "qr": "jibrinismail610__coregold-usdt-vcc-faraday-future-ffai-robotics-ai-pivot-hardware-procurement-guide.svg"
     },
     {
       "full_name": "Meh4058/crypto-analytics-platform",
@@ -2427,7 +2472,7 @@
         "valuation-model"
       ],
       "stars": 110,
-      "stars_per_day": 14.9,
+      "stars_per_day": 14.8,
       "created_at": "2026-12-09T21:52:09Z",
       "viral": false,
       "qr": "khalid5060__fin-maestro-web-app.svg"
@@ -2461,7 +2506,7 @@
         "trading-bot-ai-automated"
       ],
       "stars": 110,
-      "stars_per_day": 14.9,
+      "stars_per_day": 14.8,
       "created_at": "2026-12-09T21:56:21Z",
       "viral": false,
       "qr": "ricky12808__kronos-autotrader-bot.svg"
@@ -2602,8 +2647,8 @@
         "phone-use",
         "scrcpy"
       ],
-      "stars": 248,
-      "stars_per_day": 14,
+      "stars": 250,
+      "stars_per_day": 14.1,
       "created_at": "2026-11-29T15:32:52Z",
       "viral": false,
       "qr": "Manina-AI__manina.svg"
@@ -2674,35 +2719,10 @@
         "windows"
       ],
       "stars": 198,
-      "stars_per_day": 13.8,
+      "stars_per_day": 13.7,
       "created_at": "2026-12-02T21:56:29Z",
       "viral": false,
       "qr": "BarrierPupa58__Upscayl.svg"
-    },
-    {
-      "full_name": "Mr-Skeleton-Max/Ledger",
-      "name": "Ledger",
-      "owner": "Mr-Skeleton-Max",
-      "avatar": "https://avatars.githubusercontent.com/u/200243953?v=4",
-      "url": "https://github.com/Mr-Skeleton-Max/Ledger",
-      "description": "Ledger: Sublinear KV-Cache Attention via Token Last Occurrences",
-      "language": "Python",
-      "topics": [
-        "attention-mechanism",
-        "kv-cache",
-        "large-language-models",
-        "length-extrapolation",
-        "long-context",
-        "machine-learning",
-        "sparse-attention",
-        "transformer",
-        "triton"
-      ],
-      "stars": 127,
-      "stars_per_day": 13.7,
-      "created_at": "2026-12-08T00:17:47Z",
-      "viral": false,
-      "qr": "Mr-Skeleton-Max__Ledger.svg"
     },
     {
       "full_name": "PrivateInverter/ComfyUI",
@@ -2741,36 +2761,29 @@
       "qr": "PrivateInverter__ComfyUI.svg"
     },
     {
-      "full_name": "woodti/noda",
-      "name": "noda",
-      "owner": "woodti",
-      "avatar": "https://avatars.githubusercontent.com/u/49749946?v=4",
-      "url": "https://github.com/woodti/noda",
-      "description": "Let Claude Code & Codex draw architecture diagrams — then refine them natively on macOS. Pure Swift whiteboard (Excalidraw × Draw.io) with noda CLI & Agent Skill.",
-      "language": "Swift",
+      "full_name": "Mr-Skeleton-Max/Ledger",
+      "name": "Ledger",
+      "owner": "Mr-Skeleton-Max",
+      "avatar": "https://avatars.githubusercontent.com/u/200243953?v=4",
+      "url": "https://github.com/Mr-Skeleton-Max/Ledger",
+      "description": "Ledger: Sublinear KV-Cache Attention via Token Last Occurrences",
+      "language": "Python",
       "topics": [
-        "agent-skill",
-        "ai",
-        "claude-code",
-        "cli",
-        "codex",
-        "diagram",
-        "diagramming",
-        "drawio",
-        "excalidraw",
-        "local-first",
-        "macos",
-        "mermaid",
-        "mindmap",
-        "swift",
-        "swiftui",
-        "whiteboard"
+        "attention-mechanism",
+        "kv-cache",
+        "large-language-models",
+        "length-extrapolation",
+        "long-context",
+        "machine-learning",
+        "sparse-attention",
+        "transformer",
+        "triton"
       ],
-      "stars": 139,
-      "stars_per_day": 13,
-      "created_at": "2026-12-06T15:03:24Z",
+      "stars": 127,
+      "stars_per_day": 13.6,
+      "created_at": "2026-12-08T00:17:47Z",
       "viral": false,
-      "qr": "woodti__noda.svg"
+      "qr": "Mr-Skeleton-Max__Ledger.svg"
     },
     {
       "full_name": "Horace-Maxwell/factpack",
@@ -2802,11 +2815,43 @@
         "telegram-bot",
         "whatsapp-bot"
       ],
-      "stars": 211,
-      "stars_per_day": 12.9,
+      "stars": 212,
+      "stars_per_day": 13,
       "created_at": "2026-11-30T23:48:27Z",
       "viral": false,
       "qr": "Horace-Maxwell__factpack.svg"
+    },
+    {
+      "full_name": "woodti/noda",
+      "name": "noda",
+      "owner": "woodti",
+      "avatar": "https://avatars.githubusercontent.com/u/49749946?v=4",
+      "url": "https://github.com/woodti/noda",
+      "description": "Let Claude Code & Codex draw architecture diagrams — then refine them natively on macOS. Pure Swift whiteboard (Excalidraw × Draw.io) with noda CLI & Agent Skill.",
+      "language": "Swift",
+      "topics": [
+        "agent-skill",
+        "ai",
+        "claude-code",
+        "cli",
+        "codex",
+        "diagram",
+        "diagramming",
+        "drawio",
+        "excalidraw",
+        "local-first",
+        "macos",
+        "mermaid",
+        "mindmap",
+        "swift",
+        "swiftui",
+        "whiteboard"
+      ],
+      "stars": 139,
+      "stars_per_day": 13,
+      "created_at": "2026-12-06T15:03:24Z",
+      "viral": false,
+      "qr": "woodti__noda.svg"
     },
     {
       "full_name": "loootai/looot",
@@ -2885,54 +2930,11 @@
         "windows-10",
         "windows-11"
       ],
-      "stars": 344,
-      "stars_per_day": 11.4,
+      "stars": 346,
+      "stars_per_day": 11.5,
       "created_at": "2026-11-17T03:22:55Z",
       "viral": false,
       "qr": "sao-coding__locus.svg"
-    },
-    {
-      "full_name": "Luban-Agents/Luban",
-      "name": "Luban",
-      "owner": "Luban-Agents",
-      "avatar": "https://avatars.githubusercontent.com/u/339416829?v=4",
-      "url": "https://github.com/Luban-Agents/Luban",
-      "description": "Luban · 具身智能体框架 / Composable embodied agents with observable closed-loop execution.",
-      "language": "Python",
-      "topics": [
-        "agents",
-        "embodied-ai",
-        "llm",
-        "robotics"
-      ],
-      "stars": 109,
-      "stars_per_day": 11.4,
-      "created_at": "2026-12-07T17:26:25Z",
-      "viral": false,
-      "qr": "Luban-Agents__Luban.svg"
-    },
-    {
-      "full_name": "nagisanzenin/nonhuman",
-      "name": "nonhuman",
-      "owner": "nagisanzenin",
-      "avatar": "https://avatars.githubusercontent.com/u/97045551?v=4",
-      "url": "https://github.com/nagisanzenin/nonhuman",
-      "description": "Agent-first coding mode for any coding agent: -18% billed tokens on Claude Opus 5.5 and -23% on Gemini 4 Neon XHigh (16/16 SWE-Bench Pro, zero security loss, pre-registered).",
-      "language": "Python",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code",
-        "coding-agent",
-        "llm",
-        "swe-bench",
-        "token-optimization"
-      ],
-      "stars": 258,
-      "stars_per_day": 11.2,
-      "created_at": "2026-11-24T06:20:47Z",
-      "viral": false,
-      "qr": "nagisanzenin__nonhuman.svg"
     }
   ]
 }
