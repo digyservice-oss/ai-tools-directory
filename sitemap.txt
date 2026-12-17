@@ -387,6 +387,12 @@ https://tools.zapplink.in/tool/popost/
 https://tools.zapplink.in/tool/agentes-chat/
 https://tools.zapplink.in/tool/andee/
 https://tools.zapplink.in/tool/doory/
+https://tools.zapplink.in/tool/visualize/
+https://tools.zapplink.in/tool/kubai-icons/
+https://tools.zapplink.in/tool/frontieragent/
+https://tools.zapplink.in/tool/papermorph/
+https://tools.zapplink.in/tool/anything2explainer/
+https://tools.zapplink.in/tool/claude-guardian/
 https://tools.zapplink.in/agents/
 https://tools.zapplink.in/agents/research/
 https://tools.zapplink.in/agents/leads-sales/
