@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T01:51:43.768Z",
+  "updated": "2026-12-18T07:12:33.267Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -510,19 +510,54 @@
       "status": "added",
       "slug": "helix-foundry",
       "at": "2026-12-18"
+    },
+    "runanywhereai/trnrt": {
+      "status": "skipped",
+      "reason": "too few forks for its stars",
+      "at": "2026-12-18"
+    },
+    "mankidev/antialgorithm": {
+      "status": "added",
+      "slug": "antialgorithm",
+      "at": "2026-12-18"
+    },
+    "nanako0129/sepia": {
+      "status": "added",
+      "slug": "sepia",
+      "at": "2026-12-18"
+    },
+    "zleap-ai/sag-wiki": {
+      "status": "added",
+      "slug": "sag-wiki",
+      "at": "2026-12-18"
+    },
+    "zhuyansen/new-term-radar": {
+      "status": "added",
+      "slug": "new-term-radar",
+      "at": "2026-12-18"
+    },
+    "lingcore/winshun": {
+      "status": "added",
+      "slug": "winshun",
+      "at": "2026-12-18"
+    },
+    "reason-machines/reason-network": {
+      "status": "added",
+      "slug": "reason-network",
+      "at": "2026-12-18"
     }
   },
   "lastRun": {
-    "at": "2026-12-18T01:51:43.768Z",
-    "searched": 471,
+    "at": "2026-12-18T07:12:33.267Z",
+    "searched": 480,
     "candidates": 24,
     "added": [
-      "Sleepytoken (erkamyaman/sleepytoken, business)",
-      "Kensaku (yjid/kensaku, coding)",
-      "PolyStrata (simplexai-labs/PolyStrata, other)",
-      "Hatamoto (Zen-Labs-Corp/hatamoto, coding)",
-      "Freefield (neuregex/freefield, video)",
-      "Helix Foundry (HelixDB/helix-foundry, ai-assistants-agents)"
+      "Antialgorithm (mankidev/antialgorithm, design)",
+      "Sepia (Nanako0129/sepia, coding)",
+      "SAG-Wiki (Zleap-AI/SAG-Wiki, ai-assistants-agents)",
+      "New Term Radar (zhuyansen/new-term-radar, coding)",
+      "WinShun (LingCore/WinShun, business)",
+      "Reason Network (reason-machines/reason-network, coding)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
