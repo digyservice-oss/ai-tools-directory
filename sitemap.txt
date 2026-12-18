@@ -393,6 +393,12 @@ https://tools.zapplink.in/tool/frontieragent/
 https://tools.zapplink.in/tool/papermorph/
 https://tools.zapplink.in/tool/anything2explainer/
 https://tools.zapplink.in/tool/claude-guardian/
+https://tools.zapplink.in/tool/sleepytoken/
+https://tools.zapplink.in/tool/kensaku/
+https://tools.zapplink.in/tool/polystrata/
+https://tools.zapplink.in/tool/hatamoto/
+https://tools.zapplink.in/tool/freefield/
+https://tools.zapplink.in/tool/helix-foundry/
 https://tools.zapplink.in/agents/
 https://tools.zapplink.in/agents/research/
 https://tools.zapplink.in/agents/leads-sales/
