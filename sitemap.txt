@@ -399,6 +399,12 @@ https://tools.zapplink.in/tool/polystrata/
 https://tools.zapplink.in/tool/hatamoto/
 https://tools.zapplink.in/tool/freefield/
 https://tools.zapplink.in/tool/helix-foundry/
+https://tools.zapplink.in/tool/antialgorithm/
+https://tools.zapplink.in/tool/sepia/
+https://tools.zapplink.in/tool/sag-wiki/
+https://tools.zapplink.in/tool/new-term-radar/
+https://tools.zapplink.in/tool/winshun/
+https://tools.zapplink.in/tool/reason-network/
 https://tools.zapplink.in/agents/
 https://tools.zapplink.in/agents/research/
 https://tools.zapplink.in/agents/leads-sales/
