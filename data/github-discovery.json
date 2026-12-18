@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T07:46:59.325Z",
+  "updated": "2026-12-18T01:51:43.768Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -460,19 +460,69 @@
       "status": "added",
       "slug": "claude-guardian",
       "at": "2026-12-17"
+    },
+    "wuyoscar/aisafetyhot": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-18"
+    },
+    "heychengc/vibe-knowledge-film": {
+      "status": "skipped",
+      "reason": "no clear English description",
+      "at": "2026-12-18"
+    },
+    "alexgaoth/awesome-reverse-engineered": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-18"
+    },
+    "everyinfra/everyinfra-agent-plugins": {
+      "status": "skipped",
+      "reason": "too few forks for its stars",
+      "at": "2026-12-18"
+    },
+    "erkamyaman/sleepytoken": {
+      "status": "added",
+      "slug": "sleepytoken",
+      "at": "2026-12-18"
+    },
+    "yjid/kensaku": {
+      "status": "added",
+      "slug": "kensaku",
+      "at": "2026-12-18"
+    },
+    "simplexai-labs/polystrata": {
+      "status": "added",
+      "slug": "polystrata",
+      "at": "2026-12-18"
+    },
+    "zen-labs-corp/hatamoto": {
+      "status": "added",
+      "slug": "hatamoto",
+      "at": "2026-12-18"
+    },
+    "neuregex/freefield": {
+      "status": "added",
+      "slug": "freefield",
+      "at": "2026-12-18"
+    },
+    "helixdb/helix-foundry": {
+      "status": "added",
+      "slug": "helix-foundry",
+      "at": "2026-12-18"
     }
   },
   "lastRun": {
-    "at": "2026-12-17T07:46:59.325Z",
-    "searched": 472,
+    "at": "2026-12-18T01:51:43.768Z",
+    "searched": 471,
     "candidates": 24,
     "added": [
-      "Visualize (Aaryan1524/Visualize, design)",
-      "Kubai Icons (kubai087/kubai-icons, ai-assistants-agents)",
-      "FrontierAgent (ApodexAI/FrontierAgent, ai-assistants-agents)",
-      "Papermorph (DozenTwelve/Papermorph, video)",
-      "Anything2explainer (Vincentwei1021/anything2explainer, video)",
-      "Claude-Guardian (Claude-Guardian/Claude-Guardian, coding)"
+      "Sleepytoken (erkamyaman/sleepytoken, business)",
+      "Kensaku (yjid/kensaku, coding)",
+      "PolyStrata (simplexai-labs/PolyStrata, other)",
+      "Hatamoto (Zen-Labs-Corp/hatamoto, coding)",
+      "Freefield (neuregex/freefield, video)",
+      "Helix Foundry (HelixDB/helix-foundry, ai-assistants-agents)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
