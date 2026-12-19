@@ -5,7 +5,7 @@ window.PD_CONFIG = {
   SELLER_WHATSAPP: '9891873390',
   SELLER_NAME: 'PolicyDesk Support',
   // License price shown to agents (in rupees). One plan: Lifetime.
-  PRICES: { lifetime: 3999 },
+  PRICES: { lifetime: 4999 },
   // Google Drive option: OAuth Client ID from Google Cloud Console (Web application). Empty = option hidden.
   GOOGLE_CLIENT_ID: '',
   // Optional: pre-fill an agency's own Supabase project for the "My own cloud" option (normally empty).
