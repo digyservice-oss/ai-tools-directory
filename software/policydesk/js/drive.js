@@ -17,7 +17,7 @@ function loadGIS() {
   if (window.google?.accounts?.oauth2) return Promise.resolve();
   return new Promise((ok, no) => {
     const s = document.createElement('script'); s.src = 'https://accounts.google.com/gsi/client'; s.async = true;
-    s.onload = ok; s.onerror = () => no(new Error('Google se connect nahi ho paya. Internet check karein.'));
+    s.onload = ok; s.onerror = () => no(new Error('Could not connect to Google. Please check your internet.'));
     document.head.appendChild(s);
   });
 }
@@ -33,11 +33,11 @@ export async function connect(prompt = '') {
       client_id: C.GOOGLE_CLIENT_ID, scope: SCOPE,
       callback: (r) => {
         const p = pending; pending = null; if (!p) return;
-        if (r.error) return p.no(new Error(r.error === 'access_denied' ? 'Google Drive ki permission nahi di gayi.' : 'Google sign-in nahi hua.'));
+        if (r.error) return p.no(new Error(r.error === 'access_denied' ? 'Google Drive permission was not granted.' : 'Google sign-in did not complete.'));
         localStorage.setItem(TK, JSON.stringify({ t: r.access_token, exp: Date.now() + (r.expires_in || 3600) * 1000 }));
         p.ok(r.access_token);
       },
-      error_callback: (e) => { const p = pending; pending = null; p && p.no(new Error(e?.type === 'popup_closed' ? 'Google window band ho gayi.' : 'Google sign-in nahi hua.')); }
+      error_callback: (e) => { const p = pending; pending = null; p && p.no(new Error(e?.type === 'popup_closed' ? 'The Google window was closed.' : 'Google sign-in did not complete.')); }
     });
   }
   const tok = await new Promise((ok, no) => { pending = { ok, no }; tokenClient.requestAccessToken({ prompt, login_hint: hint || undefined }); });
@@ -53,9 +53,9 @@ export async function disconnect() {
 }
 
 async function gfetch(url, opt = {}) {
-  const t = saved(); if (!t) { const e = new Error('Google Drive se dobara connect karein.'); e.needAuth = true; throw e; }
+  const t = saved(); if (!t) { const e = new Error('Please reconnect to Google Drive.'); e.needAuth = true; throw e; }
   const r = await fetch(url, { ...opt, headers: { ...(opt.headers || {}), Authorization: 'Bearer ' + t.t } });
-  if (r.status === 401) { localStorage.removeItem(TK); const e = new Error('Google Drive se dobara connect karein.'); e.needAuth = true; throw e; }
+  if (r.status === 401) { localStorage.removeItem(TK); const e = new Error('Please reconnect to Google Drive.'); e.needAuth = true; throw e; }
   if (!r.ok) throw new Error('Google Drive error ' + r.status);
   return r;
 }
@@ -90,7 +90,7 @@ export function sync() {
   return running;
 }
 async function doSync() {
-  if (!saved()) { const e = new Error('Google Drive se connect karein.'); e.needAuth = true; throw e; }
+  if (!saved()) { const e = new Error('Please connect to Google Drive.'); e.needAuth = true; throw e; }
   const folder = await folderId();
   let fileId = await L.getMeta('drive_file');
   if (!fileId) { const f = await findOne(`name='${DATAFILE}' and '${folder}' in parents`); fileId = f?.id || null; }
