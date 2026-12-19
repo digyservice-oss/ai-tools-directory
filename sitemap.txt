@@ -405,6 +405,12 @@ https://tools.zapplink.in/tool/sag-wiki/
 https://tools.zapplink.in/tool/new-term-radar/
 https://tools.zapplink.in/tool/winshun/
 https://tools.zapplink.in/tool/reason-network/
+https://tools.zapplink.in/tool/omega/
+https://tools.zapplink.in/tool/basalt/
+https://tools.zapplink.in/tool/rust-blender-mcp/
+https://tools.zapplink.in/tool/openultron/
+https://tools.zapplink.in/tool/stringers/
+https://tools.zapplink.in/tool/cloudroom/
 https://tools.zapplink.in/agents/
 https://tools.zapplink.in/agents/research/
 https://tools.zapplink.in/agents/leads-sales/
