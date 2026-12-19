@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:52:52.489Z",
+  "updated": "2026-12-19T20:00:27.269Z",
   "rules": {
     "topics": [
       "ai",
@@ -41,8 +41,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 33449,
-      "stars_per_day": 6931.1,
+      "stars": 33461,
+      "stars_per_day": 6926.1,
       "created_at": "2026-12-15T00:03:35Z",
       "viral": true,
       "qr": "walidboulanouar__freefall.svg"
@@ -77,8 +77,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 6131,
-      "stars_per_day": 1252.3,
+      "stars": 6132,
+      "stars_per_day": 1251.2,
       "created_at": "2026-12-14T22:23:08Z",
       "viral": true,
       "qr": "saadkamal__opensky.svg"
@@ -103,8 +103,8 @@
         "render",
         "rendering"
       ],
-      "stars": 968,
-      "stars_per_day": 968,
+      "stars": 971,
+      "stars_per_day": 971,
       "created_at": "2026-12-18T20:56:48Z",
       "viral": true,
       "qr": "Bndrwe__bob.svg"
@@ -133,7 +133,7 @@
         "uncensored-ai"
       ],
       "stars": 8123,
-      "stars_per_day": 888.3,
+      "stars_per_day": 887.8,
       "created_at": "2026-12-10T16:25:28Z",
       "viral": true,
       "qr": "51bodila__all-uncensored-ai.svg"
@@ -159,7 +159,7 @@
         "rl-environment"
       ],
       "stars": 8519,
-      "stars_per_day": 625.9,
+      "stars_per_day": 625.6,
       "created_at": "2026-12-06T05:12:35Z",
       "viral": true,
       "qr": "HKUDS__Game-Anything.svg"
@@ -225,7 +225,7 @@
         "vite"
       ],
       "stars": 710,
-      "stars_per_day": 221,
+      "stars_per_day": 220.6,
       "created_at": "2026-12-16T14:46:24Z",
       "viral": true,
       "qr": "xuliang2024__lowb.svg"
@@ -261,7 +261,7 @@
         "xlsx"
       ],
       "stars": 3718,
-      "stars_per_day": 215,
+      "stars_per_day": 214.9,
       "created_at": "2026-12-02T12:46:30Z",
       "viral": true,
       "qr": "mrnote-ai__MRNote.svg"
@@ -291,7 +291,7 @@
         "tokens"
       ],
       "stars": 2271,
-      "stars_per_day": 199.8,
+      "stars_per_day": 199.7,
       "created_at": "2026-12-08T11:07:44Z",
       "viral": true,
       "qr": "erkamyaman__sleepytoken.svg"
@@ -317,7 +317,7 @@
         "web-design"
       ],
       "stars": 188,
-      "stars_per_day": 163.1,
+      "stars_per_day": 162.3,
       "created_at": "2026-12-18T16:12:44Z",
       "viral": true,
       "qr": "DanteboIz420__immersive-section-skill.svg"
@@ -349,7 +349,7 @@
         "trading-bot"
       ],
       "stars": 1192,
-      "stars_per_day": 150.3,
+      "stars_per_day": 150.2,
       "created_at": "2026-12-11T21:31:11Z",
       "viral": true,
       "qr": "51bodila__awesome-chatgpt-trading.svg"
@@ -377,7 +377,7 @@
         "swift"
       ],
       "stars": 751,
-      "stars_per_day": 133.8,
+      "stars_per_day": 133.7,
       "created_at": "2026-12-14T05:09:41Z",
       "viral": true,
       "qr": "ds-kimi__keytremor.svg"
@@ -413,7 +413,7 @@
         "windows"
       ],
       "stars": 565,
-      "stars_per_day": 124.9,
+      "stars_per_day": 124.7,
       "created_at": "2026-12-15T07:17:07Z",
       "viral": true,
       "qr": "icodehq__icode-dive.svg"
@@ -443,8 +443,8 @@
         "rendering",
         "rust"
       ],
-      "stars": 1621,
-      "stars_per_day": 101.2,
+      "stars": 1622,
+      "stars_per_day": 101.3,
       "created_at": "2026-12-03T19:33:16Z",
       "viral": true,
       "qr": "EL4CTEO__rust-blender-mcp.svg"
@@ -496,7 +496,7 @@
         "yuniverse"
       ],
       "stars": 1317,
-      "stars_per_day": 96.3,
+      "stars_per_day": 96.2,
       "created_at": "2026-12-06T03:33:08Z",
       "viral": true,
       "qr": "gogoymh__ontology-anything.svg"
@@ -523,8 +523,8 @@
         "openai",
         "subagents"
       ],
-      "stars": 95,
-      "stars_per_day": 95,
+      "stars": 96,
+      "stars_per_day": 96,
       "created_at": "2026-12-18T21:47:39Z",
       "viral": true,
       "qr": "51bodila__multi-model-cheat-codes.svg"
@@ -559,8 +559,8 @@
         "phoenix-fd-windows-11",
         "windows"
       ],
-      "stars": 365,
-      "stars_per_day": 94.4,
+      "stars": 367,
+      "stars_per_day": 94.8,
       "created_at": "2026-12-15T23:04:07Z",
       "viral": true,
       "qr": "jie-aslan7279__phoenix-fd.svg"
@@ -583,7 +583,7 @@
         "video-editing"
       ],
       "stars": 177,
-      "stars_per_day": 91.7,
+      "stars_per_day": 91.4,
       "created_at": "2026-12-17T21:32:42Z",
       "viral": true,
       "qr": "gmidave__ai-motion-studio.svg"
@@ -609,7 +609,7 @@
         "tui"
       ],
       "stars": 180,
-      "stars_per_day": 91.3,
+      "stars_per_day": 91,
       "created_at": "2026-12-17T20:32:54Z",
       "viral": true,
       "qr": "ftooling__fcode.svg"
@@ -643,7 +643,7 @@
         "windows"
       ],
       "stars": 419,
-      "stars_per_day": 90.7,
+      "stars_per_day": 90.6,
       "created_at": "2026-12-15T05:01:15Z",
       "viral": true,
       "qr": "Valen-Team__open-skydive.svg"
@@ -675,8 +675,8 @@
         "whisper",
         "windows"
       ],
-      "stars": 1896,
-      "stars_per_day": 87.9,
+      "stars": 1899,
+      "stars_per_day": 88,
       "created_at": "2026-11-28T06:10:41Z",
       "viral": true,
       "qr": "codeWithNitish01__OpenUltron.svg"
@@ -758,8 +758,8 @@
         "llm",
         "metal"
       ],
-      "stars": 70,
-      "stars_per_day": 70,
+      "stars": 71,
+      "stars_per_day": 70.8,
       "created_at": "2026-12-18T19:56:03Z",
       "viral": true,
       "qr": "actual-computer__actual-cpp.svg"
@@ -814,7 +814,7 @@
         "systematic-trading"
       ],
       "stars": 355,
-      "stars_per_day": 62.8,
+      "stars_per_day": 62.7,
       "created_at": "2026-12-14T04:07:05Z",
       "viral": true,
       "qr": "Linus-Ma__CryptoPerpML.svg"
@@ -920,7 +920,7 @@
         "windows"
       ],
       "stars": 104,
-      "stars_per_day": 44.4,
+      "stars_per_day": 44.3,
       "created_at": "2026-12-17T11:38:52Z",
       "viral": true,
       "qr": "jaredfreellm__ai-key-checker.svg"
@@ -982,28 +982,6 @@
       "qr": "l0K1ngg__how-to-train-your-gpt-zh.svg"
     },
     {
-      "full_name": "51bodila/jailbreak-ai",
-      "name": "jailbreak-ai",
-      "owner": "51bodila",
-      "avatar": "https://avatars.githubusercontent.com/u/360441996?v=4",
-      "url": "https://github.com/51bodila/jailbreak-ai",
-      "description": "Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any open weight model in one command & prompt.",
-      "language": "Python",
-      "topics": [
-        "abliteration",
-        "gguf",
-        "heretic",
-        "llm",
-        "mlx",
-        "ollama"
-      ],
-      "stars": 356,
-      "stars_per_day": 39.8,
-      "created_at": "2026-12-10T20:59:15Z",
-      "viral": true,
-      "qr": "51bodila__jailbreak-ai.svg"
-    },
-    {
       "full_name": "priyankavergadia/fde-cookbook",
       "name": "fde-cookbook",
       "owner": "priyankavergadia",
@@ -1040,6 +1018,28 @@
       "qr": "priyankavergadia__fde-cookbook.svg"
     },
     {
+      "full_name": "51bodila/jailbreak-ai",
+      "name": "jailbreak-ai",
+      "owner": "51bodila",
+      "avatar": "https://avatars.githubusercontent.com/u/360441996?v=4",
+      "url": "https://github.com/51bodila/jailbreak-ai",
+      "description": "Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any open weight model in one command & prompt.",
+      "language": "Python",
+      "topics": [
+        "abliteration",
+        "gguf",
+        "heretic",
+        "llm",
+        "mlx",
+        "ollama"
+      ],
+      "stars": 356,
+      "stars_per_day": 39.7,
+      "created_at": "2026-12-10T20:59:15Z",
+      "viral": true,
+      "qr": "51bodila__jailbreak-ai.svg"
+    },
+    {
       "full_name": "TianyuCodings/NanoSkydive",
       "name": "NanoSkydive",
       "owner": "TianyuCodings",
@@ -1057,7 +1057,7 @@
         "vision-language-model"
       ],
       "stars": 155,
-      "stars_per_day": 39.8,
+      "stars_per_day": 39.7,
       "created_at": "2026-12-15T22:21:09Z",
       "viral": true,
       "qr": "TianyuCodings__NanoSkydive.svg"
@@ -1090,7 +1090,7 @@
         "retry-policy",
         "system-prompt"
       ],
-      "stars": 370,
+      "stars": 371,
       "stars_per_day": 39.1,
       "created_at": "2026-12-10T08:32:12Z",
       "viral": true,
@@ -1213,7 +1213,7 @@
         "us-stocks"
       ],
       "stars": 102,
-      "stars_per_day": 38.3,
+      "stars_per_day": 38.2,
       "created_at": "2026-12-17T03:59:09Z",
       "viral": true,
       "qr": "bharinosha__best-ai-stocks.svg"
@@ -1243,7 +1243,7 @@
         "retrieval",
         "sqlite"
       ],
-      "stars": 865,
+      "stars": 866,
       "stars_per_day": 38,
       "created_at": "2026-11-27T01:20:32Z",
       "viral": true,
@@ -1302,7 +1302,7 @@
         "swift"
       ],
       "stars": 165,
-      "stars_per_day": 36.6,
+      "stars_per_day": 36.5,
       "created_at": "2026-12-15T07:32:54Z",
       "viral": true,
       "qr": "kendrekaran__glide.svg"
@@ -1326,8 +1326,8 @@
         "sandboxing",
         "superintelligence"
       ],
-      "stars": 344,
-      "stars_per_day": 35,
+      "stars": 345,
+      "stars_per_day": 35.1,
       "created_at": "2026-12-09T23:58:25Z",
       "viral": true,
       "qr": "Generated-Computers__GCPU.svg"
@@ -1435,7 +1435,7 @@
         "wpf"
       ],
       "stars": 146,
-      "stars_per_day": 30.6,
+      "stars_per_day": 30.5,
       "created_at": "2026-12-15T01:17:52Z",
       "viral": true,
       "qr": "nyxflarewave-gif__codex-switcher-tool.svg"
@@ -1513,7 +1513,7 @@
         "voice-changer",
         "voice-conversion"
       ],
-      "stars": 863,
+      "stars": 864,
       "stars_per_day": 28.1,
       "created_at": "2026-11-19T01:55:10Z",
       "viral": true,
@@ -1556,28 +1556,6 @@
       "qr": "MANMAY01-bug__local-llm-chat-ui.svg"
     },
     {
-      "full_name": "chuongmep/bim-skills",
-      "name": "bim-skills",
-      "owner": "chuongmep",
-      "avatar": "https://avatars.githubusercontent.com/u/31106432?v=4",
-      "url": "https://github.com/chuongmep/bim-skills",
-      "description": "Turned a whole BIM team's know-how into skills for AI agents. Free and open source.",
-      "language": "Python",
-      "topics": [
-        "ai",
-        "ai-agent",
-        "bim",
-        "bim-agent",
-        "bim-skills",
-        "ifc"
-      ],
-      "stars": 88,
-      "stars_per_day": 27,
-      "created_at": "2026-12-16T13:36:31Z",
-      "viral": true,
-      "qr": "chuongmep__bim-skills.svg"
-    },
-    {
       "full_name": "wzc520pyfm/open-intelligent-ui",
       "name": "open-intelligent-ui",
       "owner": "wzc520pyfm",
@@ -1604,6 +1582,28 @@
       "qr": "wzc520pyfm__open-intelligent-ui.svg"
     },
     {
+      "full_name": "chuongmep/bim-skills",
+      "name": "bim-skills",
+      "owner": "chuongmep",
+      "avatar": "https://avatars.githubusercontent.com/u/31106432?v=4",
+      "url": "https://github.com/chuongmep/bim-skills",
+      "description": "Turned a whole BIM team's know-how into skills for AI agents. Free and open source.",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "bim",
+        "bim-agent",
+        "bim-skills",
+        "ifc"
+      ],
+      "stars": 88,
+      "stars_per_day": 26.9,
+      "created_at": "2026-12-16T13:36:31Z",
+      "viral": true,
+      "qr": "chuongmep__bim-skills.svg"
+    },
+    {
       "full_name": "kyegomez/Open-Neon",
       "name": "Open-Neon",
       "owner": "kyegomez",
@@ -1625,7 +1625,7 @@
         "tensors"
       ],
       "stars": 124,
-      "stars_per_day": 26.8,
+      "stars_per_day": 26.7,
       "created_at": "2026-12-15T04:44:22Z",
       "viral": true,
       "qr": "kyegomez__Open-Neon.svg"
@@ -1647,8 +1647,8 @@
         "proxy",
         "security"
       ],
-      "stars": 62,
-      "stars_per_day": 26.1,
+      "stars": 63,
+      "stars_per_day": 26.5,
       "created_at": "2026-12-17T10:51:39Z",
       "viral": true,
       "qr": "manifold-security__chicane.svg"
@@ -1804,31 +1804,6 @@
       "qr": "SoraSS09__chatgpt-jailbreak.svg"
     },
     {
-      "full_name": "Abhishek764/opensky",
-      "name": "opensky",
-      "owner": "Abhishek764",
-      "avatar": "https://avatars.githubusercontent.com/u/116458348?v=4",
-      "url": "https://github.com/Abhishek764/opensky",
-      "description": "Open-source alternative to OpenAI Skydive: tell your computer what to do by text or voice. It sees your screen, clicks, types and draws on screen. Windows, macOS, Linux.",
-      "language": "Python",
-      "topics": [
-        "ai-agent",
-        "computer-use",
-        "desktop-automation",
-        "llm",
-        "open-source",
-        "pyside6",
-        "python",
-        "skydive-alternative",
-        "windows"
-      ],
-      "stars": 110,
-      "stars_per_day": 24.3,
-      "created_at": "2026-12-15T07:01:21Z",
-      "viral": true,
-      "qr": "Abhishek764__opensky.svg"
-    },
-    {
       "full_name": "willsshan/kaze",
       "name": "kaze",
       "owner": "willsshan",
@@ -1853,6 +1828,31 @@
       "created_at": "2026-12-16T06:59:20Z",
       "viral": true,
       "qr": "willsshan__kaze.svg"
+    },
+    {
+      "full_name": "Abhishek764/opensky",
+      "name": "opensky",
+      "owner": "Abhishek764",
+      "avatar": "https://avatars.githubusercontent.com/u/116458348?v=4",
+      "url": "https://github.com/Abhishek764/opensky",
+      "description": "Open-source alternative to OpenAI Skydive: tell your computer what to do by text or voice. It sees your screen, clicks, types and draws on screen. Windows, macOS, Linux.",
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "computer-use",
+        "desktop-automation",
+        "llm",
+        "open-source",
+        "pyside6",
+        "python",
+        "skydive-alternative",
+        "windows"
+      ],
+      "stars": 110,
+      "stars_per_day": 24.2,
+      "created_at": "2026-12-15T07:01:21Z",
+      "viral": true,
+      "qr": "Abhishek764__opensky.svg"
     },
     {
       "full_name": "Carm1ne6/jailbreak-every-ai",
@@ -2004,7 +2004,7 @@
         "perplexity"
       ],
       "stars": 65,
-      "stars_per_day": 22,
+      "stars_per_day": 21.9,
       "created_at": "2026-12-16T20:48:46Z",
       "viral": true,
       "qr": "perplexityai__perplexity.svg"
@@ -2028,7 +2028,7 @@
         "swift"
       ],
       "stars": 77,
-      "stars_per_day": 21.9,
+      "stars_per_day": 21.8,
       "created_at": "2026-12-16T07:20:36Z",
       "viral": true,
       "qr": "PallavAg__skydive-mac-cli.svg"
@@ -2285,7 +2285,7 @@
         "vlm"
       ],
       "stars": 58,
-      "stars_per_day": 17.1,
+      "stars_per_day": 17,
       "created_at": "2026-12-16T10:16:37Z",
       "viral": true,
       "qr": "czg1225__PEAR-Go.svg"
@@ -2320,7 +2320,7 @@
         "wiki"
       ],
       "stars": 30,
-      "stars_per_day": 16.6,
+      "stars_per_day": 16.5,
       "created_at": "2026-12-18T00:29:09Z",
       "viral": true,
       "qr": "torusmelodyimprove__github-wiki-generator.svg"
@@ -2513,7 +2513,7 @@
         "windows"
       ],
       "stars": 32,
-      "stars_per_day": 15.4,
+      "stars_per_day": 15.3,
       "created_at": "2026-12-17T17:55:02Z",
       "viral": true,
       "qr": "ferdousmikdad__Mikuda.svg"
@@ -2571,36 +2571,6 @@
       "qr": "modelgo__dsh-modelgo-provider.svg"
     },
     {
-      "full_name": "banbanzhige/zeqi",
-      "name": "zeqi",
-      "owner": "banbanzhige",
-      "avatar": "https://avatars.githubusercontent.com/u/40385892?v=4",
-      "url": "https://github.com/banbanzhige/zeqi",
-      "description": "择栖 ZeQi · 面向普通人的免费本地 AI 求职决策工作台｜聚合 Boss直聘 / 智联 / 猎聘 / 51job/央国企/外聘网，打破市场信息不对称，查真实薪资与技能需求、量化筛岗推荐、自动蹲好岗即时推送抢先机，零代码零提示词一站搞定 AI 背调、专岗简历优化、面试备战与谈薪选 Offer。",
-      "language": "Java",
-      "topics": [
-        "51job",
-        "ai",
-        "boss-zhipin",
-        "career",
-        "desktop-app",
-        "interview",
-        "job-search",
-        "liepin",
-        "llm",
-        "local-first",
-        "resume",
-        "tauri",
-        "zeqi",
-        "zhilian"
-      ],
-      "stars": 280,
-      "stars_per_day": 14.6,
-      "created_at": "2026-11-30T14:04:57Z",
-      "viral": false,
-      "qr": "banbanzhige__zeqi.svg"
-    },
-    {
       "full_name": "dreamshiftdev/dreamshift",
       "name": "dreamshift",
       "owner": "dreamshiftdev",
@@ -2634,6 +2604,36 @@
       "created_at": "2026-12-03T22:49:52Z",
       "viral": false,
       "qr": "dreamshiftdev__dreamshift.svg"
+    },
+    {
+      "full_name": "banbanzhige/zeqi",
+      "name": "zeqi",
+      "owner": "banbanzhige",
+      "avatar": "https://avatars.githubusercontent.com/u/40385892?v=4",
+      "url": "https://github.com/banbanzhige/zeqi",
+      "description": "择栖 ZeQi · 面向普通人的免费本地 AI 求职决策工作台｜聚合 Boss直聘 / 智联 / 猎聘 / 51job/央国企/外聘网，打破市场信息不对称，查真实薪资与技能需求、量化筛岗推荐、自动蹲好岗即时推送抢先机，零代码零提示词一站搞定 AI 背调、专岗简历优化、面试备战与谈薪选 Offer。",
+      "language": "Java",
+      "topics": [
+        "51job",
+        "ai",
+        "boss-zhipin",
+        "career",
+        "desktop-app",
+        "interview",
+        "job-search",
+        "liepin",
+        "llm",
+        "local-first",
+        "resume",
+        "tauri",
+        "zeqi",
+        "zhilian"
+      ],
+      "stars": 280,
+      "stars_per_day": 14.5,
+      "created_at": "2026-11-30T14:04:57Z",
+      "viral": false,
+      "qr": "banbanzhige__zeqi.svg"
     },
     {
       "full_name": "loootai/looot",
@@ -2712,7 +2712,7 @@
         "scrcpy",
         "skydive-for-phones"
       ],
-      "stars": 286,
+      "stars": 287,
       "stars_per_day": 14.2,
       "created_at": "2026-11-29T15:32:52Z",
       "viral": false,
@@ -2801,32 +2801,6 @@
       "qr": "ForceCarpenterHearth__freellmapi-hub.svg"
     },
     {
-      "full_name": "Scorp1o117/plinth",
-      "name": "plinth",
-      "owner": "Scorp1o117",
-      "avatar": "https://avatars.githubusercontent.com/u/96406191?v=4",
-      "url": "https://github.com/Scorp1o117/plinth",
-      "description": "One-click local LLM inference for Windows: pick a Hugging Face model, Plinth picks the engine (llama.cpp, Strata, PolyStrata, Basalt) and serves an OpenAI-compatible API",
-      "language": "Rust",
-      "topics": [
-        "gguf",
-        "inference-server",
-        "llama-cpp",
-        "llm",
-        "local-ai",
-        "openai-compatible",
-        "quantization",
-        "rust",
-        "tauri",
-        "windows"
-      ],
-      "stars": 176,
-      "stars_per_day": 13.9,
-      "created_at": "2026-12-07T02:58:57Z",
-      "viral": false,
-      "qr": "Scorp1o117__plinth.svg"
-    },
-    {
       "full_name": "RottenToTheBone/chatgpt-plus-pro-china-guide",
       "name": "chatgpt-plus-pro-china-guide",
       "owner": "RottenToTheBone",
@@ -2861,6 +2835,32 @@
       "created_at": "2026-12-08T13:46:28Z",
       "viral": false,
       "qr": "RottenToTheBone__chatgpt-plus-pro-china-guide.svg"
+    },
+    {
+      "full_name": "Scorp1o117/plinth",
+      "name": "plinth",
+      "owner": "Scorp1o117",
+      "avatar": "https://avatars.githubusercontent.com/u/96406191?v=4",
+      "url": "https://github.com/Scorp1o117/plinth",
+      "description": "One-click local LLM inference for Windows: pick a Hugging Face model, Plinth picks the engine (llama.cpp, Strata, PolyStrata, Basalt) and serves an OpenAI-compatible API",
+      "language": "Rust",
+      "topics": [
+        "gguf",
+        "inference-server",
+        "llama-cpp",
+        "llm",
+        "local-ai",
+        "openai-compatible",
+        "quantization",
+        "rust",
+        "tauri",
+        "windows"
+      ],
+      "stars": 176,
+      "stars_per_day": 13.8,
+      "created_at": "2026-12-07T02:58:57Z",
+      "viral": false,
+      "qr": "Scorp1o117__plinth.svg"
     },
     {
       "full_name": "Horace-Maxwell/factpack",
