@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:19:01.587Z",
+  "updated": "2026-12-19T19:21:06.519Z",
   "rules": {
     "topics": [
       "ai",
@@ -42,7 +42,7 @@
         "windows"
       ],
       "stars": 33384,
-      "stars_per_day": 6951.5,
+      "stars_per_day": 6949.4,
       "created_at": "2026-12-15T00:03:35Z",
       "viral": true,
       "qr": "walidboulanouar__freefall.svg"
@@ -78,7 +78,7 @@
         "windows"
       ],
       "stars": 6117,
-      "stars_per_day": 1255.5,
+      "stars_per_day": 1255.1,
       "created_at": "2026-12-14T22:23:08Z",
       "viral": true,
       "qr": "saadkamal__opensky.svg"
@@ -103,8 +103,8 @@
         "render",
         "rendering"
       ],
-      "stars": 928,
-      "stars_per_day": 928,
+      "stars": 931,
+      "stars_per_day": 931,
       "created_at": "2026-12-18T20:56:48Z",
       "viral": true,
       "qr": "Bndrwe__bob.svg"
@@ -133,7 +133,7 @@
         "uncensored-ai"
       ],
       "stars": 8122,
-      "stars_per_day": 890.5,
+      "stars_per_day": 890.4,
       "created_at": "2026-12-10T16:25:28Z",
       "viral": true,
       "qr": "51bodila__all-uncensored-ai.svg"
@@ -159,7 +159,7 @@
         "rl-environment"
       ],
       "stars": 8517,
-      "stars_per_day": 626.8,
+      "stars_per_day": 626.7,
       "created_at": "2026-12-06T05:12:35Z",
       "viral": true,
       "qr": "HKUDS__Game-Anything.svg"
@@ -225,7 +225,7 @@
         "vite"
       ],
       "stars": 710,
-      "stars_per_day": 222.6,
+      "stars_per_day": 222.5,
       "created_at": "2026-12-16T14:46:24Z",
       "viral": true,
       "qr": "xuliang2024__lowb.svg"
@@ -317,7 +317,7 @@
         "web-design"
       ],
       "stars": 184,
-      "stars_per_day": 162.9,
+      "stars_per_day": 162.7,
       "created_at": "2026-12-18T16:12:44Z",
       "viral": true,
       "qr": "DanteboIz420__immersive-section-skill.svg"
@@ -377,7 +377,7 @@
         "swift"
       ],
       "stars": 751,
-      "stars_per_day": 134.4,
+      "stars_per_day": 134.3,
       "created_at": "2026-12-14T05:09:41Z",
       "viral": true,
       "qr": "ds-kimi__keytremor.svg"
@@ -586,7 +586,7 @@
         "tui"
       ],
       "stars": 180,
-      "stars_per_day": 92.4,
+      "stars_per_day": 92.3,
       "created_at": "2026-12-17T20:32:54Z",
       "viral": true,
       "qr": "ftooling__fcode.svg"
@@ -609,7 +609,7 @@
         "video-editing"
       ],
       "stars": 176,
-      "stars_per_day": 92.3,
+      "stars_per_day": 92.2,
       "created_at": "2026-12-17T21:32:42Z",
       "viral": true,
       "qr": "gmidave__ai-motion-studio.svg"
@@ -643,7 +643,7 @@
         "windows"
       ],
       "stars": 418,
-      "stars_per_day": 91,
+      "stars_per_day": 90.9,
       "created_at": "2026-12-15T05:01:15Z",
       "viral": true,
       "qr": "Valen-Team__open-skydive.svg"
@@ -1179,7 +1179,7 @@
         "us-stocks"
       ],
       "stars": 102,
-      "stars_per_day": 38.7,
+      "stars_per_day": 38.6,
       "created_at": "2026-12-17T03:59:09Z",
       "viral": true,
       "qr": "bharinosha__best-ai-stocks.svg"
@@ -2122,6 +2122,25 @@
       "qr": "ConnectChats__ConnectChats.svg"
     },
     {
+      "full_name": "morel-ai-lab/morel-flash",
+      "name": "morel-flash",
+      "owner": "morel-ai-lab",
+      "avatar": "https://avatars.githubusercontent.com/u/368197383?v=4",
+      "url": "https://github.com/morel-ai-lab/morel-flash",
+      "description": "Open linear-time language model research by MoreL AI / 墨理AI — delta-rule matrix memory + decay gating + half sliding-window attention.",
+      "language": "Python",
+      "topics": [
+        "linear-attention",
+        "llm",
+        "rocm"
+      ],
+      "stars": 80,
+      "stars_per_day": 18.6,
+      "created_at": "2026-12-15T12:15:47Z",
+      "viral": true,
+      "qr": "morel-ai-lab__morel-flash.svg"
+    },
+    {
       "full_name": "genalyu/office-cursor",
       "name": "office-cursor",
       "owner": "genalyu",
@@ -2144,25 +2163,6 @@
       "created_at": "2026-11-21T05:26:13Z",
       "viral": true,
       "qr": "genalyu__office-cursor.svg"
-    },
-    {
-      "full_name": "morel-ai-lab/morel-flash",
-      "name": "morel-flash",
-      "owner": "morel-ai-lab",
-      "avatar": "https://avatars.githubusercontent.com/u/368197383?v=4",
-      "url": "https://github.com/morel-ai-lab/morel-flash",
-      "description": "Open linear-time language model research by MoreL AI / 墨理AI — delta-rule matrix memory + decay gating + half sliding-window attention.",
-      "language": "Python",
-      "topics": [
-        "linear-attention",
-        "llm",
-        "rocm"
-      ],
-      "stars": 79,
-      "stars_per_day": 18.4,
-      "created_at": "2026-12-15T12:15:47Z",
-      "viral": true,
-      "qr": "morel-ai-lab__morel-flash.svg"
     },
     {
       "full_name": "yanstd888/awesome-free-ai",
