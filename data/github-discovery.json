@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T01:52:04.530Z",
+  "updated": "2026-12-19T06:58:48.333Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -575,19 +575,64 @@
       "status": "added",
       "slug": "cloudroom",
       "at": "2026-12-19"
+    },
+    "heychengc/wallstreet-explainer": {
+      "status": "skipped",
+      "reason": "no clear English description",
+      "at": "2026-12-19"
+    },
+    "21stware/bowel": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-19"
+    },
+    "edwardxlai/easyread": {
+      "status": "skipped",
+      "reason": "no clear English description",
+      "at": "2026-12-19"
+    },
+    "nexu-io/opentv": {
+      "status": "added",
+      "slug": "opentv",
+      "at": "2026-12-19"
+    },
+    "leemysw/yovoice": {
+      "status": "added",
+      "slug": "yovoice",
+      "at": "2026-12-19"
+    },
+    "sheprd-labs/sheprd": {
+      "status": "added",
+      "slug": "sheprd",
+      "at": "2026-12-19"
+    },
+    "tigerless-labs/agent-memory": {
+      "status": "added",
+      "slug": "agent-memory",
+      "at": "2026-12-19"
+    },
+    "marclou/mailcheap": {
+      "status": "added",
+      "slug": "mailcheap",
+      "at": "2026-12-19"
+    },
+    "dansugc/reverse-engineer-marketing": {
+      "status": "added",
+      "slug": "reverse-engineer-marketing",
+      "at": "2026-12-19"
     }
   },
   "lastRun": {
-    "at": "2026-12-19T01:52:04.530Z",
-    "searched": 474,
+    "at": "2026-12-19T06:58:48.333Z",
+    "searched": 475,
     "candidates": 24,
     "added": [
-      "Omega (future-agi/omega, ai-assistants-agents)",
-      "Basalt (jesdga95/basalt, other)",
-      "Rust Blender MCP (EL4CTEO/rust-blender-mcp, coding)",
-      "OpenUltron (codeWithNitish01/OpenUltron, voice-music)",
-      "Stringers (komako-workshop/stringers, coding)",
-      "Cloudroom (davidondrej/cloudroom, coding)"
+      "Opentv (nexu-io/opentv, coding)",
+      "Yovoice (leemysw/yovoice, voice-music)",
+      "Sheprd (sheprd-labs/sheprd, coding)",
+      "Agent Memory (tigerless-labs/agent-memory, coding)",
+      "Mailcheap (marclou/mailcheap, coding)",
+      "Reverse Engineer Marketing (dansugc/reverse-engineer-marketing, coding)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
