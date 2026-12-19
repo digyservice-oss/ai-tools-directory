@@ -5,9 +5,12 @@
 // Run: node scripts/build.mjs
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import { labelledQrSvg } from './lib/qr.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+// A short fingerprint of each asset, so browsers fetch the new CSS/JS after every change (Hostinger caches them for a day).
+const ver = (f) => { try { return crypto.createHash('md5').update(fs.readFileSync(path.join(ROOT, 'public', f))).digest('hex').slice(0, 8); } catch { return '1'; } };
 const DIST = path.join(ROOT, 'dist');
 const BASE = (process.env.BASE_PATH || '').replace(/\/$/, ''); // e.g. "/ai-tools-directory"
 const SITE_URL = (process.env.SITE_URL || '').replace(/\/$/, '');
@@ -97,7 +100,7 @@ ${canonical && SITE_URL ? `<link rel="canonical" href="${esc(abs(canonical))}">`
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>${esc(cfg.logoEmoji || '🧩')}</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="${esc(fontUrl)}" rel="stylesheet">
-<link rel="stylesheet" href="${u('/css/style.css')}">
+<link rel="stylesheet" href="${u('/css/style.css')}?v=${ver('css/style.css')}">
 <style>:root{${lightVars};--font-display:'${fontName(F.display)}',system-ui,sans-serif;--font-serif:'${fontName(F.serif)}',Georgia,serif;--font-body:'${fontName(F.body)}',system-ui,sans-serif}html[data-theme=dark]{${darkVars}}</style>
 <script>window.BASE=${JSON.stringify(BASE)};(function(){var m=localStorage.getItem('mode')||document.documentElement.dataset.mode;if(m==='auto')m=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=m;})();</script>
 ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>` : ''}
@@ -132,7 +135,7 @@ ${A.show && A.text ? `<div class="announce"><div class="wrap"><span class="pulse
   ${cfg.footer?.bigWordmark ? `<div class="wordmark" aria-hidden="true">${esc(cfg.logoText || cfg.name)}<em>${esc(cfg.logoAccent || '')}</em></div>` : ''}
   <div class="wrap copy"><span>© ${new Date().getFullYear()} ${esc(cfg.footer?.copyright || cfg.name)}</span><a href="#top" class="to-top">Back to top ↑</a></div>
 </footer>
-<script src="${u('/js/app.js')}" defer></script>
+<script src="${u('/js/app.js')}?v=${ver('js/app.js')}" defer></script>
 </body>
 </html>`;
 }
