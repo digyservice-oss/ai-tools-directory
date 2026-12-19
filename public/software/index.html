@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="hi-IN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Software | RightToolFor.Me</title>
+<meta name="description" content="Hamare banaye software: ek click me mobile, laptop ya desktop par install karein.">
+<meta name="theme-color" content="#f6f1e7">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧩</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script>(function(){var m=localStorage.getItem('mode')||'light';if(m==='auto')m=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=m;})();</script>
+<style>
+:root{--bg:#f6f1e7;--surface:#fffdf8;--surface2:#efe7d6;--line:#e2d8c4;--text:#17130f;--muted:#6b6257;--primary:#ff5a1f;--primaryText:#fff;--secondary:#0f766e}
+html[data-theme=dark]{--bg:#0e1311;--surface:#151c19;--surface2:#1c2622;--line:#27332e;--text:#f3efe6;--muted:#a3aa9c;--primary:#ff6b2c;--primaryText:#140c06;--secondary:#2dd4bf}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 Inter,system-ui,sans-serif}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.top{border-bottom:1px solid var(--line);background:var(--surface)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.logo{font:800 20px 'Bricolage Grotesque',system-ui,sans-serif;text-decoration:none;white-space:nowrap}
+.logo em{font-style:normal;color:var(--primary)}
+.top a.back{font-size:14px;color:var(--muted);text-decoration:none}
+.top a.back:hover{color:var(--text)}
+.mode{border:1px solid var(--line);background:none;color:var(--text);border-radius:999px;width:38px;height:38px;cursor:pointer;font-size:16px}
+h1{font:800 clamp(30px,6vw,46px)/1.1 'Bricolage Grotesque',system-ui,sans-serif;margin:34px 0 8px}
+.sub{color:var(--muted);margin:0 0 26px;max-width:640px}
+.folder{display:inline-flex;align-items:center;gap:8px;background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:13px;font-weight:600;margin-top:30px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));padding-bottom:50px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:12px}
+.head{display:flex;gap:14px;align-items:center}
+.head img{width:60px;height:60px;border-radius:14px;flex:none}
+.head h2{margin:0;font:700 21px 'Bricolage Grotesque',system-ui,sans-serif}
+.badge{display:inline-block;font-size:12px;font-weight:600;color:var(--secondary);margin-top:2px}
+.line{margin:0;color:var(--muted)}
+.plat{display:flex;flex-wrap:wrap;gap:6px}
+.plat span{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:2px 9px;color:var(--muted)}
+.price{font:700 22px 'Bricolage Grotesque',system-ui,sans-serif}
+.price small{font:500 13px Inter,system-ui,sans-serif;color:var(--muted)}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 18px;border-radius:12px;font-weight:600;text-decoration:none;border:1px solid var(--line);background:var(--surface2);flex:1}
+.btn.primary{background:var(--primary);color:var(--primaryText);border-color:var(--primary)}
+.btn:focus-visible,.mode:focus-visible{outline:3px solid var(--secondary);outline-offset:2px}
+.how{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:14px}
+.how b{color:var(--text)}
+.empty{color:var(--muted)}
+</style>
+</head><body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="/">RightToolFor<em>.Me</em></a>
+  <div style="display:flex;gap:14px;align-items:center"><a class="back" href="/">← Home</a><button class="mode" type="button" aria-label="Light ya dark mode">◐</button></div>
+</div></header>
+<main class="wrap">
+  <span class="folder">📁 Software</span>
+  <h1>Hamare software</h1>
+  <p class="sub">Har software ek click me install hota hai: Android, iPhone, laptop ya desktop. Play Store ki zaroorat nahi, install ke baad icon home screen ya desktop par aa jata hai.</p>
+  <div class="grid" id="apps"><p class="empty">Software list load ho rahi hai…</p></div>
+  <div class="how"><b>Install kaise hota hai:</b> software ke card par <b>Install karein</b> dabayein. Android aur computer par Chrome ya Edge seedha install pooch leta hai. iPhone par Safari me <b>Share</b> → <b>Add to Home Screen</b> karna hota hai, install page par steps diye hain.</div>
+</main>
+<script>
+document.querySelector('.mode').onclick=function(){var d=document.documentElement,n=d.dataset.theme==='dark'?'light':'dark';d.dataset.theme=n;localStorage.setItem('mode',n);};
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+fetch('apps.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(list){
+  var el=document.getElementById('apps');
+  if(!list.length){el.innerHTML='<p class="empty">Abhi koi software nahi.</p>';return;}
+  el.innerHTML=list.map(function(a){return '<article class="card" id="'+esc(a.id)+'">'+
+    '<div class="head"><img src="'+esc(a.icon)+'" alt="" width="60" height="60"><div><h2>'+esc(a.name)+'</h2>'+(a.badge?'<span class="badge">'+esc(a.badge)+'</span>':'')+'</div></div>'+
+    '<p class="line">'+esc(a.line)+'</p>'+
+    (a.platforms&&a.platforms.length?'<div class="plat">'+a.platforms.map(function(p){return '<span>'+esc(p)+'</span>';}).join('')+'</div>':'')+
+    (a.price?'<div class="price">'+esc(a.price)+' <small>'+esc(a.price_note||'')+'</small></div>':'')+
+    '<div class="btns"><a class="btn primary" href="'+esc(a.install)+'">⬇ Install karein</a>'+(a.open?'<a class="btn" href="'+esc(a.open)+'">Kholein</a>':'')+'</div></article>';}).join('');
+}).catch(function(){document.getElementById('apps').innerHTML='<p class="empty">List load nahi hui. Page dobara kholein.</p>';});
+</script>
+</body></html>
