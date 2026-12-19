@@ -289,15 +289,16 @@ function renderShell() {
     <button class="iconbtn" data-install hidden title="Install app" aria-label="Install app">${ic('download')}</button>
   </header>
   <div class="layout">
-    <nav class="side" aria-label="Menu">${NAV.slice(0, 1).map(([h, i, t]) => `<a href="${h}" data-nav="${h}">${ic(i)}<span>${t}</span></a>`).join('')}
+    <nav class="side" aria-label="Menu">${NAV.slice(0, 3).map(([h, i, t]) => `<a href="${h}" data-nav="${h}">${ic(i)}<span>${t === 'Add' ? 'Add policy' : t}</span></a>`).join('')}
       <div class="side-h">Policy types</div>
       ${POLICY_TYPES.map((t) => { const n = S.policies.filter((p) => p.policy_type === t).length; return `<a href="#/policies?type=${encodeURIComponent(t)}" class="sub" data-ptype="${esc(t)}"><span class="dot" aria-hidden="true"></span><span>${t}</span>${n ? `<span class="cnt">${n}</span>` : ''}</a>`; }).join('')}
       <div class="side-sep"></div>
-      ${NAV.slice(1).map(([h, i, t]) => `<a href="${h}" data-nav="${h}">${ic(i)}<span>${t === 'Add' ? 'Add policy' : t}</span></a>`).join('')}
+      <a href="#/reminders" data-nav="#/reminders">${ic('bell')}<span>Reminders</span></a>
+      <a href="#/claims" data-nav="#/claims">${ic('claim')}<span>Claims</span></a>
       <a href="#/commission" data-nav="#/commission">${ic('rupee')}<span>Commission</span></a>
-      <a href="#/claims" data-nav="#/claims">${ic('claim')}<span>Claims</span></a><div class="grow"></div>
-      <a href="#/privacy" data-nav="#/privacy" class="legal">${ic('shield')}<span>Privacy</span></a>
-      <a href="#/disclaimer" data-nav="#/disclaimer" class="legal">${ic('info')}<span>Disclaimer</span></a>
+      <a href="#/privacy" data-nav="#/privacy">${ic('shield')}<span>Privacy</span></a>
+      <a href="#/disclaimer" data-nav="#/disclaimer">${ic('info')}<span>Disclaimer</span></a>
+      <a href="#/settings" data-nav="#/settings">${ic('gear')}<span>Settings</span></a>
       <a href="#/logout" id="lo2">${ic('logout')}<span>Sign out</span></a></nav>
     <main id="view" tabindex="-1"></main>
   </div>
