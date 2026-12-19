@@ -91,6 +91,10 @@
       "href": "/tools/",
       "children": [
         {
+          "label": "Software",
+          "href": "/software/"
+        },
+        {
           "label": "All tools",
           "href": "/tools/"
         },
@@ -117,10 +121,6 @@
         {
           "label": "Just added",
           "href": "/tools/new/"
-        },
-        {
-          "label": "Software",
-          "href": "/software/"
         }
       ]
     },
