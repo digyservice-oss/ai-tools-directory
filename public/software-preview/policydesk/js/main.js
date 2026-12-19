@@ -25,6 +25,7 @@ const I = {
   shield: '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>',
   rupee: '<path d="M6 4h12M6 9h12M14.5 4c3 0 4 2.5 4 5s-2 5-5 5H6l9 7"/>',
   queue: '<path d="M4 6h16M4 12h10M4 18h7M17 15l4 3-4 3"/>',
+  info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>',
   logout: '<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/>',
   claim: '<path d="M9 3h6l1 2h3a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h3z"/><path d="M9 12l2 2 4-4"/>',
   tag: '<path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/>'
@@ -81,8 +82,18 @@ async function boot() {
     if (!S.session) return renderAuth('login');
     api.setUser(S.session.user.id);
   }
+  if (m !== 'cloud' && localStorage.getItem('pd-signedout')) return renderSignedOut();
   if (localStorage.getItem('pd-pin')) return renderLock();
   await startApp();
+}
+function renderSignedOut() {
+  S.shell = false;
+  const drive = api.mode() === 'drive'; const pin = !!localStorage.getItem('pd-pin');
+  $('#app').innerHTML = `<div class="auth"><div class="box"><div class="logo"><img src="icons/icon-192.png" alt="">PolicyDesk</div>
+   <h1 style="margin:8px 0 4px">You are signed out</h1>
+   <p class="small muted" style="margin:0 0 14px">Your data is still saved on this device${drive ? ' and in your Google Drive' : ''}.${pin ? ' You will need your PIN to sign in again.' : ' Tip: set an app PIN in Settings so only you can open PolicyDesk.'}</p>
+   <button class="btn primary block" id="sin">Sign in again</button></div></div>`;
+  $('#sin').onclick = () => { localStorage.removeItem('pd-signedout'); if (pin) renderLock(); else startApp(); };
 }
 
 async function startApp() {
@@ -285,7 +296,9 @@ function renderShell() {
       ${NAV.slice(1).map(([h, i, t]) => `<a href="${h}" data-nav="${h}">${ic(i)}<span>${t === 'Add' ? 'Add policy' : t}</span></a>`).join('')}
       <a href="#/commission" data-nav="#/commission">${ic('rupee')}<span>Commission</span></a>
       <a href="#/claims" data-nav="#/claims">${ic('claim')}<span>Claims</span></a><div class="grow"></div>
-      ${api.isCloud() ? `<a href="#/logout" id="lo2">${ic('logout')}<span>Log out</span></a>` : localStorage.getItem('pd-pin') ? `<a href="#/lock" id="lo2">${ic('shield')}<span>Lock</span></a>` : ''}</nav>
+      <a href="#/privacy" data-nav="#/privacy" class="legal">${ic('shield')}<span>Privacy</span></a>
+      <a href="#/disclaimer" data-nav="#/disclaimer" class="legal">${ic('info')}<span>Disclaimer</span></a>
+      <a href="#/logout" id="lo2">${ic('logout')}<span>Sign out</span></a></nav>
     <main id="view" tabindex="-1"></main>
   </div>
   <nav class="bottomnav" aria-label="Menu">${NAV.map(([h, i, t]) => h === '#/add' ? `<a href="${h}" class="add" data-nav="${h}"><span class="plus">${ic(i)}</span><span class="sr">Add policy</span></a>` : `<a href="${h}" data-nav="${h}">${ic(i)}<span>${t}</span></a>`).join('')}</nav>`;
@@ -295,8 +308,13 @@ function renderShell() {
   syncChip(api.syncState);
 }
 async function logout() {
-  if (!api.isCloud()) { S.shell = false; return renderLock(); }
-  if (await ask('Do you want to log out?', 'Log out')) { localStorage.removeItem(`pd-cache-${S.session?.user?.id}`); await api.cloud.signOut(); }
+  if (!api.isCloud()) {
+    if (!(await ask(`Sign out of PolicyDesk on this device? Your data stays saved${api.mode() === 'drive' ? ' here and in Google Drive' : ' here'}.`, 'Sign out'))) return;
+    localStorage.setItem('pd-signedout', '1');
+    if (api.mode() === 'drive') localStorage.removeItem('pd-gtoken');
+    S.shell = false; history.replaceState(null, '', location.pathname + '#/'); return renderSignedOut();
+  }
+  if (await ask('Do you want to sign out?', 'Sign out')) { localStorage.removeItem(`pd-cache-${S.session?.user?.id}`); await api.cloud.signOut(); }
 }
 
 function banners() {
@@ -335,6 +353,8 @@ async function route() {
   if (a === 'claims') return viewClaims(v);
   if (a === 'settings') return viewSettings(v);
   if (a === 'lock') { history.replaceState(null, '', '#/'); return logout(); }
+  if (a === 'privacy') return viewPrivacy(v);
+  if (a === 'disclaimer') return viewDisclaimer(v);
   if (a === 'reset') return renderAuth('reset');
   v.innerHTML = '<p>Page not found.</p>';
 }
@@ -862,8 +882,8 @@ function viewSettings(v) {
     <input type="file" id="imp" accept=".csv,text/csv" ${canWrite() ? '' : 'disabled'} aria-label="CSV import"></div></div>
 
   <h2>Account</h2>
-  <div class="card row">${md === 'cloud' ? `<button class="btn" id="cpw" ${w ? '' : 'disabled'}>Change password</button><button class="btn danger" id="lo">${ic('logout')} Log out</button>` : `<button class="btn danger" id="wipe">Remove PolicyDesk from this device</button>`}</div>
-  <p class="small muted" style="text-align:center;margin-top:18px">PolicyDesk v2 · Your data stays only where you chose to keep it.</p>`;
+  <div class="card row">${md === 'cloud' ? `<button class="btn" id="cpw" ${w ? '' : 'disabled'}>Change password</button><button class="btn" id="lo">${ic('logout')} Sign out</button>` : `<button class="btn" id="lo">${ic('logout')} Sign out</button><button class="btn danger" id="wipe">Remove PolicyDesk from this device</button>`}</div>
+  <p class="small muted" style="text-align:center;margin-top:18px">PolicyDesk v2 · <a href="#/privacy">Privacy</a> · <a href="#/disclaimer">Disclaimer</a></p>`;
   $$('[data-install]', v).forEach((b) => (b.onclick = doInstall));
   if ($('#howinst')) $('#howinst').onclick = installHelp;
   if ($('#lo')) $('#lo').onclick = logout;
@@ -964,6 +984,39 @@ async function importCSV(file, input) {
     try { const out = await api.bulkInsert(good, (n) => (btn.textContent = `${n}/${good.length}…`)); out.forEach(upsertLocal); m.close(); toast(`${out.length} policies imported`); go('#/policies'); }
     catch (ex) { busy(btn, false); toast(api.friendly(ex), 5000); }
   };
+}
+
+// ---------- Privacy and disclaimer ----------
+function viewPrivacy(v) {
+  const seller = C.SELLER_NAME || 'PolicyDesk Support';
+  v.innerHTML = `<div class="doc card"><h1>Privacy</h1><p class="small muted">How PolicyDesk handles the data you keep in it.</p>
+  <h2>Where your data is stored</h2>
+  <p>You choose this when you first open PolicyDesk, and you can see your choice in Settings under "Data location".</p>
+  <ul><li><b>This device only:</b> policies, claims, notes and documents are saved in this browser on this device. Nothing is sent anywhere.</li>
+  <li><b>My Google Drive:</b> the data is saved on this device and in a "PolicyDesk" folder in your own Google Drive. PolicyDesk only asks for access to the files it creates.</li>
+  <li><b>My own cloud:</b> the data is saved in your agency's own Supabase project, under your login. Each agent sees only their own records.</li></ul>
+  <p>${esc(seller)}, who provides PolicyDesk, has no server that receives your policies, customers, claims or documents, and cannot see them.</p>
+  <h2>Reading documents</h2>
+  <p>When you add a policy document, the details are read inside your browser. The document is not uploaded anywhere to be read. To read photos and scanned files, PolicyDesk downloads a text-reading library (Tesseract) from a public code server (jsDelivr) the first time. Only the library is downloaded; your document is not sent.</p>
+  <h2>WhatsApp, calls and email</h2>
+  <p>When you tap WhatsApp, Call or Email, PolicyDesk opens that app with the customer's number and the message filled in. Nothing is sent until you press Send there.</p>
+  <h2>License</h2>
+  <p>Your license code is checked inside the app. When you tap "Get license", WhatsApp opens with your name and mobile number in the message, and you decide whether to send it.</p>
+  <h2>Your customers' data</h2>
+  <p>You are responsible for collecting your customers' details lawfully, keeping them safe and having their consent before you message them. Use an app PIN and keep backups if you use "This device only".</p>
+  <h2>Removing data</h2>
+  <p>You can download a backup at any time from Settings. "Remove PolicyDesk from this device" deletes the data on this device. Data in your Google Drive or your own cloud stays there until you delete it.</p>
+  <h2>Contact</h2><p>${C.SELLER_WHATSAPP ? `For questions, message ${esc(seller)} on WhatsApp at +91 ${esc(C.SELLER_WHATSAPP)}.` : `For questions, contact ${esc(seller)}.`}</p></div>`;
+}
+function viewDisclaimer(v) {
+  v.innerHTML = `<div class="doc card"><h1>Disclaimer</h1>
+  <ul><li>PolicyDesk is a record-keeping and reminder tool for insurance agents. It is not an insurance company, broker or advisor, and it does not sell, issue or service insurance.</li>
+  <li>PolicyDesk is not connected to IRDAI or to any insurance company. Company names appear only so that you can record which insurer a policy or claim belongs to.</li>
+  <li>Details filled in automatically from documents can be wrong or incomplete. Always check them against the original policy document before you save or rely on them.</li>
+  <li>Renewal dates, premiums, commission and claim status in PolicyDesk are your own records. They are not fetched from insurers and may differ from the insurer's records.</li>
+  <li>You are responsible for the messages you send to customers and for following the rules that apply to you as an insurance agent.</li>
+  <li>In "This device only" mode, data can be lost if the device is lost or the browser data is cleared. Keep regular backups.</li>
+  <li>PolicyDesk is provided as it is. ${esc(C.SELLER_NAME || 'PolicyDesk Support')} is not liable for losses caused by missed reminders, wrong entries or data loss.</li></ul></div>`;
 }
 
 // ---------- Install ----------

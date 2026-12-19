@@ -1,5 +1,5 @@
 // PolicyDesk offline shell. Bump VERSION on every release so clients get the update.
-const VERSION = 'pd-v2.3.1';
+const VERSION = 'pd-v2.3.2';
 // One cache per install location, so a second copy of the app on the same site (for example a preview) never clears this one.
 const CACHE = VERSION + '|' + self.registration.scope;
 const SHELL = ['./', 'index.html', 'install.html', 'css/app.css', 'js/config.js', 'js/main.js', 'js/store.js', 'js/local.js', 'js/drive.js', 'js/cloud.js', 'js/license.js', 'js/utils.js', 'js/autofill.js',
