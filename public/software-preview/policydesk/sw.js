@@ -1,11 +1,11 @@
 // PolicyDesk offline shell. Bump VERSION on every release so clients get the update.
-const VERSION = 'pd-v2.3.0';
+const VERSION = 'pd-v2.3.1';
 // One cache per install location, so a second copy of the app on the same site (for example a preview) never clears this one.
 const CACHE = VERSION + '|' + self.registration.scope;
 const SHELL = ['./', 'index.html', 'install.html', 'css/app.css', 'js/config.js', 'js/main.js', 'js/store.js', 'js/local.js', 'js/drive.js', 'js/cloud.js', 'js/license.js', 'js/utils.js', 'js/autofill.js',
   'js/vendor/supabase.js', 'js/vendor/pdf.min.js', 'js/vendor/pdf.worker.min.js', 'js/claims.js', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png'];
-self.addEventListener('install', (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL))));
+self.addEventListener('install', (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL.map((u) => new Request(u, { cache: 'reload' }))))));
 self.addEventListener('activate', (e) => e.waitUntil(
   caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE && (k.endsWith('|' + self.registration.scope) || (k.startsWith('pd-') && !k.includes('|')))).map((k) => caches.delete(k)))).then(() => self.clients.claim())
 ));
