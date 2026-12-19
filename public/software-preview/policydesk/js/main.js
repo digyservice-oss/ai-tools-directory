@@ -4,6 +4,7 @@ import {
   policyState, stateChip, STATE_LABEL, daysToBirthday, relDays, fillTemplate, waLink, DEFAULT_TPL, debounce, parseAnyDate,
   toCSV, parseCSV, download, POLICY_TYPES, PAY_MODES, INSURERS, isMotor, commAmount, commDate, fyOf, fyMonth
 } from './utils.js';
+import { initClaims, viewClaims, viewClaimForm, refreshClaims } from './claims.js';
 
 const C = window.PD_CONFIG || {};
 const S = { session: null, profile: null, policies: [], offline: false, cachedAt: null, shell: false, list: { q: '', type: '', state: '', sort: 'end' }, installEvt: null };
@@ -24,7 +25,9 @@ const I = {
   shield: '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>',
   rupee: '<path d="M6 4h12M6 9h12M14.5 4c3 0 4 2.5 4 5s-2 5-5 5H6l9 7"/>',
   queue: '<path d="M4 6h16M4 12h10M4 18h7M17 15l4 3-4 3"/>',
-  logout: '<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/>'
+  logout: '<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/>',
+  claim: '<path d="M9 3h6l1 2h3a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h3z"/><path d="M9 12l2 2 4-4"/>',
+  tag: '<path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/>'
 };
 const ic = (n) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[n]}</svg>`;
 
@@ -56,6 +59,7 @@ function busy(btn, on, label) { if (!btn) return; if (on) { btn.dataset.l = btn.
 
 // ---------- boot ----------
 async function boot() {
+  initClaims({ S, banners, canWrite: () => canWrite(), go, ic, toast, ask, busy });
   registerSW();
   window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); S.installEvt = e; $$('[data-install]').forEach((b) => (b.hidden = false)); });
   window.addEventListener('appinstalled', () => { S.installEvt = null; $$('[data-install]').forEach((b) => (b.hidden = true)); toast('PolicyDesk is installed'); });
@@ -182,6 +186,7 @@ function renderLock() {
 async function reload(rerender = true) {
   const r = await api.loadAll();
   S.policies = r.policies || []; S.profile = r.profile; S.offline = r.offline; S.cachedAt = r.cachedAt;
+  await refreshClaims().catch(() => {});
   if (rerender && S.shell) { renderShell(); route(); }
 }
 function upsertLocal(p) { const i = S.policies.findIndex((x) => x.id === p.id); if (i >= 0) S.policies[i] = p; else S.policies.push(p); }
@@ -273,8 +278,13 @@ function renderShell() {
     <button class="iconbtn" data-install hidden title="Install app" aria-label="Install app">${ic('download')}</button>
   </header>
   <div class="layout">
-    <nav class="side" aria-label="Menu">${NAV.map(([h, i, t]) => `<a href="${h}" data-nav="${h}">${ic(i)}<span>${t === 'Add' ? 'Add policy' : t}</span></a>`).join('')}
-      <a href="#/commission" data-nav="#/commission">${ic('rupee')}<span>Commission</span></a><div class="grow"></div>
+    <nav class="side" aria-label="Menu">${NAV.slice(0, 1).map(([h, i, t]) => `<a href="${h}" data-nav="${h}">${ic(i)}<span>${t}</span></a>`).join('')}
+      <div class="side-h">Policy types</div>
+      ${POLICY_TYPES.map((t) => { const n = S.policies.filter((p) => p.policy_type === t).length; return `<a href="#/policies?type=${encodeURIComponent(t)}" class="sub" data-ptype="${esc(t)}"><span class="dot" aria-hidden="true"></span><span>${t}</span>${n ? `<span class="cnt">${n}</span>` : ''}</a>`; }).join('')}
+      <div class="side-sep"></div>
+      ${NAV.slice(1).map(([h, i, t]) => `<a href="${h}" data-nav="${h}">${ic(i)}<span>${t === 'Add' ? 'Add policy' : t}</span></a>`).join('')}
+      <a href="#/commission" data-nav="#/commission">${ic('rupee')}<span>Commission</span></a>
+      <a href="#/claims" data-nav="#/claims">${ic('claim')}<span>Claims</span></a><div class="grow"></div>
       ${api.isCloud() ? `<a href="#/logout" id="lo2">${ic('logout')}<span>Log out</span></a>` : localStorage.getItem('pd-pin') ? `<a href="#/lock" id="lo2">${ic('shield')}<span>Lock</span></a>` : ''}</nav>
     <main id="view" tabindex="-1"></main>
   </div>
@@ -306,7 +316,9 @@ async function route() {
   if (!S.shell) return;
   const h = (location.hash || '#/').split('?')[0];
   const [, a, b] = h.split('/');
-  $$('[data-nav]').forEach((n) => n.classList.toggle('on', n.dataset.nav === (a ? `#/${a}` : '#/') || (a === 'p' && n.dataset.nav === '#/policies')));
+  const qtype = a === 'policies' ? new URLSearchParams(location.hash.split('?')[1] || '').get('type') : null;
+  $$('[data-nav]').forEach((n) => n.classList.toggle('on', (n.dataset.nav === (a ? `#/${a}` : '#/') && !(qtype && a === 'policies')) || (a === 'p' && n.dataset.nav === '#/policies')));
+  $$('[data-ptype]').forEach((n) => n.classList.toggle('on', !!qtype && n.dataset.ptype === qtype));
   const v = $('#view');
   window.scrollTo(0, 0);
   if (a === 'logout') { history.replaceState(null, '', '#/'); return logout(); }
@@ -318,6 +330,9 @@ async function route() {
   if (a === 'renew' && b) return viewForm(v, b, 'renew');
   if (a === 'reminders') return viewReminders(v);
   if (a === 'commission') return viewCommission(v);
+  if (a === 'claims' && b === 'new') return viewClaimForm(v, null);
+  if (a === 'claims' && b === 'edit') return viewClaimForm(v, h.split('/')[3]);
+  if (a === 'claims') return viewClaims(v);
   if (a === 'settings') return viewSettings(v);
   if (a === 'lock') { history.replaceState(null, '', '#/'); return logout(); }
   if (a === 'reset') return renderAuth('reset');
@@ -395,6 +410,8 @@ function viewHome(v) {
     <a class="stat bd" href="#/reminders?t=bdays"><b>${bToday}</b><small>Birthdays today</small></a>
     <a class="stat" href="#/reminders"><b>${fmtINR(duePremium)}</b><small>Renewal premium (${win()} days)</small></a>
     <a class="stat" href="#/commission"><b>${fmtINR(commPending)}</b><small>Commission pending</small></a>
+    <a class="stat" href="#/claims?status=pending"><b>${(S.claims || []).filter((c) => c.status === 'pending').length}</b><small>Claims pending</small></a>
+    <a class="stat" href="#/claims"><b>${(S.claims || []).length}</b><small>All claims</small></a>
   </div>
   <h2>Today's tasks</h2>
   ${S.policies.length === 0 ? `<div class="card empty"><p><b>No policies yet.</b></p><p>Add your first policy, or import all your policies at once from Excel/CSV.</p>
@@ -410,7 +427,8 @@ function viewList(v) {
   const L = S.list;
   const qs = new URLSearchParams(location.hash.split('?')[1] || '');
   if (qs.has('s')) L.state = qs.get('s');
-  v.innerHTML = `${banners()}<div class="row between"><h1>Policies <span class="muted small" id="cnt"></span></h1>
+  L.type = qs.get('type') || '';
+  v.innerHTML = `${banners()}<div class="row between"><h1>${L.type ? esc(L.type) + ' policies' : 'Policies'} <span class="muted small" id="cnt"></span></h1>
    <a class="btn primary sm" href="#/add">${ic('plus')} Add</a></div>
   <div class="toolbar">
     <label class="search"><span class="sr">Search</span>${ic('search')}<input class="i" id="q" type="search" placeholder="Name, mobile, policy no, vehicle no…" value="${esc(L.q)}"></label>
@@ -418,6 +436,7 @@ function viewList(v) {
     <select class="i" id="fs" aria-label="Status"><option value="">All statuses</option>${['active', 'due', 'expired', 'renewed', 'lost'].map((s) => `<option value="${s}" ${L.state === s ? 'selected' : ''}>${STATE_LABEL[s]}</option>`).join('')}</select>
     <select class="i" id="so" aria-label="Sort"><option value="end" ${L.sort === 'end' ? 'selected' : ''}>End date (soonest first)</option><option value="name" ${L.sort === 'name' ? 'selected' : ''}>Name A-Z</option><option value="new" ${L.sort === 'new' ? 'selected' : ''}>Recently added</option><option value="premium" ${L.sort === 'premium' ? 'selected' : ''}>Premium (highest first)</option></select>
   </div>
+  <div class="chipsrow typechips" aria-label="Policy types"><a class="fchip ${L.type ? '' : 'on'}" href="#/policies">All</a>${POLICY_TYPES.filter((t) => S.policies.some((p) => p.policy_type === t)).map((t) => `<a class="fchip ${L.type === t ? 'on' : ''}" href="#/policies?type=${encodeURIComponent(t)}">${t}</a>`).join('')}</div>
   <div class="plist" id="pl"></div><div id="more"></div>`;
   const draw = () => {
     const rows = filterList();
@@ -429,7 +448,7 @@ function viewList(v) {
     if ($('#lm')) $('#lm').onclick = () => { shown += 50; draw(); };
   };
   $('#q').oninput = debounce((e) => { L.q = e.target.value; shown = 50; draw(); }, 150);
-  $('#ft').onchange = (e) => { L.type = e.target.value; shown = 50; draw(); };
+  $('#ft').onchange = (e) => go(e.target.value ? '#/policies?type=' + encodeURIComponent(e.target.value) : '#/policies');
   $('#fs').onchange = (e) => { L.state = e.target.value; shown = 50; draw(); };
   $('#so').onchange = (e) => { L.sort = e.target.value; draw(); };
   draw();
@@ -484,6 +503,7 @@ async function viewDetail(v, id) {
     ${w && (p.status === 'lost' || p.status === 'cancelled') ? `<button class="btn" id="react">Make active again</button>` : ''}
     ${p.doc_path ? `<button class="btn" id="doc">View policy copy</button>` : ''}
     ${w && commAmount(p) && p.commission_status !== 'received' ? `<button class="btn" id="cmok">Commission received</button>` : ''}
+    ${w ? `<a class="btn" href="#/claims/new?policy=${p.id}">${ic('claim')} Add claim</a>` : ''}
   </div>
   <div class="card" style="margin-top:12px"><dl class="dl">
     ${row('Mobile', p.mobile ? `<a href="tel:+91${p.mobile}">${fmtMobile(p.mobile)}</a>` : '')}${row('Email', esc(p.email || ''))}
@@ -542,8 +562,8 @@ function viewForm(v, id, mode) {
   <h1>${title}</h1>
   ${mode === 'renew' ? `<div class="banner info">The old policy (${fmtDate(old.start_date)} – ${fmtDate(old.end_date)}) will be marked "Renewed" and this will be saved as a new entry. Please check the new dates, premium and policy number.</div>` : ''}
   <form id="pf" novalidate class="grid">
-   <div class="card"><fieldset><legend>Policy copy (PDF / photo)</legend>
-     <div class="drop"><input type="file" id="file" accept="application/pdf,image/*" aria-label="Policy copy"><div class="small muted" id="fmsg">Choose a PDF and the details fill in automatically. Max 5 MB.</div>
+   <div class="card"><fieldset><legend>Policy document (PDF, photo, scan, Word)</legend>
+     <div class="drop"><input type="file" id="file" accept="application/pdf,image/*,.docx,.txt" aria-label="Policy copy"><div class="small muted" id="fmsg">Choose a PDF, photo, scan or Word file. Details fill in automatically. Max 10 MB.</div>
      ${p.doc_path ? '<div class="small">A copy is already saved. Choosing a new file will replace it.</div>' : ''}</div></fieldset></div>
    <div class="card"><fieldset><legend>Customer</legend><div class="fgrid">
      <label class="f full">Customer name <span class="req">*</span><input class="i" name="holder_name" value="${val('holder_name')}" required autocomplete="off"></label>
@@ -576,27 +596,32 @@ function viewForm(v, id, mode) {
   </form>`;
   const f = $('#pf');
   const typeSel = f.policy_type; const vw = $('#vehw');
-  const showVeh = () => (vw.hidden = !isMotor(typeSel.value)); typeSel.onchange = showVeh; showVeh();
+  let typeTouched = false; const showVeh = () => (vw.hidden = !isMotor(typeSel.value)); typeSel.onchange = () => { typeTouched = true; showVeh(); }; showVeh();
   f.start_date.onchange = () => { if (f.start_date.value && !f.end_date.value) f.end_date.value = addDays(addYears(f.start_date.value, 1), -1); };
   let file = null;
   $('#file').onchange = async (e) => {
     file = e.target.files[0] || null; const msg = $('#fmsg');
     if (!file) return;
-    if (file.size > 5 * 1024 * 1024) { msg.textContent = 'The file is larger than 5 MB. Please choose a smaller file.'; file = null; e.target.value = ''; return; }
-    if (file.type !== 'application/pdf') { msg.textContent = `${file.name} will be saved (photos are not auto-filled).`; return; }
-    msg.textContent = 'Reading the PDF…';
+    if (file.size > 10 * 1024 * 1024) { msg.textContent = 'The file is larger than 10 MB. Please choose a smaller file.'; file = null; e.target.value = ''; return; }
+    const step = (t) => { msg.textContent = t; };
+    step('Reading the document…');
     try {
-      const { pdfText, guessFields } = await import('./autofill.js');
-      const g = guessFields(await pdfText(file));
+      const { readDocument, guessFields } = await import('./autofill.js');
+      const { text, how } = await readDocument(file, step);
+      const g = guessFields(text);
       const filled = [];
       for (const [k, v2] of Object.entries(g)) {
-        const el = f.elements[k]; if (!el || (el.value && el.value !== '0')) continue;
-        if (k === 'policy_type') { if (mode === 'add') { el.value = v2; filled.push(k); } continue; }
-        el.value = v2; filled.push(k);
+        const el = f.elements[k]; if (!el) continue;
+        if (k === 'policy_type') { if (mode === 'add' && !typeTouched) { el.value = v2; el.classList.add('filled'); filled.push(k); } continue; }
+        if (el.value && el.value !== '0') continue;
+        el.value = v2; el.classList.add('filled'); filled.push(k);
       }
       showVeh();
-      msg.textContent = filled.length ? `${filled.length} details were filled from the PDF. Please check them once.` : 'Could not read details from the PDF (it may be a scanned PDF). Please fill them in by hand; the file will still be saved.';
-    } catch { msg.textContent = 'Could not read the PDF. The file will still be saved.'; }
+      msg.textContent = filled.length ? `${filled.length} details were filled from the ${how === 'ocr' ? 'scanned document' : 'document'}. Please check them once, then Save. The file is saved with the policy.`
+        : 'No details could be read from this document. Please fill them in by hand. The file is still saved with the policy.';
+    } catch (ex) {
+      msg.textContent = (ex && ex.message === 'ocr-load' ? 'The text reader could not load. Please check your internet and choose the file again.' : (ex && ex.message && !/^[a-z-]+$/.test(ex.message) ? ex.message : 'Could not read this document.')) + ' The file will still be saved with the policy.';
+    }
   };
   f.onsubmit = async (e) => {
     e.preventDefault();

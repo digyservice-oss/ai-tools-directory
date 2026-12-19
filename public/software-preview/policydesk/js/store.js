@@ -101,9 +101,19 @@ export async function deletePolicy(p) {
   await L.deletePolicy(p); if (p.doc_path) await L.removeDoc(p.doc_path); scheduleSync();
 }
 
+// ---------- claims ----------
+export async function listClaims() {
+  if (!isCloud()) return L.listClaims();
+  try { const c = await CL.listClaims(); try { localStorage.setItem(ck() + '-claims', JSON.stringify(c)); } catch { /* full */ } return c; }
+  catch (e) { if (e.noTable) throw e; const c = JSON.parse(localStorage.getItem(ck() + '-claims') || 'null'); if (c) return c; throw e; }
+}
+export const createClaim = async (o) => after(await B().createClaim(o));
+export const updateClaim = async (id, o) => after(await B().updateClaim(id, o));
+export const deleteClaim = async (id) => after(await B().deleteClaim(id));
+
 // ---------- policy copies ----------
 export async function uploadDoc(file) {
-  if (file.size > 5 * 1024 * 1024) throw new Error('The file is larger than 5 MB.');
+  if (file.size > 10 * 1024 * 1024) throw new Error('The file is larger than 10 MB.');
   if (isCloud()) return CL.uploadDoc(file);
   return after(await L.saveDocBlob(file));
 }
@@ -120,7 +130,7 @@ export async function removeDoc(ref) { if (!ref) return; if (isCloud()) return C
 // ---------- backup / restore ----------
 const toDataURL = (blob) => new Promise((ok) => { const r = new FileReader(); r.onload = () => ok(r.result); r.readAsDataURL(blob); });
 export async function backup() {
-  if (isCloud()) return { app: 'PolicyDesk', version: 2, saved_at: new Date().toISOString(), from: 'cloud', profile: await CL.getProfile(), policies: await CL.listPolicies(), followups: [], docs: [] };
+  if (isCloud()) return { app: 'PolicyDesk', version: 2, saved_at: new Date().toISOString(), from: 'cloud', profile: await CL.getProfile(), policies: await CL.listPolicies(), followups: [], claims: await CL.listClaims().catch(() => []), docs: [] };
   const s = await L.snapshot(); let size = 0;
   for (const d of s.docs) {
     const full = await L.getDoc(d.id);
@@ -133,7 +143,10 @@ export async function restore(json) {
   if (isCloud()) {
     const have = new Set((await CL.listPolicies()).map((p) => p.id));
     const rows = (json.policies || []).filter((p) => !p.deleted && !have.has(p.id)).map(({ id, agent_id, doc_path, renewed_from, ...r }) => r);
-    return { added: (await CL.bulkInsert(rows)).length };
+    const added = (await CL.bulkInsert(rows)).length;
+    const haveC = new Set((await CL.listClaims().catch(() => [])).map((c) => c.id));
+    for (const c of (json.claims || []).filter((x) => !x.deleted && !haveC.has(x.id))) { const { id, agent_id, policy_id, created_at, updated_at, ...r } = c; await CL.createClaim(r).catch(() => {}); }
+    return { added };
   }
   const before = (await L.listPolicies()).length;
   await L.merge(json);

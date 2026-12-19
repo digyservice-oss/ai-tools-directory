@@ -59,3 +59,15 @@ export async function uploadDoc(file) {
 }
 export async function docUrl(path) { return must(await sb.storage.from(BUCKET).createSignedUrl(path, 600)).signedUrl; }
 export async function removeDoc(path) { if (path) await sb.storage.from(BUCKET).remove([path]); }
+
+// ---------- claims ----------
+const CLAIM = ['policy_id', 'client_name', 'mobile', 'insurer', 'policy_no', 'policy_type', 'premium', 'claim_type', 'claim_amount', 'approved_amount', 'status', 'claim_date', 'claim_no', 'hospital', 'notes'];
+const noTable = (e) => /relation|does not exist|schema cache|claims/i.test(e?.message || '') && /claims/i.test(e?.message || '');
+export async function listClaims() {
+  const { data, error } = await sb.from('claims').select('*').order('claim_date', { ascending: false, nullsFirst: false });
+  if (error) { if (noTable(error)) { const e = new Error('Claims table not found. Run the updated schema.sql in your Supabase project once.'); e.noTable = true; throw e; } throw error; }
+  return data;
+}
+export async function createClaim(o) { return must(await sb.from('claims').insert(pick(o, CLAIM)).select().single()); }
+export async function updateClaim(id, o) { return must(await sb.from('claims').update(pick(o, CLAIM)).eq('id', id).select().single()); }
+export async function deleteClaim(id) { must(await sb.from('claims').delete().eq('id', id)); }
