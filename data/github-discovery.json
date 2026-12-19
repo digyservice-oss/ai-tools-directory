@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T07:12:33.267Z",
+  "updated": "2026-12-19T01:52:04.530Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -545,19 +545,49 @@
       "status": "added",
       "slug": "reason-network",
       "at": "2026-12-18"
+    },
+    "future-agi/omega": {
+      "status": "added",
+      "slug": "omega",
+      "at": "2026-12-19"
+    },
+    "jesdga95/basalt": {
+      "status": "added",
+      "slug": "basalt",
+      "at": "2026-12-19"
+    },
+    "el4cteo/rust-blender-mcp": {
+      "status": "added",
+      "slug": "rust-blender-mcp",
+      "at": "2026-12-19"
+    },
+    "codewithnitish01/openultron": {
+      "status": "added",
+      "slug": "openultron",
+      "at": "2026-12-19"
+    },
+    "komako-workshop/stringers": {
+      "status": "added",
+      "slug": "stringers",
+      "at": "2026-12-19"
+    },
+    "davidondrej/cloudroom": {
+      "status": "added",
+      "slug": "cloudroom",
+      "at": "2026-12-19"
     }
   },
   "lastRun": {
-    "at": "2026-12-18T07:12:33.267Z",
-    "searched": 480,
+    "at": "2026-12-19T01:52:04.530Z",
+    "searched": 474,
     "candidates": 24,
     "added": [
-      "Antialgorithm (mankidev/antialgorithm, design)",
-      "Sepia (Nanako0129/sepia, coding)",
-      "SAG-Wiki (Zleap-AI/SAG-Wiki, ai-assistants-agents)",
-      "New Term Radar (zhuyansen/new-term-radar, coding)",
-      "WinShun (LingCore/WinShun, business)",
-      "Reason Network (reason-machines/reason-network, coding)"
+      "Omega (future-agi/omega, ai-assistants-agents)",
+      "Basalt (jesdga95/basalt, other)",
+      "Rust Blender MCP (EL4CTEO/rust-blender-mcp, coding)",
+      "OpenUltron (codeWithNitish01/OpenUltron, voice-music)",
+      "Stringers (komako-workshop/stringers, coding)",
+      "Cloudroom (davidondrej/cloudroom, coding)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
