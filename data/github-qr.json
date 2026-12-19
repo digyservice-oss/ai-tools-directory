@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T01:21:24.242Z",
+  "updated": "2026-12-19T01:52:38.391Z",
   "rules": {
     "topics": [
       "ai",
@@ -41,8 +41,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 30717,
-      "stars_per_day": 7576.9,
+      "stars": 30779,
+      "stars_per_day": 7551.8,
       "created_at": "2026-12-15T00:03:35Z",
       "viral": true,
       "qr": "walidboulanouar__freefall.svg"
@@ -77,8 +77,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 5692,
-      "stars_per_day": 1380.3,
+      "stars": 5704,
+      "stars_per_day": 1376,
       "created_at": "2026-12-14T22:23:08Z",
       "viral": true,
       "qr": "saadkamal__opensky.svg"
@@ -106,8 +106,8 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 7950,
-      "stars_per_day": 949.6,
+      "stars": 7954,
+      "stars_per_day": 947.6,
       "created_at": "2026-12-10T16:25:28Z",
       "viral": true,
       "qr": "51bodila__all-uncensored-ai.svg"
@@ -132,8 +132,8 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 8388,
-      "stars_per_day": 653.3,
+      "stars": 8391,
+      "stars_per_day": 652.4,
       "created_at": "2026-12-06T05:12:35Z",
       "viral": true,
       "qr": "HKUDS__Game-Anything.svg"
@@ -162,8 +162,8 @@
         "transformer",
         "x86-64"
       ],
-      "stars": 8922,
-      "stars_per_day": 375.7,
+      "stars": 8924,
+      "stars_per_day": 375.5,
       "created_at": "2026-11-25T07:28:51Z",
       "viral": true,
       "qr": "alesha-pro__llm.asm.svg"
@@ -198,8 +198,8 @@
         "workspace",
         "xlsx"
       ],
-      "stars": 3547,
-      "stars_per_day": 214.7,
+      "stars": 3550,
+      "stars_per_day": 214.6,
       "created_at": "2026-12-02T12:46:30Z",
       "viral": true,
       "qr": "mrnote-ai__MRNote.svg"
@@ -234,8 +234,8 @@
         "typescript",
         "vite"
       ],
-      "stars": 520,
-      "stars_per_day": 213,
+      "stars": 526,
+      "stars_per_day": 213.6,
       "created_at": "2026-12-16T14:46:24Z",
       "viral": true,
       "qr": "xuliang2024__lowb.svg"
@@ -264,8 +264,8 @@
         "rust",
         "tokens"
       ],
-      "stars": 2219,
-      "stars_per_day": 209.5,
+      "stars": 2222,
+      "stars_per_day": 209.3,
       "created_at": "2026-12-08T11:07:44Z",
       "viral": true,
       "qr": "erkamyaman__sleepytoken.svg"
@@ -297,7 +297,7 @@
         "trading-bot"
       ],
       "stars": 1184,
-      "stars_per_day": 165.4,
+      "stars_per_day": 164.9,
       "created_at": "2026-12-11T21:31:11Z",
       "viral": true,
       "qr": "51bodila__awesome-chatgpt-trading.svg"
@@ -325,7 +325,7 @@
         "swift"
       ],
       "stars": 731,
-      "stars_per_day": 151,
+      "stars_per_day": 150.3,
       "created_at": "2026-12-14T05:09:41Z",
       "viral": true,
       "qr": "ds-kimi__keytremor.svg"
@@ -361,7 +361,7 @@
         "windows"
       ],
       "stars": 561,
-      "stars_per_day": 149.5,
+      "stars_per_day": 148.6,
       "created_at": "2026-12-15T07:17:07Z",
       "viral": true,
       "qr": "icodehq__icode-dive.svg"
@@ -387,7 +387,7 @@
         "tui"
       ],
       "stars": 176,
-      "stars_per_day": 146.6,
+      "stars_per_day": 144,
       "created_at": "2026-12-17T20:32:54Z",
       "viral": true,
       "qr": "ftooling__fcode.svg"
@@ -417,7 +417,7 @@
         "rendering",
         "rust"
       ],
-      "stars": 1601,
+      "stars": 1602,
       "stars_per_day": 105,
       "created_at": "2026-12-03T19:33:16Z",
       "viral": true,
@@ -441,7 +441,7 @@
         "token-efficiency"
       ],
       "stars": 1481,
-      "stars_per_day": 102.9,
+      "stars_per_day": 102.8,
       "created_at": "2026-12-04T16:03:58Z",
       "viral": true,
       "qr": "NVlabs__nanolize.svg"
@@ -475,7 +475,7 @@
         "windows"
       ],
       "stars": 378,
-      "stars_per_day": 98.2,
+      "stars_per_day": 97.7,
       "created_at": "2026-12-15T05:01:15Z",
       "viral": true,
       "qr": "Valen-Team__open-skydive.svg"
@@ -503,7 +503,7 @@
         "rust",
         "yuniverse"
       ],
-      "stars": 1253,
+      "stars": 1255,
       "stars_per_day": 97.1,
       "created_at": "2026-12-06T03:33:08Z",
       "viral": true,
@@ -526,7 +526,7 @@
         "threejs",
         "video-editing"
       ],
-      "stars": 108,
+      "stars": 110,
       "stars_per_day": 93.2,
       "created_at": "2026-12-17T21:32:42Z",
       "viral": true,
@@ -562,8 +562,8 @@
         "phoenix-fd-windows-11",
         "windows"
       ],
-      "stars": 266,
-      "stars_per_day": 85.9,
+      "stars": 270,
+      "stars_per_day": 86.6,
       "created_at": "2026-12-15T23:04:07Z",
       "viral": true,
       "qr": "jie-aslan7279__phoenix-fd.svg"
@@ -588,7 +588,7 @@
         "web-audio"
       ],
       "stars": 929,
-      "stars_per_day": 83.7,
+      "stars_per_day": 83.5,
       "created_at": "2026-12-07T22:52:50Z",
       "viral": true,
       "qr": "DominikScholz__walzer.svg"
@@ -620,8 +620,8 @@
         "whisper",
         "windows"
       ],
-      "stars": 1581,
-      "stars_per_day": 76,
+      "stars": 1589,
+      "stars_per_day": 76.3,
       "created_at": "2026-11-28T06:10:41Z",
       "viral": true,
       "qr": "codeWithNitish01__OpenUltron.svg"
@@ -645,7 +645,7 @@
         "training"
       ],
       "stars": 1493,
-      "stars_per_day": 67.6,
+      "stars_per_day": 67.5,
       "created_at": "2026-11-26T23:13:51Z",
       "viral": true,
       "qr": "Gradiated__grad.svg"
@@ -670,7 +670,7 @@
         "windows"
       ],
       "stars": 104,
-      "stars_per_day": 66.2,
+      "stars_per_day": 65.3,
       "created_at": "2026-12-17T11:38:52Z",
       "viral": true,
       "qr": "jaredfreellm__ai-key-checker.svg"
@@ -693,7 +693,7 @@
         "typst"
       ],
       "stars": 956,
-      "stars_per_day": 64.4,
+      "stars_per_day": 64.3,
       "created_at": "2026-12-04T04:57:01Z",
       "viral": true,
       "qr": "aporiafox__AI-Xue.svg"
@@ -728,8 +728,8 @@
         "token-optimization",
         "versioning"
       ],
-      "stars": 735,
-      "stars_per_day": 63,
+      "stars": 742,
+      "stars_per_day": 63.5,
       "created_at": "2026-12-07T09:34:39Z",
       "viral": true,
       "qr": "mirabase__mirabase.svg"
@@ -764,7 +764,7 @@
         "windows"
       ],
       "stars": 717,
-      "stars_per_day": 61.9,
+      "stars_per_day": 61.8,
       "created_at": "2026-12-07T11:16:52Z",
       "viral": true,
       "qr": "onuncapca1973__patchmind-free-api-for-blender.svg"
@@ -794,11 +794,37 @@
         "risk-management",
         "systematic-trading"
       ],
-      "stars": 283,
-      "stars_per_day": 57.9,
+      "stars": 282,
+      "stars_per_day": 57.5,
       "created_at": "2026-12-14T04:07:05Z",
       "viral": true,
       "qr": "Linus-Ma__CryptoPerpML.svg"
+    },
+    {
+      "full_name": "DanteboIz420/immersive-section-skill",
+      "name": "immersive-section-skill",
+      "owner": "DanteboIz420",
+      "avatar": "https://avatars.githubusercontent.com/u/136165957?v=4",
+      "url": "https://github.com/DanteboIz420/immersive-section-skill",
+      "description": "Free skill for Claude and ChatGPT: turn one reference image and a messy idea into a 3D, scroll-driven website section. By Oversight Supply.",
+      "language": null,
+      "topics": [
+        "3d-website",
+        "agent-skills",
+        "chatgpt",
+        "claude-code",
+        "claude-skill",
+        "codex",
+        "landing-page",
+        "scroll-animation",
+        "threejs",
+        "web-design"
+      ],
+      "stars": 55,
+      "stars_per_day": 55,
+      "created_at": "2026-12-18T16:12:44Z",
+      "viral": true,
+      "qr": "DanteboIz420__immersive-section-skill.svg"
     },
     {
       "full_name": "bharinosha/best-ai-stocks",
@@ -831,59 +857,10 @@
         "us-stocks"
       ],
       "stars": 102,
-      "stars_per_day": 54,
+      "stars_per_day": 53.3,
       "created_at": "2026-12-17T03:59:09Z",
       "viral": true,
       "qr": "bharinosha__best-ai-stocks.svg"
-    },
-    {
-      "full_name": "DanteboIz420/immersive-section-skill",
-      "name": "immersive-section-skill",
-      "owner": "DanteboIz420",
-      "avatar": "https://avatars.githubusercontent.com/u/136165957?v=4",
-      "url": "https://github.com/DanteboIz420/immersive-section-skill",
-      "description": "Free skill for Claude and ChatGPT: turn one reference image and a messy idea into a 3D, scroll-driven website section. By Oversight Supply.",
-      "language": null,
-      "topics": [
-        "3d-website",
-        "agent-skills",
-        "chatgpt",
-        "claude-code",
-        "claude-skill",
-        "codex",
-        "landing-page",
-        "scroll-animation",
-        "threejs",
-        "web-design"
-      ],
-      "stars": 52,
-      "stars_per_day": 52,
-      "created_at": "2026-12-18T16:12:44Z",
-      "viral": true,
-      "qr": "DanteboIz420__immersive-section-skill.svg"
-    },
-    {
-      "full_name": "TianyuCodings/NanoSkydive",
-      "name": "NanoSkydive",
-      "owner": "TianyuCodings",
-      "avatar": "https://avatars.githubusercontent.com/u/48460209?v=4",
-      "url": "https://github.com/TianyuCodings/NanoSkydive",
-      "description": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.",
-      "language": "Python",
-      "topics": [
-        "ai-agents",
-        "computer-use",
-        "llm",
-        "macos",
-        "mujoco",
-        "robotics",
-        "vision-language-model"
-      ],
-      "stars": 149,
-      "stars_per_day": 47.7,
-      "created_at": "2026-12-15T22:21:09Z",
-      "viral": true,
-      "qr": "TianyuCodings__NanoSkydive.svg"
     },
     {
       "full_name": "sous-labs/songe",
@@ -909,6 +886,29 @@
       "qr": "sous-labs__songe.svg"
     },
     {
+      "full_name": "TianyuCodings/NanoSkydive",
+      "name": "NanoSkydive",
+      "owner": "TianyuCodings",
+      "avatar": "https://avatars.githubusercontent.com/u/48460209?v=4",
+      "url": "https://github.com/TianyuCodings/NanoSkydive",
+      "description": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.",
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "computer-use",
+        "llm",
+        "macos",
+        "mujoco",
+        "robotics",
+        "vision-language-model"
+      ],
+      "stars": 148,
+      "stars_per_day": 47,
+      "created_at": "2026-12-15T22:21:09Z",
+      "viral": true,
+      "qr": "TianyuCodings__NanoSkydive.svg"
+    },
+    {
       "full_name": "l0K1ngg/how-to-train-your-gpt-zh",
       "name": "how-to-train-your-gpt-zh",
       "owner": "l0K1ngg",
@@ -928,7 +928,7 @@
         "tutorial"
       ],
       "stars": 778,
-      "stars_per_day": 44.1,
+      "stars_per_day": 44,
       "created_at": "2026-12-01T09:45:30Z",
       "viral": true,
       "qr": "l0K1ngg__how-to-train-your-gpt-zh.svg"
@@ -964,7 +964,7 @@
         "system-design-interview"
       ],
       "stars": 338,
-      "stars_per_day": 43.5,
+      "stars_per_day": 43.4,
       "created_at": "2026-12-11T06:53:10Z",
       "viral": true,
       "qr": "priyankavergadia__fde-cookbook.svg"
@@ -986,7 +986,7 @@
         "ollama"
       ],
       "stars": 354,
-      "stars_per_day": 43.3,
+      "stars_per_day": 43.2,
       "created_at": "2026-12-10T20:59:15Z",
       "viral": true,
       "qr": "51bodila__jailbreak-ai.svg"
@@ -1008,7 +1008,7 @@
         "swift"
       ],
       "stars": 156,
-      "stars_per_day": 41.7,
+      "stars_per_day": 41.4,
       "created_at": "2026-12-15T07:32:54Z",
       "viral": true,
       "qr": "kendrekaran__glide.svg"
@@ -1037,7 +1037,7 @@
         "tensorfold"
       ],
       "stars": 432,
-      "stars_per_day": 41.3,
+      "stars_per_day": 41.2,
       "created_at": "2026-12-08T14:10:39Z",
       "viral": true,
       "qr": "ThinkOffApp__tensorfold-iphone.svg"
@@ -1067,7 +1067,7 @@
         "prompt-classification",
         "python"
       ],
-      "stars": 953,
+      "stars": 954,
       "stars_per_day": 41.1,
       "created_at": "2026-11-25T20:49:21Z",
       "viral": true,
@@ -1090,7 +1090,7 @@
         "transformers"
       ],
       "stars": 47,
-      "stars_per_day": 40.8,
+      "stars_per_day": 40,
       "created_at": "2026-12-17T21:41:02Z",
       "viral": true,
       "qr": "ProtectorDevastate__gated-deltanet-llm-engine.svg"
@@ -1183,7 +1183,7 @@
         "youtube-transcript"
       ],
       "stars": 476,
-      "stars_per_day": 37.6,
+      "stars_per_day": 37.5,
       "created_at": "2026-12-06T09:08:40Z",
       "viral": true,
       "qr": "clipy-recorder__claude-watch-video.svg"
@@ -1208,7 +1208,7 @@
         "superintelligence"
       ],
       "stars": 340,
-      "stars_per_day": 37.5,
+      "stars_per_day": 37.4,
       "created_at": "2026-12-09T23:58:25Z",
       "viral": true,
       "qr": "Generated-Computers__GCPU.svg"
@@ -1235,8 +1235,8 @@
         "prompt-engineering",
         "prompts"
       ],
-      "stars": 207,
-      "stars_per_day": 36.9,
+      "stars": 210,
+      "stars_per_day": 37.3,
       "created_at": "2026-12-13T10:42:20Z",
       "viral": true,
       "qr": "momozi1996__awesome-gpt-6.3-astra-games.svg"
@@ -1255,7 +1255,7 @@
         "vla-model"
       ],
       "stars": 304,
-      "stars_per_day": 36.7,
+      "stars_per_day": 36.6,
       "created_at": "2026-12-10T18:44:38Z",
       "viral": true,
       "qr": "Steelman-Labs__dexter.svg"
@@ -1285,11 +1285,33 @@
         "retrieval",
         "sqlite"
       ],
-      "stars": 738,
-      "stars_per_day": 33.5,
+      "stars": 740,
+      "stars_per_day": 33.6,
       "created_at": "2026-11-27T01:20:32Z",
       "viral": true,
       "qr": "StanislavV01__pdfctx.svg"
+    },
+    {
+      "full_name": "actual-computer/actual-cpp",
+      "name": "actual-cpp",
+      "owner": "actual-computer",
+      "avatar": "https://avatars.githubusercontent.com/u/200724634?v=4",
+      "url": "https://github.com/actual-computer/actual-cpp",
+      "description": "Actual's fork of llama.cpp: the engine in the Actual client",
+      "language": "C++",
+      "topics": [
+        "cuda",
+        "gguf",
+        "inference",
+        "llama-cpp",
+        "llm",
+        "metal"
+      ],
+      "stars": 33,
+      "stars_per_day": 33,
+      "created_at": "2026-12-18T19:56:03Z",
+      "viral": true,
+      "qr": "actual-computer__actual-cpp.svg"
     },
     {
       "full_name": "hg552/magpie-armor",
@@ -1319,8 +1341,8 @@
         "retry-policy",
         "system-prompt"
       ],
-      "stars": 278,
-      "stars_per_day": 32,
+      "stars": 283,
+      "stars_per_day": 32.4,
       "created_at": "2026-12-10T08:32:12Z",
       "viral": true,
       "qr": "hg552__magpie-armor.svg"
@@ -1349,8 +1371,8 @@
         "reproducible-research",
         "survival-game"
       ],
-      "stars": 791,
-      "stars_per_day": 31.7,
+      "stars": 776,
+      "stars_per_day": 31.1,
       "created_at": "2026-11-24T02:39:01Z",
       "viral": true,
       "qr": "brainintelli__BioSignal-Guided-LLM-Reinforcement-Learning.svg"
@@ -1386,7 +1408,7 @@
         "portable-ai"
       ],
       "stars": 225,
-      "stars_per_day": 31,
+      "stars_per_day": 30.9,
       "created_at": "2026-12-11T19:20:08Z",
       "viral": true,
       "qr": "MANMAY01-bug__local-llm-chat-ui.svg"
@@ -1407,36 +1429,10 @@
         "transformers"
       ],
       "stars": 388,
-      "stars_per_day": 30.8,
+      "stars_per_day": 30.7,
       "created_at": "2026-12-06T10:39:07Z",
       "viral": true,
       "qr": "d3xvn__pawn.svg"
-    },
-    {
-      "full_name": "willsshan/kaze",
-      "name": "kaze",
-      "owner": "willsshan",
-      "avatar": "https://avatars.githubusercontent.com/u/132649272?v=4",
-      "url": "https://github.com/willsshan/kaze",
-      "description": "A personal agent that knows you — everything it remembers is plain Markdown in your own notes folder.",
-      "language": "TypeScript",
-      "topics": [
-        "ai-agent",
-        "desktop-app",
-        "electron",
-        "llm",
-        "local-first",
-        "markdown",
-        "mcp",
-        "memory",
-        "personal-assistant",
-        "typescript"
-      ],
-      "stars": 84,
-      "stars_per_day": 30.4,
-      "created_at": "2026-12-16T06:59:20Z",
-      "viral": true,
-      "qr": "willsshan__kaze.svg"
     },
     {
       "full_name": "MassLab-SII/WorldAAKit",
@@ -1464,26 +1460,30 @@
       "qr": "MassLab-SII__WorldAAKit.svg"
     },
     {
-      "full_name": "actual-computer/actual-cpp",
-      "name": "actual-cpp",
-      "owner": "actual-computer",
-      "avatar": "https://avatars.githubusercontent.com/u/200724634?v=4",
-      "url": "https://github.com/actual-computer/actual-cpp",
-      "description": "Actual's fork of llama.cpp: the engine in the Actual client",
-      "language": "C++",
+      "full_name": "willsshan/kaze",
+      "name": "kaze",
+      "owner": "willsshan",
+      "avatar": "https://avatars.githubusercontent.com/u/132649272?v=4",
+      "url": "https://github.com/willsshan/kaze",
+      "description": "A personal agent that knows you — everything it remembers is plain Markdown in your own notes folder.",
+      "language": "TypeScript",
       "topics": [
-        "cuda",
-        "gguf",
-        "inference",
-        "llama-cpp",
+        "ai-agent",
+        "desktop-app",
+        "electron",
         "llm",
-        "metal"
+        "local-first",
+        "markdown",
+        "mcp",
+        "memory",
+        "personal-assistant",
+        "typescript"
       ],
-      "stars": 30,
-      "stars_per_day": 30,
-      "created_at": "2026-12-18T19:56:03Z",
+      "stars": 84,
+      "stars_per_day": 30.1,
+      "created_at": "2026-12-16T06:59:20Z",
       "viral": true,
-      "qr": "actual-computer__actual-cpp.svg"
+      "qr": "willsshan__kaze.svg"
     },
     {
       "full_name": "kyegomez/Open-Neon",
@@ -1507,10 +1507,38 @@
         "tensors"
       ],
       "stars": 115,
-      "stars_per_day": 29.8,
+      "stars_per_day": 29.6,
       "created_at": "2026-12-15T04:44:22Z",
       "viral": true,
       "qr": "kyegomez__Open-Neon.svg"
+    },
+    {
+      "full_name": "Taocrypt/MicMask",
+      "name": "MicMask",
+      "owner": "Taocrypt",
+      "avatar": "https://avatars.githubusercontent.com/u/60217493?v=4",
+      "url": "https://github.com/Taocrypt/MicMask",
+      "description": "安卓端真正的原生实时 AI 变声：无需 Root、无需虚拟机，本地 RVC 推理，低延迟（约 300ms），开源免费 | Real-time on-device AI voice changer for Android",
+      "language": "Kotlin",
+      "topics": [
+        "ai",
+        "android",
+        "jetpack-compose",
+        "kotlin",
+        "no-root",
+        "onnxruntime",
+        "open-source",
+        "real-time",
+        "rvc",
+        "shizuku",
+        "voice-changer",
+        "voice-conversion"
+      ],
+      "stars": 852,
+      "stars_per_day": 28.4,
+      "created_at": "2026-11-19T01:55:10Z",
+      "viral": true,
+      "qr": "Taocrypt__MicMask.svg"
     },
     {
       "full_name": "torusmelodyimprove/github-wiki-generator",
@@ -1542,38 +1570,10 @@
         "wiki"
       ],
       "stars": 30,
-      "stars_per_day": 28.9,
+      "stars_per_day": 28.4,
       "created_at": "2026-12-18T00:29:09Z",
       "viral": true,
       "qr": "torusmelodyimprove__github-wiki-generator.svg"
-    },
-    {
-      "full_name": "Taocrypt/MicMask",
-      "name": "MicMask",
-      "owner": "Taocrypt",
-      "avatar": "https://avatars.githubusercontent.com/u/60217493?v=4",
-      "url": "https://github.com/Taocrypt/MicMask",
-      "description": "安卓端真正的原生实时 AI 变声：无需 Root、无需虚拟机，本地 RVC 推理，低延迟（约 300ms），开源免费 | Real-time on-device AI voice changer for Android",
-      "language": "Kotlin",
-      "topics": [
-        "ai",
-        "android",
-        "jetpack-compose",
-        "kotlin",
-        "no-root",
-        "onnxruntime",
-        "open-source",
-        "real-time",
-        "rvc",
-        "shizuku",
-        "voice-changer",
-        "voice-conversion"
-      ],
-      "stars": 852,
-      "stars_per_day": 28.4,
-      "created_at": "2026-11-19T01:55:10Z",
-      "viral": true,
-      "qr": "Taocrypt__MicMask.svg"
     },
     {
       "full_name": "wzc520pyfm/open-intelligent-ui",
@@ -1595,8 +1595,8 @@
         "ui-sdk",
         "vue"
       ],
-      "stars": 741,
-      "stars_per_day": 27.7,
+      "stars": 735,
+      "stars_per_day": 27.4,
       "created_at": "2026-11-22T06:22:10Z",
       "viral": true,
       "qr": "wzc520pyfm__open-intelligent-ui.svg"
@@ -1627,7 +1627,7 @@
         "us-stocks"
       ],
       "stars": 103,
-      "stars_per_day": 27.1,
+      "stars_per_day": 27,
       "created_at": "2026-12-15T06:09:53Z",
       "viral": true,
       "qr": "yyexee__stocks-agent.svg"
@@ -1697,8 +1697,8 @@
         "whisper",
         "windows"
       ],
-      "stars": 69,
-      "stars_per_day": 26.8,
+      "stars": 70,
+      "stars_per_day": 26.9,
       "created_at": "2026-12-16T11:29:10Z",
       "viral": true,
       "qr": "elreco__opendive.svg"
@@ -1779,7 +1779,7 @@
         "perplexity"
       ],
       "stars": 56,
-      "stars_per_day": 25.6,
+      "stars_per_day": 25.3,
       "created_at": "2026-12-16T20:48:46Z",
       "viral": true,
       "qr": "perplexityai__perplexity.svg"
@@ -1847,10 +1847,34 @@
         "typescript"
       ],
       "stars": 81,
-      "stars_per_day": 25.1,
+      "stars_per_day": 24.9,
       "created_at": "2026-12-15T19:48:37Z",
       "viral": true,
       "qr": "AutonomOps__OpenDevv.svg"
+    },
+    {
+      "full_name": "PallavAg/skydive-mac-cli",
+      "name": "skydive-mac-cli",
+      "owner": "PallavAg",
+      "avatar": "https://avatars.githubusercontent.com/u/40081309?v=4",
+      "url": "https://github.com/PallavAg/skydive-mac-cli",
+      "description": "Run ChatGPT Skydive from your terminal or AI agent. Native macOS CLI, JSON replies, portable agent skill.",
+      "language": "Swift",
+      "topics": [
+        "agent-skills",
+        "automation",
+        "chatgpt",
+        "cli",
+        "computer-use",
+        "macos",
+        "skydive",
+        "swift"
+      ],
+      "stars": 68,
+      "stars_per_day": 24.5,
+      "created_at": "2026-12-16T07:20:36Z",
+      "viral": true,
+      "qr": "PallavAg__skydive-mac-cli.svg"
     },
     {
       "full_name": "Carm1ne6/jailbreak-every-ai",
@@ -1879,34 +1903,10 @@
         "uncensored"
       ],
       "stars": 182,
-      "stars_per_day": 24.4,
+      "stars_per_day": 24.3,
       "created_at": "2026-12-11T14:26:29Z",
       "viral": true,
       "qr": "Carm1ne6__jailbreak-every-ai.svg"
-    },
-    {
-      "full_name": "PallavAg/skydive-mac-cli",
-      "name": "skydive-mac-cli",
-      "owner": "PallavAg",
-      "avatar": "https://avatars.githubusercontent.com/u/40081309?v=4",
-      "url": "https://github.com/PallavAg/skydive-mac-cli",
-      "description": "Run ChatGPT Skydive from your terminal or AI agent. Native macOS CLI, JSON replies, portable agent skill.",
-      "language": "Swift",
-      "topics": [
-        "agent-skills",
-        "automation",
-        "chatgpt",
-        "cli",
-        "computer-use",
-        "macos",
-        "skydive",
-        "swift"
-      ],
-      "stars": 67,
-      "stars_per_day": 24.4,
-      "created_at": "2026-12-16T07:20:36Z",
-      "viral": true,
-      "qr": "PallavAg__skydive-mac-cli.svg"
     },
     {
       "full_name": "Abhishek764/opensky",
@@ -1928,7 +1928,7 @@
         "windows"
       ],
       "stars": 91,
-      "stars_per_day": 24.2,
+      "stars_per_day": 24,
       "created_at": "2026-12-15T07:01:21Z",
       "viral": true,
       "qr": "Abhishek764__opensky.svg"
@@ -1970,6 +1970,32 @@
       "qr": "ethanplusai__designtaste.svg"
     },
     {
+      "full_name": "Joker-x-dev/DeftHand",
+      "name": "DeftHand",
+      "owner": "Joker-x-dev",
+      "avatar": "https://avatars.githubusercontent.com/u/177084133?v=4",
+      "url": "https://github.com/Joker-x-dev/DeftHand",
+      "description": "An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and macros.",
+      "language": "Kotlin",
+      "topics": [
+        "ai-agent",
+        "android",
+        "automation",
+        "jetpack-compose",
+        "kotlin",
+        "llm",
+        "local-llm",
+        "macro",
+        "phone-agent",
+        "rule-engine"
+      ],
+      "stars": 144,
+      "stars_per_day": 20.8,
+      "created_at": "2026-12-12T03:41:07Z",
+      "viral": true,
+      "qr": "Joker-x-dev__DeftHand.svg"
+    },
+    {
       "full_name": "ConnectChats/ConnectChats",
       "name": "ConnectChats",
       "owner": "ConnectChats",
@@ -1990,36 +2016,10 @@
         "whatsapp"
       ],
       "stars": 332,
-      "stars_per_day": 20.9,
+      "stars_per_day": 20.8,
       "created_at": "2026-12-03T03:36:27Z",
       "viral": true,
       "qr": "ConnectChats__ConnectChats.svg"
-    },
-    {
-      "full_name": "Joker-x-dev/DeftHand",
-      "name": "DeftHand",
-      "owner": "Joker-x-dev",
-      "avatar": "https://avatars.githubusercontent.com/u/177084133?v=4",
-      "url": "https://github.com/Joker-x-dev/DeftHand",
-      "description": "An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and macros.",
-      "language": "Kotlin",
-      "topics": [
-        "ai-agent",
-        "android",
-        "automation",
-        "jetpack-compose",
-        "kotlin",
-        "llm",
-        "local-llm",
-        "macro",
-        "phone-agent",
-        "rule-engine"
-      ],
-      "stars": 143,
-      "stars_per_day": 20.7,
-      "created_at": "2026-12-12T03:41:07Z",
-      "viral": true,
-      "qr": "Joker-x-dev__DeftHand.svg"
     },
     {
       "full_name": "yanstd888/awesome-free-ai",
@@ -2052,7 +2052,7 @@
         "video-generation"
       ],
       "stars": 54,
-      "stars_per_day": 19.9,
+      "stars_per_day": 19.7,
       "created_at": "2026-12-16T08:07:48Z",
       "viral": true,
       "qr": "yanstd888__awesome-free-ai.svg"
@@ -2077,7 +2077,7 @@
         "vlm"
       ],
       "stars": 52,
-      "stars_per_day": 19.8,
+      "stars_per_day": 19.6,
       "created_at": "2026-12-16T10:16:37Z",
       "viral": true,
       "qr": "czg1225__PEAR-Go.svg"
@@ -2135,7 +2135,7 @@
         "sklearn"
       ],
       "stars": 106,
-      "stars_per_day": 18.5,
+      "stars_per_day": 18.4,
       "created_at": "2026-12-13T07:34:16Z",
       "viral": true,
       "qr": "dmoliveira__scikit-learn-in-rust.svg"
@@ -2164,7 +2164,7 @@
         "self-hosted"
       ],
       "stars": 82,
-      "stars_per_day": 18.2,
+      "stars_per_day": 18.1,
       "created_at": "2026-12-14T13:19:28Z",
       "viral": true,
       "qr": "NHTanvir__awesome-ai-dev-tools.svg"
@@ -2229,7 +2229,7 @@
         "system-prompts"
       ],
       "stars": 147,
-      "stars_per_day": 17.5,
+      "stars_per_day": 17.4,
       "created_at": "2026-12-10T15:14:51Z",
       "viral": true,
       "qr": "AgriciDaniel__prompting-master-brain.svg"
@@ -2297,7 +2297,7 @@
         "web-framework"
       ],
       "stars": 276,
-      "stars_per_day": 17,
+      "stars_per_day": 16.9,
       "created_at": "2026-12-02T18:35:13Z",
       "viral": true,
       "qr": "pihedy__laravel-cobol.svg"
@@ -2333,7 +2333,7 @@
         "youtube-shorts"
       ],
       "stars": 52,
-      "stars_per_day": 16.3,
+      "stars_per_day": 16.2,
       "created_at": "2026-12-15T20:38:18Z",
       "viral": true,
       "qr": "UniteDolphinDart__ai-youtube-shorts-generator.svg"
@@ -2394,6 +2394,25 @@
       "qr": "superj0107__dsh-pojia.svg"
     },
     {
+      "full_name": "morel-ai-lab/morel-flash",
+      "name": "morel-flash",
+      "owner": "morel-ai-lab",
+      "avatar": "https://avatars.githubusercontent.com/u/368197383?v=4",
+      "url": "https://github.com/morel-ai-lab/morel-flash",
+      "description": "Open linear-time language model research by MoreL AI / 墨理AI — delta-rule matrix memory + decay gating + half sliding-window attention.",
+      "language": "Python",
+      "topics": [
+        "linear-attention",
+        "llm",
+        "rocm"
+      ],
+      "stars": 55,
+      "stars_per_day": 15.4,
+      "created_at": "2026-12-15T12:15:47Z",
+      "viral": true,
+      "qr": "morel-ai-lab__morel-flash.svg"
+    },
+    {
       "full_name": "ThinkOffApp/tensorfold-android",
       "name": "tensorfold-android",
       "owner": "ThinkOffApp",
@@ -2420,25 +2439,6 @@
       "created_at": "2026-12-08T08:49:38Z",
       "viral": true,
       "qr": "ThinkOffApp__tensorfold-android.svg"
-    },
-    {
-      "full_name": "morel-ai-lab/morel-flash",
-      "name": "morel-flash",
-      "owner": "morel-ai-lab",
-      "avatar": "https://avatars.githubusercontent.com/u/368197383?v=4",
-      "url": "https://github.com/morel-ai-lab/morel-flash",
-      "description": "Open linear-time language model research by MoreL AI / 墨理AI — delta-rule matrix memory + decay gating + half sliding-window attention.",
-      "language": "Python",
-      "topics": [
-        "linear-attention",
-        "llm",
-        "rocm"
-      ],
-      "stars": 54,
-      "stars_per_day": 15.2,
-      "created_at": "2026-12-15T12:15:47Z",
-      "viral": true,
-      "qr": "morel-ai-lab__morel-flash.svg"
     },
     {
       "full_name": "banbanzhige/zeqi",
@@ -2492,7 +2492,7 @@
         "roleplay"
       ],
       "stars": 188,
-      "stars_per_day": 14.9,
+      "stars_per_day": 14.8,
       "created_at": "2026-12-06T09:39:11Z",
       "viral": false,
       "qr": "Eas00000n__persona-loop.svg"
@@ -2561,6 +2561,30 @@
       "qr": "RottenToTheBone__chatgpt-plus-pro-china-guide.svg"
     },
     {
+      "full_name": "loootai/looot",
+      "name": "looot",
+      "owner": "loootai",
+      "avatar": "https://avatars.githubusercontent.com/u/332314415?v=4",
+      "url": "https://github.com/loootai/looot",
+      "description": "The #1 router for tools. 4,500+ APIs. Start with $2 free.",
+      "language": "TypeScript",
+      "topics": [
+        "agent-wallet",
+        "ai",
+        "ai-agents",
+        "api-gateway",
+        "connectors",
+        "developer-tools",
+        "model-context-protocol",
+        "typescript"
+      ],
+      "stars": 152,
+      "stars_per_day": 14.5,
+      "created_at": "2026-12-08T14:23:27Z",
+      "viral": false,
+      "qr": "loootai__looot.svg"
+    },
+    {
       "full_name": "Manina-AI/manina",
       "name": "manina",
       "owner": "Manina-AI",
@@ -2591,30 +2615,6 @@
       "created_at": "2026-11-29T15:32:52Z",
       "viral": false,
       "qr": "Manina-AI__manina.svg"
-    },
-    {
-      "full_name": "loootai/looot",
-      "name": "looot",
-      "owner": "loootai",
-      "avatar": "https://avatars.githubusercontent.com/u/332314415?v=4",
-      "url": "https://github.com/loootai/looot",
-      "description": "The #1 router for tools. 4,500+ APIs. Start with $2 free.",
-      "language": "TypeScript",
-      "topics": [
-        "agent-wallet",
-        "ai",
-        "ai-agents",
-        "api-gateway",
-        "connectors",
-        "developer-tools",
-        "model-context-protocol",
-        "typescript"
-      ],
-      "stars": 151,
-      "stars_per_day": 14.4,
-      "created_at": "2026-12-08T14:23:27Z",
-      "viral": false,
-      "qr": "loootai__looot.svg"
     },
     {
       "full_name": "enwove/flyx",
@@ -2671,8 +2671,8 @@
         "self-hosted",
         "windows"
       ],
-      "stars": 215,
-      "stars_per_day": 14.2,
+      "stars": 216,
+      "stars_per_day": 14.3,
       "created_at": "2026-12-03T22:49:52Z",
       "viral": false,
       "qr": "dreamshiftdev__dreamshift.svg"
@@ -2726,7 +2726,7 @@
         "vllm"
       ],
       "stars": 239,
-      "stars_per_day": 13.3,
+      "stars_per_day": 13.2,
       "created_at": "2026-12-01T00:32:11Z",
       "viral": false,
       "qr": "zellige-ai__basinkv.svg"
@@ -2750,7 +2750,7 @@
         "tui"
       ],
       "stars": 198,
-      "stars_per_day": 13.2,
+      "stars_per_day": 13.1,
       "created_at": "2026-12-04T00:15:53Z",
       "viral": false,
       "qr": "scarletdonorhovel__kiri-agent-extended.svg"
@@ -2786,7 +2786,7 @@
         "whatsapp-bot"
       ],
       "stars": 236,
-      "stars_per_day": 13.1,
+      "stars_per_day": 13,
       "created_at": "2026-11-30T23:48:27Z",
       "viral": false,
       "qr": "Horace-Maxwell__factpack.svg"
@@ -2841,8 +2841,8 @@
         "figma",
         "llm"
       ],
-      "stars": 121,
-      "stars_per_day": 12.9,
+      "stars": 119,
+      "stars_per_day": 12.6,
       "created_at": "2026-12-09T15:24:54Z",
       "viral": false,
       "qr": "liuhongran626__F2AX.svg"
