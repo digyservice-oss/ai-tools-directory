@@ -43,12 +43,21 @@ h1{font:800 clamp(30px,6vw,46px)/1.1 'Bricolage Grotesque',system-ui,sans-serif;
 .how{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:14px}
 .how b{color:var(--text)}
 .empty{color:var(--muted)}
+.more{border-bottom:1px solid var(--line);background:var(--surface)}
+.more .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+.more .wrap::-webkit-scrollbar{display:none}
+.more a{flex:none;font-size:14px;font-weight:500;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:6px 14px;background:var(--bg);white-space:nowrap}
+.more a:hover,.more a:focus-visible{border-color:var(--primary);color:var(--primary)}
+.more a.on{background:var(--primary);border-color:var(--primary);color:var(--primaryText)}
 </style>
 </head><body>
 <header class="top"><div class="wrap">
   <a class="logo" href="/">RightToolFor<em>.Me</em></a>
   <div style="display:flex;gap:14px;align-items:center"><a class="back" href="/">← Home</a><button class="mode" type="button" aria-label="Switch light or dark mode">◐</button></div>
 </div></header>
+<nav class="more" aria-label="More on RightToolFor.Me"><div class="wrap">
+  <a class="on" href="/software/" aria-current="page">Software</a><a href="/tools/">All AI tools</a><a href="/tools/free/">Free</a><a href="/tools/freemium/">Freemium</a><a href="/tools/paid/">Paid</a><a href="/tools/popular/">Popular</a><a href="/tools/featured/">Editor’s picks</a><a href="/tools/new/">Just added</a><a href="/categories/">Categories</a><a href="/agents/">AI Agents</a><a href="/github/">GitHub Hub</a><a href="/learn/">Learn</a><a href="/search/">⌕ Search</a>
+</div></nav>
 <main class="wrap">
   <span class="folder">📁 Software</span>
   <h1>Our software</h1>

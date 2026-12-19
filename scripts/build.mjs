@@ -352,7 +352,7 @@ page('search/index.html', {
   ${budgetPicker()}
 </form>
 <p class="count" id="search-info"></p><div class="grid" id="results"></div></section>
-<script>window.TOOLS=${JSON.stringify(tools.map(t => ({ slug: t.slug, name: t.name, short: t.short, pricing: t.pricing, tags: t.tags, popular: t.popular, featured: t.featured, dom: domain(t.url), catName: catBySlug[t.category]?.name, cc: catBySlug[t.category]?.color, intent: catBySlug[t.category]?.intent, fav: favicon(t) }))).replace(/</g, '\\u003c')};</script>`
+<script>window.TOOLS=${JSON.stringify(tools.map(t => ({ slug: t.slug, name: t.name, short: t.short, pricing: t.pricing, tags: t.tags, popular: t.popular, featured: t.featured, dom: domain(t.url), catName: catBySlug[t.category]?.name, cc: catBySlug[t.category]?.color, intent: catBySlug[t.category]?.intent, fav: favicon(t) }))).replace(/</g, '\\u003c')};window.SOFTWARE=${JSON.stringify(read('public/software/apps.json', []).map(a => ({ name: a.name, line: a.line, price: a.price, price_note: a.price_note, badge: a.badge, icon: a.icon, hay: [a.name, a.line, a.id, 'software', 'our software', 'install', 'download', ...(a.keywords || [])].join(' ').toLowerCase() }))).replace(/</g, '\\u003c')};</script>`
 });
 
 // ---------- GitHub Hub ----------

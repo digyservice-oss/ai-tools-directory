@@ -47,6 +47,7 @@ html[data-theme=dark] .grain{opacity:.07}
 .menu{position:absolute;top:calc(100% + 8px);left:-8px;min-width:220px;padding:8px;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(8px);transition:.22s var(--ease)}
 .menu::before{content:"";position:absolute;inset:-12px 0 auto;height:12px}
 .has-menu:hover .menu,.has-menu:focus-within .menu{opacity:1;visibility:visible;transform:none}
+.has-menu.open .menu{opacity:1;visibility:visible;transform:none}.has-menu.open .chev{transform:rotate(225deg) translateY(-1px)}
 .menu>a{display:block;padding:9px 12px;border-radius:10px;font-size:15px}
 .menu>a:hover{background:var(--surface2)}
 .menu.mega{width:min(640px,90vw);padding:12px}
@@ -396,3 +397,5 @@ html[data-theme=dark] .band{background:#080b0a}
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .reveal{opacity:1;transform:none}
 }
+/* Touch screens: the list opens only from the arrow, never from a sticky hover, so a tap on the name goes straight to its page. */
+@media (hover:none){.has-menu:not(.open):hover .menu,.has-menu:not(.open):focus-within .menu{opacity:0;visibility:hidden}.has-menu:not(.open):hover .chev{transform:rotate(45deg) translateY(-2px)}}
