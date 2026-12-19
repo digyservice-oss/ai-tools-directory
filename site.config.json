@@ -117,6 +117,10 @@
         {
           "label": "Just added",
           "href": "/tools/new/"
+        },
+        {
+          "label": "Software",
+          "href": "/software/"
         }
       ]
     },
