@@ -411,6 +411,12 @@ https://tools.zapplink.in/tool/rust-blender-mcp/
 https://tools.zapplink.in/tool/openultron/
 https://tools.zapplink.in/tool/stringers/
 https://tools.zapplink.in/tool/cloudroom/
+https://tools.zapplink.in/tool/opentv/
+https://tools.zapplink.in/tool/yovoice/
+https://tools.zapplink.in/tool/sheprd/
+https://tools.zapplink.in/tool/agent-memory/
+https://tools.zapplink.in/tool/mailcheap/
+https://tools.zapplink.in/tool/reverse-engineer-marketing/
 https://tools.zapplink.in/agents/
 https://tools.zapplink.in/agents/research/
 https://tools.zapplink.in/agents/leads-sales/
