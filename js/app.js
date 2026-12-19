@@ -13,10 +13,20 @@
   // Mobile menu + dropdowns on touch
   const menuBtn = document.querySelector('.menu-btn');
   menuBtn?.addEventListener('click', () => { root.style.setProperty('--nav-top', document.querySelector('.topbar').getBoundingClientRect().bottom + 'px'); const open = document.body.classList.toggle('nav-open'); menuBtn.setAttribute('aria-expanded', open); });
+  // Touch screens (phones, tablets, "desktop site" mode): a tap on the name (Tools, Categories, ...) opens that page,
+  // a tap on the arrow next to it opens or closes its list.
+  const touch = matchMedia('(hover: none), (pointer: coarse)').matches || 'ontouchstart' in window;
   document.querySelectorAll('.has-menu > .nav-link').forEach(a => a.addEventListener('click', e => {
-    if (innerWidth > 960) return;
-    const item = a.parentElement; if (!item.classList.contains('open')) { e.preventDefault(); item.classList.add('open'); }
+    if (innerWidth > 960 && !touch) return;
+    const r = a.getBoundingClientRect();
+    if (!(e.target.closest('.chev') || e.clientX > r.right - 44)) return;
+    e.preventDefault();
+    const item = a.parentElement, open = !item.classList.contains('open');
+    document.querySelectorAll('.has-menu.open').forEach(o => o.classList.remove('open'));
+    if (open) item.classList.add('open'); else a.blur();
+    a.setAttribute('aria-expanded', open);
   }));
+  document.addEventListener('click', e => { if (!e.target.closest('.has-menu')) document.querySelectorAll('.has-menu.open').forEach(o => { o.classList.remove('open'); o.querySelector('.nav-link')?.setAttribute('aria-expanded', 'false'); }); });
 
   // Sticky header shadow + reading progress bar
   const bar = document.querySelector('.topbar'), prog = document.querySelector('.progress');
@@ -120,7 +130,11 @@
       }).filter(Boolean).sort((a, b) => b.s - a.s);
       const top = scored[0]?.s || 1;
       info.textContent = terms.length ? `${scored.length} tools match "${q}"${p ? ` (${p})` : ''}` : `All ${scored.length} ${p || ''} tools`;
-      out.innerHTML = scored.map(({ t, s }) => `<a class="card tool-card in" style="--cc:${esc(t.cc || 'var(--primary)')}" href="${B}/tool/${t.slug}/"><div class="tc-head"><span class="logo-box" data-l="${esc(t.name[0])}"><img src="${esc(t.fav)}" alt="" width="40" height="40" onerror="this.remove()"></span><div class="tc-title"><h3>${esc(t.name)}</h3><small>${esc(t.dom)}</small></div>${terms.length ? `<span class="badge b-free" title="How well it matches your words">${Math.max(35, Math.round(100 * s / top))}% fit</span>` : ''}</div><p>${esc(t.short)}</p><div class="tc-foot"><span class="badge b-${esc(t.pricing)}">${esc(t.pricing[0].toUpperCase() + t.pricing.slice(1))}</span><span class="cat"><i></i>${esc(t.catName || '')}</span><span class="go">↗</span></div></a>`).join('') || '<p class="empty">No match yet. Try other words, like "video", "logo" or "emails".</p>';
+      // Our own software (from /software/apps.json) comes first when the words fit.
+      const soft = (window.SOFTWARE || []).filter(a => terms.length && terms.some(w => { const stem = w.length > 4 ? w.replace(/(ing|ers|er|es|s)$/, '') : w; return a.hay.includes(stem); }));
+      const softHtml = soft.map(a => `<a class="card tool-card in" style="--cc:var(--primary)" href="${B}/software/"><div class="tc-head"><span class="logo-box" data-l="${esc(a.name[0])}"><img src="${esc(B + '/software/' + a.icon)}" alt="" width="40" height="40" onerror="this.remove()"></span><div class="tc-title"><h3>${esc(a.name)}</h3><small>Our software</small></div><span class="badge b-free">${esc(a.badge || 'Ours')}</span></div><p>${esc(a.line)}</p><div class="tc-foot"><span class="badge b-paid">${esc(a.price)} ${esc(a.price_note || '')}</span><span class="cat"><i></i>Software</span><span class="go">↗</span></div></a>`).join('');
+      if (soft.length) info.textContent = `${soft.length} of our software + ` + info.textContent;
+      out.innerHTML = softHtml + scored.map(({ t, s }) => `<a class="card tool-card in" style="--cc:${esc(t.cc || 'var(--primary)')}" href="${B}/tool/${t.slug}/"><div class="tc-head"><span class="logo-box" data-l="${esc(t.name[0])}"><img src="${esc(t.fav)}" alt="" width="40" height="40" onerror="this.remove()"></span><div class="tc-title"><h3>${esc(t.name)}</h3><small>${esc(t.dom)}</small></div>${terms.length ? `<span class="badge b-free" title="How well it matches your words">${Math.max(35, Math.round(100 * s / top))}% fit</span>` : ''}</div><p>${esc(t.short)}</p><div class="tc-foot"><span class="badge b-${esc(t.pricing)}">${esc(t.pricing[0].toUpperCase() + t.pricing.slice(1))}</span><span class="cat"><i></i>${esc(t.catName || '')}</span><span class="go">↗</span></div></a>`).join('') || (softHtml ? '' : '<p class="empty">No match yet. Try other words, like "video", "logo" or "emails".</p>');
     };
     const q0 = new URLSearchParams(location.search);
     input.value = q0.get('q') || '';
