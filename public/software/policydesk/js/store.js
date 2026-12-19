@@ -14,7 +14,7 @@ export function setMode(m) { localStorage.setItem(MK, m); }
 export function cloudConfig() { try { return JSON.parse(localStorage.getItem(CK) || 'null') || (window.PD_CONFIG?.CLOUD_URL ? { url: window.PD_CONFIG.CLOUD_URL, key: window.PD_CONFIG.CLOUD_KEY } : null); } catch { return null; } }
 export async function connectCloud(url, key) {
   url = url.trim().replace(/\/+$/, ''); key = key.trim();
-  if (!/^https?:\/\/[^ ]+$/.test(url) || key.length < 20) throw new Error('Supabase ka sahi Project URL aur anon key daalein.');
+  if (!/^https?:\/\/[^ ]+$/.test(url) || key.length < 20) throw new Error('Enter a valid Supabase Project URL and anon key.');
   await CL.probe(url, key);
   localStorage.setItem(CK, JSON.stringify({ url, key })); setMode('cloud'); CL.init(url, key);
 }
@@ -22,16 +22,16 @@ export function initCloud() { const c = cloudConfig(); if (c) CL.init(c.url, c.k
 export const isCloud = () => mode() === 'cloud';
 
 export function friendly(err) {
-  if (!err) return 'Kuch galat ho gaya.';
+  if (!err) return 'Something went wrong.';
   const m = err.message || String(err);
-  if (!navigator.onLine || /Failed to fetch|NetworkError|Load failed/i.test(m)) return 'Internet nahi hai. Net chalu karke dobara try karein.';
-  if (err.code === '42501' || /row-level security|permission denied/i.test(m)) return 'Ye kaam allowed nahi hai.';
-  if (/Invalid login credentials/i.test(m)) return 'Email ya password galat hai.';
-  if (/already registered|already exists/i.test(m)) return 'Is email se account pehle se bana hai. Login karein.';
-  if (/at least 6/i.test(m)) return 'Password kam se kam 6 akshar ka ho.';
-  if (/mobile_check/i.test(m)) return 'Mobile number 10 digit ka hona chahiye (6, 7, 8 ya 9 se shuru).';
-  if (/exceeded the maximum allowed size|too large/i.test(m)) return 'File 5 MB se badi hai.';
-  if (/QuotaExceeded/i.test(m)) return 'Is device me jagah khatam ho gayi hai.';
+  if (!navigator.onLine || /Failed to fetch|NetworkError|Load failed/i.test(m)) return 'No internet connection. Please connect and try again.';
+  if (err.code === '42501' || /row-level security|permission denied/i.test(m)) return 'This action is not allowed.';
+  if (/Invalid login credentials/i.test(m)) return 'Incorrect email or password.';
+  if (/already registered|already exists/i.test(m)) return 'An account with this email already exists. Please log in.';
+  if (/at least 6/i.test(m)) return 'Password must be at least 6 characters.';
+  if (/mobile_check/i.test(m)) return 'Mobile number must be 10 digits, starting with 6, 7, 8 or 9.';
+  if (/exceeded the maximum allowed size|too large/i.test(m)) return 'The file is larger than 5 MB.';
+  if (/QuotaExceeded/i.test(m)) return 'This device is out of storage space.';
   return m;
 }
 
@@ -101,26 +101,36 @@ export async function deletePolicy(p) {
   await L.deletePolicy(p); if (p.doc_path) await L.removeDoc(p.doc_path); scheduleSync();
 }
 
+// ---------- claims ----------
+export async function listClaims() {
+  if (!isCloud()) return L.listClaims();
+  try { const c = await CL.listClaims(); try { localStorage.setItem(ck() + '-claims', JSON.stringify(c)); } catch { /* full */ } return c; }
+  catch (e) { if (e.noTable) throw e; const c = JSON.parse(localStorage.getItem(ck() + '-claims') || 'null'); if (c) return c; throw e; }
+}
+export const createClaim = async (o) => after(await B().createClaim(o));
+export const updateClaim = async (id, o) => after(await B().updateClaim(id, o));
+export const deleteClaim = async (id) => after(await B().deleteClaim(id));
+
 // ---------- policy copies ----------
 export async function uploadDoc(file) {
-  if (file.size > 5 * 1024 * 1024) throw new Error('File 5 MB se badi hai.');
+  if (file.size > 10 * 1024 * 1024) throw new Error('The file is larger than 10 MB.');
   if (isCloud()) return CL.uploadDoc(file);
   return after(await L.saveDocBlob(file));
 }
 export async function docUrl(ref) {
   if (isCloud()) return CL.docUrl(ref);
   const d = await L.getDoc(ref);
-  if (!d || d.deleted) throw new Error('Policy copy nahi mili.');
+  if (!d || d.deleted) throw new Error('Policy copy not found.');
   if (d.blob) return URL.createObjectURL(d.blob);
   if (d.remote && mode() === 'drive') { const blob = await D.fetchDoc(d.remote); await L.putDoc({ ...d, blob }); return URL.createObjectURL(blob); }
-  throw new Error('Ye copy dusre device par hai. Google Drive sync ke baad dikhegi.');
+  throw new Error('This copy is on another device. It will appear after Google Drive syncs.');
 }
 export async function removeDoc(ref) { if (!ref) return; if (isCloud()) return CL.removeDoc(ref); await L.removeDoc(ref); scheduleSync(); }
 
 // ---------- backup / restore ----------
 const toDataURL = (blob) => new Promise((ok) => { const r = new FileReader(); r.onload = () => ok(r.result); r.readAsDataURL(blob); });
 export async function backup() {
-  if (isCloud()) return { app: 'PolicyDesk', version: 2, saved_at: new Date().toISOString(), from: 'cloud', profile: await CL.getProfile(), policies: await CL.listPolicies(), followups: [], docs: [] };
+  if (isCloud()) return { app: 'PolicyDesk', version: 2, saved_at: new Date().toISOString(), from: 'cloud', profile: await CL.getProfile(), policies: await CL.listPolicies(), followups: [], claims: await CL.listClaims().catch(() => []), docs: [] };
   const s = await L.snapshot(); let size = 0;
   for (const d of s.docs) {
     const full = await L.getDoc(d.id);
@@ -129,11 +139,14 @@ export async function backup() {
   return s;
 }
 export async function restore(json) {
-  if (!json || json.app !== 'PolicyDesk') throw new Error('Ye PolicyDesk backup file nahi hai.');
+  if (!json || json.app !== 'PolicyDesk') throw new Error('This is not a PolicyDesk backup file.');
   if (isCloud()) {
     const have = new Set((await CL.listPolicies()).map((p) => p.id));
     const rows = (json.policies || []).filter((p) => !p.deleted && !have.has(p.id)).map(({ id, agent_id, doc_path, renewed_from, ...r }) => r);
-    return { added: (await CL.bulkInsert(rows)).length };
+    const added = (await CL.bulkInsert(rows)).length;
+    const haveC = new Set((await CL.listClaims().catch(() => [])).map((c) => c.id));
+    for (const c of (json.claims || []).filter((x) => !x.deleted && !haveC.has(x.id))) { const { id, agent_id, policy_id, created_at, updated_at, ...r } = c; await CL.createClaim(r).catch(() => {}); }
+    return { added };
   }
   const before = (await L.listPolicies()).length;
   await L.merge(json);

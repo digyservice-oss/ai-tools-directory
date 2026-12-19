@@ -1,16 +1,13 @@
-// Data kept on this device (IndexedDB). Used by "Sirf is device par" and "Google Drive" modes.
+// Data kept on this device (IndexedDB). Used by "This device only" and "Google Drive" modes.
 // Every record keeps updated_at, and deletes are kept as markers so Drive sync can merge devices.
-const DB = 'policydesk', VER = 1;
+const DB = 'policydesk', VER = 2;
 let dbp;
 function open() {
   if (!dbp) dbp = new Promise((ok, no) => {
     const r = indexedDB.open(DB, VER);
     r.onupgradeneeded = () => {
       const d = r.result;
-      d.createObjectStore('policies', { keyPath: 'id' });
-      d.createObjectStore('followups', { keyPath: 'id' });
-      d.createObjectStore('docs', { keyPath: 'id' });
-      d.createObjectStore('meta', { keyPath: 'k' });
+      for (const [n, k] of [['policies', 'id'], ['followups', 'id'], ['docs', 'id'], ['meta', 'k'], ['claims', 'id']]) if (!d.objectStoreNames.contains(n)) d.createObjectStore(n, { keyPath: k });
     };
     r.onsuccess = () => ok(r.result); r.onerror = () => no(r.error);
   });
@@ -55,7 +52,7 @@ export async function createPolicy(obj) {
   await put('policies', p); return p;
 }
 export async function updatePolicy(id, obj) {
-  const p = await get('policies', id); if (!p || p.deleted) throw new Error('Policy nahi mili.');
+  const p = await get('policies', id); if (!p || p.deleted) throw new Error('Policy not found.');
   const n = { ...p, ...obj, id, updated_at: now() }; await put('policies', n); return n;
 }
 export async function deletePolicy(p) {
@@ -89,21 +86,30 @@ export const putDoc = (d) => put('docs', d);
 export const allDocs = () => all('docs');
 export async function removeDoc(id) { const d = await get('docs', id); if (d) await put('docs', { id, deleted: true, remote: d.remote, updated_at: now() }); }
 
+// ---------- claims ----------
+export async function listClaims(withDeleted = false) { const r = await all('claims'); return withDeleted ? r : r.filter((c) => !c.deleted); }
+export async function createClaim(obj) { const c = { status: 'pending', claim_type: 'cashless', ...obj, id: uuid(), created_at: now(), updated_at: now() }; await put('claims', c); return c; }
+export async function updateClaim(id, obj) {
+  const c = await get('claims', id); if (!c || c.deleted) throw new Error('Claim not found.');
+  const n = { ...c, ...obj, id, updated_at: now() }; await put('claims', n); return n;
+}
+export async function deleteClaim(id) { await put('claims', { id, deleted: true, updated_at: now() }); }
+
 // ---------- whole-data export / merge (backup file and Drive sync) ----------
 export async function snapshot() {
   return {
     app: 'PolicyDesk', version: 2, saved_at: now(),
     first_run: await getMeta('first_run'), profile: await getProfile(),
-    policies: await listPolicies(true), followups: await all('followups'),
+    policies: await listPolicies(true), followups: await all('followups'), claims: await all('claims'),
     docs: (await allDocs()).map(({ blob, ...d }) => d) // file bytes travel separately
   };
 }
 const newer = (a, b) => !a || (b && (b.updated_at || '') > (a.updated_at || ''));
 // Merge another copy (Drive file or backup) into this device. Returns true if anything changed here.
 export async function merge(remote) {
-  if (!remote || remote.app !== 'PolicyDesk') throw new Error('Ye PolicyDesk ki file nahi hai.');
+  if (!remote || remote.app !== 'PolicyDesk') throw new Error('This is not a PolicyDesk file.');
   let changed = false;
-  for (const [store, list] of [['policies', remote.policies], ['followups', remote.followups]]) {
+  for (const [store, list] of [['policies', remote.policies], ['followups', remote.followups], ['claims', remote.claims]]) {
     const mine = new Map((await all(store)).map((r) => [r.id, r]));
     for (const r of list || []) if (newer(mine.get(r.id), r)) { await put(store, r); changed = true; }
   }

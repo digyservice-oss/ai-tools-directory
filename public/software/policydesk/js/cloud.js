@@ -1,4 +1,4 @@
-// "Apna cloud" mode: the client's OWN Supabase project (URL + key entered by the client).
+// "Own cloud" mode: the client's OWN Supabase project (URL + key entered by the client).
 const BUCKET = 'policy-docs';
 const FIELDS = ['holder_name', 'mobile', 'email', 'dob', 'city', 'address', 'policy_no', 'policy_type', 'insurer', 'plan_name', 'vehicle_no',
   'sum_insured', 'premium', 'payment_mode', 'start_date', 'end_date', 'nominee', 'notes', 'status', 'followup_date', 'renewed_from', 'doc_path',
@@ -18,7 +18,7 @@ const must = ({ data, error }) => { if (error) throw error; return data; };
 export async function probe(url, key) {
   const c = window.supabase.createClient(url, key, { auth: { persistSession: false } });
   const { error } = await c.from('policies').select('id').limit(1);
-  if (error && !/JWT|permission|row-level/i.test(error.message)) throw new Error(/relation|does not exist|schema cache/i.test(error.message) ? 'Database me PolicyDesk tables nahi mile. Pehle schema.sql chalayein.' : error.message);
+  if (error && !/JWT|permission|row-level/i.test(error.message)) throw new Error(/relation|does not exist|schema cache/i.test(error.message) ? 'PolicyDesk tables were not found in the database. Run schema.sql first.' : error.message);
 }
 
 export async function getSession() { const { data } = await sb.auth.getSession(); return data.session; }
@@ -59,3 +59,15 @@ export async function uploadDoc(file) {
 }
 export async function docUrl(path) { return must(await sb.storage.from(BUCKET).createSignedUrl(path, 600)).signedUrl; }
 export async function removeDoc(path) { if (path) await sb.storage.from(BUCKET).remove([path]); }
+
+// ---------- claims ----------
+const CLAIM = ['policy_id', 'client_name', 'mobile', 'insurer', 'policy_no', 'policy_type', 'premium', 'claim_type', 'claim_amount', 'approved_amount', 'status', 'claim_date', 'claim_no', 'hospital', 'notes'];
+const noTable = (e) => /relation|does not exist|schema cache|claims/i.test(e?.message || '') && /claims/i.test(e?.message || '');
+export async function listClaims() {
+  const { data, error } = await sb.from('claims').select('*').order('claim_date', { ascending: false, nullsFirst: false });
+  if (error) { if (noTable(error)) { const e = new Error('Claims table not found. Run the updated schema.sql in your Supabase project once.'); e.noTable = true; throw e; } throw error; }
+  return data;
+}
+export async function createClaim(o) { return must(await sb.from('claims').insert(pick(o, CLAIM)).select().single()); }
+export async function updateClaim(id, o) { return must(await sb.from('claims').update(pick(o, CLAIM)).eq('id', id).select().single()); }
+export async function deleteClaim(id) { must(await sb.from('claims').delete().eq('id', id)); }

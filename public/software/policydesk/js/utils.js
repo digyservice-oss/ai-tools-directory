@@ -63,9 +63,9 @@ export function fillTemplate(tpl, vars) { return String(tpl || '').replace(/\{(\
 export function waLink(mobile, text) { return `https://wa.me/91${mobile}?text=${encodeURIComponent(text)}`; }
 
 export const DEFAULT_TPL = {
-  renewal: 'Namaste {name} ji, aapki {insurer} {type} policy ({policy_no}) {end_date} ko khatam ho rahi hai ({days_text}). Premium: {premium}. Renewal ke liye isi number par reply karein. – {agent_name}, {agency} {agent_phone}',
-  expired: 'Namaste {name} ji, aapki {insurer} {type} policy ({policy_no}) {end_date} ko expire ho chuki hai. Bina cover ke nuksaan ho sakta hai, aaj hi renew karwa lein. Main madad kar dunga. – {agent_name} {agent_phone}',
-  birthday: 'Janamdin ki hardik shubhkamnayein {name} ji! Aapka naya saal swasth aur khushiyon bhara ho. – {agent_name}, {agency}'
+  renewal: 'Dear {name}, your {insurer} {type} policy ({policy_no}) expires on {end_date} ({days_text}). Premium: {premium}. Please reply to this number to renew. – {agent_name}, {agency} {agent_phone}',
+  expired: 'Dear {name}, your {insurer} {type} policy ({policy_no}) expired on {end_date}. Staying without cover can be costly, so please renew it today. I will be happy to help. – {agent_name} {agent_phone}',
+  birthday: 'Happy birthday, {name}! Wishing you a healthy and happy year ahead. – {agent_name}, {agency}'
 };
 
 export function debounce(fn, ms = 200) { let t; return (...a) => { clearTimeout(t); t = setTimeout(() => fn(...a), ms); }; }
@@ -119,7 +119,7 @@ export function download(name, content, type = 'text/csv;charset=utf-8') {
 
 export const POLICY_TYPES = ['Health', 'Motor - Car', 'Motor - Two Wheeler', 'Motor - Commercial', 'Life', 'Term Life', 'Personal Accident', 'Travel', 'Home', 'Shop / Fire', 'Other'];
 export const PAY_MODES = ['Yearly', 'Half-yearly', 'Quarterly', 'Monthly', 'Single'];
-export const INSURERS = ['LIC', 'HDFC Life', 'ICICI Prudential Life', 'SBI Life', 'Axis Max Life', 'Bajaj Allianz Life', 'Tata AIA Life', 'Kotak Life', 'PNB MetLife', 'Aditya Birla Sun Life', 'Canara HSBC Life', 'New India Assurance', 'United India Insurance', 'National Insurance', 'Oriental Insurance', 'ICICI Lombard', 'HDFC ERGO', 'Bajaj Allianz General', 'Tata AIG', 'SBI General', 'Reliance General', 'Go Digit', 'Acko', 'Zuno General', 'Chola MS', 'IFFCO Tokio', 'Future Generali', 'Royal Sundaram', 'Universal Sompo', 'Liberty General', 'Magma General', 'Shriram General', 'Kotak General', 'Star Health', 'Care Health', 'Niva Bupa', 'Aditya Birla Health', 'ManipalCigna', 'Galaxy Health', 'Narayana Health'];
+export const INSURERS = ['LIC', 'HDFC Life', 'ICICI Prudential Life', 'SBI Life', 'Axis Max Life', 'Bajaj Allianz Life', 'Tata AIA Life', 'Kotak Life', 'PNB MetLife', 'Aditya Birla Sun Life', 'Canara HSBC Life', 'New India Assurance', 'United India Insurance', 'National Insurance', 'Oriental Insurance', 'ICICI Lombard', 'HDFC ERGO', 'Bajaj Allianz General', 'Tata AIG', 'SBI General', 'Reliance General', 'Go Digit', 'Acko', 'Zuno General', 'Chola MS', 'IFFCO Tokio', 'Future Generali', 'Royal Sundaram', 'Universal Sompo', 'Liberty General', 'Magma General', 'Shriram General', 'Kotak General', 'Zurich Kotak General', 'Star Health', 'Care Health', 'Niva Bupa', 'Aditya Birla Health', 'ManipalCigna', 'Galaxy Health', 'Narayana Health'];
 export const isMotor = (t) => /^Motor/.test(t || '');
 
 // Commission: amount typed, else premium x %

@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="hi-IN"><head>
+<html lang="en-IN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Software | RightToolFor.Me</title>
-<meta name="description" content="Hamare banaye software: ek click me mobile, laptop ya desktop par install karein.">
+<meta name="description" content="Software we build: install on mobile, laptop or desktop in one click.">
 <meta name="theme-color" content="#f6f1e7">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧩</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -47,27 +47,27 @@ h1{font:800 clamp(30px,6vw,46px)/1.1 'Bricolage Grotesque',system-ui,sans-serif;
 </head><body>
 <header class="top"><div class="wrap">
   <a class="logo" href="/">RightToolFor<em>.Me</em></a>
-  <div style="display:flex;gap:14px;align-items:center"><a class="back" href="/">← Home</a><button class="mode" type="button" aria-label="Light ya dark mode">◐</button></div>
+  <div style="display:flex;gap:14px;align-items:center"><a class="back" href="/">← Home</a><button class="mode" type="button" aria-label="Switch light or dark mode">◐</button></div>
 </div></header>
 <main class="wrap">
   <span class="folder">📁 Software</span>
-  <h1>Hamare software</h1>
-  <p class="sub">Har software ek click me install hota hai: Android, iPhone, laptop ya desktop. Play Store ki zaroorat nahi, install ke baad icon home screen ya desktop par aa jata hai.</p>
-  <div class="grid" id="apps"><p class="empty">Software list load ho rahi hai…</p></div>
-  <div class="how"><b>Install kaise hota hai:</b> software ke card par <b>Install karein</b> dabayein. Android aur computer par Chrome ya Edge seedha install pooch leta hai. iPhone par Safari me <b>Share</b> → <b>Add to Home Screen</b> karna hota hai, install page par steps diye hain.</div>
+  <h1>Our software</h1>
+  <p class="sub">Every app installs in one click on Android, iPhone, laptop or desktop. No Play Store needed. After installing, the icon appears on your home screen or desktop.</p>
+  <div class="grid" id="apps"><p class="empty">Loading software…</p></div>
+  <div class="how"><b>How to install:</b> tap <b>Install</b> on the software card. On Android and computers, Chrome or Edge offers to install it directly. On iPhone, use <b>Share</b> → <b>Add to Home Screen</b> in Safari; the install page shows the steps.</div>
 </main>
 <script>
 document.querySelector('.mode').onclick=function(){var d=document.documentElement,n=d.dataset.theme==='dark'?'light':'dark';d.dataset.theme=n;localStorage.setItem('mode',n);};
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 fetch('apps.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(list){
   var el=document.getElementById('apps');
-  if(!list.length){el.innerHTML='<p class="empty">Abhi koi software nahi.</p>';return;}
+  if(!list.length){el.innerHTML='<p class="empty">No software yet.</p>';return;}
   el.innerHTML=list.map(function(a){return '<article class="card" id="'+esc(a.id)+'">'+
     '<div class="head"><img src="'+esc(a.icon)+'" alt="" width="60" height="60"><div><h2>'+esc(a.name)+'</h2>'+(a.badge?'<span class="badge">'+esc(a.badge)+'</span>':'')+'</div></div>'+
     '<p class="line">'+esc(a.line)+'</p>'+
     (a.platforms&&a.platforms.length?'<div class="plat">'+a.platforms.map(function(p){return '<span>'+esc(p)+'</span>';}).join('')+'</div>':'')+
     (a.price?'<div class="price">'+esc(a.price)+' <small>'+esc(a.price_note||'')+'</small></div>':'')+
-    '<div class="btns"><a class="btn primary" href="'+esc(a.install)+'">⬇ Install karein</a>'+(a.open?'<a class="btn" href="'+esc(a.open)+'">Kholein</a>':'')+'</div></article>';}).join('');
-}).catch(function(){document.getElementById('apps').innerHTML='<p class="empty">List load nahi hui. Page dobara kholein.</p>';});
+    '<div class="btns"><a class="btn primary" href="'+esc(a.install)+'">⬇ Install</a>'+(a.open?'<a class="btn" href="'+esc(a.open)+'">Open</a>':'')+'</div></article>';}).join('');
+}).catch(function(){document.getElementById('apps').innerHTML='<p class="empty">Could not load the list. Please reload the page.</p>';});
 </script>
 </body></html>
