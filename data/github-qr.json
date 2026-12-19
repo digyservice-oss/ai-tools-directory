@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T18:33:11.970Z",
+  "updated": "2026-12-19T18:53:23.123Z",
   "rules": {
     "topics": [
       "ai",
@@ -41,8 +41,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 33303,
-      "stars_per_day": 6980.9,
+      "stars": 33333,
+      "stars_per_day": 6966.7,
       "created_at": "2026-12-15T00:03:35Z",
       "viral": true,
       "qr": "walidboulanouar__freefall.svg"
@@ -77,11 +77,37 @@
         "voice-control",
         "windows"
       ],
-      "stars": 6107,
-      "stars_per_day": 1261.7,
+      "stars": 6112,
+      "stars_per_day": 1259.1,
       "created_at": "2026-12-14T22:23:08Z",
       "viral": true,
       "qr": "saadkamal__opensky.svg"
+    },
+    {
+      "full_name": "Bndrwe/bob",
+      "name": "bob",
+      "owner": "Bndrwe",
+      "avatar": "https://avatars.githubusercontent.com/u/208378793?v=4",
+      "url": "https://github.com/Bndrwe/bob",
+      "description": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender.",
+      "language": "Python",
+      "topics": [
+        "3d",
+        "agents",
+        "ai-agents",
+        "cad",
+        "llm-tools",
+        "mcp",
+        "path-tracing",
+        "rattle",
+        "render",
+        "rendering"
+      ],
+      "stars": 895,
+      "stars_per_day": 895,
+      "created_at": "2026-12-18T20:56:48Z",
+      "viral": true,
+      "qr": "Bndrwe__bob.svg"
     },
     {
       "full_name": "51bodila/all-uncensored-ai",
@@ -107,36 +133,10 @@
         "uncensored-ai"
       ],
       "stars": 8118,
-      "stars_per_day": 893.2,
+      "stars_per_day": 891.8,
       "created_at": "2026-12-10T16:25:28Z",
       "viral": true,
       "qr": "51bodila__all-uncensored-ai.svg"
-    },
-    {
-      "full_name": "Bndrwe/bob",
-      "name": "bob",
-      "owner": "Bndrwe",
-      "avatar": "https://avatars.githubusercontent.com/u/208378793?v=4",
-      "url": "https://github.com/Bndrwe/bob",
-      "description": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender.",
-      "language": "Python",
-      "topics": [
-        "3d",
-        "agents",
-        "ai-agents",
-        "cad",
-        "llm-tools",
-        "mcp",
-        "path-tracing",
-        "rattle",
-        "render",
-        "rendering"
-      ],
-      "stars": 859,
-      "stars_per_day": 859,
-      "created_at": "2026-12-18T20:56:48Z",
-      "viral": true,
-      "qr": "Bndrwe__bob.svg"
     },
     {
       "full_name": "HKUDS/Game-Anything",
@@ -158,8 +158,8 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 8511,
-      "stars_per_day": 627.8,
+      "stars": 8516,
+      "stars_per_day": 627.6,
       "created_at": "2026-12-06T05:12:35Z",
       "viral": true,
       "qr": "HKUDS__Game-Anything.svg"
@@ -189,7 +189,7 @@
         "x86-64"
       ],
       "stars": 8990,
-      "stars_per_day": 367.5,
+      "stars_per_day": 367.3,
       "created_at": "2026-11-25T07:28:51Z",
       "viral": true,
       "qr": "alesha-pro__llm.asm.svg"
@@ -225,7 +225,7 @@
         "vite"
       ],
       "stars": 710,
-      "stars_per_day": 224.9,
+      "stars_per_day": 223.9,
       "created_at": "2026-12-16T14:46:24Z",
       "viral": true,
       "qr": "xuliang2024__lowb.svg"
@@ -260,8 +260,8 @@
         "workspace",
         "xlsx"
       ],
-      "stars": 3703,
-      "stars_per_day": 214.8,
+      "stars": 3712,
+      "stars_per_day": 215.1,
       "created_at": "2026-12-02T12:46:30Z",
       "viral": true,
       "qr": "mrnote-ai__MRNote.svg"
@@ -291,7 +291,7 @@
         "tokens"
       ],
       "stars": 2268,
-      "stars_per_day": 200.5,
+      "stars_per_day": 200.3,
       "created_at": "2026-12-08T11:07:44Z",
       "viral": true,
       "qr": "erkamyaman__sleepytoken.svg"
@@ -317,7 +317,7 @@
         "web-design"
       ],
       "stars": 183,
-      "stars_per_day": 166.7,
+      "stars_per_day": 164.6,
       "created_at": "2026-12-18T16:12:44Z",
       "viral": true,
       "qr": "DanteboIz420__immersive-section-skill.svg"
@@ -349,7 +349,7 @@
         "trading-bot"
       ],
       "stars": 1191,
-      "stars_per_day": 151.2,
+      "stars_per_day": 150.9,
       "created_at": "2026-12-11T21:31:11Z",
       "viral": true,
       "qr": "51bodila__awesome-chatgpt-trading.svg"
@@ -376,8 +376,8 @@
         "side-channel",
         "swift"
       ],
-      "stars": 750,
-      "stars_per_day": 134.9,
+      "stars": 751,
+      "stars_per_day": 134.8,
       "created_at": "2026-12-14T05:09:41Z",
       "viral": true,
       "qr": "ds-kimi__keytremor.svg"
@@ -413,7 +413,7 @@
         "windows"
       ],
       "stars": 565,
-      "stars_per_day": 126.4,
+      "stars_per_day": 126,
       "created_at": "2026-12-15T07:17:07Z",
       "viral": true,
       "qr": "icodehq__icode-dive.svg"
@@ -443,7 +443,7 @@
         "rendering",
         "rust"
       ],
-      "stars": 1620,
+      "stars": 1621,
       "stars_per_day": 101.5,
       "created_at": "2026-12-03T19:33:16Z",
       "viral": true,
@@ -467,7 +467,7 @@
         "token-efficiency"
       ],
       "stars": 1504,
-      "stars_per_day": 99.6,
+      "stars_per_day": 99.5,
       "created_at": "2026-12-04T16:03:58Z",
       "viral": true,
       "qr": "NVlabs__nanolize.svg"
@@ -495,7 +495,7 @@
         "rust",
         "yuniverse"
       ],
-      "stars": 1309,
+      "stars": 1311,
       "stars_per_day": 96.1,
       "created_at": "2026-12-06T03:33:08Z",
       "viral": true,
@@ -532,7 +532,7 @@
         "windows"
       ],
       "stars": 360,
-      "stars_per_day": 94.4,
+      "stars_per_day": 94.1,
       "created_at": "2026-12-15T23:04:07Z",
       "viral": true,
       "qr": "jie-aslan7279__phoenix-fd.svg"
@@ -558,7 +558,7 @@
         "tui"
       ],
       "stars": 179,
-      "stars_per_day": 93.4,
+      "stars_per_day": 92.7,
       "created_at": "2026-12-17T20:32:54Z",
       "viral": true,
       "qr": "ftooling__fcode.svg"
@@ -581,7 +581,7 @@
         "video-editing"
       ],
       "stars": 174,
-      "stars_per_day": 92.8,
+      "stars_per_day": 92.1,
       "created_at": "2026-12-17T21:32:42Z",
       "viral": true,
       "qr": "gmidave__ai-motion-studio.svg"
@@ -615,7 +615,7 @@
         "windows"
       ],
       "stars": 418,
-      "stars_per_day": 91.6,
+      "stars_per_day": 91.3,
       "created_at": "2026-12-15T05:01:15Z",
       "viral": true,
       "qr": "Valen-Team__open-skydive.svg"
@@ -642,8 +642,8 @@
         "openai",
         "subagents"
       ],
-      "stars": 90,
-      "stars_per_day": 90,
+      "stars": 91,
+      "stars_per_day": 91,
       "created_at": "2026-12-18T21:47:39Z",
       "viral": true,
       "qr": "51bodila__multi-model-cheat-codes.svg"
@@ -675,8 +675,8 @@
         "whisper",
         "windows"
       ],
-      "stars": 1866,
-      "stars_per_day": 86.7,
+      "stars": 1876,
+      "stars_per_day": 87.1,
       "created_at": "2026-11-28T06:10:41Z",
       "viral": true,
       "qr": "codeWithNitish01__OpenUltron.svg"
@@ -701,7 +701,7 @@
         "web-audio"
       ],
       "stars": 954,
-      "stars_per_day": 80.7,
+      "stars_per_day": 80.6,
       "created_at": "2026-12-07T22:52:50Z",
       "viral": true,
       "qr": "DominikScholz__walzer.svg"
@@ -737,7 +737,7 @@
         "versioning"
       ],
       "stars": 914,
-      "stars_per_day": 73.9,
+      "stars_per_day": 73.8,
       "created_at": "2026-12-07T09:34:39Z",
       "viral": true,
       "qr": "mirabase__mirabase.svg"
@@ -758,8 +758,8 @@
         "llm",
         "metal"
       ],
-      "stars": 67,
-      "stars_per_day": 67,
+      "stars": 68,
+      "stars_per_day": 68,
       "created_at": "2026-12-18T19:56:03Z",
       "viral": true,
       "qr": "actual-computer__actual-cpp.svg"
@@ -783,7 +783,7 @@
         "training"
       ],
       "stars": 1509,
-      "stars_per_day": 66.2,
+      "stars_per_day": 66.1,
       "created_at": "2026-11-26T23:13:51Z",
       "viral": true,
       "qr": "Gradiated__grad.svg"
@@ -814,7 +814,7 @@
         "systematic-trading"
       ],
       "stars": 355,
-      "stars_per_day": 63.4,
+      "stars_per_day": 63.2,
       "created_at": "2026-12-14T04:07:05Z",
       "viral": true,
       "qr": "Linus-Ma__CryptoPerpML.svg"
@@ -837,7 +837,7 @@
         "typst"
       ],
       "stars": 963,
-      "stars_per_day": 61.9,
+      "stars_per_day": 61.8,
       "created_at": "2026-12-04T04:57:01Z",
       "viral": true,
       "qr": "aporiafox__AI-Xue.svg"
@@ -872,7 +872,7 @@
         "windows"
       ],
       "stars": 717,
-      "stars_per_day": 58.3,
+      "stars_per_day": 58.2,
       "created_at": "2026-12-07T11:16:52Z",
       "viral": true,
       "qr": "onuncapca1973__patchmind-free-api-for-blender.svg"
@@ -895,7 +895,7 @@
         "mlx"
       ],
       "stars": 1353,
-      "stars_per_day": 46.2,
+      "stars_per_day": 46.1,
       "created_at": "2026-11-20T11:01:20Z",
       "viral": true,
       "qr": "sous-labs__songe.svg"
@@ -920,7 +920,7 @@
         "windows"
       ],
       "stars": 104,
-      "stars_per_day": 45.5,
+      "stars_per_day": 45.2,
       "created_at": "2026-12-17T11:38:52Z",
       "viral": true,
       "qr": "jaredfreellm__ai-key-checker.svg"
@@ -950,8 +950,8 @@
         "prompt-classification",
         "python"
       ],
-      "stars": 1032,
-      "stars_per_day": 43.2,
+      "stars": 1036,
+      "stars_per_day": 43.3,
       "created_at": "2026-11-25T20:49:21Z",
       "viral": true,
       "qr": "sherwinvishesh__Intelligent-Model-Router.svg"
@@ -976,7 +976,7 @@
         "tutorial"
       ],
       "stars": 782,
-      "stars_per_day": 42.6,
+      "stars_per_day": 42.5,
       "created_at": "2026-12-01T09:45:30Z",
       "viral": true,
       "qr": "l0K1ngg__how-to-train-your-gpt-zh.svg"
@@ -1012,7 +1012,7 @@
         "system-design-interview"
       ],
       "stars": 340,
-      "stars_per_day": 40.1,
+      "stars_per_day": 40,
       "created_at": "2026-12-11T06:53:10Z",
       "viral": true,
       "qr": "priyankavergadia__fde-cookbook.svg"
@@ -1034,7 +1034,7 @@
         "ollama"
       ],
       "stars": 356,
-      "stars_per_day": 40,
+      "stars_per_day": 39.9,
       "created_at": "2026-12-10T20:59:15Z",
       "viral": true,
       "qr": "51bodila__jailbreak-ai.svg"
@@ -1057,46 +1057,10 @@
         "vision-language-model"
       ],
       "stars": 153,
-      "stars_per_day": 39.8,
+      "stars_per_day": 39.7,
       "created_at": "2026-12-15T22:21:09Z",
       "viral": true,
       "qr": "TianyuCodings__NanoSkydive.svg"
-    },
-    {
-      "full_name": "bharinosha/best-ai-stocks",
-      "name": "best-ai-stocks",
-      "owner": "bharinosha",
-      "avatar": "https://avatars.githubusercontent.com/u/272133226?v=4",
-      "url": "https://github.com/bharinosha/best-ai-stocks",
-      "description": "Best AI stocks — open-source ranker that scores US AI stocks on growth, profitability, momentum and valuation. No API key.",
-      "language": "Python",
-      "topics": [
-        "ai",
-        "ai-stocks",
-        "best-ai-stocks",
-        "cli",
-        "dow-jones",
-        "equities",
-        "finance",
-        "hang-seng-index",
-        "investing",
-        "nasdaq",
-        "open-source",
-        "python",
-        "quantitative-finance",
-        "sp500",
-        "stock-analysis",
-        "stock-market",
-        "stock-ranker",
-        "stock-screener",
-        "stocks",
-        "us-stocks"
-      ],
-      "stars": 102,
-      "stars_per_day": 39.1,
-      "created_at": "2026-12-17T03:59:09Z",
-      "viral": true,
-      "qr": "bharinosha__best-ai-stocks.svg"
     },
     {
       "full_name": "clipy-recorder/video-to-markdown",
@@ -1135,25 +1099,40 @@
       "qr": "clipy-recorder__video-to-markdown.svg"
     },
     {
-      "full_name": "Fanch-hui/agy-lab",
-      "name": "agy-lab",
-      "owner": "Fanch-hui",
-      "avatar": "https://avatars.githubusercontent.com/u/261723985?v=4",
-      "url": "https://github.com/Fanch-hui/agy-lab",
-      "description": "将你的GPT订阅、第三方模型接入agy    Isolated local experiment harness for Antigravity on macOS (Apple Silicon and Intel), Windows x64, and Linux x64 with native third-party OpenAI-compatible models, ChatGPT subscription sign-in, mult",
-      "language": "JavaScript",
+      "full_name": "bharinosha/best-ai-stocks",
+      "name": "best-ai-stocks",
+      "owner": "bharinosha",
+      "avatar": "https://avatars.githubusercontent.com/u/272133226?v=4",
+      "url": "https://github.com/bharinosha/best-ai-stocks",
+      "description": "Best AI stocks — open-source ranker that scores US AI stocks on growth, profitability, momentum and valuation. No API key.",
+      "language": "Python",
       "topics": [
-        "antigravity",
-        "antigravity-cli",
-        "antigravity-plugin",
-        "antigravity-plugins",
-        "chatgpt"
+        "ai",
+        "ai-stocks",
+        "best-ai-stocks",
+        "cli",
+        "dow-jones",
+        "equities",
+        "finance",
+        "hang-seng-index",
+        "investing",
+        "nasdaq",
+        "open-source",
+        "python",
+        "quantitative-finance",
+        "sp500",
+        "stock-analysis",
+        "stock-market",
+        "stock-ranker",
+        "stock-screener",
+        "stocks",
+        "us-stocks"
       ],
-      "stars": 910,
-      "stars_per_day": 38.8,
-      "created_at": "2026-11-26T08:04:30Z",
+      "stars": 102,
+      "stars_per_day": 38.9,
+      "created_at": "2026-12-17T03:59:09Z",
       "viral": true,
-      "qr": "Fanch-hui__agy-lab.svg"
+      "qr": "bharinosha__best-ai-stocks.svg"
     },
     {
       "full_name": "ThinkOffApp/tensorfold-iphone",
@@ -1178,42 +1157,32 @@
         "swift",
         "tensorfold"
       ],
-      "stars": 433,
-      "stars_per_day": 38.7,
+      "stars": 434,
+      "stars_per_day": 38.8,
       "created_at": "2026-12-08T14:10:39Z",
       "viral": true,
       "qr": "ThinkOffApp__tensorfold-iphone.svg"
     },
     {
-      "full_name": "StanislavV01/pdfctx",
-      "name": "pdfctx",
-      "owner": "StanislavV01",
-      "avatar": "https://avatars.githubusercontent.com/u/83041246?v=4",
-      "url": "https://github.com/StanislavV01/pdfctx",
-      "description": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
-      "language": "Python",
+      "full_name": "Fanch-hui/agy-lab",
+      "name": "agy-lab",
+      "owner": "Fanch-hui",
+      "avatar": "https://avatars.githubusercontent.com/u/261723985?v=4",
+      "url": "https://github.com/Fanch-hui/agy-lab",
+      "description": "将你的GPT订阅、第三方模型接入agy    Isolated local experiment harness for Antigravity on macOS (Apple Silicon and Intel), Windows x64, and Linux x64 with native third-party OpenAI-compatible models, ChatGPT subscription sign-in, mult",
+      "language": "JavaScript",
       "topics": [
-        "agents",
-        "ai-agents",
-        "claude",
-        "document-retrieval",
-        "fastapi",
-        "financebench",
-        "llm",
-        "mcp",
-        "mcp-server",
-        "nextjs",
-        "pdf",
-        "python",
-        "rag",
-        "retrieval",
-        "sqlite"
+        "antigravity",
+        "antigravity-cli",
+        "antigravity-plugin",
+        "antigravity-plugins",
+        "chatgpt"
       ],
-      "stars": 859,
-      "stars_per_day": 37.8,
-      "created_at": "2026-11-27T01:20:32Z",
+      "stars": 910,
+      "stars_per_day": 38.8,
+      "created_at": "2026-11-26T08:04:30Z",
       "viral": true,
-      "qr": "StanislavV01__pdfctx.svg"
+      "qr": "Fanch-hui__agy-lab.svg"
     },
     {
       "full_name": "hg552/magpie-armor",
@@ -1243,11 +1212,42 @@
         "retry-policy",
         "system-prompt"
       ],
-      "stars": 355,
-      "stars_per_day": 37.7,
+      "stars": 359,
+      "stars_per_day": 38.1,
       "created_at": "2026-12-10T08:32:12Z",
       "viral": true,
       "qr": "hg552__magpie-armor.svg"
+    },
+    {
+      "full_name": "StanislavV01/pdfctx",
+      "name": "pdfctx",
+      "owner": "StanislavV01",
+      "avatar": "https://avatars.githubusercontent.com/u/83041246?v=4",
+      "url": "https://github.com/StanislavV01/pdfctx",
+      "description": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
+      "language": "Python",
+      "topics": [
+        "agents",
+        "ai-agents",
+        "claude",
+        "document-retrieval",
+        "fastapi",
+        "financebench",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "nextjs",
+        "pdf",
+        "python",
+        "rag",
+        "retrieval",
+        "sqlite"
+      ],
+      "stars": 860,
+      "stars_per_day": 37.8,
+      "created_at": "2026-11-27T01:20:32Z",
+      "viral": true,
+      "qr": "StanislavV01__pdfctx.svg"
     },
     {
       "full_name": "clipy-recorder/claude-watch-video",
@@ -1301,8 +1301,8 @@
         "macos",
         "swift"
       ],
-      "stars": 164,
-      "stars_per_day": 36.8,
+      "stars": 165,
+      "stars_per_day": 36.9,
       "created_at": "2026-12-15T07:32:54Z",
       "viral": true,
       "qr": "kendrekaran__glide.svg"
@@ -1327,7 +1327,7 @@
         "superintelligence"
       ],
       "stars": 343,
-      "stars_per_day": 35.1,
+      "stars_per_day": 35,
       "created_at": "2026-12-09T23:58:25Z",
       "viral": true,
       "qr": "Generated-Computers__GCPU.svg"
@@ -1355,7 +1355,7 @@
         "prompts"
       ],
       "stars": 222,
-      "stars_per_day": 35.1,
+      "stars_per_day": 35,
       "created_at": "2026-12-13T10:42:20Z",
       "viral": true,
       "qr": "momozi1996__awesome-gpt-6.3-astra-games.svg"
@@ -1374,7 +1374,7 @@
         "vla-model"
       ],
       "stars": 308,
-      "stars_per_day": 34.3,
+      "stars_per_day": 34.2,
       "created_at": "2026-12-10T18:44:38Z",
       "viral": true,
       "qr": "Steelman-Labs__dexter.svg"
@@ -1398,7 +1398,7 @@
         "vision-language-model",
         "world-model"
       ],
-      "stars": 369,
+      "stars": 370,
       "stars_per_day": 32,
       "created_at": "2026-12-08T05:36:00Z",
       "viral": true,
@@ -1435,7 +1435,7 @@
         "wpf"
       ],
       "stars": 146,
-      "stars_per_day": 30.9,
+      "stars_per_day": 30.8,
       "created_at": "2026-12-15T01:17:52Z",
       "viral": true,
       "qr": "nyxflarewave-gif__codex-switcher-tool.svg"
@@ -1464,7 +1464,7 @@
         "reproducible-research",
         "survival-game"
       ],
-      "stars": 755,
+      "stars": 756,
       "stars_per_day": 29.4,
       "created_at": "2026-11-24T02:39:01Z",
       "viral": true,
@@ -1486,7 +1486,7 @@
         "transformers"
       ],
       "stars": 390,
-      "stars_per_day": 29.3,
+      "stars_per_day": 29.2,
       "created_at": "2026-12-06T10:39:07Z",
       "viral": true,
       "qr": "d3xvn__pawn.svg"
@@ -1572,37 +1572,10 @@
         "ifc"
       ],
       "stars": 88,
-      "stars_per_day": 27.4,
+      "stars_per_day": 27.3,
       "created_at": "2026-12-16T13:36:31Z",
       "viral": true,
       "qr": "chuongmep__bim-skills.svg"
-    },
-    {
-      "full_name": "kyegomez/Open-Neon",
-      "name": "Open-Neon",
-      "owner": "kyegomez",
-      "avatar": "https://avatars.githubusercontent.com/u/98760976?v=4",
-      "url": "https://github.com/kyegomez/Open-Neon",
-      "description": "A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon-inspired architecture, combining a Sparse Mixture-of-Experts backbone with Gemma 4's hybrid attention",
-      "language": "Python",
-      "topics": [
-        "ai",
-        "attention",
-        "gemma",
-        "google",
-        "googleai",
-        "ml",
-        "moe",
-        "pytorch",
-        "sparse-moe",
-        "tensorflow",
-        "tensors"
-      ],
-      "stars": 124,
-      "stars_per_day": 27.1,
-      "created_at": "2026-12-15T04:44:22Z",
-      "viral": true,
-      "qr": "kyegomez__Open-Neon.svg"
     },
     {
       "full_name": "wzc520pyfm/open-intelligent-ui",
@@ -1631,6 +1604,33 @@
       "qr": "wzc520pyfm__open-intelligent-ui.svg"
     },
     {
+      "full_name": "kyegomez/Open-Neon",
+      "name": "Open-Neon",
+      "owner": "kyegomez",
+      "avatar": "https://avatars.githubusercontent.com/u/98760976?v=4",
+      "url": "https://github.com/kyegomez/Open-Neon",
+      "description": "A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon-inspired architecture, combining a Sparse Mixture-of-Experts backbone with Gemma 4's hybrid attention",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "attention",
+        "gemma",
+        "google",
+        "googleai",
+        "ml",
+        "moe",
+        "pytorch",
+        "sparse-moe",
+        "tensorflow",
+        "tensors"
+      ],
+      "stars": 124,
+      "stars_per_day": 27,
+      "created_at": "2026-12-15T04:44:22Z",
+      "viral": true,
+      "qr": "kyegomez__Open-Neon.svg"
+    },
+    {
       "full_name": "Oathbreaker-AI/oathburn",
       "name": "oathburn",
       "owner": "Oathbreaker-AI",
@@ -1650,7 +1650,7 @@
         "uncensored",
         "uncensored-llm"
       ],
-      "stars": 530,
+      "stars": 531,
       "stars_per_day": 25.4,
       "created_at": "2026-11-28T22:02:02Z",
       "viral": true,
@@ -1673,7 +1673,7 @@
         "transformers"
       ],
       "stars": 47,
-      "stars_per_day": 25.1,
+      "stars_per_day": 25,
       "created_at": "2026-12-17T21:41:02Z",
       "viral": true,
       "qr": "ProtectorDevastate__gated-deltanet-llm-engine.svg"
@@ -1708,36 +1708,10 @@
         "sora-video-ai"
       ],
       "stars": 223,
-      "stars_per_day": 24.9,
+      "stars_per_day": 24.8,
       "created_at": "2026-12-10T19:21:35Z",
       "viral": true,
       "qr": "mk456359k-ctrl__sora-ai-jailbreak.svg"
-    },
-    {
-      "full_name": "willsshan/kaze",
-      "name": "kaze",
-      "owner": "willsshan",
-      "avatar": "https://avatars.githubusercontent.com/u/132649272?v=4",
-      "url": "https://github.com/willsshan/kaze",
-      "description": "A personal agent that knows you — everything it remembers is plain Markdown in your own notes folder.",
-      "language": "TypeScript",
-      "topics": [
-        "ai-agent",
-        "desktop-app",
-        "electron",
-        "llm",
-        "local-first",
-        "markdown",
-        "mcp",
-        "memory",
-        "personal-assistant",
-        "typescript"
-      ],
-      "stars": 86,
-      "stars_per_day": 24.7,
-      "created_at": "2026-12-16T06:59:20Z",
-      "viral": true,
-      "qr": "willsshan__kaze.svg"
     },
     {
       "full_name": "DicSeek/gemlatch",
@@ -1772,29 +1746,30 @@
       "qr": "DicSeek__gemlatch.svg"
     },
     {
-      "full_name": "Abhishek764/opensky",
-      "name": "opensky",
-      "owner": "Abhishek764",
-      "avatar": "https://avatars.githubusercontent.com/u/116458348?v=4",
-      "url": "https://github.com/Abhishek764/opensky",
-      "description": "Open-source alternative to OpenAI Skydive: tell your computer what to do by text or voice. It sees your screen, clicks, types and draws on screen. Windows, macOS, Linux.",
-      "language": "Python",
+      "full_name": "willsshan/kaze",
+      "name": "kaze",
+      "owner": "willsshan",
+      "avatar": "https://avatars.githubusercontent.com/u/132649272?v=4",
+      "url": "https://github.com/willsshan/kaze",
+      "description": "A personal agent that knows you — everything it remembers is plain Markdown in your own notes folder.",
+      "language": "TypeScript",
       "topics": [
         "ai-agent",
-        "computer-use",
-        "desktop-automation",
+        "desktop-app",
+        "electron",
         "llm",
-        "open-source",
-        "pyside6",
-        "python",
-        "skydive-alternative",
-        "windows"
+        "local-first",
+        "markdown",
+        "mcp",
+        "memory",
+        "personal-assistant",
+        "typescript"
       ],
-      "stars": 110,
+      "stars": 86,
       "stars_per_day": 24.6,
-      "created_at": "2026-12-15T07:01:21Z",
+      "created_at": "2026-12-16T06:59:20Z",
       "viral": true,
-      "qr": "Abhishek764__opensky.svg"
+      "qr": "willsshan__kaze.svg"
     },
     {
       "full_name": "SoraSS09/chatgpt-jailbreak",
@@ -1832,6 +1807,31 @@
       "qr": "SoraSS09__chatgpt-jailbreak.svg"
     },
     {
+      "full_name": "Abhishek764/opensky",
+      "name": "opensky",
+      "owner": "Abhishek764",
+      "avatar": "https://avatars.githubusercontent.com/u/116458348?v=4",
+      "url": "https://github.com/Abhishek764/opensky",
+      "description": "Open-source alternative to OpenAI Skydive: tell your computer what to do by text or voice. It sees your screen, clicks, types and draws on screen. Windows, macOS, Linux.",
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "computer-use",
+        "desktop-automation",
+        "llm",
+        "open-source",
+        "pyside6",
+        "python",
+        "skydive-alternative",
+        "windows"
+      ],
+      "stars": 110,
+      "stars_per_day": 24.5,
+      "created_at": "2026-12-15T07:01:21Z",
+      "viral": true,
+      "qr": "Abhishek764__opensky.svg"
+    },
+    {
       "full_name": "Carm1ne6/jailbreak-every-ai",
       "name": "jailbreak-every-ai",
       "owner": "Carm1ne6",
@@ -1858,41 +1858,10 @@
         "uncensored"
       ],
       "stars": 190,
-      "stars_per_day": 23.3,
+      "stars_per_day": 23.2,
       "created_at": "2026-12-11T14:26:29Z",
       "viral": true,
       "qr": "Carm1ne6__jailbreak-every-ai.svg"
-    },
-    {
-      "full_name": "yyexee/stocks-agent",
-      "name": "stocks-agent",
-      "owner": "yyexee",
-      "avatar": "https://avatars.githubusercontent.com/u/277675995?v=4",
-      "url": "https://github.com/yyexee/stocks-agent",
-      "description": "stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was published.",
-      "language": "Python",
-      "topics": [
-        "ai-agents",
-        "dow-jones",
-        "finance",
-        "hang-seng-index",
-        "investing",
-        "llm",
-        "nasdaq",
-        "sp500",
-        "stock-analysis",
-        "stock-market",
-        "stocks",
-        "stocks-agent",
-        "trading",
-        "trading-agents",
-        "us-stocks"
-      ],
-      "stars": 103,
-      "stars_per_day": 22.8,
-      "created_at": "2026-12-15T06:09:53Z",
-      "viral": true,
-      "qr": "yyexee__stocks-agent.svg"
     },
     {
       "full_name": "ethanplusai/designtaste",
@@ -1931,6 +1900,37 @@
       "qr": "ethanplusai__designtaste.svg"
     },
     {
+      "full_name": "yyexee/stocks-agent",
+      "name": "stocks-agent",
+      "owner": "yyexee",
+      "avatar": "https://avatars.githubusercontent.com/u/277675995?v=4",
+      "url": "https://github.com/yyexee/stocks-agent",
+      "description": "stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was published.",
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "dow-jones",
+        "finance",
+        "hang-seng-index",
+        "investing",
+        "llm",
+        "nasdaq",
+        "sp500",
+        "stock-analysis",
+        "stock-market",
+        "stocks",
+        "stocks-agent",
+        "trading",
+        "trading-agents",
+        "us-stocks"
+      ],
+      "stars": 103,
+      "stars_per_day": 22.7,
+      "created_at": "2026-12-15T06:09:53Z",
+      "viral": true,
+      "qr": "yyexee__stocks-agent.svg"
+    },
+    {
       "full_name": "elreco/opendive",
       "name": "opendive",
       "owner": "elreco",
@@ -1961,7 +1961,7 @@
         "windows"
       ],
       "stars": 75,
-      "stars_per_day": 22.8,
+      "stars_per_day": 22.7,
       "created_at": "2026-12-16T11:29:10Z",
       "viral": true,
       "qr": "elreco__opendive.svg"
@@ -1981,7 +1981,7 @@
         "perplexity"
       ],
       "stars": 65,
-      "stars_per_day": 22.4,
+      "stars_per_day": 22.3,
       "created_at": "2026-12-16T20:48:46Z",
       "viral": true,
       "qr": "perplexityai__perplexity.svg"
@@ -2005,7 +2005,7 @@
         "swift"
       ],
       "stars": 77,
-      "stars_per_day": 22.2,
+      "stars_per_day": 22.1,
       "created_at": "2026-12-16T07:20:36Z",
       "viral": true,
       "qr": "PallavAg__skydive-mac-cli.svg"
@@ -2031,7 +2031,7 @@
         "rule-engine"
       ],
       "stars": 159,
-      "stars_per_day": 20.9,
+      "stars_per_day": 20.8,
       "created_at": "2026-12-12T03:41:07Z",
       "viral": true,
       "qr": "Joker-x-dev__DeftHand.svg"
@@ -2066,8 +2066,8 @@
         "pull-requests",
         "typescript"
       ],
-      "stars": 81,
-      "stars_per_day": 20.5,
+      "stars": 82,
+      "stars_per_day": 20.7,
       "created_at": "2026-12-15T19:48:37Z",
       "viral": true,
       "qr": "AutonomOps__OpenDevv.svg"
@@ -2097,6 +2097,29 @@
       "created_at": "2026-12-03T03:36:27Z",
       "viral": true,
       "qr": "ConnectChats__ConnectChats.svg"
+    },
+    {
+      "full_name": "manifold-security/chicane",
+      "name": "chicane",
+      "owner": "manifold-security",
+      "avatar": "https://avatars.githubusercontent.com/u/247119705?v=4",
+      "url": "https://github.com/manifold-security/chicane",
+      "description": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
+      "language": "Go",
+      "topics": [
+        "agents",
+        "deception",
+        "envoy",
+        "ext-proc",
+        "honeypot",
+        "proxy",
+        "security"
+      ],
+      "stars": 46,
+      "stars_per_day": 19.7,
+      "created_at": "2026-12-17T10:51:39Z",
+      "viral": true,
+      "qr": "manifold-security__chicane.svg"
     },
     {
       "full_name": "genalyu/office-cursor",
@@ -2135,34 +2158,11 @@
         "llm",
         "rocm"
       ],
-      "stars": 78,
-      "stars_per_day": 18.3,
+      "stars": 79,
+      "stars_per_day": 18.5,
       "created_at": "2026-12-15T12:15:47Z",
       "viral": true,
       "qr": "morel-ai-lab__morel-flash.svg"
-    },
-    {
-      "full_name": "manifold-security/chicane",
-      "name": "chicane",
-      "owner": "manifold-security",
-      "avatar": "https://avatars.githubusercontent.com/u/247119705?v=4",
-      "url": "https://github.com/manifold-security/chicane",
-      "description": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
-      "language": "Go",
-      "topics": [
-        "agents",
-        "deception",
-        "envoy",
-        "ext-proc",
-        "honeypot",
-        "proxy",
-        "security"
-      ],
-      "stars": 41,
-      "stars_per_day": 17.7,
-      "created_at": "2026-12-17T10:51:39Z",
-      "viral": true,
-      "qr": "manifold-security__chicane.svg"
     },
     {
       "full_name": "yanstd888/awesome-free-ai",
@@ -2195,7 +2195,7 @@
         "video-generation"
       ],
       "stars": 60,
-      "stars_per_day": 17.5,
+      "stars_per_day": 17.4,
       "created_at": "2026-12-16T08:07:48Z",
       "viral": true,
       "qr": "yanstd888__awesome-free-ai.svg"
@@ -2255,41 +2255,6 @@
       "qr": "czg1225__PEAR-Go.svg"
     },
     {
-      "full_name": "torusmelodyimprove/github-wiki-generator",
-      "name": "github-wiki-generator",
-      "owner": "torusmelodyimprove",
-      "avatar": "https://avatars.githubusercontent.com/u/363010721?v=4",
-      "url": "https://github.com/torusmelodyimprove/github-wiki-generator",
-      "description": "GitHub Wiki Generator is a documentation tool that parses repository code, comments, commits, or markdown files to build structured, interlinked wiki pages automatically. Open-source maintainers and engineering teams use",
-      "language": "Rust",
-      "topics": [
-        "ai",
-        "ai-agent-tools",
-        "code-analysis",
-        "code-scan",
-        "code-scanner",
-        "documentation",
-        "github",
-        "github-api",
-        "github-config",
-        "github-projects",
-        "google-wiki",
-        "information-extraction",
-        "pattern-recognition",
-        "project-documentation",
-        "project-scanner",
-        "project-structure",
-        "project-wiki",
-        "repo-index",
-        "wiki"
-      ],
-      "stars": 30,
-      "stars_per_day": 17.1,
-      "created_at": "2026-12-18T00:29:09Z",
-      "viral": true,
-      "qr": "torusmelodyimprove__github-wiki-generator.svg"
-    },
-    {
       "full_name": "Haruhi764/OmniCAD-Skill",
       "name": "OmniCAD-Skill",
       "owner": "Haruhi764",
@@ -2324,6 +2289,41 @@
       "created_at": "2026-11-19T13:54:57Z",
       "viral": true,
       "qr": "Haruhi764__OmniCAD-Skill.svg"
+    },
+    {
+      "full_name": "torusmelodyimprove/github-wiki-generator",
+      "name": "github-wiki-generator",
+      "owner": "torusmelodyimprove",
+      "avatar": "https://avatars.githubusercontent.com/u/363010721?v=4",
+      "url": "https://github.com/torusmelodyimprove/github-wiki-generator",
+      "description": "GitHub Wiki Generator is a documentation tool that parses repository code, comments, commits, or markdown files to build structured, interlinked wiki pages automatically. Open-source maintainers and engineering teams use",
+      "language": "Rust",
+      "topics": [
+        "ai",
+        "ai-agent-tools",
+        "code-analysis",
+        "code-scan",
+        "code-scanner",
+        "documentation",
+        "github",
+        "github-api",
+        "github-config",
+        "github-projects",
+        "google-wiki",
+        "information-extraction",
+        "pattern-recognition",
+        "project-documentation",
+        "project-scanner",
+        "project-structure",
+        "project-wiki",
+        "repo-index",
+        "wiki"
+      ],
+      "stars": 30,
+      "stars_per_day": 17,
+      "created_at": "2026-12-18T00:29:09Z",
+      "viral": true,
+      "qr": "torusmelodyimprove__github-wiki-generator.svg"
     },
     {
       "full_name": "dmoliveira/scikit-learn-in-rust",
@@ -2506,7 +2506,7 @@
         "type-recovery"
       ],
       "stars": 205,
-      "stars_per_day": 15.2,
+      "stars_per_day": 15.1,
       "created_at": "2026-12-06T06:04:09Z",
       "viral": true,
       "qr": "Elfonie__TypePatchLLM.svg"
@@ -2540,6 +2540,29 @@
       "created_at": "2026-11-30T14:04:57Z",
       "viral": false,
       "qr": "banbanzhige__zeqi.svg"
+    },
+    {
+      "full_name": "modelgo/dsh-modelgo-provider",
+      "name": "dsh-modelgo-provider",
+      "owner": "modelgo",
+      "avatar": "https://avatars.githubusercontent.com/u/285604953?v=4",
+      "url": "https://github.com/modelgo/dsh-modelgo-provider",
+      "description": "ModelGo provider for DeepSeek Harness (dsh): ModelGo chat models in the dsh model picker with one key.",
+      "language": "JavaScript",
+      "topics": [
+        "anthropic",
+        "deepseek-harness",
+        "dsh-plugin",
+        "llm",
+        "llm-gateway",
+        "modelgo",
+        "openai-compatible"
+      ],
+      "stars": 428,
+      "stars_per_day": 14.5,
+      "created_at": "2026-11-20T04:25:43Z",
+      "viral": false,
+      "qr": "modelgo__dsh-modelgo-provider.svg"
     },
     {
       "full_name": "dreamshiftdev/dreamshift",
@@ -2577,29 +2600,6 @@
       "qr": "dreamshiftdev__dreamshift.svg"
     },
     {
-      "full_name": "modelgo/dsh-modelgo-provider",
-      "name": "dsh-modelgo-provider",
-      "owner": "modelgo",
-      "avatar": "https://avatars.githubusercontent.com/u/285604953?v=4",
-      "url": "https://github.com/modelgo/dsh-modelgo-provider",
-      "description": "ModelGo provider for DeepSeek Harness (dsh): ModelGo chat models in the dsh model picker with one key.",
-      "language": "JavaScript",
-      "topics": [
-        "anthropic",
-        "deepseek-harness",
-        "dsh-plugin",
-        "llm",
-        "llm-gateway",
-        "modelgo",
-        "openai-compatible"
-      ],
-      "stars": 426,
-      "stars_per_day": 14.4,
-      "created_at": "2026-11-20T04:25:43Z",
-      "viral": false,
-      "qr": "modelgo__dsh-modelgo-provider.svg"
-    },
-    {
       "full_name": "loootai/looot",
       "name": "looot",
       "owner": "loootai",
@@ -2617,8 +2617,8 @@
         "model-context-protocol",
         "typescript"
       ],
-      "stars": 160,
-      "stars_per_day": 14.3,
+      "stars": 161,
+      "stars_per_day": 14.4,
       "created_at": "2026-12-08T14:23:27Z",
       "viral": false,
       "qr": "loootai__looot.svg"
@@ -2731,7 +2731,7 @@
         "prompt-engineering",
         "roleplay"
       ],
-      "stars": 188,
+      "stars": 189,
       "stars_per_day": 14.1,
       "created_at": "2026-12-06T09:39:11Z",
       "viral": false,
@@ -2856,7 +2856,7 @@
         "telegram-bot",
         "whatsapp-bot"
       ],
-      "stars": 247,
+      "stars": 248,
       "stars_per_day": 13.2,
       "created_at": "2026-11-30T23:48:27Z",
       "viral": false,
@@ -2885,7 +2885,7 @@
         "vllm"
       ],
       "stars": 241,
-      "stars_per_day": 12.9,
+      "stars_per_day": 12.8,
       "created_at": "2026-12-01T00:32:11Z",
       "viral": false,
       "qr": "zellige-ai__basinkv.svg"

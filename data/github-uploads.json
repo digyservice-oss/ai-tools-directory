@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T18:33:13.297Z",
+  "updated": "2026-12-19T18:53:24.685Z",
   "watch": [
     "digyservice-oss"
   ],
@@ -32,14 +32,35 @@
         "web-utilities"
       ],
       "created_at": "2026-12-07T01:10:01Z",
-      "pushed_at": "2026-12-19T16:58:44Z",
+      "pushed_at": "2026-12-19T18:52:49Z",
       "release": null,
       "first_seen": "2026-12-12T22:34:54.444Z",
       "qr_png": "ai-tools-directory.png",
       "qr_svg": "ai-tools-directory.svg",
       "card": "ai-tools-directory.png",
       "is_new": true,
-      "sig": "da13d19cd05c"
+      "sig": "3ea399ff0119"
+    },
+    {
+      "full_name": "digyservice-oss/Dhun",
+      "name": "Dhun",
+      "owner": "digyservice-oss",
+      "avatar": "https://avatars.githubusercontent.com/u/353706808?v=4",
+      "url": "https://github.com/digyservice-oss/Dhun",
+      "live_url": "",
+      "description": "",
+      "language": "Python",
+      "stars": 0,
+      "topics": [],
+      "created_at": "2026-11-22T09:46:23Z",
+      "pushed_at": "2026-12-19T18:37:47Z",
+      "release": null,
+      "first_seen": "2026-12-12T21:21:17.217Z",
+      "qr_png": "Dhun.png",
+      "qr_svg": "Dhun.svg",
+      "card": "Dhun.png",
+      "is_new": true,
+      "sig": "18ac54d93d85"
     },
     {
       "full_name": "digyservice-oss/bolibridge",
@@ -61,27 +82,6 @@
       "card": "bolibridge.png",
       "is_new": false,
       "sig": "190d512eed85"
-    },
-    {
-      "full_name": "digyservice-oss/Dhun",
-      "name": "Dhun",
-      "owner": "digyservice-oss",
-      "avatar": "https://avatars.githubusercontent.com/u/353706808?v=4",
-      "url": "https://github.com/digyservice-oss/Dhun",
-      "live_url": "",
-      "description": "",
-      "language": "Python",
-      "stars": 0,
-      "topics": [],
-      "created_at": "2026-11-22T09:46:23Z",
-      "pushed_at": "2026-11-30T22:30:04Z",
-      "release": null,
-      "first_seen": "2026-12-12T21:21:17.217Z",
-      "qr_png": "Dhun.png",
-      "qr_svg": "Dhun.svg",
-      "card": "Dhun.png",
-      "is_new": false,
-      "sig": "a1a59d60756e"
     }
   ]
 }
