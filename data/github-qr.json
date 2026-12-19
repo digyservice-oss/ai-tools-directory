@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T20:18:51.057Z",
+  "updated": "2026-12-19T20:21:59.736Z",
   "rules": {
     "topics": [
       "ai",
@@ -41,8 +41,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 33483,
-      "stars_per_day": 6912.4,
+      "stars": 33490,
+      "stars_per_day": 6910.7,
       "created_at": "2026-12-15T00:03:35Z",
       "viral": true,
       "qr": "walidboulanouar__freefall.svg"
@@ -77,8 +77,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 6136,
-      "stars_per_day": 1248.8,
+      "stars": 6137,
+      "stars_per_day": 1248.4,
       "created_at": "2026-12-14T22:23:08Z",
       "viral": true,
       "qr": "saadkamal__opensky.svg"
@@ -103,8 +103,8 @@
         "render",
         "rendering"
       ],
-      "stars": 992,
-      "stars_per_day": 992,
+      "stars": 995,
+      "stars_per_day": 995,
       "created_at": "2026-12-18T20:56:48Z",
       "viral": true,
       "qr": "Bndrwe__bob.svg"
@@ -133,7 +133,7 @@
         "uncensored-ai"
       ],
       "stars": 8126,
-      "stars_per_day": 886.9,
+      "stars_per_day": 886.7,
       "created_at": "2026-12-10T16:25:28Z",
       "viral": true,
       "qr": "51bodila__all-uncensored-ai.svg"
@@ -159,7 +159,7 @@
         "rl-environment"
       ],
       "stars": 8519,
-      "stars_per_day": 625,
+      "stars_per_day": 624.9,
       "created_at": "2026-12-06T05:12:35Z",
       "viral": true,
       "qr": "HKUDS__Game-Anything.svg"
@@ -225,7 +225,7 @@
         "vite"
       ],
       "stars": 710,
-      "stars_per_day": 219.8,
+      "stars_per_day": 219.6,
       "created_at": "2026-12-16T14:46:24Z",
       "viral": true,
       "qr": "xuliang2024__lowb.svg"
@@ -290,8 +290,8 @@
         "rust",
         "tokens"
       ],
-      "stars": 2271,
-      "stars_per_day": 199.5,
+      "stars": 2273,
+      "stars_per_day": 199.7,
       "created_at": "2026-12-08T11:07:44Z",
       "viral": true,
       "qr": "erkamyaman__sleepytoken.svg"
@@ -317,7 +317,7 @@
         "web-design"
       ],
       "stars": 189,
-      "stars_per_day": 161.4,
+      "stars_per_day": 161.1,
       "created_at": "2026-12-18T16:12:44Z",
       "viral": true,
       "qr": "DanteboIz420__immersive-section-skill.svg"
@@ -413,7 +413,7 @@
         "windows"
       ],
       "stars": 565,
-      "stars_per_day": 124.4,
+      "stars_per_day": 124.3,
       "created_at": "2026-12-15T07:17:07Z",
       "viral": true,
       "qr": "icodehq__icode-dive.svg"
@@ -523,8 +523,8 @@
         "rust",
         "yuniverse"
       ],
-      "stars": 1321,
-      "stars_per_day": 96.4,
+      "stars": 1322,
+      "stars_per_day": 96.5,
       "created_at": "2026-12-06T03:33:08Z",
       "viral": true,
       "qr": "gogoymh__ontology-anything.svg"
@@ -583,7 +583,7 @@
         "video-editing"
       ],
       "stars": 177,
-      "stars_per_day": 90.8,
+      "stars_per_day": 90.7,
       "created_at": "2026-12-17T21:32:42Z",
       "viral": true,
       "qr": "gmidave__ai-motion-studio.svg"
@@ -609,7 +609,7 @@
         "tui"
       ],
       "stars": 180,
-      "stars_per_day": 90.4,
+      "stars_per_day": 90.3,
       "created_at": "2026-12-17T20:32:54Z",
       "viral": true,
       "qr": "ftooling__fcode.svg"
@@ -643,7 +643,7 @@
         "windows"
       ],
       "stars": 419,
-      "stars_per_day": 90.4,
+      "stars_per_day": 90.3,
       "created_at": "2026-12-15T05:01:15Z",
       "viral": true,
       "qr": "Valen-Team__open-skydive.svg"
@@ -675,8 +675,8 @@
         "whisper",
         "windows"
       ],
-      "stars": 1905,
-      "stars_per_day": 88.2,
+      "stars": 1906,
+      "stars_per_day": 88.3,
       "created_at": "2026-11-28T06:10:41Z",
       "viral": true,
       "qr": "codeWithNitish01__OpenUltron.svg"
@@ -759,7 +759,7 @@
         "metal"
       ],
       "stars": 71,
-      "stars_per_day": 69.9,
+      "stars_per_day": 69.7,
       "created_at": "2026-12-18T19:56:03Z",
       "viral": true,
       "qr": "actual-computer__actual-cpp.svg"
@@ -814,7 +814,7 @@
         "systematic-trading"
       ],
       "stars": 355,
-      "stars_per_day": 62.6,
+      "stars_per_day": 62.5,
       "created_at": "2026-12-14T04:07:05Z",
       "viral": true,
       "qr": "Linus-Ma__CryptoPerpML.svg"
@@ -950,8 +950,8 @@
         "prompt-classification",
         "python"
       ],
-      "stars": 1045,
-      "stars_per_day": 43.6,
+      "stars": 1044,
+      "stars_per_day": 43.5,
       "created_at": "2026-11-25T20:49:21Z",
       "viral": true,
       "qr": "sherwinvishesh__Intelligent-Model-Router.svg"
@@ -1090,8 +1090,8 @@
         "retry-policy",
         "system-prompt"
       ],
-      "stars": 372,
-      "stars_per_day": 39.2,
+      "stars": 373,
+      "stars_per_day": 39.3,
       "created_at": "2026-12-10T08:32:12Z",
       "viral": true,
       "qr": "hg552__magpie-armor.svg"
@@ -1213,7 +1213,7 @@
         "us-stocks"
       ],
       "stars": 102,
-      "stars_per_day": 38.1,
+      "stars_per_day": 38,
       "created_at": "2026-12-17T03:59:09Z",
       "viral": true,
       "qr": "bharinosha__best-ai-stocks.svg"
@@ -1243,8 +1243,8 @@
         "retrieval",
         "sqlite"
       ],
-      "stars": 868,
-      "stars_per_day": 38.1,
+      "stars": 867,
+      "stars_per_day": 38,
       "created_at": "2026-11-27T01:20:32Z",
       "viral": true,
       "qr": "StanislavV01__pdfctx.svg"
@@ -1782,31 +1782,6 @@
       "qr": "SoraSS09__chatgpt-jailbreak.svg"
     },
     {
-      "full_name": "Abhishek764/opensky",
-      "name": "opensky",
-      "owner": "Abhishek764",
-      "avatar": "https://avatars.githubusercontent.com/u/116458348?v=4",
-      "url": "https://github.com/Abhishek764/opensky",
-      "description": "Open-source alternative to OpenAI Skydive: tell your computer what to do by text or voice. It sees your screen, clicks, types and draws on screen. Windows, macOS, Linux.",
-      "language": "Python",
-      "topics": [
-        "ai-agent",
-        "computer-use",
-        "desktop-automation",
-        "llm",
-        "open-source",
-        "pyside6",
-        "python",
-        "skydive-alternative",
-        "windows"
-      ],
-      "stars": 110,
-      "stars_per_day": 24.2,
-      "created_at": "2026-12-15T07:01:21Z",
-      "viral": true,
-      "qr": "Abhishek764__opensky.svg"
-    },
-    {
       "full_name": "willsshan/kaze",
       "name": "kaze",
       "owner": "willsshan",
@@ -1853,6 +1828,31 @@
       "created_at": "2026-12-17T21:41:02Z",
       "viral": true,
       "qr": "ProtectorDevastate__gated-deltanet-llm-engine.svg"
+    },
+    {
+      "full_name": "Abhishek764/opensky",
+      "name": "opensky",
+      "owner": "Abhishek764",
+      "avatar": "https://avatars.githubusercontent.com/u/116458348?v=4",
+      "url": "https://github.com/Abhishek764/opensky",
+      "description": "Open-source alternative to OpenAI Skydive: tell your computer what to do by text or voice. It sees your screen, clicks, types and draws on screen. Windows, macOS, Linux.",
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "computer-use",
+        "desktop-automation",
+        "llm",
+        "open-source",
+        "pyside6",
+        "python",
+        "skydive-alternative",
+        "windows"
+      ],
+      "stars": 110,
+      "stars_per_day": 24.1,
+      "created_at": "2026-12-15T07:01:21Z",
+      "viral": true,
+      "qr": "Abhishek764__opensky.svg"
     },
     {
       "full_name": "Carm1ne6/jailbreak-every-ai",
@@ -2564,7 +2564,7 @@
         "modelgo",
         "openai-compatible"
       ],
-      "stars": 435,
+      "stars": 436,
       "stars_per_day": 14.7,
       "created_at": "2026-11-20T04:25:43Z",
       "viral": false,
@@ -2599,7 +2599,7 @@
         "self-hosted",
         "windows"
       ],
-      "stars": 233,
+      "stars": 234,
       "stars_per_day": 14.7,
       "created_at": "2026-12-03T22:49:52Z",
       "viral": false,
