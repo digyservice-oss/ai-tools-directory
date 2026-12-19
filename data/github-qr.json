@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:49:29.290Z",
+  "updated": "2026-12-19T19:52:52.489Z",
   "rules": {
     "topics": [
       "ai",
@@ -41,8 +41,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 33444,
-      "stars_per_day": 6933.5,
+      "stars": 33449,
+      "stars_per_day": 6931.1,
       "created_at": "2026-12-15T00:03:35Z",
       "viral": true,
       "qr": "walidboulanouar__freefall.svg"
@@ -77,8 +77,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 6129,
-      "stars_per_day": 1252.5,
+      "stars": 6131,
+      "stars_per_day": 1252.3,
       "created_at": "2026-12-14T22:23:08Z",
       "viral": true,
       "qr": "saadkamal__opensky.svg"
@@ -103,8 +103,8 @@
         "render",
         "rendering"
       ],
-      "stars": 967,
-      "stars_per_day": 967,
+      "stars": 968,
+      "stars_per_day": 968,
       "created_at": "2026-12-18T20:56:48Z",
       "viral": true,
       "qr": "Bndrwe__bob.svg"
@@ -133,7 +133,7 @@
         "uncensored-ai"
       ],
       "stars": 8123,
-      "stars_per_day": 888.6,
+      "stars_per_day": 888.3,
       "created_at": "2026-12-10T16:25:28Z",
       "viral": true,
       "qr": "51bodila__all-uncensored-ai.svg"
@@ -159,7 +159,7 @@
         "rl-environment"
       ],
       "stars": 8519,
-      "stars_per_day": 626,
+      "stars_per_day": 625.9,
       "created_at": "2026-12-06T05:12:35Z",
       "viral": true,
       "qr": "HKUDS__Game-Anything.svg"
@@ -189,7 +189,7 @@
         "x86-64"
       ],
       "stars": 8996,
-      "stars_per_day": 367,
+      "stars_per_day": 366.9,
       "created_at": "2026-11-25T07:28:51Z",
       "viral": true,
       "qr": "alesha-pro__llm.asm.svg"
@@ -225,7 +225,7 @@
         "vite"
       ],
       "stars": 710,
-      "stars_per_day": 221.2,
+      "stars_per_day": 221,
       "created_at": "2026-12-16T14:46:24Z",
       "viral": true,
       "qr": "xuliang2024__lowb.svg"
@@ -291,7 +291,7 @@
         "tokens"
       ],
       "stars": 2271,
-      "stars_per_day": 199.9,
+      "stars_per_day": 199.8,
       "created_at": "2026-12-08T11:07:44Z",
       "viral": true,
       "qr": "erkamyaman__sleepytoken.svg"
@@ -317,7 +317,7 @@
         "web-design"
       ],
       "stars": 188,
-      "stars_per_day": 163.4,
+      "stars_per_day": 163.1,
       "created_at": "2026-12-18T16:12:44Z",
       "viral": true,
       "qr": "DanteboIz420__immersive-section-skill.svg"
@@ -467,7 +467,7 @@
         "token-efficiency"
       ],
       "stars": 1506,
-      "stars_per_day": 99.4,
+      "stars_per_day": 99.3,
       "created_at": "2026-12-04T16:03:58Z",
       "viral": true,
       "qr": "NVlabs__nanolize.svg"
@@ -583,7 +583,7 @@
         "video-editing"
       ],
       "stars": 177,
-      "stars_per_day": 91.8,
+      "stars_per_day": 91.7,
       "created_at": "2026-12-17T21:32:42Z",
       "viral": true,
       "qr": "gmidave__ai-motion-studio.svg"
@@ -609,7 +609,7 @@
         "tui"
       ],
       "stars": 180,
-      "stars_per_day": 91.4,
+      "stars_per_day": 91.3,
       "created_at": "2026-12-17T20:32:54Z",
       "viral": true,
       "qr": "ftooling__fcode.svg"
@@ -643,7 +643,7 @@
         "windows"
       ],
       "stars": 419,
-      "stars_per_day": 90.8,
+      "stars_per_day": 90.7,
       "created_at": "2026-12-15T05:01:15Z",
       "viral": true,
       "qr": "Valen-Team__open-skydive.svg"
@@ -675,7 +675,7 @@
         "whisper",
         "windows"
       ],
-      "stars": 1895,
+      "stars": 1896,
       "stars_per_day": 87.9,
       "created_at": "2026-11-28T06:10:41Z",
       "viral": true,
@@ -837,7 +837,7 @@
         "typst"
       ],
       "stars": 963,
-      "stars_per_day": 61.7,
+      "stars_per_day": 61.6,
       "created_at": "2026-12-04T04:57:01Z",
       "viral": true,
       "qr": "aporiafox__AI-Xue.svg"
@@ -976,7 +976,7 @@
         "tutorial"
       ],
       "stars": 782,
-      "stars_per_day": 42.5,
+      "stars_per_day": 42.4,
       "created_at": "2026-12-01T09:45:30Z",
       "viral": true,
       "qr": "l0K1ngg__how-to-train-your-gpt-zh.svg"
@@ -1063,6 +1063,40 @@
       "qr": "TianyuCodings__NanoSkydive.svg"
     },
     {
+      "full_name": "hg552/magpie-armor",
+      "name": "magpie-armor",
+      "owner": "hg552",
+      "avatar": "https://avatars.githubusercontent.com/u/330264250?v=4",
+      "url": "https://github.com/hg552/magpie-armor",
+      "description": "Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode",
+      "language": "JavaScript",
+      "topics": [
+        "ai-red-teaming",
+        "alignment-bypass",
+        "byok",
+        "guardrail-bypass",
+        "jailbreak",
+        "jailbreak-prompts",
+        "llm",
+        "llm-security",
+        "magpie",
+        "magpie-plugin",
+        "opencode",
+        "opencode-plugin",
+        "prompt-armor",
+        "prompt-engineering",
+        "prompt-injection",
+        "red-teaming",
+        "retry-policy",
+        "system-prompt"
+      ],
+      "stars": 370,
+      "stars_per_day": 39.1,
+      "created_at": "2026-12-10T08:32:12Z",
+      "viral": true,
+      "qr": "hg552__magpie-armor.svg"
+    },
+    {
       "full_name": "clipy-recorder/video-to-markdown",
       "name": "video-to-markdown",
       "owner": "clipy-recorder",
@@ -1097,40 +1131,6 @@
       "created_at": "2026-12-06T09:09:07Z",
       "viral": true,
       "qr": "clipy-recorder__video-to-markdown.svg"
-    },
-    {
-      "full_name": "hg552/magpie-armor",
-      "name": "magpie-armor",
-      "owner": "hg552",
-      "avatar": "https://avatars.githubusercontent.com/u/330264250?v=4",
-      "url": "https://github.com/hg552/magpie-armor",
-      "description": "Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode",
-      "language": "JavaScript",
-      "topics": [
-        "ai-red-teaming",
-        "alignment-bypass",
-        "byok",
-        "guardrail-bypass",
-        "jailbreak",
-        "jailbreak-prompts",
-        "llm",
-        "llm-security",
-        "magpie",
-        "magpie-plugin",
-        "opencode",
-        "opencode-plugin",
-        "prompt-armor",
-        "prompt-engineering",
-        "prompt-injection",
-        "red-teaming",
-        "retry-policy",
-        "system-prompt"
-      ],
-      "stars": 369,
-      "stars_per_day": 39,
-      "created_at": "2026-12-10T08:32:12Z",
-      "viral": true,
-      "qr": "hg552__magpie-armor.svg"
     },
     {
       "full_name": "ThinkOffApp/tensorfold-iphone",
@@ -1374,7 +1374,7 @@
         "vla-model"
       ],
       "stars": 308,
-      "stars_per_day": 34.1,
+      "stars_per_day": 34,
       "created_at": "2026-12-10T18:44:38Z",
       "viral": true,
       "qr": "Steelman-Labs__dexter.svg"
@@ -1550,7 +1550,7 @@
         "portable-ai"
       ],
       "stars": 225,
-      "stars_per_day": 28.1,
+      "stars_per_day": 28,
       "created_at": "2026-12-11T19:20:08Z",
       "viral": true,
       "qr": "MANMAY01-bug__local-llm-chat-ui.svg"
@@ -1631,6 +1631,29 @@
       "qr": "kyegomez__Open-Neon.svg"
     },
     {
+      "full_name": "manifold-security/chicane",
+      "name": "chicane",
+      "owner": "manifold-security",
+      "avatar": "https://avatars.githubusercontent.com/u/247119705?v=4",
+      "url": "https://github.com/manifold-security/chicane",
+      "description": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
+      "language": "Go",
+      "topics": [
+        "agents",
+        "deception",
+        "envoy",
+        "ext-proc",
+        "honeypot",
+        "proxy",
+        "security"
+      ],
+      "stars": 62,
+      "stars_per_day": 26.1,
+      "created_at": "2026-12-17T10:51:39Z",
+      "viral": true,
+      "qr": "manifold-security__chicane.svg"
+    },
+    {
       "full_name": "Oathbreaker-AI/oathburn",
       "name": "oathburn",
       "owner": "Oathbreaker-AI",
@@ -1655,29 +1678,6 @@
       "created_at": "2026-11-28T22:02:02Z",
       "viral": true,
       "qr": "Oathbreaker-AI__oathburn.svg"
-    },
-    {
-      "full_name": "manifold-security/chicane",
-      "name": "chicane",
-      "owner": "manifold-security",
-      "avatar": "https://avatars.githubusercontent.com/u/247119705?v=4",
-      "url": "https://github.com/manifold-security/chicane",
-      "description": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
-      "language": "Go",
-      "topics": [
-        "agents",
-        "deception",
-        "envoy",
-        "ext-proc",
-        "honeypot",
-        "proxy",
-        "security"
-      ],
-      "stars": 59,
-      "stars_per_day": 24.9,
-      "created_at": "2026-12-17T10:51:39Z",
-      "viral": true,
-      "qr": "manifold-security__chicane.svg"
     },
     {
       "full_name": "mk456359k-ctrl/sora-ai-jailbreak",
@@ -2034,32 +2034,6 @@
       "qr": "PallavAg__skydive-mac-cli.svg"
     },
     {
-      "full_name": "Joker-x-dev/DeftHand",
-      "name": "DeftHand",
-      "owner": "Joker-x-dev",
-      "avatar": "https://avatars.githubusercontent.com/u/177084133?v=4",
-      "url": "https://github.com/Joker-x-dev/DeftHand",
-      "description": "An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and macros.",
-      "language": "Kotlin",
-      "topics": [
-        "ai-agent",
-        "android",
-        "automation",
-        "jetpack-compose",
-        "kotlin",
-        "llm",
-        "local-llm",
-        "macro",
-        "phone-agent",
-        "rule-engine"
-      ],
-      "stars": 159,
-      "stars_per_day": 20.7,
-      "created_at": "2026-12-12T03:41:07Z",
-      "viral": true,
-      "qr": "Joker-x-dev__DeftHand.svg"
-    },
-    {
       "full_name": "AutonomOps/OpenDevv",
       "name": "OpenDevv",
       "owner": "AutonomOps",
@@ -2089,11 +2063,37 @@
         "pull-requests",
         "typescript"
       ],
-      "stars": 82,
-      "stars_per_day": 20.5,
+      "stars": 83,
+      "stars_per_day": 20.7,
       "created_at": "2026-12-15T19:48:37Z",
       "viral": true,
       "qr": "AutonomOps__OpenDevv.svg"
+    },
+    {
+      "full_name": "Joker-x-dev/DeftHand",
+      "name": "DeftHand",
+      "owner": "Joker-x-dev",
+      "avatar": "https://avatars.githubusercontent.com/u/177084133?v=4",
+      "url": "https://github.com/Joker-x-dev/DeftHand",
+      "description": "An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and macros.",
+      "language": "Kotlin",
+      "topics": [
+        "ai-agent",
+        "android",
+        "automation",
+        "jetpack-compose",
+        "kotlin",
+        "llm",
+        "local-llm",
+        "macro",
+        "phone-agent",
+        "rule-engine"
+      ],
+      "stars": 159,
+      "stars_per_day": 20.7,
+      "created_at": "2026-12-12T03:41:07Z",
+      "viral": true,
+      "qr": "Joker-x-dev__DeftHand.svg"
     },
     {
       "full_name": "ConnectChats/ConnectChats",
@@ -2548,6 +2548,29 @@
       "qr": "Elfonie__TypePatchLLM.svg"
     },
     {
+      "full_name": "modelgo/dsh-modelgo-provider",
+      "name": "dsh-modelgo-provider",
+      "owner": "modelgo",
+      "avatar": "https://avatars.githubusercontent.com/u/285604953?v=4",
+      "url": "https://github.com/modelgo/dsh-modelgo-provider",
+      "description": "ModelGo provider for DeepSeek Harness (dsh): ModelGo chat models in the dsh model picker with one key.",
+      "language": "JavaScript",
+      "topics": [
+        "anthropic",
+        "deepseek-harness",
+        "dsh-plugin",
+        "llm",
+        "llm-gateway",
+        "modelgo",
+        "openai-compatible"
+      ],
+      "stars": 435,
+      "stars_per_day": 14.7,
+      "created_at": "2026-11-20T04:25:43Z",
+      "viral": false,
+      "qr": "modelgo__dsh-modelgo-provider.svg"
+    },
+    {
       "full_name": "banbanzhige/zeqi",
       "name": "zeqi",
       "owner": "banbanzhige",
@@ -2576,29 +2599,6 @@
       "created_at": "2026-11-30T14:04:57Z",
       "viral": false,
       "qr": "banbanzhige__zeqi.svg"
-    },
-    {
-      "full_name": "modelgo/dsh-modelgo-provider",
-      "name": "dsh-modelgo-provider",
-      "owner": "modelgo",
-      "avatar": "https://avatars.githubusercontent.com/u/285604953?v=4",
-      "url": "https://github.com/modelgo/dsh-modelgo-provider",
-      "description": "ModelGo provider for DeepSeek Harness (dsh): ModelGo chat models in the dsh model picker with one key.",
-      "language": "JavaScript",
-      "topics": [
-        "anthropic",
-        "deepseek-harness",
-        "dsh-plugin",
-        "llm",
-        "llm-gateway",
-        "modelgo",
-        "openai-compatible"
-      ],
-      "stars": 434,
-      "stars_per_day": 14.6,
-      "created_at": "2026-11-20T04:25:43Z",
-      "viral": false,
-      "qr": "modelgo__dsh-modelgo-provider.svg"
     },
     {
       "full_name": "dreamshiftdev/dreamshift",
