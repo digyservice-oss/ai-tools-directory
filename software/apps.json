@@ -1,0 +1,14 @@
+[
+  {
+    "id": "policydesk",
+    "name": "PolicyDesk",
+    "line": "Insurance agents ke liye policy register: renewal reminders, WhatsApp messages aur commission hisaab.",
+    "price": "₹3,999",
+    "price_note": "lifetime, ek baar",
+    "badge": "7 din free trial",
+    "icon": "policydesk/icons/icon-192.png",
+    "install": "policydesk/install.html",
+    "open": "policydesk/",
+    "platforms": ["Android", "iPhone", "Windows", "Mac"]
+  }
+]
