@@ -627,8 +627,8 @@ function viewForm(v, id, mode) {
     step('Reading the document…');
     try {
       const { readDocument, guessFields } = await import('./autofill.js');
-      const { text, how } = await readDocument(file, step);
-      const g = guessFields(text);
+      const { text, how, cells } = await readDocument(file, step);
+      const g = guessFields(text, cells);
       const filled = [];
       for (const [k, v2] of Object.entries(g)) {
         const el = f.elements[k]; if (!el) continue;
