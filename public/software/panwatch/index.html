@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PAN Watch</title>
+<meta name="description" content="PAN Watch: check links, messages, loan apps and callers before you click, borrow or share. Free anti-fraud tools for India.">
+<meta name="theme-color" content="#140d33">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+<style>
+:root{color-scheme:dark;--bg1:#3a0a43;--bg2:#120c2e;--card:#0f1b33;--card2:#16264a;--line:#24365e;--ink:#eef2fb;--soft:#a9b6d3;--mute:#7f8db0;--acc:#e83e9d;--acc2:#b02a7a;--ok:#2fd69b;--warn:#ffb547;--bad:#ff4f6d;--r:22px}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;color:var(--ink);font:16px/1.5 Manrope,system-ui,sans-serif;background:radial-gradient(120% 80% at 10% 0%,#6a1167 0%,var(--bg1) 35%,var(--bg2) 100%) fixed;overflow-x:clip}
+a{color:#ff8fcb}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid #ff8fcb;outline-offset:2px}
+.wrap{display:flex;gap:48px;justify-content:center;align-items:center;min-height:100%;padding:0}
+.intro{display:none}
+.app{width:100%;max-width:520px;height:100dvh;display:flex;flex-direction:column;background:linear-gradient(180deg,rgba(10,16,36,.55),rgba(10,16,36,.85));}
+header.top{display:flex;align-items:center;gap:10px;padding:16px 18px 8px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;letter-spacing:-.01em}
+.logo svg{width:34px;height:34px}
+.top .pill{margin-left:auto}
+main{flex:1;overflow-y:auto;padding:6px 16px 24px;scroll-behavior:smooth}
+nav.tabs{flex:none;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));background:#0b1428;border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+nav.tabs a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 0;min-height:52px;color:var(--mute);text-decoration:none;font-size:11.5px;font-weight:600;border-radius:14px}
+nav.tabs a svg{width:22px;height:22px}
+nav.tabs a[aria-current=page]{color:#fff}
+nav.tabs a[aria-current=page] svg{color:var(--acc)}
+section.view{display:none}
+section.view.on{display:block}
+h1{font-size:30px;line-height:1.08;margin:8px 0 4px;letter-spacing:-.02em}
+h2{font-size:18px;margin:0 0 6px;letter-spacing:-.01em}
+h3{font-size:15px;margin:0 0 4px}
+p{margin:0 0 10px}
+.sub{color:var(--soft);font-size:14.5px}
+.small{font-size:13px;color:var(--mute)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin:14px 0;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.card.hl{background:linear-gradient(160deg,#1a2b55,#0f1b33)}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tile{background:var(--card2);border-radius:18px;padding:12px 14px;border:1px solid var(--line)}
+.tile b{display:block;font-size:26px;line-height:1.1;color:#ff8fcb}
+.tile span{font-size:13px;color:var(--soft)}
+label{display:block;font-size:13.5px;color:var(--soft);margin:10px 0 4px;font-weight:600}
+input[type=text],input[type=url],input[type=tel],input[type=date],textarea,select{width:100%;background:#0a1430;border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:16px;min-height:46px}
+textarea{min-height:96px;resize:vertical}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 18px;border-radius:14px;border:0;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;font-weight:700;text-decoration:none}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--ink)}
+.btn.full{width:100%;margin-top:12px}
+.btn.sm{min-height:38px;padding:6px 12px;font-size:14px;border-radius:12px}
+.pill{display:inline-block;font-size:12px;font-weight:700;padding:4px 10px;border-radius:99px;background:#22335c;color:var(--soft)}
+.pill.ok{background:rgba(47,214,155,.15);color:var(--ok)}
+.pill.warn{background:rgba(255,181,71,.15);color:var(--warn)}
+.pill.bad{background:rgba(255,79,109,.16);color:var(--bad)}
+.pill.need{background:rgba(232,62,157,.16);color:#ff8fcb}
+.seg{display:flex;background:#0a1430;border-radius:14px;padding:4px;gap:4px;margin-top:10px}
+.seg button{flex:1;border:0;background:none;padding:10px;border-radius:11px;color:var(--soft);font-weight:700;min-height:42px}
+.seg button[aria-pressed=true]{background:var(--card2);color:#fff}
+.result{margin-top:14px}
+.verdict{border-radius:20px;padding:16px;display:flex;gap:14px;align-items:center}
+.verdict.ok{background:linear-gradient(135deg,#0f6b55,#123a3f)}
+.verdict.warn{background:linear-gradient(135deg,#a3601b,#5b2a2a)}
+.verdict.bad{background:linear-gradient(135deg,#b3283f,#5a1430)}
+.verdict .ic{flex:none;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.14)}
+.verdict .ic svg{width:30px;height:30px}
+.verdict h3{font-size:18px;margin:0}
+.verdict p{margin:2px 0 0;font-size:14px;opacity:.9}
+ul.flags{list-style:none;padding:0;margin:12px 0 0}
+ul.flags li{display:flex;gap:10px;padding:9px 0;border-top:1px solid var(--line);font-size:14.5px}
+ul.flags li:first-child{border-top:0}
+ul.flags i{flex:none;width:10px;height:10px;border-radius:50%;margin-top:7px;background:var(--mute)}
+ul.flags i.bad{background:var(--bad)}ul.flags i.warn{background:var(--warn)}ul.flags i.ok{background:var(--ok)}
+.gauge{position:relative;width:150px;flex:none}
+.gauge svg{width:150px;height:84px;display:block}
+.gauge .v{position:absolute;left:0;right:0;bottom:2px;text-align:center;font-weight:800;font-size:24px}
+.gauge .v small{display:block;font-size:11px;color:var(--soft);font-weight:600}
+.alert{display:flex;gap:12px;align-items:flex-start;background:linear-gradient(120deg,#8e1f3c,#5a1532);border-radius:18px;padding:12px 14px;margin-top:10px}
+.alert.warn{background:linear-gradient(120deg,#7a4a14,#4c2a1d)}
+.alert.ok{background:linear-gradient(120deg,#0f5a49,#123a3f)}
+.alert b{display:block;font-size:14.5px}
+.alert span{font-size:13px;opacity:.9;overflow-wrap:anywhere}
+.check{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line);cursor:pointer}
+.check:first-of-type{border-top:0}
+.check input{width:22px;height:22px;flex:none;margin-top:2px;accent-color:var(--acc)}
+.check span{font-size:14.5px}
+.q{padding:12px 0;border-top:1px solid var(--line)}
+.q:first-child{border-top:0}
+.q .ans{display:flex;gap:6px;margin-top:8px}
+.q .ans button{flex:1;min-height:40px;border-radius:12px;border:1px solid var(--line);background:#0a1430;color:var(--soft);font-weight:700;font-size:14px}
+.q .ans button[aria-pressed=true][data-v=yes]{background:rgba(47,214,155,.18);border-color:var(--ok);color:var(--ok)}
+.q .ans button[aria-pressed=true][data-v=no]{background:rgba(255,79,109,.18);border-color:var(--bad);color:var(--bad)}
+.q .ans button[aria-pressed=true][data-v=unsure]{background:rgba(255,181,71,.16);border-color:var(--warn);color:var(--warn)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.chips button{border:1px solid var(--line);background:#0a1430;border-radius:99px;padding:8px 14px;min-height:40px;font-size:14px;color:var(--soft);font-weight:600}
+.chips button[aria-pressed=true]{background:rgba(232,62,157,.18);border-color:var(--acc);color:#fff}
+.links{display:grid;gap:8px;margin-top:8px}
+.links a{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:12px 14px;text-decoration:none;color:var(--ink);font-weight:600;font-size:14.5px;min-height:48px}
+.links a small{color:var(--mute);font-weight:500;font-size:12.5px;display:block}
+.steps{list-style:none;padding:0;margin:8px 0 0}
+.steps li{display:flex;gap:10px;align-items:center;padding:8px 0}
+.steps input{width:22px;height:22px;accent-color:var(--ok);flex:none}
+.phone{border-radius:26px;padding:18px 16px;text-align:center;color:#fff}
+.phone.ok{background:linear-gradient(180deg,#2c9a62,#164a48)}
+.phone.warn{background:linear-gradient(180deg,#d1892e,#9c3a33)}
+.phone.bad{background:linear-gradient(180deg,#c8573a,#8c1f35)}
+.phone .t{font-size:12px;opacity:.85}
+.phone h3{font-size:21px;margin:4px 0 2px}
+.phone .num{font-size:14px;opacity:.9}
+.phone .ring{width:78px;height:78px;border-radius:50%;margin:14px auto;display:grid;place-items:center;background:rgba(0,0,0,.18)}
+.phone .ring svg{width:40px;height:40px}
+.case{background:var(--card2);border:1px solid var(--line);border-radius:18px;padding:14px;margin-top:10px}
+.case .bar{height:8px;border-radius:9px;background:#0a1430;margin:8px 0;overflow:hidden}
+.case .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--acc),var(--ok))}
+.warnbox{display:none;margin-top:8px;padding:10px 12px;border-radius:12px;background:rgba(255,79,109,.14);color:#ffb3c0;font-size:13.5px}
+.warnbox.on{display:block}
+.empty{color:var(--mute);font-size:14px;padding:8px 0}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:#fff;color:#111;padding:10px 16px;border-radius:99px;font-weight:700;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.on{opacity:1}
+hr{border:0;border-top:1px solid var(--line);margin:14px 0}
+@media(min-width:980px){
+ .wrap{padding:24px}
+ .intro{display:block;max-width:420px}
+ .intro h1{font-size:48px;line-height:1.04}
+ .intro p{font-size:17px;color:var(--soft)}
+ .intro ul{padding-left:18px;color:var(--soft)}
+ .intro li{margin:6px 0}
+ .app{height:calc(100dvh - 48px);max-height:920px;max-width:440px;border-radius:40px;border:1px solid rgba(255,255,255,.12);overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+ <aside class="intro">
+  <p><a href="../">← All software</a> · <a href="install.html">Install PAN Watch</a></p>
+  <div class="logo"><svg viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="lg0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6fb5"/><stop offset="1" stop-color="#8a2be2"/></linearGradient></defs><path d="M20 3l14 5v10c0 9-6 16-14 19C12 34 6 27 6 18V8z" fill="url(#lg0)"/><path d="M11 20c2.5-4 5.5-6 9-6s6.5 2 9 6c-2.5 4-5.5 6-9 6s-6.5-2-9-6z" fill="#0f1b33"/><circle cx="20" cy="20" r="3.4" fill="#fff"/></svg>PAN Watch</div>
+  <h1>Check before you click, borrow or share.</h1>
+  <p>Links, messages, loan apps, callers and credit reports, checked on your own phone.</p>
+  <ul>
+   <li>Never asks for PAN, Aadhaar, passwords or OTPs</li>
+   <li>Never opens the links you check</li>
+   <li>Everything you save stays in this browser</li>
+  </ul>
+ </aside>
+
+ <div class="app">
+  <header class="top">
+   <div class="logo"><svg viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6fb5"/><stop offset="1" stop-color="#8a2be2"/></linearGradient></defs><path d="M20 3l14 5v10c0 9-6 16-14 19C12 34 6 27 6 18V8z" fill="url(#lg1)"/><path d="M11 20c2.5-4 5.5-6 9-6s6.5 2 9 6c-2.5 4-5.5 6-9 6s-6.5-2-9-6z" fill="#0f1b33"/><circle cx="20" cy="20" r="3.4" fill="#fff"/></svg>PAN Watch</div>
+   <span class="pill ok">On-device</span>
+  </header>
+
+  <main id="main">
+  <!-- HOME -->
+  <section class="view" id="v-home">
+   <div class="card hl">
+    <div class="row" style="flex-wrap:nowrap;align-items:center">
+     <div style="flex:1">
+      <h2>Your protection score</h2>
+      <p class="sub" id="scoreLine">Finish the safety checklist below to raise it.</p>
+     </div>
+     <div class="gauge" id="homeGauge"></div>
+    </div>
+   </div>
+
+   <div class="card">
+    <h2>Activity and alerts</h2>
+    <div id="alerts"></div>
+   </div>
+
+   <div class="card">
+    <h2>Summary</h2>
+    <div class="grid2" id="tiles"></div>
+   </div>
+
+   <div class="card">
+    <div class="row"><h2 style="margin:0">Safety checklist</h2><span class="pill" id="chkCount"></span></div>
+    <div id="checklist" style="margin-top:6px"></div>
+   </div>
+
+   <div class="card">
+    <div class="row"><h2 style="margin:0">Live identity alerts</h2><span class="pill need">Not connected</span></div>
+    <p class="sub" style="margin-top:8px">Alerts when a new loan or credit enquiry appears in your name need an authorised credit bureau or lender connection. None is connected yet, so PAN Watch shows no live alerts and does not pretend to.</p>
+    <p class="small">Until then, compare two of your own credit reports in the Credit tab.</p>
+    <a class="btn ghost sm" href="#credit">Compare credit reports</a>
+   </div>
+  </section>
+
+  <!-- SCAN -->
+  <section class="view" id="v-scan">
+   <h1>Scan a link or message</h1>
+   <p class="sub">PAN Watch reads the text only. It never opens or fetches the link you check.</p>
+   <div class="seg" role="group" aria-label="What to scan">
+    <button type="button" id="segLink" aria-pressed="true">Link</button>
+    <button type="button" id="segMsg" aria-pressed="false">SMS or WhatsApp text</button>
+   </div>
+   <div class="card" id="boxLink">
+    <label for="url">Website link</label>
+    <input type="url" id="url" placeholder="Paste the link here" autocomplete="off" inputmode="url">
+    <button class="btn full" type="button" id="btnUrl">Check link</button>
+    <div class="result" id="urlRes"></div>
+   </div>
+   <div class="card" id="boxMsg" hidden>
+    <label for="msg">Message text</label>
+    <textarea id="msg" placeholder="Paste the full message, as you received it"></textarea>
+    <button class="btn full" type="button" id="btnMsg">Scan message</button>
+    <div class="result" id="msgRes"></div>
+   </div>
+   <div class="card">
+    <div class="row"><h3 style="margin:0">Live threat lists</h3><span class="pill need">Needs data source</span></div>
+    <p class="small" style="margin-top:6px">Checks against Google Safe Browsing or other threat feeds need a server key. These results come from warning signs in the text itself.</p>
+   </div>
+  </section>
+
+  <!-- APPS -->
+  <section class="view" id="v-apps">
+   <h1>Loan app scanner</h1>
+   <p class="sub">Scan any loan app before you install it or share documents. A Play Store listing alone is not proof.</p>
+   <div class="card">
+    <label for="appUrl">Play Store link or app download link</label>
+    <input type="url" id="appUrl" placeholder="play.google.com/store/apps/details?id=…" autocomplete="off">
+    <label for="appLender">Lender the app names (bank or NBFC)</label>
+    <input type="text" id="appLender" placeholder="As written in the app" autocomplete="off">
+   </div>
+   <div class="card">
+    <h2>Checkpoints</h2>
+    <p class="small">Answer what you can see. Not sure counts as a small risk.</p>
+    <div id="qs"></div>
+   </div>
+   <div class="card">
+    <h2>Permissions the app asks for</h2>
+    <p class="small">RBI's digital lending rules don't allow lending apps to read contacts, call logs or your files and photos. Camera, microphone and location are allowed one time for KYC, with your consent.</p>
+    <div class="chips" id="perms"></div>
+   </div>
+   <div class="card">
+    <h2>Ad or description text</h2>
+    <label for="appText">Paste the app description, ad or message (optional)</label>
+    <textarea id="appText" placeholder="For example the Play Store description or a WhatsApp ad"></textarea>
+   </div>
+   <button class="btn full" type="button" id="btnApp">Scan this app</button>
+   <div class="result" id="appRes"></div>
+   <div class="card">
+    <div class="row"><h3 style="margin:0">APK security and malware reputation</h3><span class="pill need">Needs Android app</span></div>
+    <p class="small" style="margin-top:6px">Opening an APK file and matching it to known malware needs the native Android version and a threat feed. This web version won't guess.</p>
+   </div>
+  </section>
+
+  <!-- CALLS -->
+  <section class="view" id="v-calls">
+   <h1>Caller check</h1>
+   <p class="sub">Check a number that called you, or use the live checklist while you're on the call.</p>
+   <div class="card">
+    <label for="num">Phone number</label>
+    <input type="tel" id="num" placeholder="+91 98xxx xxxxx or 1600xxxxxx" autocomplete="off">
+    <label for="who">Who did the caller say they are?</label>
+    <select id="who">
+     <option value="bank">My bank, NBFC or card company</option>
+     <option value="loan">A loan app or recovery agent</option>
+     <option value="police">Police, CBI, customs or court</option>
+     <option value="telecom">TRAI, telecom or SIM company</option>
+     <option value="courier">Courier, electricity or other service</option>
+     <option value="other">Someone else or didn't say</option>
+    </select>
+    <button class="btn full" type="button" id="btnNum">Check caller</button>
+    <div class="result" id="numRes"></div>
+   </div>
+
+   <div class="card">
+    <h2>On a call right now?</h2>
+    <p class="small">Tick what the caller is doing. Your verdict updates as you tick.</p>
+    <div id="callFlags"></div>
+    <div class="result" id="callRes"></div>
+   </div>
+
+   <div class="card">
+    <h2>Lender number verification</h2>
+    <p class="sub">Hang up and call back on the number printed on the lender's own website or your loan papers. A number given by the caller, an SMS or a search ad doesn't count.</p>
+    <p class="small">TRAI has asked banks, NBFCs, insurers and other regulated finance companies to make service and transaction calls from numbers starting with 1600. Promotional calls come from 140 numbers.</p>
+   </div>
+
+   <div class="card">
+    <h2>Report a number</h2>
+    <p class="small">Saved only on this phone, so PAN Watch warns you if the same number calls again. To warn everyone, report it on the government's Chakshu service too.</p>
+    <label for="repNum">Number</label>
+    <input type="tel" id="repNum" placeholder="Number that called you" autocomplete="off">
+    <label for="repWhy">What happened</label>
+    <select id="repWhy">
+     <option>Fake loan approval</option><option>Fake recovery agent</option><option>Asked for OTP or PIN</option><option>Digital arrest or police threat</option><option>KYC or SIM block threat</option><option>Other fraud</option>
+    </select>
+    <button class="btn full" type="button" id="btnRep">Save report</button>
+    <div class="links">
+     <a href="https://sancharsaathi.gov.in/sfc/" target="_blank" rel="noopener">Report on Chakshu (Sanchar Saathi)<small>sancharsaathi.gov.in</small></a>
+    </div>
+    <div id="repList" style="margin-top:10px"></div>
+   </div>
+
+   <div class="card">
+    <div class="row"><h3 style="margin:0">Automatic call screening</h3><span class="pill need">Needs Android app</span></div>
+    <p class="small" style="margin-top:6px">A website can't see or silence incoming calls. Screening and silencing calls that fail carrier verification works only in the Android app, with your permission. Until then, turn on your phone's own spam protection.</p>
+   </div>
+  </section>
+
+  <!-- CREDIT -->
+  <section class="view" id="v-credit">
+   <h1>Compare credit reports</h1>
+   <p class="sub">Use two reports from the same bureau. Give each account a short name such as LOAN-1 or CARD-2, one per line. Write NONE if a report is empty. Never enter account numbers or IDs.</p>
+   <div class="card">
+    <label for="crOld">Older report</label>
+    <textarea id="crOld" placeholder="LOAN-1&#10;CARD-1"></textarea>
+    <div class="warnbox" id="crOldW"></div>
+    <label for="crNew">Latest report</label>
+    <textarea id="crNew" placeholder="LOAN-1&#10;CARD-1&#10;LOAN-2"></textarea>
+    <div class="warnbox" id="crNewW"></div>
+    <button class="btn full" type="button" id="btnCr">Compare</button>
+    <div class="result" id="crRes"></div>
+   </div>
+   <div class="card">
+    <h3>Where to get your reports</h3>
+    <p class="small">Every credit bureau gives you one free full report a year. Download it from the bureau's own website, never from a link in an SMS.</p>
+   </div>
+  </section>
+
+  <!-- REPORT -->
+  <section class="view" id="v-report">
+   <h1>Report and track fraud</h1>
+   <p class="sub">Lost money? Call 1930 right away. The sooner you call, the better the chance to stop the money.</p>
+   <div class="links">
+    <a href="tel:1930">Call 1930<small>National cyber crime helpline. You place the call.</small></a>
+    <a href="https://cybercrime.gov.in" target="_blank" rel="noopener">National Cyber Crime Reporting Portal<small>cybercrime.gov.in</small></a>
+    <a href="https://cms.rbi.org.in" target="_blank" rel="noopener">RBI Complaint Management System<small>cms.rbi.org.in, if the lender doesn't reply in 30 days</small></a>
+    <a href="https://sachet.rbi.org.in" target="_blank" rel="noopener">RBI Sachet<small>sachet.rbi.org.in, report unauthorised lenders</small></a>
+   </div>
+
+   <div class="card">
+    <h2>Start a case</h2>
+    <label for="cType">What happened</label>
+    <select id="cType">
+     <option>Loan or card in my name I didn't take</option>
+     <option>Fake or illegal loan app</option>
+     <option>Fraud call or recovery harassment</option>
+     <option>Phishing link or message</option>
+     <option>Money lost through UPI or bank</option>
+    </select>
+    <label for="cParty">Lender, app or caller name</label>
+    <input type="text" id="cParty" autocomplete="off" placeholder="Name only, no account numbers">
+    <label for="cDate">Date you noticed it</label>
+    <input type="date" id="cDate">
+    <label for="cNote">Short note</label>
+    <textarea id="cNote" placeholder="What you saw, in your own words"></textarea>
+    <div class="warnbox" id="cNoteW"></div>
+    <button class="btn full" type="button" id="btnCase">Save case</button>
+   </div>
+
+   <div class="card">
+    <h2>Your cases</h2>
+    <div id="cases"></div>
+   </div>
+
+   <div class="card">
+    <h2>Evidence checklist</h2>
+    <div id="evidence"></div>
+    <p class="small" style="margin-top:8px">Never share an OTP, PIN or password, even with someone who says they are from the police or your bank.</p>
+   </div>
+  </section>
+  </main>
+
+  <nav class="tabs" aria-label="Sections">
+   <a href="#home" data-v="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Home</a>
+   <a href="#scan" data-v="scan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1"/><path d="M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/></svg>Scan</a>
+   <a href="#apps" data-v="apps"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4"/><path d="M9.5 9.5l2 2 3.5-3.5"/></svg>Apps</a>
+   <a href="#calls" data-v="calls"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Calls</a>
+   <a href="#credit" data-v="credit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg>Credit</a>
+   <a href="#report" data-v="report"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22V4"/><path d="M4 4h12l-2 4 2 4H4"/></svg>Report</a>
+  </nav>
+ </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const KEY='panwatch-v1';
+let S={hist:[],chk:{},reported:[],cases:[],ev:{},counts:{links:0,risky:0,msgs:0,apps:0,calls:0}};
+try{const d=JSON.parse(localStorage.getItem(KEY)||'null');if(d)S=Object.assign(S,d,{counts:Object.assign(S.counts,d.counts||{})})}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const toast=t=>{const el=$('toast');el.textContent=t;el.classList.add('on');setTimeout(()=>el.classList.remove('on'),1800)};
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const fmtDate=s=>{if(!s)return'';const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'})};
+
+const IC={
+ ok:'<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+ warn:'<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><path d="M12 6v8"/><path d="M12 18.5v.1"/></svg>',
+ bad:'<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><path d="M6.5 6.5l11 11"/></svg>'
+};
+
+/* gauge */
+function gauge(el,val,max,label,color){
+ const p=Math.max(0,Math.min(1,val/max)),L=Math.PI*60;
+ el.innerHTML=`<svg viewBox="0 0 150 84" role="img" aria-label="${esc(label)}: ${val} of ${max}"><path d="M15 75a60 60 0 0 1 120 0" fill="none" stroke="#24365e" stroke-width="12" stroke-linecap="round"/><path d="M15 75a60 60 0 0 1 120 0" fill="none" stroke="${color}" stroke-width="12" stroke-linecap="round" stroke-dasharray="${(L*p).toFixed(1)} ${L.toFixed(1)}"/></svg><div class="v">${val}/${max}<small>${esc(label)}</small></div>`;
+}
+const lvl=s=>s>=55?'bad':s>=25?'warn':'ok';
+function verdictHTML(level,title,text){return `<div class="verdict ${level}"><div class="ic">${IC[level]}</div><div><h3>${esc(title)}</h3><p>${esc(text)}</p></div></div>`}
+function flagsHTML(fl){return fl.length?`<ul class="flags">${fl.map(f=>`<li><i class="${f.l}"></i><span>${esc(f.t)}</span></li>`).join('')}</ul>`:''}
+function addHist(kind,level,title,detail){S.hist.unshift({kind,level,title,detail,at:Date.now()});S.hist=S.hist.slice(0,30);save();renderHome()}
+
+/* sensitive data guard */
+function sensitive(t){
+ const out=[];
+ if(/\b[A-Z]{5}[0-9]{4}[A-Z]\b/i.test(t))out.push('a PAN number');
+ if(/\b\d{4}\s?\d{4}\s?\d{4}\b/.test(t))out.push('an Aadhaar-like number');
+ if(/\b\d{9,18}\b/.test(t.replace(/\b\d{4}\s?\d{4}\s?\d{4}\b/g,'')))out.push('an account-like number');
+ if(/\b(otp|pin|cvv|password)\b\D{0,12}\d{3,8}/i.test(t))out.push('an OTP or PIN');
+ return out;
+}
+function guard(inp,box){
+ const f=sensitive(inp.value);const b=$(box);
+ if(f.length){b.textContent='Please remove '+f.join(', ')+'. PAN Watch never needs it, and it won\'t be saved.';b.classList.add('on');return false}
+ b.classList.remove('on');return true;
+}
+
+/* ---------- LINK CHECK ---------- */
+const SHORT=['bit.ly','tinyurl.com','t.co','goo.gl','is.gd','cutt.ly','rb.gy','shorturl.at','t.ly','ow.ly','tiny.cc','s.id','rebrand.ly','bitly.ws'];
+const BADTLD=['xyz','top','club','icu','buzz','shop','live','online','site','click','link','cfd','sbs','vip','loan','win','work','rest','monster','cyou','info','fun','space','store','pw','tk','ml','ga','cf','gq'];
+const OFFICIAL=['sbi.co.in','onlinesbi.sbi','sbi.bank.in','hdfcbank.com','hdfc.bank.in','icicibank.com','icici.bank.in','axisbank.com','axis.bank.in','kotak.com','kotak.bank.in','paytm.com','phonepe.com','rbi.org.in','npci.org.in','incometax.gov.in','uidai.gov.in','google.com','amazon.in','flipkart.com','pnbindia.in','bankofbaroda.in','canarabank.com','unionbankofindia.co.in'];
+const BRANDS=['sbi','hdfc','icici','axis','kotak','paytm','phonepe','gpay','googlepay','rbi','npci','uidai','aadhaar','aadhar','incometax','pnb','bob','baroda','canara','bajaj','cibil','epfo','irctc','amazon','flipkart','bescom','electricity','customs','fedex','dhl','indiapost'];
+const WORDS=['kyc','verify','update','login','signin','otp','reward','prize','refund','loan','instant','apk','free','gift','claim','bonus','block','suspend','pan','aadhaar','bill','penalty','cashback','lucky','winner','secure'];
+function regDomain(h){const p=h.split('.');const two=['co.in','org.in','gov.in','net.in','ac.in','bank.in','fin.in','nic.in','co.uk','com.au','firm.in','gen.in','ind.in'];const last2=p.slice(-2).join('.');return two.includes(last2)&&p.length>2?p.slice(-3).join('.'):last2}
+function checkUrl(raw){
+ let s=raw.trim();const fl=[];let sc=0;
+ if(!s)return null;
+ if(!/^[a-z][a-z0-9+.-]*:\/\//i.test(s))s='https://'+s;
+ let u;try{u=new URL(s)}catch(e){return{score:60,fl:[{l:'bad',t:"This doesn't look like a normal web address. Don't open it."}],host:raw}}
+ const h=u.hostname.toLowerCase(),rd=regDomain(h),full=(u.href).toLowerCase(),tld=h.split('.').pop();
+ if(!h.includes('.')&&!/^\d/.test(h)){sc+=30;fl.push({l:'warn',t:'Not a complete web address. Check the full link in the message.'})}
+ if(!['http:','https:'].includes(u.protocol)){sc+=40;fl.push({l:'bad',t:'Uses an unusual link type ('+u.protocol+') that can run actions on your phone.'})}
+ if(u.protocol==='http:'){sc+=15;fl.push({l:'warn',t:'Not secure (http). Anything you type can be read on the way.'})}
+ if(/^\d+\.\d+\.\d+\.\d+$/.test(h)||h.includes(':')){sc+=35;fl.push({l:'bad',t:'Uses a raw IP address instead of a name. Real banks and lenders never do this.'})}
+ if(h.split('.').some(x=>x.startsWith('xn--'))){sc+=35;fl.push({l:'bad',t:'Uses special look-alike letters (punycode) that can copy a real brand name.'})}
+ if(u.username||raw.includes('@')){sc+=25;fl.push({l:'bad',t:'Has an @ sign, which can hide the real website after it.'})}
+ if(SHORT.includes(rd)||SHORT.includes(h)){sc+=25;fl.push({l:'warn',t:'Short link. It hides where it really goes.'})}
+ if(BADTLD.includes(tld)){sc+=15;fl.push({l:'warn',t:'Ends in .'+tld+', a cheap ending that scam sites often use.'})}
+ if(/\.apk($|\?)/i.test(u.pathname)){sc+=40;fl.push({l:'bad',t:'Downloads an app file (APK) from outside the Play Store. Fake loan and KYC apps spread this way.'})}
+ const isOfficial=OFFICIAL.some(d=>h===d||h.endsWith('.'+d));
+ const brand=BRANDS.find(b=>h.includes(b));
+ if(brand&&!isOfficial&&!/(gov\.in|nic\.in|bank\.in|fin\.in)$/.test(h)){sc+=35;fl.push({l:'bad',t:'Uses the name "'+brand+'" but the website is '+rd+'. Check it is the brand\'s own site.'})}
+ const w=WORDS.filter(x=>full.includes(x));
+ if(w.length){const add=Math.min(24,w.length*8);sc+=add;fl.push({l:'warn',t:'Pressure words in the link: '+w.slice(0,5).join(', ')+'.'})}
+ if(h.split('.').length>4){sc+=10;fl.push({l:'warn',t:'Many parts before the real website name, a trick to look official.'})}
+ if((h.match(/-/g)||[]).length>=3||h.length>40){sc+=10;fl.push({l:'warn',t:'Long or hyphen-heavy name, common on throwaway scam sites.'})}
+ if(/(bank|fin)\.in$/.test(h)){sc-=25;fl.push({l:'ok',t:'Ends in .bank.in or .fin.in, endings RBI reserves for regulated banks and finance companies.'})}
+ else if(/(gov|nic)\.in$/.test(h)){sc-=20;fl.push({l:'ok',t:'Government website ending (.gov.in or .nic.in).'})}
+ else if(isOfficial){sc-=20;fl.push({l:'ok',t:rd+' matches a known official website.'})}
+ if(u.protocol==='https:'&&!fl.some(f=>f.l!=='ok'))fl.push({l:'ok',t:'Uses a secure connection (https). That alone doesn\'t prove a site is safe.'});
+ return{score:Math.max(0,Math.min(100,sc)),fl,host:h};
+}
+function urlVerdict(r){
+ const L=lvl(r.score),minor=L==='ok'&&r.fl.some(f=>f.l!=='ok');
+ return [L,L==='bad'?'High risk link':L==='warn'?'Be careful':minor?'Low risk':'No warning signs found',L==='bad'?"Don't open it or enter any details.":L==='warn'?'Open only if you trust the sender, and never enter OTP or PIN.':minor?'A small warning sign. Open only if you trust the sender.':'This is not a guarantee. Still never share OTP or PIN.'];
+}
+$('btnUrl').onclick=()=>{
+ const r=checkUrl($('url').value);if(!r){$('urlRes').innerHTML='<p class="empty">Paste a link first.</p>';return}
+ const [L,t,x]=urlVerdict(r);
+ $('urlRes').innerHTML=verdictHTML(L,t,x)+flagsHTML(r.fl)+`<p class="small" style="margin-top:8px">Risk ${r.score}/100 for ${esc(r.host)}</p>`;
+ S.counts.links++;if(L==='bad')S.counts.risky++;S.chk.link=true;addHist('Link',L,t,r.host);
+};
+
+/* ---------- MESSAGE SCAN ---------- */
+const MRULES=[
+ [/\b(otp|one time password|pin|cvv)\b/i,'bad','Mentions OTP, PIN or CVV. No bank or lender ever asks for these.'],
+ [/(kyc).{0,40}(update|expire|pending|block|suspend)|(update|complete).{0,20}kyc/i,'bad','KYC update threat. Banks don\'t block accounts over SMS links.'],
+ [/(account|card|sim|number|connection|electricity|power).{0,30}(block|suspend|deactivat|disconnect|cut)/i,'bad','Threatens to block your account, SIM or electricity. A classic pressure trick.'],
+ [/(digital arrest|arrest warrant|cbi|narcotics|customs|money laundering|ed officer|court notice)/i,'bad','Police, CBI or customs threat. There is no such thing as a "digital arrest".'],
+ [/(pre.?approved|instant|guaranteed|100%).{0,30}(loan|credit|limit)|(loan).{0,30}(approved|sanctioned)/i,'warn','Promises a ready or guaranteed loan you didn\'t apply for.'],
+ [/(processing|file|insurance|gst|registration|advance)\s*(fee|charge|charges)|pay.{0,20}(before|to get).{0,20}(loan|disburs)/i,'bad','Asks for a fee before giving the loan. Real lenders deduct fees from the loan.'],
+ [/(no cibil|without cibil|no credit check|no documents?|only aadhaar|only pan)/i,'bad','No credit check or no documents promise. Regulated lenders always check.'],
+ [/(anydesk|teamviewer|quick ?support|rustdesk|screen ?share)/i,'bad','Asks you to install a screen sharing app. That gives them control of your phone.'],
+ [/\.apk\b|download.{0,20}app.{0,20}(link|below)/i,'bad','Asks you to install an app from a link, not from the Play Store.'],
+ [/(lottery|lucky draw|winner|won|prize|reward points?|cashback).{0,40}(claim|redeem|click|collect)/i,'warn','Prize or reward bait.'],
+ [/(scan|enter upi pin).{0,30}(receive|get|credit)|receive money.{0,20}(scan|pin)/i,'bad','Says to scan a QR or enter UPI PIN to receive money. You never need a PIN to receive.'],
+ [/(urgent|immediately|within \d+ ?(hours?|hrs|minutes?|mins)|today only|last chance|final notice)/i,'warn','Creates urgency so you act without thinking.'],
+ [/(contacts?|photos?|family|relatives).{0,40}(share|send|call|morph|viral)/i,'bad','Threatens to contact your family or share photos. Report this harassment to 1930.'],
+ [/(dear customer|dear user|dear sir\/madam)/i,'warn','Generic greeting. Your bank knows your name.']
+];
+$('btnMsg').onclick=()=>{
+ const t=$('msg').value.trim();if(!t){$('msgRes').innerHTML='<p class="empty">Paste a message first.</p>';return}
+ const fl=[];let sc=0;
+ MRULES.forEach(([re,l,txt])=>{if(re.test(t)){fl.push({l,t:txt});sc+=l==='bad'?30:12}});
+ const urls=t.match(/((https?:\/\/)|www\.)[^\s<>"']+|\b[a-z0-9-]+\.(com|in|xyz|top|ly|io|co|net|org|info|site|online|live|click|link|shop|app)(\/[^\s]*)?/gi)||[];
+ let worst=0;urls.slice(0,5).forEach(x=>{const r=checkUrl(x);if(r){worst=Math.max(worst,r.score);fl.push({l:lvl(r.score),t:'Link '+r.host+': '+(r.fl.find(f=>f.l!=='ok')||r.fl[0]||{t:'checked'}).t})}});
+ sc=Math.min(100,sc+Math.round(worst/2));
+ const L=lvl(sc),title=L==='bad'?'Likely scam message':L==='warn'?'Suspicious message':'No warning signs found';
+ $('msgRes').innerHTML=verdictHTML(L,title,L==='bad'?"Don't reply, call back or click. Report it on Chakshu.":L==='warn'?'Check with the sender through their official number first.':'This is not a guarantee. Stay alert.')+flagsHTML(fl);
+ S.counts.msgs++;S.chk.msg=true;addHist('Message',L,title,t.slice(0,60));
+};
+const seg=w=>{$('segLink').setAttribute('aria-pressed',w==='l');$('segMsg').setAttribute('aria-pressed',w==='m');$('boxLink').hidden=w!=='l';$('boxMsg').hidden=w!=='m'};
+$('segLink').onclick=()=>seg('l');$('segMsg').onclick=()=>seg('m');
+
+/* ---------- LOAN APP SCANNER ---------- */
+const QS=[
+ ['lender','The app clearly names the RBI-regulated bank or NBFC that gives the loan','Look in the app\'s About or loan offer screen. "Our partners" with no name is a warning.',3,'Lender not clearly named','RBI-regulated lender named'],
+ ['dla','That lender and this exact app are in RBI\'s Digital Lending Apps directory','Search the app name on rbi.org.in. RBI has listed apps used by regulated lenders since July 2025.',3,'Not found in RBI\'s Digital Lending Apps directory','Listed in RBI\'s Digital Lending Apps directory'],
+ ['site','The lender\'s own website lists this exact app','Open the lender\'s website yourself, not from the app, and look for the app link.',2,'Lender\'s website doesn\'t list this app','Lender\'s website lists this app'],
+ ['dev','The Play Store developer name matches the lender or the partner it names','On the Play Store page, tap the developer name and check the email and address.',2,'Publisher doesn\'t match the lender','Publisher matches the lender'],
+ ['policy','The app has a privacy policy that names the lender and a grievance officer','A missing policy or one copied from another company is a red flag.',1,'No proper privacy policy','Privacy policy names lender and grievance officer'],
+ ['kfs','It shows a Key Fact Statement with the full yearly cost (APR) before you accept','RBI requires this for every digital loan.',2,'No Key Fact Statement with full yearly cost','Shows a Key Fact Statement'],
+ ['fee','It asks for no fee before the loan reaches your account','Answer No if it wants a processing or insurance fee paid in advance.',3,'Asks for a fee before giving the loan','No advance fee'],
+ ['data','It collects only KYC documents inside the app, not over WhatsApp','Answer No if it asks for photos of family or documents on chat.',2,'Collects documents or photos outside the app','Collects KYC only inside the app']
+];
+const PERMS=[['contacts','Contacts',3],['calllog','Call logs',3],['sms','SMS',2],['media','Photos and files',3],['loc','Location',0],['cam','Camera',0],['mic','Microphone',0]];
+const ans={},per={};
+$('qs').innerHTML=QS.map(([k,q,h])=>`<div class="q"><h3>${esc(q)}</h3><p class="small">${esc(h)}</p><div class="ans" role="group" aria-label="${esc(q)}">${['yes','no','unsure'].map(v=>`<button type="button" data-q="${k}" data-v="${v}" aria-pressed="false">${v==='unsure'?'Not sure':v[0].toUpperCase()+v.slice(1)}</button>`).join('')}</div></div>`).join('');
+$('qs').onclick=e=>{const b=e.target.closest('button[data-q]');if(!b)return;ans[b.dataset.q]=b.dataset.v;b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))};
+$('perms').innerHTML=PERMS.map(([k,n])=>`<button type="button" data-p="${k}" aria-pressed="false">${n}</button>`).join('');
+$('perms').onclick=e=>{const b=e.target.closest('button[data-p]');if(!b)return;per[b.dataset.p]=!per[b.dataset.p];b.setAttribute('aria-pressed',!!per[b.dataset.p])};
+$('btnApp').onclick=()=>{
+ const fl=[];let risk=0,maxr=0;
+ const raw=$('appUrl').value.trim();
+ if(raw){let u;try{u=new URL(/^\w+:\/\//.test(raw)?raw:'https://'+raw)}catch(e){}
+  if(u&&u.hostname==='play.google.com'&&u.searchParams.get('id'))fl.push({l:'ok',t:'Play Store app: '+u.searchParams.get('id')+'. A listing alone is not proof.'});
+  else if(u&&/\.apk($|\?)/i.test(u.pathname)){risk+=4;fl.push({l:'bad',t:'This is an APK download from outside the Play Store. Don\'t install it.'})}
+  else{risk+=2;fl.push({l:'warn',t:'Not a Play Store app link. Install loan apps only from the Play Store.'})}
+ }else fl.push({l:'warn',t:'No app link given, so the source wasn\'t checked.'});
+ maxr+=4;
+ let answered=0;
+ QS.forEach(([k,q,h,w,no,yes])=>{maxr+=w;const a=ans[k];if(!a){risk+=w/2;return}answered++;
+  if(a==='no'){risk+=w;fl.push({l:'bad',t:no})}
+  else if(a==='unsure'){risk+=w/2;fl.push({l:'warn',t:'Not checked yet: '+yes.charAt(0).toLowerCase()+yes.slice(1)})}
+  else fl.push({l:'ok',t:yes})});
+ const badP=PERMS.filter(([k,,w])=>per[k]&&w>0);
+ maxr+=6;if(badP.length){risk+=Math.min(6,badP.reduce((a,p)=>a+p[2],0));fl.push({l:'bad',t:'Asks for '+badP.map(p=>p[1].toLowerCase()).join(', ')+'. Lending apps are not allowed this access.'})}
+ const tx=$('appText').value;
+ const promises=[/100\s?%\s?(approval|approved|guarantee)/i,/no cibil|without cibil|no credit (check|score)/i,/no documents?|zero documents?/i,/(loan|money).{0,20}in (\d+|five|ten) ?(min|minutes)/i,/(processing|insurance|registration|advance) fee/i,/only aadhaar|aadhaar card se loan/i,/guaranteed loan/i];
+ const hits=promises.filter(r=>r.test(tx)).length;
+ maxr+=4;if(hits){risk+=Math.min(4,hits*2);fl.push({l:'bad',t:'Fake approval promises in the text ('+hits+' found), such as guaranteed approval or no credit check.'})}
+ const sc=Math.round(risk/maxr*100);
+ const L=lvl(sc);const title=L==='bad'?'Don\'t use this app':L==='warn'?'Not verified yet':'Looks consistent with a regulated lender';
+ const lender=$('appLender').value.trim();
+ $('appRes').innerHTML=`<div class="card hl" style="margin-top:0"><div class="row" style="flex-wrap:nowrap"><div style="flex:1"><h2>${esc(title)}</h2><p class="sub">${lender?'Lender named: '+esc(lender)+'. ':''}${answered}/${QS.length} checkpoints answered.</p></div><div class="gauge" id="appG"></div></div>${flagsHTML(fl)}<p class="small" style="margin-top:8px">Not checked here: APK security and known malware lists. They need the Android app and a threat feed.</p></div>`;
+ gauge($('appG'),100-sc,100,'trust score',L==='bad'?'#ff4f6d':L==='warn'?'#ffb547':'#2fd69b');
+ S.counts.apps++;S.chk.app=true;addHist('Loan app',L,title,lender||raw||'App scan');
+};
+
+/* ---------- CALLS ---------- */
+function classify(n){
+ const d=n.replace(/[^\d+]/g,'');
+ if(!d)return null;
+ const plain=d.replace(/^\+?91(?=\d{10}$)/,'').replace(/^0(?=[6-9]\d{9}$)/,'');
+ if(/^1600/.test(plain))return{type:'1600',d:plain,t:'1600 series: reserved for service calls from RBI, SEBI, IRDAI and PFRDA regulated companies and government.'};
+ if(/^1601/.test(plain))return{type:'1601',d:plain,t:'1601 series: service calls from utilities, courier and logistics companies.'};
+ if(/^140/.test(plain))return{type:'140',d:plain,t:'140 series: registered promotional calls. You can block these through DND.'};
+ if(/^\+/.test(d)&&!/^\+91/.test(d))return{type:'intl',d,t:'International number. Indian banks, police and lenders don\'t call from abroad.'};
+ if(/^[6-9]\d{9}$/.test(plain))return{type:'mobile',d:plain,t:'Ordinary Indian mobile number.'};
+ if(/^0\d{9,11}$/.test(plain))return{type:'landline',d:plain,t:'Indian landline number.'};
+ return{type:'odd',d,t:'Unusual number format. It may be spoofed.'};
+}
+$('btnNum').onclick=()=>{
+ const c=classify($('num').value);if(!c){$('numRes').innerHTML='<p class="empty">Enter a number first.</p>';return}
+ const who=$('who').value,fl=[{l:'warn',t:c.t}];let L='warn';
+ const known=S.reported.find(r=>r.n===c.d);
+ if(known){L='bad';fl.unshift({l:'bad',t:'You reported this number before: '+known.why+'.'})}
+ else if(c.type==='intl'&&who!=='other')L='bad';
+ else if(who==='police'||who==='telecom'){L='bad';fl.push({l:'bad',t:'Police, CBI, TRAI and telecom companies don\'t threaten people on calls or ask for money. Hang up.'})}
+ else if(who==='bank'){if(c.type==='1600'){L='ok';fl.push({l:'ok',t:'Matches the series banks and NBFCs are moving their service calls to. Still never share OTP or PIN.'})}else{L='warn';fl.push({l:'warn',t:'Says bank or NBFC but isn\'t a 1600 number. Hang up and call the number on your card or the official website.'})}}
+ else if(who==='loan'){L=c.type==='1600'?'warn':'bad';fl.push({l:L,t:'Recovery agents must name the lender and can\'t threaten or call your contacts. Ask for the lender\'s name and check it yourself.'})}
+ else if(who==='courier'){L=c.type==='1601'?'ok':'warn';fl.push({l:L,t:c.type==='1601'?'Matches the series for utility and courier service calls.':'Electricity cut-off and parcel calls are common scams. Check on the company\'s own app or site.'})}
+ else{if(c.type==='140'){L='warn'}else if(c.type==='1600'||c.type==='1601'){L='ok'}else L='warn'}
+ c.fl=fl;
+ const title=L==='ok'?'Not spam':L==='warn'?'Suspected spam':'Scam or fraud';
+ $('numRes').innerHTML=`<div class="phone ${L}"><div class="t">Caller check</div><h3>${title}</h3><div class="num">${esc(c.d)}</div><div class="ring">${IC[L]}</div><div class="t">Based on number type and who they said they are</div></div>`+flagsHTML(fl);
+ S.counts.calls++;S.chk.call=true;addHist('Caller',L,title,c.d);
+};
+const CF=[['otp','Asks for an OTP, PIN, CVV or password',3],['app','Asks me to install an app or share my screen',3],['arrest','Talks about arrest, CBI, customs or a "digital arrest"',3],['fee','Says my loan is approved but I must pay a fee first',3],['upi','Asks me to send money to a personal UPI ID or "safe account"',3],['threat','Threatens to call my family or contacts, or share photos',3],['block','Says my account, card or SIM will be blocked today',2],['secret','Tells me not to tell anyone or not to hang up',2],['nolender','Won\'t name the bank or NBFC they work for',2]];
+$('callFlags').innerHTML=CF.map(([k,t])=>`<label class="check"><input type="checkbox" data-cf="${k}"><span>${esc(t)}</span></label>`).join('');
+function callVerdict(){
+ const on=CF.filter(([k])=>document.querySelector(`[data-cf="${k}"]`).checked);
+ const s=on.reduce((a,c)=>a+c[2],0);
+ if(!on.length){$('callRes').innerHTML='';return}
+ const L=s>=3?'bad':'warn';
+ $('callRes').innerHTML=verdictHTML(L,L==='bad'?'This is a scam call':'Be careful',L==='bad'?'Hang up now. Don\'t pay or share anything. If you lost money, call 1930.':'Ask for their name and the lender\'s name, then hang up and call the official number.');
+}
+$('callFlags').onchange=callVerdict;
+function renderRep(){
+ $('repList').innerHTML=S.reported.length?'<h3>Numbers you reported</h3>'+S.reported.map((r,i)=>`<div class="row" style="justify-content:space-between;padding:8px 0;border-top:1px solid var(--line)"><span><b>${esc(r.n)}</b><br><span class="small">${esc(r.why)} · ${esc(fmtDate(r.on))}</span></span><button class="btn ghost sm" type="button" data-del="${i}">Remove</button></div>`).join(''):'';
+}
+$('btnRep').onclick=()=>{const c=classify($('repNum').value);if(!c){toast('Enter a number');return}
+ if(!S.reported.some(r=>r.n===c.d))S.reported.unshift({n:c.d,why:$('repWhy').value,on:today()});
+ $('repNum').value='';save();renderRep();renderHome();toast('Saved on this phone');addHist('Reported number','bad','Number reported',c.d)};
+$('repList').onclick=e=>{const b=e.target.closest('[data-del]');if(!b)return;S.reported.splice(+b.dataset.del,1);save();renderRep();renderHome()};
+
+/* ---------- CREDIT ---------- */
+const parseAl=t=>{const l=t.split(/\n|,/).map(x=>x.trim().toUpperCase()).filter(Boolean);return l.length===1&&l[0]==='NONE'?[]:l.filter(x=>x!=='NONE')};
+$('btnCr').onclick=()=>{
+ const g1=guard($('crOld'),'crOldW'),g2=guard($('crNew'),'crNewW');if(!g1||!g2){$('crRes').innerHTML='';return}
+ if(!$('crOld').value.trim()||!$('crNew').value.trim()){$('crRes').innerHTML='<p class="empty">Fill in both reports. Write NONE if one is empty.</p>';return}
+ const a=new Set(parseAl($('crOld').value)),b=new Set(parseAl($('crNew').value));
+ const added=[...b].filter(x=>!a.has(x)),gone=[...a].filter(x=>!b.has(x)),same=[...b].filter(x=>a.has(x));
+ const L=added.length?'warn':'ok';
+ $('crRes').innerHTML=verdictHTML(L,added.length?added.length+' new account'+(added.length>1?'s':'')+' found':'No new accounts',added.length?'If you didn\'t open one of these, start a case and dispute it with the lender and bureau.':'Your latest report has no accounts that weren\'t in the older one.')+
+  flagsHTML([...added.map(x=>({l:'bad',t:'New: '+x})),...gone.map(x=>({l:'warn',t:'No longer listed: '+x+' (closed or missing)'})),...(same.length?[{l:'ok',t:'In both reports: '+same.join(', ')}]:[])])+
+  (added.length?`<button class="btn full" type="button" id="crCase">Start a case for ${esc(added[0])}</button>`:'');
+ S.chk.credit=true;addHist('Credit',L,added.length?added.length+' new account(s)':'No new accounts','Report comparison');
+ const cb=$('crCase');if(cb)cb.onclick=()=>{$('cType').selectedIndex=0;$('cParty').value='';$('cNote').value='Account '+added[0]+' appeared in my latest credit report. I did not apply for it.';location.hash='report';$('cParty').focus()};
+};
+
+/* ---------- REPORT ---------- */
+const STEPS=['Called 1930 (if money was lost)','Filed on cybercrime.gov.in','Wrote to the lender or bank','Disputed with the credit bureau','Escalated to RBI CMS (no reply in 30 days)','Case closed'];
+const EV=['Date and time you first noticed it','Lender, app or caller name','Screenshots of messages, app screens and call log','Bank or UPI transaction reference, kept with you','Complaint and acknowledgement numbers','Copies of your written complaints'];
+$('cDate').value=today();
+function draft(c){return `Subject: Dispute of unauthorised ${c.type.toLowerCase()}
+
+To the Grievance Officer${c.party?', '+c.party:''},
+
+I am writing to report an entry/activity that I did not authorise.
+
+What happened: ${c.type}
+Noticed on: ${fmtDate(c.date)}
+${c.note?'Details: '+c.note+'\n':''}${c.ref?'Complaint reference: '+c.ref+'\n':''}
+I did not apply for, approve or receive this. Please investigate, stop any further action on it, correct my credit information with the bureau, and confirm in writing.
+
+I will share account details only through your official channel.
+
+Regards`}
+function renderCases(){
+ $('cases').innerHTML=S.cases.length?S.cases.map((c,i)=>{const done=c.steps.filter(Boolean).length;return `<div class="case"><div class="row" style="justify-content:space-between"><h3 style="margin:0">${esc(c.type)}</h3><span class="pill ${c.steps[5]?'ok':'warn'}">${c.steps[5]?'Closed':'Open'}</span></div><p class="small" style="margin:2px 0 0">${esc(c.party||'No name given')} · ${esc(fmtDate(c.date))}</p><div class="bar"><i style="width:${Math.round(done/STEPS.length*100)}%"></i></div><ul class="steps">${STEPS.map((s,j)=>`<li><input type="checkbox" id="st${i}_${j}" data-c="${i}" data-s="${j}" ${c.steps[j]?'checked':''}><label for="st${i}_${j}" style="margin:0;font-size:14.5px;color:var(--ink);font-weight:500">${esc(s)}</label></li>`).join('')}</ul><label for="ref${i}">Official complaint reference (optional)</label><input type="text" id="ref${i}" data-ref="${i}" value="${esc(c.ref||'')}" autocomplete="off"><div class="row" style="margin-top:10px"><button class="btn sm" type="button" data-copy="${i}">Copy dispute draft</button><button class="btn ghost sm" type="button" data-rm="${i}">Delete</button></div></div>`}).join(''):'<p class="empty">No cases yet. If something looks wrong, start one above.</p>';
+}
+$('cNote').oninput=()=>guard($('cNote'),'cNoteW');
+$('btnCase').onclick=()=>{
+ if(!guard($('cNote'),'cNoteW')||sensitive($('cParty').value).length){toast('Remove ID or account numbers first');return}
+ S.cases.unshift({type:$('cType').value,party:$('cParty').value.trim(),date:$('cDate').value||today(),note:$('cNote').value.trim(),ref:'',steps:STEPS.map(()=>false)});
+ $('cParty').value='';$('cNote').value='';save();renderCases();renderHome();toast('Case saved');addHist('Case','warn','Case started',S.cases[0].type);
+};
+$('cases').onchange=e=>{const t=e.target;if(t.dataset.s!=null){S.cases[+t.dataset.c].steps[+t.dataset.s]=t.checked;save();renderCases();renderHome()}};
+$('cases').oninput=e=>{const t=e.target;if(t.dataset.ref!=null){if(sensitive(t.value).length)return;S.cases[+t.dataset.ref].ref=t.value.slice(0,60);save()}};
+$('cases').onclick=async e=>{const c=e.target.closest('[data-copy]'),r=e.target.closest('[data-rm]');
+ if(c){try{await navigator.clipboard.writeText(draft(S.cases[+c.dataset.copy]));toast('Draft copied')}catch(err){toast('Copy not allowed here')}}
+ if(r){S.cases.splice(+r.dataset.rm,1);save();renderCases();renderHome()}};
+$('evidence').innerHTML=EV.map((t,i)=>`<label class="check"><input type="checkbox" data-ev="${i}" ${S.ev[i]?'checked':''}><span>${esc(t)}</span></label>`).join('');
+$('evidence').onchange=e=>{const i=e.target.dataset.ev;if(i!=null){S.ev[i]=e.target.checked;save()}};
+
+/* ---------- HOME ---------- */
+const CHK=[['otp','I never share OTP, PIN or passwords with anyone',false],['spam','My phone\'s built-in spam call protection is on',false],['1930','1930 is saved in my contacts',false],['unknown','Installing apps from unknown sources is off',false],['dnd','I\'ve registered for DND to block promotional calls',false],['link','Checked a link with PAN Watch',true],['msg','Scanned a message with PAN Watch',true],['app','Scanned a loan app before using it',true],['call','Checked a caller number',true],['credit','Compared my two latest credit reports',true]];
+function renderHome(){
+ const done=CHK.filter(([k])=>S.chk[k]).length;
+ gauge($('homeGauge'),done,CHK.length,'active',done>=8?'#2fd69b':done>=4?'#ffb547':'#ff6fb5');
+ $('scoreLine').textContent=done===CHK.length?'All protections are on. Keep checking before you click.':`${CHK.length-done} protection${CHK.length-done>1?'s':''} still to switch on.`;
+ $('chkCount').textContent=done+'/'+CHK.length;
+ $('checklist').innerHTML=CHK.map(([k,t,auto])=>`<label class="check"><input type="checkbox" data-k="${k}" ${S.chk[k]?'checked':''} ${auto?'disabled':''}><span>${esc(t)}${auto&&!S.chk[k]?' <span class="small">(done when you use it)</span>':''}</span></label>`).join('');
+ const open=S.cases.filter(c=>!c.steps[5]).length;
+ const T=[[S.counts.links,'Links checked',S.counts.risky+' risky','#scan'],[S.counts.apps,'Loan apps scanned','Before install','#apps'],[S.reported.length,'Numbers reported','On this phone','#calls'],[open,'Open cases',S.cases.length+' total','#report']];
+ $('tiles').innerHTML=T.map(([v,l,s,h])=>`<a class="tile" href="${h}" style="text-decoration:none;color:inherit"><span>${esc(l)}</span><b>${v}</b><span class="small">${esc(s)}</span></a>`).join('');
+ const H=S.hist.slice(0,4);
+ $('alerts').innerHTML=H.length?H.map(h=>`<div class="alert ${h.level==='bad'?'':h.level}"><div><b>${esc(h.kind)}: ${esc(h.title)}</b><span>${esc(h.detail)} · ${new Date(h.at).toLocaleString('en-IN',{day:'numeric',month:'short',hour:'numeric',minute:'2-digit'})}</span></div></div>`).join(''):'<p class="empty">Nothing yet. Check a link, message, app or caller and the results show here.</p>';
+}
+$('checklist').onchange=e=>{const k=e.target.dataset.k;if(k){S.chk[k]=e.target.checked;save();renderHome()}};
+
+/* ---------- ROUTER ---------- */
+const VIEWS=['home','scan','apps','calls','credit','report'];
+function route(){const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):'home';
+ VIEWS.forEach(x=>$('v-'+x).classList.toggle('on',x===v));
+ document.querySelectorAll('nav.tabs a').forEach(a=>a.toggleAttribute('aria-current',a.dataset.v===v)&&a.setAttribute('aria-current','page'));
+ $('main').scrollTop=0}
+addEventListener('hashchange',route);
+renderHome();renderRep();renderCases();route();
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+</script>
+</body>
+</html>

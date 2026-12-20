@@ -32,5 +32,40 @@
       "motor",
       "life"
     ]
+  },
+  {
+    "id": "panwatch",
+    "name": "PAN Watch",
+    "line": "Fraud check for links, SMS, loan apps and callers, plus credit report compare and fraud complaint tracking.",
+    "badge": "New",
+    "icon": "panwatch/icons/icon-192.png",
+    "install": "panwatch/install.html",
+    "open": "panwatch/",
+    "platforms": [
+      "Android",
+      "iPhone",
+      "Windows",
+      "Mac"
+    ],
+    "keywords": [
+      "fraud",
+      "scam",
+      "pan",
+      "pan watch",
+      "loan app",
+      "fake loan app",
+      "loan fraud",
+      "phishing",
+      "link check",
+      "sms",
+      "spam call",
+      "caller",
+      "cyber crime",
+      "1930",
+      "credit report",
+      "cibil",
+      "rbi",
+      "safety"
+    ]
   }
 ]
