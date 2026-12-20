@@ -132,7 +132,7 @@ ul.flags i.bad{background:var(--bad)}ul.flags i.warn{background:var(--warn)}ul.f
 .pin{letter-spacing:.4em;font-size:22px!important;text-align:center}
 .legal{max-height:40vh;overflow-y:auto;background:#0a1430;border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-top:10px;font-size:14px}
 .legal h2{font-size:17px}.legal h3{font-size:14.5px;margin:12px 0 2px}.legal p{color:var(--soft)}
-.doc h3{margin:14px 0 4px}.doc p{color:var(--soft)}
+.doc h3{margin:14px 0 4px}.doc p,.doc li,.legal li{color:var(--soft)}.doc ul,.legal ul{padding-left:20px;margin:4px 0 10px}.doc li,.legal li{margin:4px 0}
 .err{color:#ff8da1;font-size:14px;margin-top:8px;min-height:20px}
 .foot{text-align:center;font-size:13px;color:var(--mute);padding:18px 0 4px}
 .foot a{color:var(--soft);margin:0 4px}
@@ -546,9 +546,9 @@ hr{border:0;border-top:1px solid var(--line);margin:14px 0}
 
   <div id="stTerms" hidden>
    <h1>Before you start</h1>
-   <p class="sub">PAN Watch is an awareness and self-protection aid. It can't guarantee that every fraud is caught or stopped, and it never holds your money or accounts. If fraud happens, call 1930 and report on cybercrime.gov.in.</p>
+   <p class="sub">PAN Watch checks links, messages, loan apps and callers for fraud signs, and helps you report fraud in one tap. It can't guarantee that every fraud is caught or stopped, and it never holds your money or accounts.</p>
    <div class="legal" id="legalBox" tabindex="0"></div>
-   <label class="check" style="margin-top:10px"><input type="checkbox" id="agree"><span>I have read and agree to the Terms of Use, Disclaimer and Privacy (version 1.1)</span></label>
+   <label class="check" style="margin-top:10px"><input type="checkbox" id="agree"><span>I have read and agree to the Terms of Use, Disclaimer and Privacy (version 1.2)</span></label>
    <button class="btn full" type="button" id="btnAgree" disabled>Continue</button>
   </div>
 
@@ -588,7 +588,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 /* ---------- ENCRYPTED STORAGE ---------- */
 // Everything the person saves lives in one AES-GCM blob ('pw-vault'), keyed by PBKDF2 from their PIN.
 // The PIN and the key are never stored. Only the trial start date and the Terms acceptance stay unencrypted.
-const OLDKEY='panwatch-v1',VKEY='pw-vault',TERMS_V='1.1',ITER=310000;
+const OLDKEY='panwatch-v1',VKEY='pw-vault',TERMS_V='1.2',ITER=310000;
 const fresh=()=>({hist:[],chk:{},reported:[],cases:[],ev:{},sh:{},counts:{links:0,risky:0,msgs:0,apps:0,calls:0},lic:null,autoLock:5});
 const fill=d=>{const f=fresh();d=d||{};return Object.assign(f,d,{counts:Object.assign(f.counts,d.counts||{}),sh:d.sh||{},chk:d.chk||{},ev:d.ev||{}})};
 let S=fresh(),VK=null,VSALT=null;
@@ -984,25 +984,33 @@ function route(){const v=VIEWS.includes(location.hash.slice(1))?location.hash.sl
  $('main').scrollTop=0}
 addEventListener('hashchange',route);
 const LEGAL={terms:`<h2>Terms of Use</h2>
-<p class="small">Version 1.1 · 20 December 2026</p>
-<h3>1. What PAN Watch is</h3><p>PAN Watch is an awareness and self-protection aid. It helps you spot warning signs in links, messages, loan apps, callers and your own credit report summaries, and helps you report fraud.</p>
+<p class="small">Version 1.2 · 20 December 2026</p>
+<h3>1. What PAN Watch does for you</h3><p>PAN Watch is your fraud check and fraud help kit. With it you can:</p><ul>
+<li>Scan any link or SMS/WhatsApp message for fraud signs, without opening the link.</li>
+<li>Scan a loan app before you install it: RBI-regulated lender, RBI's Digital Lending Apps list, official website, publisher, permissions, fake approval promises.</li>
+<li>Check a caller's number against the 1600 series that banks and regulated lenders use, with a live red-flag checklist during the call.</li>
+<li>Turn on the Fraud call shield: step-by-step setup so your phone blocks spam calls, plus your list of reported numbers to block.</li>
+<li>Get a fraud alert when something risky is found, with one tap to call 1930, a link to cybercrime.gov.in and a ready-made complaint text to copy.</li>
+<li>Start a fraud case with a progress tracker, an evidence checklist and a ready dispute letter for your bank or lender.</li>
+<li>Compare two of your credit reports to spot loans or cards you didn't open.</li>
+<li>Keep all of it private: saved only on your device and locked with your PIN.</li></ul>
 <h3>2. No guarantee</h3><p>PAN Watch works only from warning signs and the answers you give. It can miss a fraud and it can flag something that is safe. It cannot guarantee that any fraud is found, stopped or that any money is recovered. A result with no warning signs is not proof that something is safe.</p>
 <h3>3. What PAN Watch is not</h3><p>PAN Watch does not hold, move or manage your money, bank accounts, cards or loans. It is not a bank, lender, credit bureau, police service or government body, and it is not connected to them or to the 1930 helpline. It never contacts them for you. It does not give financial, legal or investment advice.</p>
-<h3>4. Your responsibility</h3><p>You are responsible for your PIN, your phone, your OTPs, passwords and bank details, and for every payment, loan or decision you make. Before you act, check with your bank or lender through their official website or number.</p>
-<h3>5. Reporting fraud</h3><p>If you suspect fraud or lose money, call 1930 at once, file a complaint on cybercrime.gov.in and inform your bank. Using PAN Watch is not a complaint or a report to any authority.</p>
+<h3>4. Keeping yourself safe</h3><p>Keep your PIN, OTPs and passwords to yourself. PAN Watch will never ask for them. Payments and loan decisions stay in your hands, so before you act, check with your bank or lender on their official website or number.</p>
+<h3>5. Reporting fraud</h3><p>PAN Watch helps you report fast: one tap to call 1930, a ready complaint text to paste on cybercrime.gov.in, and a case tracker and evidence checklist so nothing is missed. The law needs the complaint to be filed by you, so PAN Watch prepares it and you just submit it. Using the app on its own is not a complaint to any authority, so if you lose money, call 1930 and tell your bank straight away.</p>
 <h3>6. Your data</h3><p>What you save in PAN Watch stays on your device, encrypted with your PIN. The seller does not receive it. If you forget your PIN, the data cannot be recovered. See the Privacy page.</p>
 <h3>7. Trial and license</h3><p>PAN Watch is free for 7 days from first use. After that the checks need a yearly license (₹499 a year). A license is for the person it is issued to and must not be shared or resold. Refunds are as agreed with the seller at the time of purchase.</p>
 <h3>8. Limitation of liability</h3><p>As far as the law allows, the seller is not liable for any loss or damage caused by fraud, scams, theft, a lost or misused device or PIN, or by using or relying on PAN Watch. The seller's total liability for any claim is limited to the license fee you paid in the 12 months before the claim.</p>
 <h3>9. Changes</h3><p>These terms may change. A new version is shown in the app and you must accept it to keep using PAN Watch.</p>
 <h3>10. Governing law and courts</h3><p>These terms are governed by the laws of India. Any dispute about PAN Watch or these terms is subject to the courts at Faridabad, Haryana.</p>
 <h3>11. Seller and contact</h3><p>PAN Watch is provided by Digy Service, a proprietorship of Amit Saha (the "seller"). Address: 46, 1st Floor, DLF Complex, Bata Mord, Faridabad, Haryana 121001. Email: digyservice@outlook.com. WhatsApp: 98918 73390.</p>`,disclaimer:`<h2>Disclaimer</h2>
-<p class="small">Version 1.1 · 20 December 2026</p>
+<p class="small">Version 1.2 · 20 December 2026</p>
 <p>PAN Watch is an awareness and self-protection aid. It cannot guarantee that every fraud is caught or stopped. Its results are guidance based on warning signs, not a final verdict on any person, number, app, link or company.</p>
 <p>PAN Watch does not hold your money or accounts and cannot reverse any payment. Keep your PIN, phone, OTPs and passwords safe. If fraud happens, call 1930, report on cybercrime.gov.in and tell your bank immediately.</p>
 <p>The seller's liability is limited to the license fee you paid, as set out in the Terms of Use.</p>
 <h3 lang="hi">हिंदी में</h3>
 <p lang="hi">PAN Watch धोखाधड़ी से बचाव में मदद करने वाला एक जागरूकता साधन है। यह हर धोखाधड़ी को पकड़ने या रोकने की गारंटी नहीं देता। यह आपके पैसे या खाते नहीं संभालता। अपने PIN, फ़ोन, OTP और लेन-देन की ज़िम्मेदारी आपकी है। धोखाधड़ी होने पर तुरंत 1930 पर कॉल करें, cybercrime.gov.in पर शिकायत करें और अपने बैंक को बताएं। विक्रेता की ज़िम्मेदारी आपके द्वारा दी गई लाइसेंस फ़ीस तक सीमित है।</p>`,privacy:`<h2>Privacy</h2>
-<p class="small">Version 1.1 · 20 December 2026</p>
+<p class="small">Version 1.2 · 20 December 2026</p>
 <h3>What is saved</h3><p>Your checklist, scan history, numbers you report, fraud cases, credit report short names and your license code. PAN Watch never asks for PAN, Aadhaar, passwords or OTPs, blocks them in notes, and masks long numbers in saved history to the last 4 digits.</p>
 <h3>Where it is saved</h3><p>Only on this device, inside this browser, encrypted with AES-GCM using a key made from your PIN. Your PIN is never saved. Without the PIN, the saved data cannot be read.</p>
 <h3>What is not encrypted</h3><p>The date you first used PAN Watch (for the free trial) and the date you accepted the Terms. Neither contains personal details.</p>
