@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T20:48:57.847Z",
+  "updated": "2026-12-20T20:51:14.708Z",
   "rules": {
     "topics": [
       "ai",
@@ -41,8 +41,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 35882,
-      "stars_per_day": 6118.1,
+      "stars": 35883,
+      "stars_per_day": 6116.7,
       "created_at": "2026-12-15T00:03:35Z",
       "viral": true,
       "qr": "walidboulanouar__freefall.svg"
@@ -68,7 +68,7 @@
         "rendering"
       ],
       "stars": 2301,
-      "stars_per_day": 1153.6,
+      "stars_per_day": 1152.7,
       "created_at": "2026-12-18T20:56:48Z",
       "viral": true,
       "qr": "Bndrwe__bob.svg"
@@ -104,7 +104,7 @@
         "windows"
       ],
       "stars": 6550,
-      "stars_per_day": 1103.7,
+      "stars_per_day": 1103.4,
       "created_at": "2026-12-14T22:23:08Z",
       "viral": true,
       "qr": "saadkamal__opensky.svg"
@@ -133,7 +133,7 @@
         "uncensored-ai"
       ],
       "stars": 8240,
-      "stars_per_day": 809.2,
+      "stars_per_day": 809.1,
       "created_at": "2026-12-10T16:25:28Z",
       "viral": true,
       "qr": "51bodila__all-uncensored-ai.svg"
@@ -158,8 +158,8 @@
         "multimodal",
         "pretraining"
       ],
-      "stars": 634,
-      "stars_per_day": 634,
+      "stars": 636,
+      "stars_per_day": 636,
       "created_at": "2026-12-19T21:14:14Z",
       "viral": true,
       "qr": "Sudhendra__pretrain-index.svg"
@@ -287,7 +287,7 @@
         "vite"
       ],
       "stars": 846,
-      "stars_per_day": 199,
+      "stars_per_day": 198.9,
       "created_at": "2026-12-16T14:46:24Z",
       "viral": true,
       "qr": "xuliang2024__lowb.svg"
@@ -318,7 +318,7 @@
         "us-stocks"
       ],
       "stars": 394,
-      "stars_per_day": 194.3,
+      "stars_per_day": 194.1,
       "created_at": "2026-12-18T20:08:34Z",
       "viral": true,
       "qr": "vunokfertoas__ai-stocks.svg"
@@ -348,7 +348,7 @@
         "tokens"
       ],
       "stars": 2329,
-      "stars_per_day": 187.8,
+      "stars_per_day": 187.7,
       "created_at": "2026-12-08T11:07:44Z",
       "viral": true,
       "qr": "erkamyaman__sleepytoken.svg"
@@ -380,7 +380,7 @@
         "trading-bot"
       ],
       "stars": 1209,
-      "stars_per_day": 134.8,
+      "stars_per_day": 134.7,
       "created_at": "2026-12-11T21:31:11Z",
       "viral": true,
       "qr": "51bodila__awesome-chatgpt-trading.svg"
@@ -408,7 +408,7 @@
         "swift"
       ],
       "stars": 776,
-      "stars_per_day": 116.7,
+      "stars_per_day": 116.6,
       "created_at": "2026-12-14T05:09:41Z",
       "viral": true,
       "qr": "ds-kimi__keytremor.svg"
@@ -434,7 +434,7 @@
         "web-design"
       ],
       "stars": 225,
-      "stars_per_day": 102.7,
+      "stars_per_day": 102.6,
       "created_at": "2026-12-18T16:12:44Z",
       "viral": true,
       "qr": "DanteboIz420__immersive-section-skill.svg"
@@ -532,7 +532,7 @@
         "windows"
       ],
       "stars": 2287,
-      "stars_per_day": 101.2,
+      "stars_per_day": 101.1,
       "created_at": "2026-11-28T06:10:41Z",
       "viral": true,
       "qr": "codeWithNitish01__OpenUltron.svg"
@@ -563,7 +563,7 @@
         "rust"
       ],
       "stars": 1655,
-      "stars_per_day": 97.1,
+      "stars_per_day": 97,
       "created_at": "2026-12-03T19:33:16Z",
       "viral": true,
       "qr": "EL4CTEO__rust-blender-mcp.svg"
@@ -619,8 +619,8 @@
         "voice-assistant",
         "windows"
       ],
-      "stars": 468,
-      "stars_per_day": 82.7,
+      "stars": 469,
+      "stars_per_day": 82.9,
       "created_at": "2026-12-15T05:01:15Z",
       "viral": true,
       "qr": "Valen-Team__open-skydive.svg"
@@ -911,7 +911,7 @@
         "subagents"
       ],
       "stars": 111,
-      "stars_per_day": 56.7,
+      "stars_per_day": 56.6,
       "created_at": "2026-12-18T21:47:39Z",
       "viral": true,
       "qr": "51bodila__multi-model-cheat-codes.svg"
@@ -1011,7 +1011,7 @@
         "us-stocks"
       ],
       "stars": 199,
-      "stars_per_day": 53.8,
+      "stars_per_day": 53.7,
       "created_at": "2026-12-17T03:59:09Z",
       "viral": true,
       "qr": "bharinosha__best-ai-stocks.svg"
@@ -1165,7 +1165,7 @@
         "trading-bot"
       ],
       "stars": 55,
-      "stars_per_day": 50.8,
+      "stars_per_day": 50.7,
       "created_at": "2026-12-19T18:49:12Z",
       "viral": true,
       "qr": "Naton1__printer.svg"
@@ -1188,7 +1188,7 @@
         "security"
       ],
       "stars": 158,
-      "stars_per_day": 46.3,
+      "stars_per_day": 46.2,
       "created_at": "2026-12-17T10:51:39Z",
       "viral": true,
       "qr": "manifold-security__chicane.svg"
@@ -1308,8 +1308,8 @@
         "retrieval",
         "sqlite"
       ],
-      "stars": 972,
-      "stars_per_day": 40.8,
+      "stars": 973,
+      "stars_per_day": 40.9,
       "created_at": "2026-11-27T01:20:32Z",
       "viral": true,
       "qr": "StanislavV01__pdfctx.svg"
@@ -1370,7 +1370,7 @@
         "youtube-transcript"
       ],
       "stars": 544,
-      "stars_per_day": 37.6,
+      "stars_per_day": 37.5,
       "created_at": "2026-12-06T09:09:07Z",
       "viral": true,
       "qr": "clipy-recorder__video-to-markdown.svg"
@@ -1551,28 +1551,6 @@
       "qr": "yyexee__stocks-agent.svg"
     },
     {
-      "full_name": "actual-computer/actual-cpp",
-      "name": "actual-cpp",
-      "owner": "actual-computer",
-      "avatar": "https://avatars.githubusercontent.com/u/200724634?v=4",
-      "url": "https://github.com/actual-computer/actual-cpp",
-      "description": "Actual's fork of llama.cpp: the engine in the Actual client",
-      "language": "C++",
-      "topics": [
-        "cuda",
-        "gguf",
-        "inference",
-        "llama-cpp",
-        "llm",
-        "metal"
-      ],
-      "stars": 71,
-      "stars_per_day": 34.9,
-      "created_at": "2026-12-18T19:56:03Z",
-      "viral": true,
-      "qr": "actual-computer__actual-cpp.svg"
-    },
-    {
       "full_name": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
       "name": "BioSignal-Guided-LLM-Reinforcement-Learning",
       "owner": "brainintelli",
@@ -1601,6 +1579,28 @@
       "created_at": "2026-11-24T02:39:01Z",
       "viral": true,
       "qr": "brainintelli__BioSignal-Guided-LLM-Reinforcement-Learning.svg"
+    },
+    {
+      "full_name": "actual-computer/actual-cpp",
+      "name": "actual-cpp",
+      "owner": "actual-computer",
+      "avatar": "https://avatars.githubusercontent.com/u/200724634?v=4",
+      "url": "https://github.com/actual-computer/actual-cpp",
+      "description": "Actual's fork of llama.cpp: the engine in the Actual client",
+      "language": "C++",
+      "topics": [
+        "cuda",
+        "gguf",
+        "inference",
+        "llama-cpp",
+        "llm",
+        "metal"
+      ],
+      "stars": 71,
+      "stars_per_day": 34.8,
+      "created_at": "2026-12-18T19:56:03Z",
+      "viral": true,
+      "qr": "actual-computer__actual-cpp.svg"
     },
     {
       "full_name": "TianyuCodings/NanoSkydive",
@@ -1764,7 +1764,7 @@
         "windows"
       ],
       "stars": 104,
-      "stars_per_day": 30.8,
+      "stars_per_day": 30.7,
       "created_at": "2026-12-17T11:38:52Z",
       "viral": true,
       "qr": "jaredfreellm__ai-key-checker.svg"
@@ -2257,7 +2257,7 @@
         "rule-engine"
       ],
       "stars": 173,
-      "stars_per_day": 19.9,
+      "stars_per_day": 19.8,
       "created_at": "2026-12-12T03:41:07Z",
       "viral": true,
       "qr": "Joker-x-dev__DeftHand.svg"
@@ -2501,8 +2501,8 @@
         "rust",
         "vlm"
       ],
-      "stars": 131,
-      "stars_per_day": 16.2,
+      "stars": 132,
+      "stars_per_day": 16.3,
       "created_at": "2026-12-12T19:01:30Z",
       "viral": true,
       "qr": "zach0028__oxil.svg"
@@ -2543,28 +2543,6 @@
       "qr": "dreamshiftdev__dreamshift.svg"
     },
     {
-      "full_name": "ProtectorDevastate/gated-deltanet-llm-engine",
-      "name": "gated-deltanet-llm-engine",
-      "owner": "ProtectorDevastate",
-      "avatar": "https://avatars.githubusercontent.com/u/363007786?v=4",
-      "url": "https://github.com/ProtectorDevastate/gated-deltanet-llm-engine",
-      "description": "Gated DeltaNet LLM Engine is a linear-attention sequence engine that updates a fixed recurrent state with delta-rule edits and decay gates to cut long-context compute and KV-cache cost. AI researchers and LLM engineers u",
-      "language": "C",
-      "topics": [
-        "compiled-weights",
-        "gated-deltanet",
-        "interpretability",
-        "llm",
-        "qwen",
-        "transformers"
-      ],
-      "stars": 47,
-      "stars_per_day": 15.9,
-      "created_at": "2026-12-17T21:41:02Z",
-      "viral": true,
-      "qr": "ProtectorDevastate__gated-deltanet-llm-engine.svg"
-    },
-    {
       "full_name": "X2X13211/BypassAppUI",
       "name": "BypassAppUI",
       "owner": "X2X13211",
@@ -2593,6 +2571,28 @@
       "created_at": "2026-12-18T15:35:19Z",
       "viral": true,
       "qr": "X2X13211__BypassAppUI.svg"
+    },
+    {
+      "full_name": "ProtectorDevastate/gated-deltanet-llm-engine",
+      "name": "gated-deltanet-llm-engine",
+      "owner": "ProtectorDevastate",
+      "avatar": "https://avatars.githubusercontent.com/u/363007786?v=4",
+      "url": "https://github.com/ProtectorDevastate/gated-deltanet-llm-engine",
+      "description": "Gated DeltaNet LLM Engine is a linear-attention sequence engine that updates a fixed recurrent state with delta-rule edits and decay gates to cut long-context compute and KV-cache cost. AI researchers and LLM engineers u",
+      "language": "C",
+      "topics": [
+        "compiled-weights",
+        "gated-deltanet",
+        "interpretability",
+        "llm",
+        "qwen",
+        "transformers"
+      ],
+      "stars": 47,
+      "stars_per_day": 15.8,
+      "created_at": "2026-12-17T21:41:02Z",
+      "viral": true,
+      "qr": "ProtectorDevastate__gated-deltanet-llm-engine.svg"
     },
     {
       "full_name": "pihedy/laravel-cobol",
