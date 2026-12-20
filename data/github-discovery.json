@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T06:58:48.333Z",
+  "updated": "2026-12-20T01:51:44.697Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -620,19 +620,59 @@
       "status": "added",
       "slug": "reverse-engineer-marketing",
       "at": "2026-12-19"
+    },
+    "z91772524-ai/pojia-next": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-20"
+    },
+    "1276486/zero-x-bypass-jailbreak": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-20"
+    },
+    "leonxlnx/earshot": {
+      "status": "added",
+      "slug": "earshot",
+      "at": "2026-12-20"
+    },
+    "nvlabs/nanolize": {
+      "status": "added",
+      "slug": "nanolize",
+      "at": "2026-12-20"
+    },
+    "weavon/weavon": {
+      "status": "added",
+      "slug": "weavon",
+      "at": "2026-12-20"
+    },
+    "synchopate/llama-modchip": {
+      "status": "added",
+      "slug": "llama-modchip",
+      "at": "2026-12-20"
+    },
+    "emanuele-em/kanzo": {
+      "status": "added",
+      "slug": "kanzo",
+      "at": "2026-12-20"
+    },
+    "ovis-sh/ovis": {
+      "status": "added",
+      "slug": "ovis",
+      "at": "2026-12-20"
     }
   },
   "lastRun": {
-    "at": "2026-12-19T06:58:48.333Z",
-    "searched": 475,
+    "at": "2026-12-20T01:51:44.697Z",
+    "searched": 479,
     "candidates": 24,
     "added": [
-      "Opentv (nexu-io/opentv, coding)",
-      "Yovoice (leemysw/yovoice, voice-music)",
-      "Sheprd (sheprd-labs/sheprd, coding)",
-      "Agent Memory (tigerless-labs/agent-memory, coding)",
-      "Mailcheap (marclou/mailcheap, coding)",
-      "Reverse Engineer Marketing (dansugc/reverse-engineer-marketing, coding)"
+      "Earshot (Leonxlnx/earshot, coding)",
+      "Nanolize (NVlabs/nanolize, coding)",
+      "Weavon (weavon/weavon, writing)",
+      "Llama Modchip (synchopate/llama-modchip, coding)",
+      "Kanzo (emanuele-em/kanzo, coding)",
+      "Ovis (ovis-sh/ovis, coding)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
