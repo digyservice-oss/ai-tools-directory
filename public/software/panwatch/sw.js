@@ -1,5 +1,5 @@
 // PAN Watch offline shell. Bump VERSION on every release so phones get the update.
-const VERSION = 'pw-v1.4.1';
+const VERSION = 'pw-v1.4.2';
 // One cache per install location, so another copy of the app on the same site never clears this one.
 const CACHE = VERSION + '|' + self.registration.scope;
 const SHELL = ['./', 'index.html', 'install.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png'];
