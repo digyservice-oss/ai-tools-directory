@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install PAN Watch</title><meta name="theme-color" content="#140d33">
+<meta name="description" content="PAN Watch: check links, messages, loan apps and callers before you click, borrow or share. Install it on mobile, laptop or desktop in one click.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color:#eef2fb;font:16px/1.55 Manrope,system-ui,sans-serif;background:radial-gradient(120% 80% at 10% 0%,#6a1167 0%,#3a0a43 35%,#120c2e 100%) fixed;min-height:100vh}
+a{color:#ff8fcb}
+.ins{max-width:760px;margin:0 auto;padding:18px 16px 50px}
+.top{display:inline-block;margin-bottom:6px;font-size:14px;text-decoration:none}
+.hero{display:flex;gap:14px;align-items:center;margin:8px 0 6px}
+.hero img{width:64px;height:64px;border-radius:16px;flex:none}
+h1{font-size:26px;margin:0;line-height:1.1}
+.muted{color:#a9b6d3;font-size:14px}
+.lead{color:#d5ddef;margin:12px 0 16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 18px;border-radius:14px;border:1px solid #24365e;background:#0f1b33;color:#eef2fb;font:inherit;font-weight:700;text-decoration:none;cursor:pointer}
+.btn.primary{border:0;background:linear-gradient(135deg,#e83e9d,#b02a7a);color:#fff}
+.big{display:flex;width:100%;min-height:54px;font-size:17px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0 18px}.row .btn{flex:1}
+.note{border-radius:16px;padding:12px 14px;margin:12px 0;background:#16264a}
+.note.warn{background:rgba(255,181,71,.15);color:#ffd9a0}.note.ok{background:rgba(47,214,155,.15);color:#a8f0d3}
+.card{background:#0f1b33;border:1px solid #24365e;border-radius:20px;padding:16px;margin:10px 0}
+.card.mine{border:2px solid #e83e9d}
+.card h2{margin:0 0 6px;font-size:17px}
+ol,ul{margin:6px 0 0;padding-left:20px}li{margin:4px 0}
+:focus-visible{outline:3px solid #ff8fcb;outline-offset:2px}
+</style>
+</head><body>
+<main class="ins">
+<a class="top" href="../">← All software</a>
+<div class="hero"><img src="icons/icon-192.png" alt="" width="64" height="64"><div><h1>PAN Watch</h1><div class="muted">Check before you click, borrow or share</div></div></div>
+<p class="lead">Check suspicious links and messages, scan a loan app before you install it, check who is calling, compare your credit reports and track fraud complaints. It never asks for PAN, Aadhaar, passwords or OTPs.</p>
+
+<div id="done" class="note ok" hidden>PAN Watch is already installed on this device. Tap <b>Open app</b> below, or open it from the icon on your home screen or desktop.</div>
+<div id="inapp" class="note warn" hidden>This page is open inside WhatsApp or another app, where install is not possible. Use the ⋮ or ⋯ menu at the top to choose <b>Open in Chrome</b> / <b>Open in Safari</b>, then install.</div>
+<div id="iosother" class="note warn" hidden>To install on iPhone, open this page in <b>Safari</b>. Copy the address and paste it into Safari.</div>
+
+<button class="btn primary big" id="inst" type="button" hidden>⬇ Install now</button>
+<div class="row"><a class="btn" href="./">Open app</a></div>
+<div id="manual" class="note" hidden>If you do not see the install button, follow the steps for your device below.</div>
+
+<div class="card" id="c-ios"><h2>iPhone / iPad</h2><ol>
+<li>Open this page in <b>Safari</b>.</li>
+<li>Tap the <b>Share</b> button at the bottom (at the top on iPad): the square with an arrow pointing up.</li>
+<li>Scroll down and choose <b>Add to Home Screen</b>.</li>
+<li>Tap <b>Add</b> at the top right. The PAN Watch icon appears on your home screen.</li></ol></div>
+<div class="card" id="c-android"><h2>Android phone</h2><ol>
+<li>Open this page in <b>Chrome</b>.</li>
+<li>Tap <b>Install now</b> above, then <b>Install</b>.</li>
+<li>If you do not see the button, use the ⋮ menu at the top right → <b>Install app</b> or <b>Add to Home screen</b> → <b>Install</b>.</li></ol></div>
+<div class="card" id="c-desktop"><h2>Laptop / desktop (Windows, Mac)</h2><ol>
+<li>Open this page in <b>Chrome</b> or <b>Microsoft Edge</b>.</li>
+<li>Click <b>Install now</b> above, or the install icon at the right of the address bar.</li>
+<li>Click <b>Install</b>. The app opens in its own window.</li></ol></div>
+
+<div class="card"><h2>Good to know</h2><ul>
+<li>Everything you save stays on this device only. Nothing is sent to a server.</li>
+<li>PAN Watch never opens the links you check.</li>
+<li>It works without internet after the first open.</li>
+<li>Automatic call screening and APK scanning need the Android app. The web app shows these clearly as not available.</li></ul></div>
+</main>
+<script>
+(function(){
+  var ua = navigator.userAgent || '';
+  var ios = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  var android = /Android/i.test(ua);
+  var inApp = /FBAN|FBAV|FB_IAB|Instagram|WhatsApp|Line\/|Snapchat|; wv\)/i.test(ua);
+  var iosNotSafari = ios && /CriOS|FxiOS|EdgiOS|OPiOS/.test(ua);
+  var standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  var $ = function(id){ return document.getElementById(id); };
+  var mine = ios ? 'c-ios' : android ? 'c-android' : 'c-desktop';
+  var c = $(mine); c.classList.add('mine'); c.parentNode.insertBefore(c, $('c-ios'));
+  if (standalone) $('done').hidden = false;
+  else if (inApp) $('inapp').hidden = false;
+  else if (iosNotSafari) $('iosother').hidden = false;
+  var ev = null;
+  addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); ev = e; $('inst').hidden = false; $('manual').hidden = true; });
+  addEventListener('appinstalled', function(){ $('inst').hidden = true; $('done').hidden = false; });
+  $('inst').onclick = function(){ if (!ev) return; ev.prompt(); ev.userChoice.then(function(){ ev = null; $('inst').hidden = true; }); };
+  if (!standalone && !ios && !inApp) setTimeout(function(){ if (!ev) $('manual').hidden = false; }, 2500);
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+})();
+</script>
+</body></html>
