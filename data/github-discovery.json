@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T01:51:44.697Z",
+  "updated": "2026-12-20T07:06:54.351Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -660,19 +660,54 @@
       "status": "added",
       "slug": "ovis",
       "at": "2026-12-20"
+    },
+    "deadinternetstudios/unslop-godot": {
+      "status": "skipped",
+      "reason": "too few forks for its stars",
+      "at": "2026-12-20"
+    },
+    "gogoymh/ontology-anything": {
+      "status": "added",
+      "slug": "ontology-anything",
+      "at": "2026-12-20"
+    },
+    "sarvarbekabdupattoyev/dictator-win": {
+      "status": "added",
+      "slug": "dictator-win",
+      "at": "2026-12-20"
+    },
+    "sous-labs/songe": {
+      "status": "added",
+      "slug": "songe",
+      "at": "2026-12-20"
+    },
+    "zseven-w/dsh-game-studio": {
+      "status": "added",
+      "slug": "dsh-game-studio",
+      "at": "2026-12-20"
+    },
+    "darrenprx/lolping": {
+      "status": "added",
+      "slug": "lolping",
+      "at": "2026-12-20"
+    },
+    "flohoeller/affectui": {
+      "status": "added",
+      "slug": "affectui",
+      "at": "2026-12-20"
     }
   },
   "lastRun": {
-    "at": "2026-12-20T01:51:44.697Z",
-    "searched": 479,
+    "at": "2026-12-20T07:06:54.351Z",
+    "searched": 480,
     "candidates": 24,
     "added": [
-      "Earshot (Leonxlnx/earshot, coding)",
-      "Nanolize (NVlabs/nanolize, coding)",
-      "Weavon (weavon/weavon, writing)",
-      "Llama Modchip (synchopate/llama-modchip, coding)",
-      "Kanzo (emanuele-em/kanzo, coding)",
-      "Ovis (ovis-sh/ovis, coding)"
+      "Ontology Anything (gogoymh/ontology-anything, coding)",
+      "Dictator Win (sarvarbekabdupattoyev/dictator-win, ai-assistants-agents)",
+      "Songe (sous-labs/songe, other)",
+      "Dsh Game Studio (ZSeven-W/dsh-game-studio, ai-assistants-agents)",
+      "lolPing (darrenprx/lolPing, coding)",
+      "Affectui (flohoeller/affectui, ai-assistants-agents)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
