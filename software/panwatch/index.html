@@ -121,6 +121,9 @@ ul.flags i.bad{background:var(--bad)}ul.flags i.warn{background:var(--warn)}ul.f
 .warnbox{display:none;margin-top:8px;padding:10px 12px;border-radius:12px;background:rgba(255,79,109,.14);color:#ffb3c0;font-size:13.5px}
 .warnbox.on{display:block}
 .empty{color:var(--mute);font-size:14px;padding:8px 0}
+.fa{margin-top:12px;border-radius:18px;padding:14px;background:linear-gradient(135deg,#7d1734,#3d1030);border:1px solid #ff4f6d}
+.fa b{display:block;font-size:16px}.fa span{display:block;font-size:13.5px;opacity:.92;margin-top:2px}
+.fa .links a{background:rgba(0,0,0,.25)}
 .toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:#fff;color:#111;padding:10px 16px;border-radius:99px;font-weight:700;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s}
 .toast.on{opacity:1}
 hr{border:0;border-top:1px solid var(--line);margin:14px 0}
@@ -373,6 +376,33 @@ hr{border:0;border-top:1px solid var(--line);margin:14px 0}
    </div>
   </section>
 
+  <!-- 1930 HELPLINE -->
+  <section class="view" id="v-helpline">
+   <h1>1930 helpline and fraud alerts</h1>
+   <p class="sub">1930 is the National Cyber Crime Helpline. If money leaves your account through fraud, calling quickly gives the best chance to stop it.</p>
+   <div class="card hl"><h2>Status</h2><p class="sub" id="hlLine" style="margin:0"></p></div>
+   <div class="card">
+    <h2>Step 1. Save 1930 in your contacts</h2>
+    <p class="small">Tap the button. Your phone opens its add contact screen with "1930 Cyber Crime Helpline" filled in, then tap Save. If nothing opens, tap the downloaded file in your notifications.</p>
+    <a class="btn full" id="vcf" download="1930-Cyber-Crime-Helpline.vcf" href="#">Save 1930 to contacts</a>
+    <label class="check" style="margin-top:8px"><input type="checkbox" id="hlSaved"><span>1930 is saved in my contacts</span></label>
+   </div>
+   <div class="card">
+    <h2>Step 2. Turn on fraud alerts</h2>
+    <p class="small">When PAN Watch finds a risky link, message, loan app, caller or unknown account, it shows a notification with buttons to call 1930 and report on cybercrime.gov.in, plus a report text ready to paste.</p>
+    <button class="btn full" type="button" id="btnAlerts">Turn on fraud alerts</button>
+    <p class="small" id="alLine" style="margin-top:8px"></p>
+   </div>
+   <div class="card">
+    <h3>Example alert</h3>
+    <div class="fa" style="margin-top:8px"><b>Possible fraud: act now</b><span>If you lost money or shared details, call 1930 right away. You make the call and the complaint yourself.</span><div class="links" style="margin-top:8px"><a href="tel:1930">Call 1930<small>Cyber crime helpline</small></a><a href="https://cybercrime.gov.in" target="_blank" rel="noopener">Report on cybercrime.gov.in<small>Paste the report text there</small></a></div><button class="btn sm full" type="button" disabled style="opacity:.7">Copy report text</button></div>
+   </div>
+   <div class="card">
+    <h3>What PAN Watch never does</h3>
+    <p class="small" style="margin:0">It never calls or messages 1930 by itself. 1930 is a phone line, and a complaint has to come from you, so PAN Watch gets everything ready and you make the call.</p>
+   </div>
+  </section>
+
   <!-- SHIELD -->
   <section class="view" id="v-shield">
    <h1>Fraud call shield</h1>
@@ -547,6 +577,41 @@ $('btnLic').onclick=async()=>{
 };
 (async()=>{const c=lsGet('pw-license');if(c){const r=await checkCode(c);if(r.ok)PLAN={plan:'yearly',until:r.until,name:r.name}}renderPlan()})();
 
+/* ---------- FRAUD ALERTS (1930) ---------- */
+const ALERTS=[];
+function notify(what,detail){
+ if(!S.chk['1930']||!S.alerts||!('Notification' in window)||Notification.permission!=='granted')return;
+ const o={body:what+': '+String(detail).slice(0,80)+'. Tap to call 1930 or report.',icon:'icons/icon-192.png',badge:'icons/icon-192.png',tag:'pw-fraud',data:{url:'./#report'}};
+ try{(navigator.serviceWorker&&navigator.serviceWorker.getRegistration?navigator.serviceWorker.getRegistration():Promise.resolve(null)).then(r=>r?r.showNotification('PAN Watch: possible fraud',o):new Notification('PAN Watch: possible fraud',o)).catch(()=>{})}catch(e){}
+}
+function fraudAlert(id,what,detail,flags){
+ const when=new Date().toLocaleString('en-IN',{day:'numeric',month:'short',year:'numeric',hour:'numeric',minute:'2-digit'});
+ const signs=(flags||[]).filter(f=>f.l==='bad'||f.l==='warn').slice(0,4).map(f=>'- '+f.t).join('\n');
+ const i=ALERTS.push('Cyber fraud report\nWhat happened: '+what+'\nNumber, app or link: '+detail+'\nDate and time: '+when+'\n'+(signs?'Warning signs:\n'+signs+'\n':'')+'Checked with PAN Watch.')-1;
+ $(id).insertAdjacentHTML('beforeend',`<div class="fa" role="alert"><b>Possible fraud: act now</b><span>If you lost money or shared details, call 1930 right away. You make the call and the complaint yourself.</span><div class="links" style="margin-top:8px"><a href="tel:1930">Call 1930<small>Cyber crime helpline</small></a><a href="https://cybercrime.gov.in" target="_blank" rel="noopener">Report on cybercrime.gov.in<small>Paste the report text there</small></a></div><button class="btn sm full" type="button" data-fa="${i}">Copy report text</button></div>`);
+ notify(what,detail);
+}
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-fa]');if(!b)return;try{await navigator.clipboard.writeText(ALERTS[+b.dataset.fa]);toast('Report text copied')}catch(err){toast('Copy not allowed here')}});
+
+/* ---------- 1930 HELPLINE ---------- */
+{const v=['BEGIN:VCARD','VERSION:3.0','N:Helpline;1930 Cyber Crime;;;','FN:1930 Cyber Crime Helpline','ORG:National Cyber Crime Helpline','TEL;TYPE=VOICE:1930','URL:https://cybercrime.gov.in','NOTE:Call 1930 at once if money is lost to cyber fraud. Never share OTP or PIN.','END:VCARD',''].join('\r\n');
+ try{$('vcf').href=URL.createObjectURL(new Blob([v],{type:'text/vcard'}))}catch(e){$('vcf').href='data:text/vcard;charset=utf-8,'+encodeURIComponent(v)}}
+function renderHelpline(){
+ const saved=!!S.chk['1930'],perm='Notification' in window?Notification.permission:'none';
+ $('hlSaved').checked=saved;
+ const on=S.alerts&&perm==='granted';
+ $('hlLine').textContent=(saved?'1930 is saved. ':'1930 is not saved yet. ')+(on?'Fraud alerts are on.':'Fraud alerts are off.');
+ $('btnAlerts').textContent=on?'Fraud alerts are on':'Turn on fraud alerts';
+ $('alLine').textContent=perm==='none'?'This browser can\'t show notifications. On iPhone, add PAN Watch to your Home Screen first. You still see alerts inside the app.':perm==='denied'?'Notifications are blocked for this site. Allow them in your browser\'s site settings. You still see alerts inside the app.':on?'You\'ll get a notification when PAN Watch finds fraud.':'Alerts inside the app are always on. This adds a phone notification.';
+}
+$('vcf').addEventListener('click',()=>{S.chk['1930']=true;save();renderHome();renderHelpline();toast('Save the contact on the screen that opens')});
+$('hlSaved').onchange=e=>{S.chk['1930']=e.target.checked;save();renderHome();renderHelpline()};
+$('btnAlerts').onclick=async()=>{
+ S.alerts=true;save();
+ if('Notification' in window&&Notification.permission==='default'){try{await Notification.requestPermission()}catch(e){}}
+ renderHelpline();
+};
+
 /* ---------- LINK CHECK ---------- */
 const SHORT=['bit.ly','tinyurl.com','t.co','goo.gl','is.gd','cutt.ly','rb.gy','shorturl.at','t.ly','ow.ly','tiny.cc','s.id','rebrand.ly','bitly.ws'];
 const BADTLD=['xyz','top','club','icu','buzz','shop','live','online','site','click','link','cfd','sbs','vip','loan','win','work','rest','monster','cyou','info','fun','space','store','pw','tk','ml','ga','cf','gq'];
@@ -591,7 +656,7 @@ $('btnUrl').onclick=()=>{
  const r=checkUrl($('url').value);if(!r){$('urlRes').innerHTML='<p class="empty">Paste a link first.</p>';return}
  const [L,t,x]=urlVerdict(r);
  $('urlRes').innerHTML=verdictHTML(L,t,x)+flagsHTML(r.fl)+`<p class="small" style="margin-top:8px">Risk ${r.score}/100 for ${esc(r.host)}</p>`;
- S.counts.links++;if(L==='bad')S.counts.risky++;S.chk.link=true;addHist('Link',L,t,r.host);
+ S.counts.links++;if(L==='bad')S.counts.risky++;S.chk.link=true;addHist('Link',L,t,r.host);if(L==='bad')fraudAlert('urlRes','Risky link',r.host,r.fl);
 };
 
 /* ---------- MESSAGE SCAN ---------- */
@@ -621,7 +686,7 @@ $('btnMsg').onclick=()=>{
  sc=Math.min(100,sc+Math.round(worst/2));
  const L=lvl(sc),title=L==='bad'?'Likely scam message':L==='warn'?'Suspicious message':'No warning signs found';
  $('msgRes').innerHTML=verdictHTML(L,title,L==='bad'?"Don't reply, call back or click. Report it on Chakshu.":L==='warn'?'Check with the sender through their official number first.':'This is not a guarantee. Stay alert.')+flagsHTML(fl);
- S.counts.msgs++;S.chk.msg=true;addHist('Message',L,title,t.slice(0,60));
+ S.counts.msgs++;S.chk.msg=true;addHist('Message',L,title,t.slice(0,60));if(L==='bad')fraudAlert('msgRes','Scam message',t.slice(0,120).replace(/\s+/g,' '),fl);
 };
 const seg=w=>{$('segLink').setAttribute('aria-pressed',w==='l');$('segMsg').setAttribute('aria-pressed',w==='m');$('boxLink').hidden=w!=='l';$('boxMsg').hidden=w!=='m'};
 $('segLink').onclick=()=>seg('l');$('segMsg').onclick=()=>seg('m');
@@ -669,7 +734,7 @@ $('btnApp').onclick=()=>{
  const lender=$('appLender').value.trim();
  $('appRes').innerHTML=`<div class="card hl" style="margin-top:0"><div class="row" style="flex-wrap:nowrap"><div style="flex:1"><h2>${esc(title)}</h2><p class="sub">${lender?'Lender named: '+esc(lender)+'. ':''}${answered}/${QS.length} checkpoints answered.</p></div><div class="gauge" id="appG"></div></div>${flagsHTML(fl)}<p class="small" style="margin-top:8px">Not checked here: APK security and known malware lists. They need the Android app and a threat feed.</p></div>`;
  gauge($('appG'),100-sc,100,'trust score',L==='bad'?'#ff4f6d':L==='warn'?'#ffb547':'#2fd69b');
- S.counts.apps++;S.chk.app=true;addHist('Loan app',L,title,lender||raw||'App scan');
+ S.counts.apps++;S.chk.app=true;addHist('Loan app',L,title,lender||raw||'App scan');if(L==='bad')fraudAlert('appRes','Fake or illegal loan app',[lender,raw].filter(Boolean).join(', ')||'Loan app',fl);
 };
 
 /* ---------- CALLS ---------- */
@@ -700,7 +765,7 @@ $('btnNum').onclick=()=>{
  c.fl=fl;
  const title=L==='ok'?'Not spam':L==='warn'?'Suspected spam':'Scam or fraud';
  $('numRes').innerHTML=`<div class="phone ${L}"><div class="t">Caller check</div><h3>${title}</h3><div class="num">${esc(c.d)}</div><div class="ring">${IC[L]}</div><div class="t">Based on number type and who they said they are</div></div>`+flagsHTML(fl);
- S.counts.calls++;S.chk.call=true;addHist('Caller',L,title,c.d);
+ S.counts.calls++;S.chk.call=true;addHist('Caller',L,title,c.d);if(L==='bad'||(L==='warn'&&(who==='bank'||who==='loan')))fraudAlert('numRes',L==='bad'?'Fraud call':'Caller failed lender number check',c.d+' (said: '+$('who').selectedOptions[0].text+')',fl);
 };
 const CF=[['otp','Asks for an OTP, PIN, CVV or password',3],['app','Asks me to install an app or share my screen',3],['arrest','Talks about arrest, CBI, customs or a "digital arrest"',3],['fee','Says my loan is approved but I must pay a fee first',3],['upi','Asks me to send money to a personal UPI ID or "safe account"',3],['threat','Threatens to call my family or contacts, or share photos',3],['block','Says my account, card or SIM will be blocked today',2],['secret','Tells me not to tell anyone or not to hang up',2],['nolender','Won\'t name the bank or NBFC they work for',2]];
 $('callFlags').innerHTML=CF.map(([k,t])=>`<label class="check"><input type="checkbox" data-cf="${k}"><span>${esc(t)}</span></label>`).join('');
@@ -710,6 +775,7 @@ function callVerdict(){
  if(!on.length){$('callRes').innerHTML='';return}
  const L=s>=3?'bad':'warn';
  $('callRes').innerHTML=verdictHTML(L,L==='bad'?'This is a scam call':'Be careful',L==='bad'?'Hang up now. Don\'t pay or share anything. If you lost money, call 1930.':'Ask for their name and the lender\'s name, then hang up and call the official number.');
+ if(L==='bad')fraudAlert('callRes','Scam call in progress',$('num').value.trim()||'Number not entered',on.map(x=>({l:'bad',t:x[1]})));
 }
 $('callFlags').onchange=callVerdict;
 function renderRep(){
@@ -732,6 +798,7 @@ $('btnCr').onclick=()=>{
  $('crRes').innerHTML=verdictHTML(L,added.length?added.length+' new account'+(added.length>1?'s':'')+' found':'No new accounts',added.length?'If you didn\'t open one of these, start a case and dispute it with the lender and bureau.':'Your latest report has no accounts that weren\'t in the older one.')+
   flagsHTML([...added.map(x=>({l:'bad',t:'New: '+x})),...gone.map(x=>({l:'warn',t:'No longer listed: '+x+' (closed or missing)'})),...(same.length?[{l:'ok',t:'In both reports: '+same.join(', ')}]:[])])+
   (added.length?`<button class="btn full" type="button" id="crCase">Start a case for ${esc(added[0])}</button>`:'');
+ if(added.length)fraudAlert('crRes','Account in my credit report that I did not open',added.join(', '),added.map(x=>({l:'bad',t:'New account '+x})));
  S.chk.credit=true;addHist('Credit',L,added.length?added.length+' new account(s)':'No new accounts','Report comparison');
  const cb=$('crCase');if(cb)cb.onclick=()=>{$('cType').selectedIndex=0;$('cParty').value='';$('cNote').value='Account '+added[0]+' appeared in my latest credit report. I did not apply for it.';location.hash='report';$('cParty').focus()};
 };
@@ -772,20 +839,21 @@ $('evidence').innerHTML=EV.map((t,i)=>`<label class="check"><input type="checkbo
 $('evidence').onchange=e=>{const i=e.target.dataset.ev;if(i!=null){S.ev[i]=e.target.checked;save()}};
 
 /* ---------- HOME ---------- */
-const CHK=[['shield','Fraud call shield is on: spam and fraud calls stop reaching me',false],['spam','My phone\'s built-in spam call protection is on',false],['1930','1930 is saved in my contacts',false],['unknown','Installing apps from unknown sources is off',false],['dnd','I\'ve registered for DND to block promotional calls',false],['link','Checked a link with PAN Watch',true],['msg','Scanned a message with PAN Watch',true],['app','Scanned a loan app before using it',true],['call','Checked a caller number',true],['credit','Compared my two latest credit reports',true]];
+const GUIDE={shield:'shield','1930':'helpline'};
+const CHK=[['shield','Fraud call shield is on: spam and fraud calls stop reaching me',false],['spam','My phone\'s built-in spam call protection is on',false],['1930','1930 helpline saved, with fraud alerts',false],['unknown','Installing apps from unknown sources is off',false],['dnd','I\'ve registered for DND to block promotional calls',false],['link','Checked a link with PAN Watch',true],['msg','Scanned a message with PAN Watch',true],['app','Scanned a loan app before using it',true],['call','Checked a caller number',true],['credit','Compared my two latest credit reports',true]];
 function renderHome(){
  const done=CHK.filter(([k])=>S.chk[k]).length;
  gauge($('homeGauge'),done,CHK.length,'active',done>=8?'#2fd69b':done>=4?'#ffb547':'#ff6fb5');
  $('scoreLine').textContent=done===CHK.length?'All protections are on. Keep checking before you click.':`${CHK.length-done} protection${CHK.length-done>1?'s':''} still to switch on.`;
  $('chkCount').textContent=done+'/'+CHK.length;
- $('checklist').innerHTML=CHK.map(([k,t,auto])=>`<label class="check"><input type="checkbox" data-k="${k}" ${S.chk[k]?'checked':''} ${auto?'disabled':''}><span>${esc(t)}${auto&&!S.chk[k]?' <span class="small">(done when you use it)</span>':''}${k==='shield'?' <a class="small" href="#shield">'+(S.chk[k]?'View steps':'Tick to set it up')+'</a>':''}</span></label>`).join('');
+ $('checklist').innerHTML=CHK.map(([k,t,auto])=>`<label class="check"><input type="checkbox" data-k="${k}" ${S.chk[k]?'checked':''} ${auto?'disabled':''}><span>${esc(t)}${auto&&!S.chk[k]?' <span class="small">(done when you use it)</span>':''}${GUIDE[k]?' <a class="small" href="#'+GUIDE[k]+'">'+(S.chk[k]?'View steps':'Tick to set it up')+'</a>':''}</span></label>`).join('');
  const open=S.cases.filter(c=>!c.steps[5]).length;
  const T=[[S.counts.links,'Links checked',S.counts.risky+' risky','#scan'],[S.counts.apps,'Loan apps scanned','Before install','#apps'],[S.reported.length,'Numbers reported','On this phone','#calls'],[open,'Open cases',S.cases.length+' total','#report']];
  $('tiles').innerHTML=T.map(([v,l,s,h])=>`<a class="tile" href="${h}" style="text-decoration:none;color:inherit"><span>${esc(l)}</span><b>${v}</b><span class="small">${esc(s)}</span></a>`).join('');
  const H=S.hist.slice(0,4);
  $('alerts').innerHTML=H.length?H.map(h=>`<div class="alert ${h.level==='bad'?'':h.level}"><div><b>${esc(h.kind)}: ${esc(h.title)}</b><span>${esc(h.detail)} · ${new Date(h.at).toLocaleString('en-IN',{day:'numeric',month:'short',hour:'numeric',minute:'2-digit'})}</span></div></div>`).join(''):'<p class="empty">Nothing yet. Check a link, message, app or caller and the results show here.</p>';
 }
-$('checklist').onchange=e=>{const k=e.target.dataset.k;if(k){S.chk[k]=e.target.checked;save();renderHome();if(k==='shield'&&e.target.checked)location.hash='shield'}};
+$('checklist').onchange=e=>{const k=e.target.dataset.k;if(k){S.chk[k]=e.target.checked;save();renderHome();if(GUIDE[k]&&e.target.checked)location.hash=GUIDE[k];if(k==='1930')renderHelpline()}};
 
 /* ---------- FRAUD CALL SHIELD ---------- */
 const SH=['filter','block','dnd','chakshu'];
@@ -805,13 +873,13 @@ $('v-shield').addEventListener('click',async e=>{
 (()=>{const ua=navigator.userAgent||'';const k=/iPhone|iPad|iPod/.test(ua)?'i':/SM-|Samsung/i.test(ua)?'s':'g';const b=document.querySelector(`[data-ph="${k}"]`);if(b)b.click()})();
 
 /* ---------- ROUTER ---------- */
-const VIEWS=['home','scan','apps','calls','credit','report','license','shield'];
+const VIEWS=['home','scan','apps','calls','credit','report','license','shield','helpline'];
 function route(){const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):'home';
  VIEWS.forEach(x=>$('v-'+x).classList.toggle('on',x===v));
  document.querySelectorAll('nav.tabs a').forEach(a=>a.toggleAttribute('aria-current',a.dataset.v===v)&&a.setAttribute('aria-current','page'));
  $('main').scrollTop=0}
 addEventListener('hashchange',route);
-renderHome();renderRep();renderCases();renderShield();route();
+renderHome();renderRep();renderCases();renderShield();renderHelpline();route();
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 }
 </script>

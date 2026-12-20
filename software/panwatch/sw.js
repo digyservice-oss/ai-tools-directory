@@ -1,5 +1,5 @@
 // PAN Watch offline shell. Bump VERSION on every release so phones get the update.
-const VERSION = 'pw-v1.2.0';
+const VERSION = 'pw-v1.3.0';
 // One cache per install location, so another copy of the app on the same site never clears this one.
 const CACHE = VERSION + '|' + self.registration.scope;
 const SHELL = ['./', 'index.html', 'install.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png'];
@@ -19,4 +19,12 @@ self.addEventListener('fetch', (e) => {
     if (r.ok) { const cp = r.clone(); caches.open(CACHE).then((c) => c.put(e.request, cp)); }
     return r;
   })));
+});
+self.addEventListener('notificationclick', (e) => {
+  e.notification.close();
+  const url = new URL((e.notification.data && e.notification.data.url) || './', self.registration.scope).href;
+  e.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((cs) => {
+    const c = cs.find((x) => x.url.startsWith(self.registration.scope));
+    return c ? c.navigate(url).then((w) => (w || c).focus()) : self.clients.openWindow(url);
+  }));
 });
