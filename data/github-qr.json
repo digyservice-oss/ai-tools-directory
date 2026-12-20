@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T20:16:30.712Z",
+  "updated": "2026-12-20T20:31:18.146Z",
   "rules": {
     "topics": [
       "ai",
@@ -41,8 +41,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 35852,
-      "stars_per_day": 6136.6,
+      "stars": 35870,
+      "stars_per_day": 6128.9,
       "created_at": "2026-12-15T00:03:35Z",
       "viral": true,
       "qr": "walidboulanouar__freefall.svg"
@@ -67,8 +67,8 @@
         "render",
         "rendering"
       ],
-      "stars": 2288,
-      "stars_per_day": 1160.2,
+      "stars": 2295,
+      "stars_per_day": 1157.7,
       "created_at": "2026-12-18T20:56:48Z",
       "viral": true,
       "qr": "Bndrwe__bob.svg"
@@ -103,8 +103,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 6545,
-      "stars_per_day": 1107.1,
+      "stars": 6548,
+      "stars_per_day": 1105.6,
       "created_at": "2026-12-14T22:23:08Z",
       "viral": true,
       "qr": "saadkamal__opensky.svg"
@@ -132,8 +132,8 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 8238,
-      "stars_per_day": 810.8,
+      "stars": 8240,
+      "stars_per_day": 810.2,
       "created_at": "2026-12-10T16:25:28Z",
       "viral": true,
       "qr": "51bodila__all-uncensored-ai.svg"
@@ -158,8 +158,8 @@
         "multimodal",
         "pretraining"
       ],
-      "stars": 608,
-      "stars_per_day": 608,
+      "stars": 621,
+      "stars_per_day": 621,
       "created_at": "2026-12-19T21:14:14Z",
       "viral": true,
       "qr": "Sudhendra__pretrain-index.svg"
@@ -184,8 +184,8 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 8674,
-      "stars_per_day": 593,
+      "stars": 8675,
+      "stars_per_day": 592.6,
       "created_at": "2026-12-06T05:12:35Z",
       "viral": true,
       "qr": "HKUDS__Game-Anything.svg"
@@ -214,7 +214,7 @@
         "transformer",
         "x86-64"
       ],
-      "stars": 9205,
+      "stars": 9209,
       "stars_per_day": 360.5,
       "created_at": "2026-11-25T07:28:51Z",
       "viral": true,
@@ -251,7 +251,7 @@
         "xlsx"
       ],
       "stars": 3841,
-      "stars_per_day": 209.7,
+      "stars_per_day": 209.6,
       "created_at": "2026-12-02T12:46:30Z",
       "viral": true,
       "qr": "mrnote-ai__MRNote.svg"
@@ -286,8 +286,8 @@
         "typescript",
         "vite"
       ],
-      "stars": 845,
-      "stars_per_day": 199.8,
+      "stars": 846,
+      "stars_per_day": 199.6,
       "created_at": "2026-12-16T14:46:24Z",
       "viral": true,
       "qr": "xuliang2024__lowb.svg"
@@ -318,7 +318,7 @@
         "us-stocks"
       ],
       "stars": 394,
-      "stars_per_day": 196.5,
+      "stars_per_day": 195.5,
       "created_at": "2026-12-18T20:08:34Z",
       "viral": true,
       "qr": "vunokfertoas__ai-stocks.svg"
@@ -348,7 +348,7 @@
         "tokens"
       ],
       "stars": 2328,
-      "stars_per_day": 188,
+      "stars_per_day": 187.9,
       "created_at": "2026-12-08T11:07:44Z",
       "viral": true,
       "qr": "erkamyaman__sleepytoken.svg"
@@ -380,7 +380,7 @@
         "trading-bot"
       ],
       "stars": 1209,
-      "stars_per_day": 135.1,
+      "stars_per_day": 135,
       "created_at": "2026-12-11T21:31:11Z",
       "viral": true,
       "qr": "51bodila__awesome-chatgpt-trading.svg"
@@ -408,7 +408,7 @@
         "swift"
       ],
       "stars": 775,
-      "stars_per_day": 116.9,
+      "stars_per_day": 116.7,
       "created_at": "2026-12-14T05:09:41Z",
       "viral": true,
       "qr": "ds-kimi__keytremor.svg"
@@ -434,7 +434,7 @@
         "web-design"
       ],
       "stars": 225,
-      "stars_per_day": 103.7,
+      "stars_per_day": 103.2,
       "created_at": "2026-12-18T16:12:44Z",
       "viral": true,
       "qr": "DanteboIz420__immersive-section-skill.svg"
@@ -470,7 +470,7 @@
         "windows"
       ],
       "stars": 570,
-      "stars_per_day": 102.9,
+      "stars_per_day": 102.7,
       "created_at": "2026-12-15T07:17:07Z",
       "viral": true,
       "qr": "icodehq__icode-dive.svg"
@@ -498,8 +498,8 @@
         "rust",
         "yuniverse"
       ],
-      "stars": 1488,
-      "stars_per_day": 101.2,
+      "stars": 1491,
+      "stars_per_day": 101.4,
       "created_at": "2026-12-06T03:33:08Z",
       "viral": true,
       "qr": "gogoymh__ontology-anything.svg"
@@ -531,8 +531,8 @@
         "whisper",
         "windows"
       ],
-      "stars": 2280,
-      "stars_per_day": 100.9,
+      "stars": 2284,
+      "stars_per_day": 101.1,
       "created_at": "2026-11-28T06:10:41Z",
       "viral": true,
       "qr": "codeWithNitish01__OpenUltron.svg"
@@ -562,7 +562,7 @@
         "rendering",
         "rust"
       ],
-      "stars": 1654,
+      "stars": 1655,
       "stars_per_day": 97.1,
       "created_at": "2026-12-03T19:33:16Z",
       "viral": true,
@@ -620,7 +620,7 @@
         "windows"
       ],
       "stars": 469,
-      "stars_per_day": 83.2,
+      "stars_per_day": 83.1,
       "created_at": "2026-12-15T05:01:15Z",
       "viral": true,
       "qr": "Valen-Team__open-skydive.svg"
@@ -656,7 +656,7 @@
         "windows"
       ],
       "stars": 391,
-      "stars_per_day": 80.1,
+      "stars_per_day": 79.9,
       "created_at": "2026-12-15T23:04:07Z",
       "viral": true,
       "qr": "jie-aslan7279__phoenix-fd.svg"
@@ -692,7 +692,7 @@
         "versioning"
       ],
       "stars": 1036,
-      "stars_per_day": 77.1,
+      "stars_per_day": 77,
       "created_at": "2026-12-07T09:34:39Z",
       "viral": true,
       "qr": "mirabase__mirabase.svg"
@@ -717,7 +717,7 @@
         "web-audio"
       ],
       "stars": 976,
-      "stars_per_day": 75.7,
+      "stars_per_day": 75.6,
       "created_at": "2026-12-07T22:52:50Z",
       "viral": true,
       "qr": "DominikScholz__walzer.svg"
@@ -739,8 +739,8 @@
         "threejs",
         "video-editing"
       ],
-      "stars": 217,
-      "stars_per_day": 73.6,
+      "stars": 218,
+      "stars_per_day": 73.7,
       "created_at": "2026-12-17T21:32:42Z",
       "viral": true,
       "qr": "gmidave__ai-motion-studio.svg"
@@ -773,7 +773,7 @@
         "retry-policy",
         "system-prompt"
       ],
-      "stars": 684,
+      "stars": 685,
       "stars_per_day": 65.2,
       "created_at": "2026-12-10T08:32:12Z",
       "viral": true,
@@ -824,7 +824,7 @@
         "tui"
       ],
       "stars": 191,
-      "stars_per_day": 63.9,
+      "stars_per_day": 63.7,
       "created_at": "2026-12-17T20:32:54Z",
       "viral": true,
       "qr": "ftooling__fcode.svg"
@@ -859,8 +859,8 @@
         "wasm",
         "webassembly"
       ],
-      "stars": 59,
-      "stars_per_day": 59,
+      "stars": 60,
+      "stars_per_day": 60,
       "created_at": "2026-12-20T07:33:18Z",
       "viral": true,
       "qr": "zhu-j-faceonlive__Chotu-TTS.svg"
@@ -911,7 +911,7 @@
         "subagents"
       ],
       "stars": 111,
-      "stars_per_day": 57.3,
+      "stars_per_day": 57,
       "created_at": "2026-12-18T21:47:39Z",
       "viral": true,
       "qr": "51bodila__multi-model-cheat-codes.svg"
@@ -941,7 +941,7 @@
         "zhongzhuan"
       ],
       "stars": 334,
-      "stars_per_day": 55.6,
+      "stars_per_day": 55.5,
       "created_at": "2026-12-14T20:03:02Z",
       "viral": true,
       "qr": "getcheap-dev__get-cheap-claude.svg"
@@ -1011,7 +1011,7 @@
         "us-stocks"
       ],
       "stars": 199,
-      "stars_per_day": 54.1,
+      "stars_per_day": 53.9,
       "created_at": "2026-12-17T03:59:09Z",
       "viral": true,
       "qr": "bharinosha__best-ai-stocks.svg"
@@ -1077,7 +1077,7 @@
         "systematic-trading"
       ],
       "stars": 355,
-      "stars_per_day": 53.2,
+      "stars_per_day": 53.1,
       "created_at": "2026-12-14T04:07:05Z",
       "viral": true,
       "qr": "Linus-Ma__CryptoPerpML.svg"
@@ -1108,7 +1108,7 @@
         "zhongzhuan"
       ],
       "stars": 319,
-      "stars_per_day": 53.1,
+      "stars_per_day": 53,
       "created_at": "2026-12-14T20:02:57Z",
       "viral": true,
       "qr": "getcheap-dev__get-cheap-gpt.svg"
@@ -1133,8 +1133,8 @@
         "swiftui",
         "ui"
       ],
-      "stars": 102,
-      "stars_per_day": 51.1,
+      "stars": 103,
+      "stars_per_day": 51.3,
       "created_at": "2026-12-18T20:22:18Z",
       "viral": true,
       "qr": "OskarGroth__ZeroKit.svg"
@@ -1164,8 +1164,8 @@
         "self-hosted",
         "trading-bot"
       ],
-      "stars": 53,
-      "stars_per_day": 50,
+      "stars": 54,
+      "stars_per_day": 50.4,
       "created_at": "2026-12-19T18:49:12Z",
       "viral": true,
       "qr": "Naton1__printer.svg"
@@ -1188,10 +1188,46 @@
         "security"
       ],
       "stars": 158,
-      "stars_per_day": 46.6,
+      "stars_per_day": 46.4,
       "created_at": "2026-12-17T10:51:39Z",
       "viral": true,
       "qr": "manifold-security__chicane.svg"
+    },
+    {
+      "full_name": "zhu-j-faceonlive/diffusers.js",
+      "name": "diffusers.js",
+      "owner": "zhu-j-faceonlive",
+      "avatar": "https://avatars.githubusercontent.com/u/91896009?v=4",
+      "url": "https://github.com/zhu-j-faceonlive/diffusers.js",
+      "description": "Diffusers.js: AI image, video and music generation in the browser with WebGPU. Integration guides, runnable examples and a live demo. Unofficial community fork.",
+      "language": "TypeScript",
+      "topics": [
+        "ai-image-generator",
+        "browser",
+        "client-side",
+        "diffusers",
+        "diffusers-js",
+        "diffusion-models",
+        "flux",
+        "generative-ai",
+        "huggingface",
+        "image-generation",
+        "image-upscaling",
+        "in-browser-ai",
+        "javascript",
+        "machine-learning",
+        "on-device-ai",
+        "text-to-image",
+        "text-to-music",
+        "text-to-video",
+        "typescript",
+        "webgpu"
+      ],
+      "stars": 45,
+      "stars_per_day": 45,
+      "created_at": "2026-12-20T08:08:25Z",
+      "viral": true,
+      "qr": "zhu-j-faceonlive__diffusers.js.svg"
     },
     {
       "full_name": "sous-labs/songe",
@@ -1242,46 +1278,10 @@
         "python"
       ],
       "stars": 1108,
-      "stars_per_day": 44.4,
+      "stars_per_day": 44.3,
       "created_at": "2026-11-25T20:49:21Z",
       "viral": true,
       "qr": "sherwinvishesh__Intelligent-Model-Router.svg"
-    },
-    {
-      "full_name": "zhu-j-faceonlive/diffusers.js",
-      "name": "diffusers.js",
-      "owner": "zhu-j-faceonlive",
-      "avatar": "https://avatars.githubusercontent.com/u/91896009?v=4",
-      "url": "https://github.com/zhu-j-faceonlive/diffusers.js",
-      "description": "Diffusers.js: AI image, video and music generation in the browser with WebGPU. Integration guides, runnable examples and a live demo. Unofficial community fork.",
-      "language": "TypeScript",
-      "topics": [
-        "ai-image-generator",
-        "browser",
-        "client-side",
-        "diffusers",
-        "diffusers-js",
-        "diffusion-models",
-        "flux",
-        "generative-ai",
-        "huggingface",
-        "image-generation",
-        "image-upscaling",
-        "in-browser-ai",
-        "javascript",
-        "machine-learning",
-        "on-device-ai",
-        "text-to-image",
-        "text-to-music",
-        "text-to-video",
-        "typescript",
-        "webgpu"
-      ],
-      "stars": 44,
-      "stars_per_day": 44,
-      "created_at": "2026-12-20T08:08:25Z",
-      "viral": true,
-      "qr": "zhu-j-faceonlive__diffusers.js.svg"
     },
     {
       "full_name": "StanislavV01/pdfctx",
@@ -1308,7 +1308,7 @@
         "retrieval",
         "sqlite"
       ],
-      "stars": 970,
+      "stars": 971,
       "stars_per_day": 40.8,
       "created_at": "2026-11-27T01:20:32Z",
       "viral": true,
@@ -1391,7 +1391,7 @@
         "chatgpt"
       ],
       "stars": 918,
-      "stars_per_day": 37.5,
+      "stars_per_day": 37.4,
       "created_at": "2026-11-26T08:04:30Z",
       "viral": true,
       "qr": "Fanch-hui__agy-lab.svg"
@@ -1491,37 +1491,6 @@
       "qr": "priyankavergadia__fde-cookbook.svg"
     },
     {
-      "full_name": "yyexee/stocks-agent",
-      "name": "stocks-agent",
-      "owner": "yyexee",
-      "avatar": "https://avatars.githubusercontent.com/u/277675995?v=4",
-      "url": "https://github.com/yyexee/stocks-agent",
-      "description": "stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was published.",
-      "language": "Python",
-      "topics": [
-        "ai-agents",
-        "dow-jones",
-        "finance",
-        "hang-seng-index",
-        "investing",
-        "llm",
-        "nasdaq",
-        "sp500",
-        "stock-analysis",
-        "stock-market",
-        "stocks",
-        "stocks-agent",
-        "trading",
-        "trading-agents",
-        "us-stocks"
-      ],
-      "stars": 200,
-      "stars_per_day": 35.8,
-      "created_at": "2026-12-15T06:09:53Z",
-      "viral": true,
-      "qr": "yyexee__stocks-agent.svg"
-    },
-    {
       "full_name": "ThinkOffApp/tensorfold-iphone",
       "name": "tensorfold-iphone",
       "owner": "ThinkOffApp",
@@ -1551,6 +1520,37 @@
       "qr": "ThinkOffApp__tensorfold-iphone.svg"
     },
     {
+      "full_name": "yyexee/stocks-agent",
+      "name": "stocks-agent",
+      "owner": "yyexee",
+      "avatar": "https://avatars.githubusercontent.com/u/277675995?v=4",
+      "url": "https://github.com/yyexee/stocks-agent",
+      "description": "stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was published.",
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "dow-jones",
+        "finance",
+        "hang-seng-index",
+        "investing",
+        "llm",
+        "nasdaq",
+        "sp500",
+        "stock-analysis",
+        "stock-market",
+        "stocks",
+        "stocks-agent",
+        "trading",
+        "trading-agents",
+        "us-stocks"
+      ],
+      "stars": 200,
+      "stars_per_day": 35.7,
+      "created_at": "2026-12-15T06:09:53Z",
+      "viral": true,
+      "qr": "yyexee__stocks-agent.svg"
+    },
+    {
       "full_name": "actual-computer/actual-cpp",
       "name": "actual-cpp",
       "owner": "actual-computer",
@@ -1567,7 +1567,7 @@
         "metal"
       ],
       "stars": 71,
-      "stars_per_day": 35.2,
+      "stars_per_day": 35.1,
       "created_at": "2026-12-18T19:56:03Z",
       "viral": true,
       "qr": "actual-computer__actual-cpp.svg"
@@ -1620,7 +1620,7 @@
         "vision-language-model"
       ],
       "stars": 167,
-      "stars_per_day": 34,
+      "stars_per_day": 33.9,
       "created_at": "2026-12-15T22:21:09Z",
       "viral": true,
       "qr": "TianyuCodings__NanoSkydive.svg"
@@ -1670,7 +1670,7 @@
         "superintelligence"
       ],
       "stars": 350,
-      "stars_per_day": 32.3,
+      "stars_per_day": 32.2,
       "created_at": "2026-12-09T23:58:25Z",
       "viral": true,
       "qr": "Generated-Computers__GCPU.svg"
@@ -1739,7 +1739,7 @@
         "swift"
       ],
       "stars": 172,
-      "stars_per_day": 31.1,
+      "stars_per_day": 31,
       "created_at": "2026-12-15T07:32:54Z",
       "viral": true,
       "qr": "kendrekaran__glide.svg"
@@ -1764,7 +1764,7 @@
         "windows"
       ],
       "stars": 104,
-      "stars_per_day": 31,
+      "stars_per_day": 30.9,
       "created_at": "2026-12-17T11:38:52Z",
       "viral": true,
       "qr": "jaredfreellm__ai-key-checker.svg"
@@ -1811,7 +1811,7 @@
         "vue"
       ],
       "stars": 759,
-      "stars_per_day": 26.6,
+      "stars_per_day": 26.5,
       "created_at": "2026-11-22T06:22:10Z",
       "viral": true,
       "qr": "wzc520pyfm__open-intelligent-ui.svg"
@@ -1941,7 +1941,7 @@
         "subagent"
       ],
       "stars": 492,
-      "stars_per_day": 24.2,
+      "stars_per_day": 24.1,
       "created_at": "2026-11-30T11:27:43Z",
       "viral": true,
       "qr": "DicSeek__gemlatch.svg"
@@ -2038,7 +2038,7 @@
         "software-engineering"
       ],
       "stars": 221,
-      "stars_per_day": 22,
+      "stars_per_day": 21.9,
       "created_at": "2026-12-10T18:51:14Z",
       "viral": true,
       "qr": "SoraSS09__chatgpt-jailbreak.svg"
@@ -2164,7 +2164,7 @@
         "windows"
       ],
       "stars": 93,
-      "stars_per_day": 21.3,
+      "stars_per_day": 21.2,
       "created_at": "2026-12-16T11:29:10Z",
       "viral": true,
       "qr": "elreco__opendive.svg"
@@ -2263,6 +2263,26 @@
       "qr": "Joker-x-dev__DeftHand.svg"
     },
     {
+      "full_name": "perplexityai/perplexity",
+      "name": "perplexity",
+      "owner": "perplexityai",
+      "avatar": "https://avatars.githubusercontent.com/u/185426709?v=4",
+      "url": "https://github.com/perplexityai/perplexity",
+      "description": "Perplexity CLI: Computer in your terminal",
+      "language": null,
+      "topics": [
+        "ai",
+        "cli",
+        "developer-tools",
+        "perplexity"
+      ],
+      "stars": 75,
+      "stars_per_day": 18.8,
+      "created_at": "2026-12-16T20:48:46Z",
+      "viral": true,
+      "qr": "perplexityai__perplexity.svg"
+    },
+    {
       "full_name": "willsshan/kaze",
       "name": "kaze",
       "owner": "willsshan",
@@ -2283,7 +2303,7 @@
         "typescript"
       ],
       "stars": 86,
-      "stars_per_day": 18.9,
+      "stars_per_day": 18.8,
       "created_at": "2026-12-16T06:59:20Z",
       "viral": true,
       "qr": "willsshan__kaze.svg"
@@ -2315,26 +2335,6 @@
       "qr": "ConnectChats__ConnectChats.svg"
     },
     {
-      "full_name": "perplexityai/perplexity",
-      "name": "perplexity",
-      "owner": "perplexityai",
-      "avatar": "https://avatars.githubusercontent.com/u/185426709?v=4",
-      "url": "https://github.com/perplexityai/perplexity",
-      "description": "Perplexity CLI: Computer in your terminal",
-      "language": null,
-      "topics": [
-        "ai",
-        "cli",
-        "developer-tools",
-        "perplexity"
-      ],
-      "stars": 74,
-      "stars_per_day": 18.6,
-      "created_at": "2026-12-16T20:48:46Z",
-      "viral": true,
-      "qr": "perplexityai__perplexity.svg"
-    },
-    {
       "full_name": "PallavAg/skydive-mac-cli",
       "name": "skydive-mac-cli",
       "owner": "PallavAg",
@@ -2353,7 +2353,7 @@
         "swift"
       ],
       "stars": 82,
-      "stars_per_day": 18.1,
+      "stars_per_day": 18,
       "created_at": "2026-12-16T07:20:36Z",
       "viral": true,
       "qr": "PallavAg__skydive-mac-cli.svg"
@@ -2413,7 +2413,7 @@
         "windows"
       ],
       "stars": 53,
-      "stars_per_day": 17.1,
+      "stars_per_day": 17,
       "created_at": "2026-12-17T17:55:02Z",
       "viral": true,
       "qr": "ferdousmikdad__Mikuda.svg"
@@ -2501,8 +2501,8 @@
         "rust",
         "vlm"
       ],
-      "stars": 130,
-      "stars_per_day": 16.1,
+      "stars": 131,
+      "stars_per_day": 16.2,
       "created_at": "2026-12-12T19:01:30Z",
       "viral": true,
       "qr": "zach0028__oxil.svg"
@@ -2536,33 +2536,11 @@
         "self-hosted",
         "windows"
       ],
-      "stars": 271,
-      "stars_per_day": 16,
+      "stars": 272,
+      "stars_per_day": 16.1,
       "created_at": "2026-12-03T22:49:52Z",
       "viral": true,
       "qr": "dreamshiftdev__dreamshift.svg"
-    },
-    {
-      "full_name": "ProtectorDevastate/gated-deltanet-llm-engine",
-      "name": "gated-deltanet-llm-engine",
-      "owner": "ProtectorDevastate",
-      "avatar": "https://avatars.githubusercontent.com/u/363007786?v=4",
-      "url": "https://github.com/ProtectorDevastate/gated-deltanet-llm-engine",
-      "description": "Gated DeltaNet LLM Engine is a linear-attention sequence engine that updates a fixed recurrent state with delta-rule edits and decay gates to cut long-context compute and KV-cache cost. AI researchers and LLM engineers u",
-      "language": "C",
-      "topics": [
-        "compiled-weights",
-        "gated-deltanet",
-        "interpretability",
-        "llm",
-        "qwen",
-        "transformers"
-      ],
-      "stars": 47,
-      "stars_per_day": 16,
-      "created_at": "2026-12-17T21:41:02Z",
-      "viral": true,
-      "qr": "ProtectorDevastate__gated-deltanet-llm-engine.svg"
     },
     {
       "full_name": "X2X13211/BypassAppUI",
@@ -2593,6 +2571,28 @@
       "created_at": "2026-12-18T15:35:19Z",
       "viral": true,
       "qr": "X2X13211__BypassAppUI.svg"
+    },
+    {
+      "full_name": "ProtectorDevastate/gated-deltanet-llm-engine",
+      "name": "gated-deltanet-llm-engine",
+      "owner": "ProtectorDevastate",
+      "avatar": "https://avatars.githubusercontent.com/u/363007786?v=4",
+      "url": "https://github.com/ProtectorDevastate/gated-deltanet-llm-engine",
+      "description": "Gated DeltaNet LLM Engine is a linear-attention sequence engine that updates a fixed recurrent state with delta-rule edits and decay gates to cut long-context compute and KV-cache cost. AI researchers and LLM engineers u",
+      "language": "C",
+      "topics": [
+        "compiled-weights",
+        "gated-deltanet",
+        "interpretability",
+        "llm",
+        "qwen",
+        "transformers"
+      ],
+      "stars": 47,
+      "stars_per_day": 15.9,
+      "created_at": "2026-12-17T21:41:02Z",
+      "viral": true,
+      "qr": "ProtectorDevastate__gated-deltanet-llm-engine.svg"
     },
     {
       "full_name": "pihedy/laravel-cobol",
@@ -2712,7 +2712,7 @@
         "type-recovery"
       ],
       "stars": 208,
-      "stars_per_day": 14.3,
+      "stars_per_day": 14.2,
       "created_at": "2026-12-06T06:04:09Z",
       "viral": false,
       "qr": "Elfonie__TypePatchLLM.svg"
@@ -2825,8 +2825,8 @@
         "model-context-protocol",
         "typescript"
       ],
-      "stars": 169,
-      "stars_per_day": 13.8,
+      "stars": 170,
+      "stars_per_day": 13.9,
       "created_at": "2026-12-08T14:23:27Z",
       "viral": false,
       "qr": "loootai__looot.svg"
