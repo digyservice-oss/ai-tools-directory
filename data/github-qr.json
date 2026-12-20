@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T19:41:07.565Z",
+  "updated": "2026-12-20T19:49:33.183Z",
   "rules": {
     "topics": [
       "ai",
@@ -41,8 +41,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 35805,
-      "stars_per_day": 6154.5,
+      "stars": 35817,
+      "stars_per_day": 6150.3,
       "created_at": "2026-12-15T00:03:35Z",
       "viral": true,
       "qr": "walidboulanouar__freefall.svg"
@@ -67,8 +67,8 @@
         "render",
         "rendering"
       ],
-      "stars": 2270,
-      "stars_per_day": 1165.6,
+      "stars": 2273,
+      "stars_per_day": 1163.7,
       "created_at": "2026-12-18T20:56:48Z",
       "viral": true,
       "qr": "Bndrwe__bob.svg"
@@ -103,8 +103,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 6537,
-      "stars_per_day": 1110.3,
+      "stars": 6540,
+      "stars_per_day": 1109.7,
       "created_at": "2026-12-14T22:23:08Z",
       "viral": true,
       "qr": "saadkamal__opensky.svg"
@@ -132,8 +132,8 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 8235,
-      "stars_per_day": 812.5,
+      "stars": 8236,
+      "stars_per_day": 812.1,
       "created_at": "2026-12-10T16:25:28Z",
       "viral": true,
       "qr": "51bodila__all-uncensored-ai.svg"
@@ -159,7 +159,7 @@
         "rl-environment"
       ],
       "stars": 8672,
-      "stars_per_day": 593.8,
+      "stars_per_day": 593.6,
       "created_at": "2026-12-06T05:12:35Z",
       "viral": true,
       "qr": "HKUDS__Game-Anything.svg"
@@ -184,8 +184,8 @@
         "multimodal",
         "pretraining"
       ],
-      "stars": 571,
-      "stars_per_day": 571,
+      "stars": 582,
+      "stars_per_day": 582,
       "created_at": "2026-12-19T21:14:14Z",
       "viral": true,
       "qr": "Sudhendra__pretrain-index.svg"
@@ -214,7 +214,7 @@
         "transformer",
         "x86-64"
       ],
-      "stars": 9199,
+      "stars": 9200,
       "stars_per_day": 360.6,
       "created_at": "2026-11-25T07:28:51Z",
       "viral": true,
@@ -287,7 +287,7 @@
         "vite"
       ],
       "stars": 845,
-      "stars_per_day": 201,
+      "stars_per_day": 200.7,
       "created_at": "2026-12-16T14:46:24Z",
       "viral": true,
       "qr": "xuliang2024__lowb.svg"
@@ -318,7 +318,7 @@
         "us-stocks"
       ],
       "stars": 394,
-      "stars_per_day": 198.9,
+      "stars_per_day": 198.3,
       "created_at": "2026-12-18T20:08:34Z",
       "viral": true,
       "qr": "vunokfertoas__ai-stocks.svg"
@@ -379,7 +379,7 @@
         "trading-agents",
         "trading-bot"
       ],
-      "stars": 1207,
+      "stars": 1208,
       "stars_per_day": 135.3,
       "created_at": "2026-12-11T21:31:11Z",
       "viral": true,
@@ -408,7 +408,7 @@
         "swift"
       ],
       "stars": 773,
-      "stars_per_day": 117,
+      "stars_per_day": 116.9,
       "created_at": "2026-12-14T05:09:41Z",
       "viral": true,
       "qr": "ds-kimi__keytremor.svg"
@@ -434,7 +434,7 @@
         "web-design"
       ],
       "stars": 223,
-      "stars_per_day": 104,
+      "stars_per_day": 103.7,
       "created_at": "2026-12-18T16:12:44Z",
       "viral": true,
       "qr": "DanteboIz420__immersive-section-skill.svg"
@@ -470,7 +470,7 @@
         "windows"
       ],
       "stars": 570,
-      "stars_per_day": 103.3,
+      "stars_per_day": 103.2,
       "created_at": "2026-12-15T07:17:07Z",
       "viral": true,
       "qr": "icodehq__icode-dive.svg"
@@ -498,8 +498,8 @@
         "rust",
         "yuniverse"
       ],
-      "stars": 1482,
-      "stars_per_day": 101,
+      "stars": 1484,
+      "stars_per_day": 101.1,
       "created_at": "2026-12-06T03:33:08Z",
       "viral": true,
       "qr": "gogoymh__ontology-anything.svg"
@@ -531,8 +531,8 @@
         "whisper",
         "windows"
       ],
-      "stars": 2272,
-      "stars_per_day": 100.7,
+      "stars": 2274,
+      "stars_per_day": 100.8,
       "created_at": "2026-11-28T06:10:41Z",
       "viral": true,
       "qr": "codeWithNitish01__OpenUltron.svg"
@@ -562,7 +562,7 @@
         "rendering",
         "rust"
       ],
-      "stars": 1653,
+      "stars": 1654,
       "stars_per_day": 97.2,
       "created_at": "2026-12-03T19:33:16Z",
       "viral": true,
@@ -586,7 +586,7 @@
         "token-efficiency"
       ],
       "stars": 1545,
-      "stars_per_day": 95.7,
+      "stars_per_day": 95.6,
       "created_at": "2026-12-04T16:03:58Z",
       "viral": true,
       "qr": "NVlabs__nanolize.svg"
@@ -620,7 +620,7 @@
         "windows"
       ],
       "stars": 469,
-      "stars_per_day": 83.6,
+      "stars_per_day": 83.5,
       "created_at": "2026-12-15T05:01:15Z",
       "viral": true,
       "qr": "Valen-Team__open-skydive.svg"
@@ -656,7 +656,7 @@
         "windows"
       ],
       "stars": 391,
-      "stars_per_day": 80.5,
+      "stars_per_day": 80.4,
       "created_at": "2026-12-15T23:04:07Z",
       "viral": true,
       "qr": "jie-aslan7279__phoenix-fd.svg"
@@ -717,7 +717,7 @@
         "web-audio"
       ],
       "stars": 976,
-      "stars_per_day": 75.9,
+      "stars_per_day": 75.8,
       "created_at": "2026-12-07T22:52:50Z",
       "viral": true,
       "qr": "DominikScholz__walzer.svg"
@@ -740,7 +740,7 @@
         "video-editing"
       ],
       "stars": 214,
-      "stars_per_day": 73.2,
+      "stars_per_day": 73.1,
       "created_at": "2026-12-17T21:32:42Z",
       "viral": true,
       "qr": "gmidave__ai-motion-studio.svg"
@@ -774,7 +774,7 @@
         "system-prompt"
       ],
       "stars": 682,
-      "stars_per_day": 65.2,
+      "stars_per_day": 65.1,
       "created_at": "2026-12-10T08:32:12Z",
       "viral": true,
       "qr": "hg552__magpie-armor.svg"
@@ -800,7 +800,7 @@
         "tui"
       ],
       "stars": 191,
-      "stars_per_day": 64.4,
+      "stars_per_day": 64.3,
       "created_at": "2026-12-17T20:32:54Z",
       "viral": true,
       "qr": "ftooling__fcode.svg"
@@ -875,7 +875,7 @@
         "subagents"
       ],
       "stars": 111,
-      "stars_per_day": 58.1,
+      "stars_per_day": 57.9,
       "created_at": "2026-12-18T21:47:39Z",
       "viral": true,
       "qr": "51bodila__multi-model-cheat-codes.svg"
@@ -910,8 +910,8 @@
         "wasm",
         "webassembly"
       ],
-      "stars": 56,
-      "stars_per_day": 56,
+      "stars": 57,
+      "stars_per_day": 57,
       "created_at": "2026-12-20T07:33:18Z",
       "viral": true,
       "qr": "zhu-j-faceonlive__Chotu-TTS.svg"
@@ -1011,7 +1011,7 @@
         "us-stocks"
       ],
       "stars": 199,
-      "stars_per_day": 54.5,
+      "stars_per_day": 54.4,
       "created_at": "2026-12-17T03:59:09Z",
       "viral": true,
       "qr": "bharinosha__best-ai-stocks.svg"
@@ -1077,7 +1077,7 @@
         "systematic-trading"
       ],
       "stars": 355,
-      "stars_per_day": 53.4,
+      "stars_per_day": 53.3,
       "created_at": "2026-12-14T04:07:05Z",
       "viral": true,
       "qr": "Linus-Ma__CryptoPerpML.svg"
@@ -1108,7 +1108,7 @@
         "zhongzhuan"
       ],
       "stars": 319,
-      "stars_per_day": 53.3,
+      "stars_per_day": 53.2,
       "created_at": "2026-12-14T20:02:57Z",
       "viral": true,
       "qr": "getcheap-dev__get-cheap-gpt.svg"
@@ -1134,7 +1134,7 @@
         "ui"
       ],
       "stars": 102,
-      "stars_per_day": 51.7,
+      "stars_per_day": 51.6,
       "created_at": "2026-12-18T20:22:18Z",
       "viral": true,
       "qr": "OskarGroth__ZeroKit.svg"
@@ -1165,7 +1165,7 @@
         "trading-bot"
       ],
       "stars": 51,
-      "stars_per_day": 49.2,
+      "stars_per_day": 48.9,
       "created_at": "2026-12-19T18:49:12Z",
       "viral": true,
       "qr": "Naton1__printer.svg"
@@ -1187,8 +1187,8 @@
         "proxy",
         "security"
       ],
-      "stars": 157,
-      "stars_per_day": 46.6,
+      "stars": 158,
+      "stars_per_day": 46.8,
       "created_at": "2026-12-17T10:51:39Z",
       "viral": true,
       "qr": "manifold-security__chicane.svg"
@@ -1277,8 +1277,8 @@
         "typescript",
         "webgpu"
       ],
-      "stars": 41,
-      "stars_per_day": 41,
+      "stars": 42,
+      "stars_per_day": 42,
       "created_at": "2026-12-20T08:08:25Z",
       "viral": true,
       "qr": "zhu-j-faceonlive__diffusers.js.svg"
@@ -1308,7 +1308,7 @@
         "retrieval",
         "sqlite"
       ],
-      "stars": 970,
+      "stars": 971,
       "stars_per_day": 40.8,
       "created_at": "2026-11-27T01:20:32Z",
       "viral": true,
@@ -1567,7 +1567,7 @@
         "metal"
       ],
       "stars": 71,
-      "stars_per_day": 35.7,
+      "stars_per_day": 35.6,
       "created_at": "2026-12-18T19:56:03Z",
       "viral": true,
       "qr": "actual-computer__actual-cpp.svg"
@@ -1597,7 +1597,7 @@
         "survival-game"
       ],
       "stars": 931,
-      "stars_per_day": 34.9,
+      "stars_per_day": 34.8,
       "created_at": "2026-11-24T02:39:01Z",
       "viral": true,
       "qr": "brainintelli__BioSignal-Guided-LLM-Reinforcement-Learning.svg"
@@ -1619,8 +1619,8 @@
         "robotics",
         "vision-language-model"
       ],
-      "stars": 166,
-      "stars_per_day": 34,
+      "stars": 167,
+      "stars_per_day": 34.1,
       "created_at": "2026-12-15T22:21:09Z",
       "viral": true,
       "qr": "TianyuCodings__NanoSkydive.svg"
@@ -1644,8 +1644,8 @@
         "vision-language-model",
         "world-model"
       ],
-      "stars": 412,
-      "stars_per_day": 32.7,
+      "stars": 414,
+      "stars_per_day": 32.9,
       "created_at": "2026-12-08T05:36:00Z",
       "viral": true,
       "qr": "MassLab-SII__WorldAAKit.svg"
@@ -1723,31 +1723,6 @@
       "qr": "Steelman-Labs__dexter.svg"
     },
     {
-      "full_name": "jaredfreellm/ai-key-checker",
-      "name": "ai-key-checker",
-      "owner": "jaredfreellm",
-      "avatar": "https://avatars.githubusercontent.com/u/356690644?v=4",
-      "url": "https://github.com/jaredfreellm/ai-key-checker",
-      "description": "Checks whether AI provider API keys are still valid. Windows, portable.",
-      "language": "C#",
-      "topics": [
-        "ai",
-        "anthropic",
-        "api-keys",
-        "api-keys-management",
-        "api-keys-rotation",
-        "aws-bedrock",
-        "azure-openai",
-        "openai",
-        "windows"
-      ],
-      "stars": 104,
-      "stars_per_day": 31.2,
-      "created_at": "2026-12-17T11:38:52Z",
-      "viral": true,
-      "qr": "jaredfreellm__ai-key-checker.svg"
-    },
-    {
       "full_name": "kendrekaran/glide",
       "name": "glide",
       "owner": "kendrekaran",
@@ -1768,6 +1743,31 @@
       "created_at": "2026-12-15T07:32:54Z",
       "viral": true,
       "qr": "kendrekaran__glide.svg"
+    },
+    {
+      "full_name": "jaredfreellm/ai-key-checker",
+      "name": "ai-key-checker",
+      "owner": "jaredfreellm",
+      "avatar": "https://avatars.githubusercontent.com/u/356690644?v=4",
+      "url": "https://github.com/jaredfreellm/ai-key-checker",
+      "description": "Checks whether AI provider API keys are still valid. Windows, portable.",
+      "language": "C#",
+      "topics": [
+        "ai",
+        "anthropic",
+        "api-keys",
+        "api-keys-management",
+        "api-keys-rotation",
+        "aws-bedrock",
+        "azure-openai",
+        "openai",
+        "windows"
+      ],
+      "stars": 104,
+      "stars_per_day": 31.1,
+      "created_at": "2026-12-17T11:38:52Z",
+      "viral": true,
+      "qr": "jaredfreellm__ai-key-checker.svg"
     },
     {
       "full_name": "d3xvn/pawn",
@@ -1883,7 +1883,7 @@
         "portable-ai"
       ],
       "stars": 225,
-      "stars_per_day": 25,
+      "stars_per_day": 24.9,
       "created_at": "2026-12-11T19:20:08Z",
       "viral": true,
       "qr": "MANMAY01-bug__local-llm-chat-ui.svg"
@@ -2060,7 +2060,7 @@
         "ifc"
       ],
       "stars": 93,
-      "stars_per_day": 21.9,
+      "stars_per_day": 21.8,
       "created_at": "2026-12-16T13:36:31Z",
       "viral": true,
       "qr": "chuongmep__bim-skills.svg"
@@ -2257,7 +2257,7 @@
         "rule-engine"
       ],
       "stars": 173,
-      "stars_per_day": 20,
+      "stars_per_day": 19.9,
       "created_at": "2026-12-12T03:41:07Z",
       "viral": true,
       "qr": "Joker-x-dev__DeftHand.svg"
@@ -2353,7 +2353,7 @@
         "swift"
       ],
       "stars": 82,
-      "stars_per_day": 18.2,
+      "stars_per_day": 18.1,
       "created_at": "2026-12-16T07:20:36Z",
       "viral": true,
       "qr": "PallavAg__skydive-mac-cli.svg"
