@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T20:34:07.325Z",
+  "updated": "2026-12-20T20:46:49.658Z",
   "rules": {
     "topics": [
       "ai",
@@ -41,8 +41,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 35869,
-      "stars_per_day": 6126.7,
+      "stars": 35878,
+      "stars_per_day": 6119,
       "created_at": "2026-12-15T00:03:35Z",
       "viral": true,
       "qr": "walidboulanouar__freefall.svg"
@@ -67,8 +67,8 @@
         "render",
         "rendering"
       ],
-      "stars": 2295,
-      "stars_per_day": 1156.6,
+      "stars": 2299,
+      "stars_per_day": 1153.5,
       "created_at": "2026-12-18T20:56:48Z",
       "viral": true,
       "qr": "Bndrwe__bob.svg"
@@ -103,8 +103,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 6548,
-      "stars_per_day": 1105.3,
+      "stars": 6550,
+      "stars_per_day": 1104,
       "created_at": "2026-12-14T22:23:08Z",
       "viral": true,
       "qr": "saadkamal__opensky.svg"
@@ -133,7 +133,7 @@
         "uncensored-ai"
       ],
       "stars": 8241,
-      "stars_per_day": 810.1,
+      "stars_per_day": 809.4,
       "created_at": "2026-12-10T16:25:28Z",
       "viral": true,
       "qr": "51bodila__all-uncensored-ai.svg"
@@ -158,8 +158,8 @@
         "multimodal",
         "pretraining"
       ],
-      "stars": 623,
-      "stars_per_day": 623,
+      "stars": 633,
+      "stars_per_day": 633,
       "created_at": "2026-12-19T21:14:14Z",
       "viral": true,
       "qr": "Sudhendra__pretrain-index.svg"
@@ -185,7 +185,7 @@
         "rl-environment"
       ],
       "stars": 8675,
-      "stars_per_day": 592.6,
+      "stars_per_day": 592.2,
       "created_at": "2026-12-06T05:12:35Z",
       "viral": true,
       "qr": "HKUDS__Game-Anything.svg"
@@ -214,8 +214,8 @@
         "transformer",
         "x86-64"
       ],
-      "stars": 9209,
-      "stars_per_day": 360.5,
+      "stars": 9210,
+      "stars_per_day": 360.4,
       "created_at": "2026-11-25T07:28:51Z",
       "viral": true,
       "qr": "alesha-pro__llm.asm.svg"
@@ -251,7 +251,7 @@
         "xlsx"
       ],
       "stars": 3841,
-      "stars_per_day": 209.6,
+      "stars_per_day": 209.5,
       "created_at": "2026-12-02T12:46:30Z",
       "viral": true,
       "qr": "mrnote-ai__MRNote.svg"
@@ -287,7 +287,7 @@
         "vite"
       ],
       "stars": 846,
-      "stars_per_day": 199.5,
+      "stars_per_day": 199,
       "created_at": "2026-12-16T14:46:24Z",
       "viral": true,
       "qr": "xuliang2024__lowb.svg"
@@ -318,7 +318,7 @@
         "us-stocks"
       ],
       "stars": 394,
-      "stars_per_day": 195.3,
+      "stars_per_day": 194.4,
       "created_at": "2026-12-18T20:08:34Z",
       "viral": true,
       "qr": "vunokfertoas__ai-stocks.svg"
@@ -347,7 +347,7 @@
         "rust",
         "tokens"
       ],
-      "stars": 2328,
+      "stars": 2329,
       "stars_per_day": 187.8,
       "created_at": "2026-12-08T11:07:44Z",
       "viral": true,
@@ -380,7 +380,7 @@
         "trading-bot"
       ],
       "stars": 1209,
-      "stars_per_day": 134.9,
+      "stars_per_day": 134.8,
       "created_at": "2026-12-11T21:31:11Z",
       "viral": true,
       "qr": "51bodila__awesome-chatgpt-trading.svg"
@@ -408,7 +408,7 @@
         "swift"
       ],
       "stars": 776,
-      "stars_per_day": 116.8,
+      "stars_per_day": 116.7,
       "created_at": "2026-12-14T05:09:41Z",
       "viral": true,
       "qr": "ds-kimi__keytremor.svg"
@@ -434,7 +434,7 @@
         "web-design"
       ],
       "stars": 225,
-      "stars_per_day": 103.1,
+      "stars_per_day": 102.7,
       "created_at": "2026-12-18T16:12:44Z",
       "viral": true,
       "qr": "DanteboIz420__immersive-section-skill.svg"
@@ -470,7 +470,7 @@
         "windows"
       ],
       "stars": 570,
-      "stars_per_day": 102.6,
+      "stars_per_day": 102.5,
       "created_at": "2026-12-15T07:17:07Z",
       "viral": true,
       "qr": "icodehq__icode-dive.svg"
@@ -498,8 +498,8 @@
         "rust",
         "yuniverse"
       ],
-      "stars": 1491,
-      "stars_per_day": 101.4,
+      "stars": 1496,
+      "stars_per_day": 101.6,
       "created_at": "2026-12-06T03:33:08Z",
       "viral": true,
       "qr": "gogoymh__ontology-anything.svg"
@@ -531,7 +531,7 @@
         "whisper",
         "windows"
       ],
-      "stars": 2284,
+      "stars": 2286,
       "stars_per_day": 101.1,
       "created_at": "2026-11-28T06:10:41Z",
       "viral": true,
@@ -585,8 +585,8 @@
         "mcp",
         "token-efficiency"
       ],
-      "stars": 1545,
-      "stars_per_day": 95.4,
+      "stars": 1546,
+      "stars_per_day": 95.5,
       "created_at": "2026-12-04T16:03:58Z",
       "viral": true,
       "qr": "NVlabs__nanolize.svg"
@@ -619,8 +619,8 @@
         "voice-assistant",
         "windows"
       ],
-      "stars": 469,
-      "stars_per_day": 83,
+      "stars": 468,
+      "stars_per_day": 82.7,
       "created_at": "2026-12-15T05:01:15Z",
       "viral": true,
       "qr": "Valen-Team__open-skydive.svg"
@@ -656,7 +656,7 @@
         "windows"
       ],
       "stars": 391,
-      "stars_per_day": 79.9,
+      "stars_per_day": 79.7,
       "created_at": "2026-12-15T23:04:07Z",
       "viral": true,
       "qr": "jie-aslan7279__phoenix-fd.svg"
@@ -692,7 +692,7 @@
         "versioning"
       ],
       "stars": 1036,
-      "stars_per_day": 77,
+      "stars_per_day": 76.9,
       "created_at": "2026-12-07T09:34:39Z",
       "viral": true,
       "qr": "mirabase__mirabase.svg"
@@ -739,8 +739,8 @@
         "threejs",
         "video-editing"
       ],
-      "stars": 218,
-      "stars_per_day": 73.7,
+      "stars": 221,
+      "stars_per_day": 74.5,
       "created_at": "2026-12-17T21:32:42Z",
       "viral": true,
       "qr": "gmidave__ai-motion-studio.svg"
@@ -797,7 +797,7 @@
         "post-training",
         "training"
       ],
-      "stars": 1534,
+      "stars": 1535,
       "stars_per_day": 64.2,
       "created_at": "2026-11-26T23:13:51Z",
       "viral": true,
@@ -824,7 +824,7 @@
         "tui"
       ],
       "stars": 191,
-      "stars_per_day": 63.6,
+      "stars_per_day": 63.5,
       "created_at": "2026-12-17T20:32:54Z",
       "viral": true,
       "qr": "ftooling__fcode.svg"
@@ -859,8 +859,8 @@
         "wasm",
         "webassembly"
       ],
-      "stars": 61,
-      "stars_per_day": 61,
+      "stars": 62,
+      "stars_per_day": 62,
       "created_at": "2026-12-20T07:33:18Z",
       "viral": true,
       "qr": "zhu-j-faceonlive__Chotu-TTS.svg"
@@ -911,7 +911,7 @@
         "subagents"
       ],
       "stars": 111,
-      "stars_per_day": 57,
+      "stars_per_day": 56.7,
       "created_at": "2026-12-18T21:47:39Z",
       "viral": true,
       "qr": "51bodila__multi-model-cheat-codes.svg"
@@ -941,7 +941,7 @@
         "zhongzhuan"
       ],
       "stars": 334,
-      "stars_per_day": 55.5,
+      "stars_per_day": 55.4,
       "created_at": "2026-12-14T20:03:02Z",
       "viral": true,
       "qr": "getcheap-dev__get-cheap-claude.svg"
@@ -1011,7 +1011,7 @@
         "us-stocks"
       ],
       "stars": 199,
-      "stars_per_day": 53.9,
+      "stars_per_day": 53.8,
       "created_at": "2026-12-17T03:59:09Z",
       "viral": true,
       "qr": "bharinosha__best-ai-stocks.svg"
@@ -1046,7 +1046,7 @@
         "windows"
       ],
       "stars": 717,
-      "stars_per_day": 53.6,
+      "stars_per_day": 53.5,
       "created_at": "2026-12-07T11:16:52Z",
       "viral": true,
       "qr": "onuncapca1973__patchmind-free-api-for-blender.svg"
@@ -1077,7 +1077,7 @@
         "systematic-trading"
       ],
       "stars": 355,
-      "stars_per_day": 53.1,
+      "stars_per_day": 53,
       "created_at": "2026-12-14T04:07:05Z",
       "viral": true,
       "qr": "Linus-Ma__CryptoPerpML.svg"
@@ -1108,7 +1108,7 @@
         "zhongzhuan"
       ],
       "stars": 319,
-      "stars_per_day": 53,
+      "stars_per_day": 52.9,
       "created_at": "2026-12-14T20:02:57Z",
       "viral": true,
       "qr": "getcheap-dev__get-cheap-gpt.svg"
@@ -1134,7 +1134,7 @@
         "ui"
       ],
       "stars": 103,
-      "stars_per_day": 51.3,
+      "stars_per_day": 51.1,
       "created_at": "2026-12-18T20:22:18Z",
       "viral": true,
       "qr": "OskarGroth__ZeroKit.svg"
@@ -1164,8 +1164,8 @@
         "self-hosted",
         "trading-bot"
       ],
-      "stars": 54,
-      "stars_per_day": 50.3,
+      "stars": 55,
+      "stars_per_day": 50.8,
       "created_at": "2026-12-19T18:49:12Z",
       "viral": true,
       "qr": "Naton1__printer.svg"
@@ -1188,7 +1188,7 @@
         "security"
       ],
       "stars": 158,
-      "stars_per_day": 46.4,
+      "stars_per_day": 46.3,
       "created_at": "2026-12-17T10:51:39Z",
       "viral": true,
       "qr": "manifold-security__chicane.svg"
@@ -1223,8 +1223,8 @@
         "typescript",
         "webgpu"
       ],
-      "stars": 45,
-      "stars_per_day": 45,
+      "stars": 46,
+      "stars_per_day": 46,
       "created_at": "2026-12-20T08:08:25Z",
       "viral": true,
       "qr": "zhu-j-faceonlive__diffusers.js.svg"
@@ -1308,7 +1308,7 @@
         "retrieval",
         "sqlite"
       ],
-      "stars": 971,
+      "stars": 972,
       "stars_per_day": 40.8,
       "created_at": "2026-11-27T01:20:32Z",
       "viral": true,
@@ -1449,7 +1449,7 @@
         "ollama"
       ],
       "stars": 360,
-      "stars_per_day": 36.1,
+      "stars_per_day": 36,
       "created_at": "2026-12-10T20:59:15Z",
       "viral": true,
       "qr": "51bodila__jailbreak-ai.svg"
@@ -1567,7 +1567,7 @@
         "metal"
       ],
       "stars": 71,
-      "stars_per_day": 35,
+      "stars_per_day": 34.9,
       "created_at": "2026-12-18T19:56:03Z",
       "viral": true,
       "qr": "actual-computer__actual-cpp.svg"
@@ -1620,7 +1620,7 @@
         "vision-language-model"
       ],
       "stars": 167,
-      "stars_per_day": 33.9,
+      "stars_per_day": 33.8,
       "created_at": "2026-12-15T22:21:09Z",
       "viral": true,
       "qr": "TianyuCodings__NanoSkydive.svg"
@@ -1645,7 +1645,7 @@
         "world-model"
       ],
       "stars": 416,
-      "stars_per_day": 33,
+      "stars_per_day": 32.9,
       "created_at": "2026-12-08T05:36:00Z",
       "viral": true,
       "qr": "MassLab-SII__WorldAAKit.svg"
@@ -1717,7 +1717,7 @@
         "vla-model"
       ],
       "stars": 318,
-      "stars_per_day": 31.6,
+      "stars_per_day": 31.5,
       "created_at": "2026-12-10T18:44:38Z",
       "viral": true,
       "qr": "Steelman-Labs__dexter.svg"
@@ -1785,7 +1785,7 @@
         "transformers"
       ],
       "stars": 393,
-      "stars_per_day": 27.3,
+      "stars_per_day": 27.2,
       "created_at": "2026-12-06T10:39:07Z",
       "viral": true,
       "qr": "d3xvn__pawn.svg"
@@ -1847,7 +1847,7 @@
         "wpf"
       ],
       "stars": 146,
-      "stars_per_day": 25.2,
+      "stars_per_day": 25.1,
       "created_at": "2026-12-15T01:17:52Z",
       "viral": true,
       "qr": "nyxflarewave-gif__codex-switcher-tool.svg"
@@ -1883,7 +1883,7 @@
         "portable-ai"
       ],
       "stars": 226,
-      "stars_per_day": 25,
+      "stars_per_day": 24.9,
       "created_at": "2026-12-11T19:20:08Z",
       "viral": true,
       "qr": "MANMAY01-bug__local-llm-chat-ui.svg"
@@ -2060,7 +2060,7 @@
         "ifc"
       ],
       "stars": 93,
-      "stars_per_day": 21.7,
+      "stars_per_day": 21.6,
       "created_at": "2026-12-16T13:36:31Z",
       "viral": true,
       "qr": "chuongmep__bim-skills.svg"
@@ -2208,7 +2208,7 @@
         "rocm"
       ],
       "stars": 110,
-      "stars_per_day": 20.6,
+      "stars_per_day": 20.5,
       "created_at": "2026-12-15T12:15:47Z",
       "viral": true,
       "qr": "morel-ai-lab__morel-flash.svg"
@@ -2543,6 +2543,28 @@
       "qr": "dreamshiftdev__dreamshift.svg"
     },
     {
+      "full_name": "ProtectorDevastate/gated-deltanet-llm-engine",
+      "name": "gated-deltanet-llm-engine",
+      "owner": "ProtectorDevastate",
+      "avatar": "https://avatars.githubusercontent.com/u/363007786?v=4",
+      "url": "https://github.com/ProtectorDevastate/gated-deltanet-llm-engine",
+      "description": "Gated DeltaNet LLM Engine is a linear-attention sequence engine that updates a fixed recurrent state with delta-rule edits and decay gates to cut long-context compute and KV-cache cost. AI researchers and LLM engineers u",
+      "language": "C",
+      "topics": [
+        "compiled-weights",
+        "gated-deltanet",
+        "interpretability",
+        "llm",
+        "qwen",
+        "transformers"
+      ],
+      "stars": 47,
+      "stars_per_day": 15.9,
+      "created_at": "2026-12-17T21:41:02Z",
+      "viral": true,
+      "qr": "ProtectorDevastate__gated-deltanet-llm-engine.svg"
+    },
+    {
       "full_name": "X2X13211/BypassAppUI",
       "name": "BypassAppUI",
       "owner": "X2X13211",
@@ -2567,32 +2589,10 @@
         "windows"
       ],
       "stars": 35,
-      "stars_per_day": 15.9,
+      "stars_per_day": 15.8,
       "created_at": "2026-12-18T15:35:19Z",
       "viral": true,
       "qr": "X2X13211__BypassAppUI.svg"
-    },
-    {
-      "full_name": "ProtectorDevastate/gated-deltanet-llm-engine",
-      "name": "gated-deltanet-llm-engine",
-      "owner": "ProtectorDevastate",
-      "avatar": "https://avatars.githubusercontent.com/u/363007786?v=4",
-      "url": "https://github.com/ProtectorDevastate/gated-deltanet-llm-engine",
-      "description": "Gated DeltaNet LLM Engine is a linear-attention sequence engine that updates a fixed recurrent state with delta-rule edits and decay gates to cut long-context compute and KV-cache cost. AI researchers and LLM engineers u",
-      "language": "C",
-      "topics": [
-        "compiled-weights",
-        "gated-deltanet",
-        "interpretability",
-        "llm",
-        "qwen",
-        "transformers"
-      ],
-      "stars": 47,
-      "stars_per_day": 15.9,
-      "created_at": "2026-12-17T21:41:02Z",
-      "viral": true,
-      "qr": "ProtectorDevastate__gated-deltanet-llm-engine.svg"
     },
     {
       "full_name": "pihedy/laravel-cobol",
@@ -2718,40 +2718,6 @@
       "qr": "Elfonie__TypePatchLLM.svg"
     },
     {
-      "full_name": "dmoliveira/scikit-learn-in-rust",
-      "name": "scikit-learn-in-rust",
-      "owner": "dmoliveira",
-      "avatar": "https://avatars.githubusercontent.com/u/4332052?v=4",
-      "url": "https://github.com/dmoliveira/scikit-learn-in-rust",
-      "description": "Scikit-learn in Rust 🦀 | A personal, experimental machine learning project for learning by doing. Explore interactive 3D models, Rust notebooks and Python examples on GitHub Pages.",
-      "language": "Rust",
-      "topics": [
-        "algorithms",
-        "artificial-intelligence",
-        "classification",
-        "clustering",
-        "data-science",
-        "education",
-        "github-pages",
-        "lean4",
-        "machine-learning",
-        "machine-learning-education",
-        "machine-learning-library",
-        "parallel-computing",
-        "pyo3",
-        "python",
-        "regression",
-        "rust",
-        "scikit-learn",
-        "sklearn"
-      ],
-      "stars": 106,
-      "stars_per_day": 14.1,
-      "created_at": "2026-12-13T07:34:16Z",
-      "viral": false,
-      "qr": "dmoliveira__scikit-learn-in-rust.svg"
-    },
-    {
       "full_name": "banbanzhige/zeqi",
       "name": "zeqi",
       "owner": "banbanzhige",
@@ -2806,6 +2772,40 @@
       "created_at": "2026-11-23T08:48:17Z",
       "viral": false,
       "qr": "enwove__flyx.svg"
+    },
+    {
+      "full_name": "dmoliveira/scikit-learn-in-rust",
+      "name": "scikit-learn-in-rust",
+      "owner": "dmoliveira",
+      "avatar": "https://avatars.githubusercontent.com/u/4332052?v=4",
+      "url": "https://github.com/dmoliveira/scikit-learn-in-rust",
+      "description": "Scikit-learn in Rust 🦀 | A personal, experimental machine learning project for learning by doing. Explore interactive 3D models, Rust notebooks and Python examples on GitHub Pages.",
+      "language": "Rust",
+      "topics": [
+        "algorithms",
+        "artificial-intelligence",
+        "classification",
+        "clustering",
+        "data-science",
+        "education",
+        "github-pages",
+        "lean4",
+        "machine-learning",
+        "machine-learning-education",
+        "machine-learning-library",
+        "parallel-computing",
+        "pyo3",
+        "python",
+        "regression",
+        "rust",
+        "scikit-learn",
+        "sklearn"
+      ],
+      "stars": 106,
+      "stars_per_day": 14,
+      "created_at": "2026-12-13T07:34:16Z",
+      "viral": false,
+      "qr": "dmoliveira__scikit-learn-in-rust.svg"
     },
     {
       "full_name": "loootai/looot",
