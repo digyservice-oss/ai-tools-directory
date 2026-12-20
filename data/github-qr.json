@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T20:46:49.658Z",
+  "updated": "2026-12-20T20:48:57.847Z",
   "rules": {
     "topics": [
       "ai",
@@ -41,8 +41,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 35878,
-      "stars_per_day": 6119,
+      "stars": 35882,
+      "stars_per_day": 6118.1,
       "created_at": "2026-12-15T00:03:35Z",
       "viral": true,
       "qr": "walidboulanouar__freefall.svg"
@@ -67,8 +67,8 @@
         "render",
         "rendering"
       ],
-      "stars": 2299,
-      "stars_per_day": 1153.5,
+      "stars": 2301,
+      "stars_per_day": 1153.6,
       "created_at": "2026-12-18T20:56:48Z",
       "viral": true,
       "qr": "Bndrwe__bob.svg"
@@ -104,7 +104,7 @@
         "windows"
       ],
       "stars": 6550,
-      "stars_per_day": 1104,
+      "stars_per_day": 1103.7,
       "created_at": "2026-12-14T22:23:08Z",
       "viral": true,
       "qr": "saadkamal__opensky.svg"
@@ -132,8 +132,8 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 8241,
-      "stars_per_day": 809.4,
+      "stars": 8240,
+      "stars_per_day": 809.2,
       "created_at": "2026-12-10T16:25:28Z",
       "viral": true,
       "qr": "51bodila__all-uncensored-ai.svg"
@@ -158,8 +158,8 @@
         "multimodal",
         "pretraining"
       ],
-      "stars": 633,
-      "stars_per_day": 633,
+      "stars": 634,
+      "stars_per_day": 634,
       "created_at": "2026-12-19T21:14:14Z",
       "viral": true,
       "qr": "Sudhendra__pretrain-index.svg"
@@ -185,7 +185,7 @@
         "rl-environment"
       ],
       "stars": 8675,
-      "stars_per_day": 592.2,
+      "stars_per_day": 592.1,
       "created_at": "2026-12-06T05:12:35Z",
       "viral": true,
       "qr": "HKUDS__Game-Anything.svg"
@@ -318,7 +318,7 @@
         "us-stocks"
       ],
       "stars": 394,
-      "stars_per_day": 194.4,
+      "stars_per_day": 194.3,
       "created_at": "2026-12-18T20:08:34Z",
       "viral": true,
       "qr": "vunokfertoas__ai-stocks.svg"
@@ -470,7 +470,7 @@
         "windows"
       ],
       "stars": 570,
-      "stars_per_day": 102.5,
+      "stars_per_day": 102.4,
       "created_at": "2026-12-15T07:17:07Z",
       "viral": true,
       "qr": "icodehq__icode-dive.svg"
@@ -531,8 +531,8 @@
         "whisper",
         "windows"
       ],
-      "stars": 2286,
-      "stars_per_day": 101.1,
+      "stars": 2287,
+      "stars_per_day": 101.2,
       "created_at": "2026-11-28T06:10:41Z",
       "viral": true,
       "qr": "codeWithNitish01__OpenUltron.svg"
@@ -586,7 +586,7 @@
         "token-efficiency"
       ],
       "stars": 1546,
-      "stars_per_day": 95.5,
+      "stars_per_day": 95.4,
       "created_at": "2026-12-04T16:03:58Z",
       "viral": true,
       "qr": "NVlabs__nanolize.svg"
@@ -740,7 +740,7 @@
         "video-editing"
       ],
       "stars": 221,
-      "stars_per_day": 74.5,
+      "stars_per_day": 74.4,
       "created_at": "2026-12-17T21:32:42Z",
       "viral": true,
       "qr": "gmidave__ai-motion-studio.svg"
@@ -824,7 +824,7 @@
         "tui"
       ],
       "stars": 191,
-      "stars_per_day": 63.5,
+      "stars_per_day": 63.4,
       "created_at": "2026-12-17T20:32:54Z",
       "viral": true,
       "qr": "ftooling__fcode.svg"
@@ -975,7 +975,7 @@
         "zhongzhuan"
       ],
       "stars": 332,
-      "stars_per_day": 55.1,
+      "stars_per_day": 55,
       "created_at": "2026-12-14T20:02:52Z",
       "viral": true,
       "qr": "getcheap-dev__get-cheap-ai.svg"
@@ -1134,7 +1134,7 @@
         "ui"
       ],
       "stars": 103,
-      "stars_per_day": 51.1,
+      "stars_per_day": 51,
       "created_at": "2026-12-18T20:22:18Z",
       "viral": true,
       "qr": "OskarGroth__ZeroKit.svg"
@@ -1427,7 +1427,7 @@
         "youtube-transcript"
       ],
       "stars": 528,
-      "stars_per_day": 36.5,
+      "stars_per_day": 36.4,
       "created_at": "2026-12-06T09:08:40Z",
       "viral": true,
       "qr": "clipy-recorder__claude-watch-video.svg"
@@ -1513,8 +1513,8 @@
         "swift",
         "tensorfold"
       ],
-      "stars": 438,
-      "stars_per_day": 35.7,
+      "stars": 439,
+      "stars_per_day": 35.8,
       "created_at": "2026-12-08T14:10:39Z",
       "viral": true,
       "qr": "ThinkOffApp__tensorfold-iphone.svg"
@@ -1545,7 +1545,7 @@
         "us-stocks"
       ],
       "stars": 200,
-      "stars_per_day": 35.7,
+      "stars_per_day": 35.6,
       "created_at": "2026-12-15T06:09:53Z",
       "viral": true,
       "qr": "yyexee__stocks-agent.svg"
@@ -2263,26 +2263,6 @@
       "qr": "Joker-x-dev__DeftHand.svg"
     },
     {
-      "full_name": "perplexityai/perplexity",
-      "name": "perplexity",
-      "owner": "perplexityai",
-      "avatar": "https://avatars.githubusercontent.com/u/185426709?v=4",
-      "url": "https://github.com/perplexityai/perplexity",
-      "description": "Perplexity CLI: Computer in your terminal",
-      "language": null,
-      "topics": [
-        "ai",
-        "cli",
-        "developer-tools",
-        "perplexity"
-      ],
-      "stars": 75,
-      "stars_per_day": 18.8,
-      "created_at": "2026-12-16T20:48:46Z",
-      "viral": true,
-      "qr": "perplexityai__perplexity.svg"
-    },
-    {
       "full_name": "willsshan/kaze",
       "name": "kaze",
       "owner": "willsshan",
@@ -2307,6 +2287,26 @@
       "created_at": "2026-12-16T06:59:20Z",
       "viral": true,
       "qr": "willsshan__kaze.svg"
+    },
+    {
+      "full_name": "perplexityai/perplexity",
+      "name": "perplexity",
+      "owner": "perplexityai",
+      "avatar": "https://avatars.githubusercontent.com/u/185426709?v=4",
+      "url": "https://github.com/perplexityai/perplexity",
+      "description": "Perplexity CLI: Computer in your terminal",
+      "language": null,
+      "topics": [
+        "ai",
+        "cli",
+        "developer-tools",
+        "perplexity"
+      ],
+      "stars": 75,
+      "stars_per_day": 18.7,
+      "created_at": "2026-12-16T20:48:46Z",
+      "viral": true,
+      "qr": "perplexityai__perplexity.svg"
     },
     {
       "full_name": "ConnectChats/ConnectChats",
