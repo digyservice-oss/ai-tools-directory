@@ -423,6 +423,12 @@ https://tools.zapplink.in/tool/weavon/
 https://tools.zapplink.in/tool/llama-modchip/
 https://tools.zapplink.in/tool/kanzo/
 https://tools.zapplink.in/tool/ovis/
+https://tools.zapplink.in/tool/ontology-anything/
+https://tools.zapplink.in/tool/dictator-win/
+https://tools.zapplink.in/tool/songe/
+https://tools.zapplink.in/tool/dsh-game-studio/
+https://tools.zapplink.in/tool/lolping/
+https://tools.zapplink.in/tool/affectui/
 https://tools.zapplink.in/agents/
 https://tools.zapplink.in/agents/research/
 https://tools.zapplink.in/agents/leads-sales/
