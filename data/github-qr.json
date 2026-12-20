@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T20:31:18.146Z",
+  "updated": "2026-12-20T20:34:07.325Z",
   "rules": {
     "topics": [
       "ai",
@@ -41,8 +41,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 35870,
-      "stars_per_day": 6128.9,
+      "stars": 35869,
+      "stars_per_day": 6126.7,
       "created_at": "2026-12-15T00:03:35Z",
       "viral": true,
       "qr": "walidboulanouar__freefall.svg"
@@ -68,7 +68,7 @@
         "rendering"
       ],
       "stars": 2295,
-      "stars_per_day": 1157.7,
+      "stars_per_day": 1156.6,
       "created_at": "2026-12-18T20:56:48Z",
       "viral": true,
       "qr": "Bndrwe__bob.svg"
@@ -104,7 +104,7 @@
         "windows"
       ],
       "stars": 6548,
-      "stars_per_day": 1105.6,
+      "stars_per_day": 1105.3,
       "created_at": "2026-12-14T22:23:08Z",
       "viral": true,
       "qr": "saadkamal__opensky.svg"
@@ -132,8 +132,8 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 8240,
-      "stars_per_day": 810.2,
+      "stars": 8241,
+      "stars_per_day": 810.1,
       "created_at": "2026-12-10T16:25:28Z",
       "viral": true,
       "qr": "51bodila__all-uncensored-ai.svg"
@@ -158,8 +158,8 @@
         "multimodal",
         "pretraining"
       ],
-      "stars": 621,
-      "stars_per_day": 621,
+      "stars": 623,
+      "stars_per_day": 623,
       "created_at": "2026-12-19T21:14:14Z",
       "viral": true,
       "qr": "Sudhendra__pretrain-index.svg"
@@ -287,7 +287,7 @@
         "vite"
       ],
       "stars": 846,
-      "stars_per_day": 199.6,
+      "stars_per_day": 199.5,
       "created_at": "2026-12-16T14:46:24Z",
       "viral": true,
       "qr": "xuliang2024__lowb.svg"
@@ -318,7 +318,7 @@
         "us-stocks"
       ],
       "stars": 394,
-      "stars_per_day": 195.5,
+      "stars_per_day": 195.3,
       "created_at": "2026-12-18T20:08:34Z",
       "viral": true,
       "qr": "vunokfertoas__ai-stocks.svg"
@@ -348,7 +348,7 @@
         "tokens"
       ],
       "stars": 2328,
-      "stars_per_day": 187.9,
+      "stars_per_day": 187.8,
       "created_at": "2026-12-08T11:07:44Z",
       "viral": true,
       "qr": "erkamyaman__sleepytoken.svg"
@@ -380,7 +380,7 @@
         "trading-bot"
       ],
       "stars": 1209,
-      "stars_per_day": 135,
+      "stars_per_day": 134.9,
       "created_at": "2026-12-11T21:31:11Z",
       "viral": true,
       "qr": "51bodila__awesome-chatgpt-trading.svg"
@@ -407,8 +407,8 @@
         "side-channel",
         "swift"
       ],
-      "stars": 775,
-      "stars_per_day": 116.7,
+      "stars": 776,
+      "stars_per_day": 116.8,
       "created_at": "2026-12-14T05:09:41Z",
       "viral": true,
       "qr": "ds-kimi__keytremor.svg"
@@ -434,7 +434,7 @@
         "web-design"
       ],
       "stars": 225,
-      "stars_per_day": 103.2,
+      "stars_per_day": 103.1,
       "created_at": "2026-12-18T16:12:44Z",
       "viral": true,
       "qr": "DanteboIz420__immersive-section-skill.svg"
@@ -470,7 +470,7 @@
         "windows"
       ],
       "stars": 570,
-      "stars_per_day": 102.7,
+      "stars_per_day": 102.6,
       "created_at": "2026-12-15T07:17:07Z",
       "viral": true,
       "qr": "icodehq__icode-dive.svg"
@@ -586,7 +586,7 @@
         "token-efficiency"
       ],
       "stars": 1545,
-      "stars_per_day": 95.5,
+      "stars_per_day": 95.4,
       "created_at": "2026-12-04T16:03:58Z",
       "viral": true,
       "qr": "NVlabs__nanolize.svg"
@@ -620,7 +620,7 @@
         "windows"
       ],
       "stars": 469,
-      "stars_per_day": 83.1,
+      "stars_per_day": 83,
       "created_at": "2026-12-15T05:01:15Z",
       "viral": true,
       "qr": "Valen-Team__open-skydive.svg"
@@ -773,8 +773,8 @@
         "retry-policy",
         "system-prompt"
       ],
-      "stars": 685,
-      "stars_per_day": 65.2,
+      "stars": 686,
+      "stars_per_day": 65.3,
       "created_at": "2026-12-10T08:32:12Z",
       "viral": true,
       "qr": "hg552__magpie-armor.svg"
@@ -824,7 +824,7 @@
         "tui"
       ],
       "stars": 191,
-      "stars_per_day": 63.7,
+      "stars_per_day": 63.6,
       "created_at": "2026-12-17T20:32:54Z",
       "viral": true,
       "qr": "ftooling__fcode.svg"
@@ -859,8 +859,8 @@
         "wasm",
         "webassembly"
       ],
-      "stars": 60,
-      "stars_per_day": 60,
+      "stars": 61,
+      "stars_per_day": 61,
       "created_at": "2026-12-20T07:33:18Z",
       "viral": true,
       "qr": "zhu-j-faceonlive__Chotu-TTS.svg"
@@ -975,7 +975,7 @@
         "zhongzhuan"
       ],
       "stars": 332,
-      "stars_per_day": 55.2,
+      "stars_per_day": 55.1,
       "created_at": "2026-12-14T20:02:52Z",
       "viral": true,
       "qr": "getcheap-dev__get-cheap-ai.svg"
@@ -1165,7 +1165,7 @@
         "trading-bot"
       ],
       "stars": 54,
-      "stars_per_day": 50.4,
+      "stars_per_day": 50.3,
       "created_at": "2026-12-19T18:49:12Z",
       "viral": true,
       "qr": "Naton1__printer.svg"
@@ -1485,7 +1485,7 @@
         "system-design-interview"
       ],
       "stars": 345,
-      "stars_per_day": 36.1,
+      "stars_per_day": 36,
       "created_at": "2026-12-11T06:53:10Z",
       "viral": true,
       "qr": "priyankavergadia__fde-cookbook.svg"
@@ -1567,7 +1567,7 @@
         "metal"
       ],
       "stars": 71,
-      "stars_per_day": 35.1,
+      "stars_per_day": 35,
       "created_at": "2026-12-18T19:56:03Z",
       "viral": true,
       "qr": "actual-computer__actual-cpp.svg"
@@ -1644,8 +1644,8 @@
         "vision-language-model",
         "world-model"
       ],
-      "stars": 415,
-      "stars_per_day": 32.9,
+      "stars": 416,
+      "stars_per_day": 33,
       "created_at": "2026-12-08T05:36:00Z",
       "viral": true,
       "qr": "MassLab-SII__WorldAAKit.svg"
@@ -1698,7 +1698,7 @@
         "prompts"
       ],
       "stars": 236,
-      "stars_per_day": 31.9,
+      "stars_per_day": 31.8,
       "created_at": "2026-12-13T10:42:20Z",
       "viral": true,
       "qr": "momozi1996__awesome-gpt-6.3-astra-games.svg"
@@ -1764,7 +1764,7 @@
         "windows"
       ],
       "stars": 104,
-      "stars_per_day": 30.9,
+      "stars_per_day": 30.8,
       "created_at": "2026-12-17T11:38:52Z",
       "viral": true,
       "qr": "jaredfreellm__ai-key-checker.svg"
@@ -1968,7 +1968,7 @@
         "tensors"
       ],
       "stars": 131,
-      "stars_per_day": 23.2,
+      "stars_per_day": 23.1,
       "created_at": "2026-12-15T04:44:22Z",
       "viral": true,
       "qr": "kyegomez__Open-Neon.svg"
@@ -2189,7 +2189,7 @@
         "windows"
       ],
       "stars": 116,
-      "stars_per_day": 20.9,
+      "stars_per_day": 20.8,
       "created_at": "2026-12-15T07:01:21Z",
       "viral": true,
       "qr": "Abhishek764__opensky.svg"
@@ -2329,7 +2329,7 @@
         "whatsapp"
       ],
       "stars": 332,
-      "stars_per_day": 18.8,
+      "stars_per_day": 18.7,
       "created_at": "2026-12-03T03:36:27Z",
       "viral": true,
       "qr": "ConnectChats__ConnectChats.svg"
