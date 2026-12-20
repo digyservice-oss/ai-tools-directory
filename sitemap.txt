@@ -417,6 +417,12 @@ https://tools.zapplink.in/tool/sheprd/
 https://tools.zapplink.in/tool/agent-memory/
 https://tools.zapplink.in/tool/mailcheap/
 https://tools.zapplink.in/tool/reverse-engineer-marketing/
+https://tools.zapplink.in/tool/earshot/
+https://tools.zapplink.in/tool/nanolize/
+https://tools.zapplink.in/tool/weavon/
+https://tools.zapplink.in/tool/llama-modchip/
+https://tools.zapplink.in/tool/kanzo/
+https://tools.zapplink.in/tool/ovis/
 https://tools.zapplink.in/agents/
 https://tools.zapplink.in/agents/research/
 https://tools.zapplink.in/agents/leads-sales/
