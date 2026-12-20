@@ -148,12 +148,13 @@ hr{border:0;border-top:1px solid var(--line);margin:14px 0}
    <li>Never opens the links you check</li>
    <li>Everything you save stays in this browser</li>
   </ul>
+  <p>7 days free, then ₹499 a year.</p>
  </aside>
 
  <div class="app">
   <header class="top">
    <div class="logo"><svg viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6fb5"/><stop offset="1" stop-color="#8a2be2"/></linearGradient></defs><path d="M20 3l14 5v10c0 9-6 16-14 19C12 34 6 27 6 18V8z" fill="url(#lg1)"/><path d="M11 20c2.5-4 5.5-6 9-6s6.5 2 9 6c-2.5 4-5.5 6-9 6s-6.5-2-9-6z" fill="#0f1b33"/><circle cx="20" cy="20" r="3.4" fill="#fff"/></svg>PAN Watch</div>
-   <span class="pill ok">On-device</span>
+   <a class="pill ok" id="planPill" href="#license" style="text-decoration:none">On-device</a>
   </header>
 
   <main id="main">
@@ -168,6 +169,8 @@ hr{border:0;border-top:1px solid var(--line);margin:14px 0}
      <div class="gauge" id="homeGauge"></div>
     </div>
    </div>
+
+   <div class="card" id="planCard"></div>
 
    <div class="card">
     <h2>Activity and alerts</h2>
@@ -368,6 +371,28 @@ hr{border:0;border-top:1px solid var(--line);margin:14px 0}
     <p class="small" style="margin-top:8px">Never share an OTP, PIN or password, even with someone who says they are from the police or your bank.</p>
    </div>
   </section>
+
+  <!-- LICENSE -->
+  <section class="view" id="v-license">
+   <h1>Your plan</h1>
+   <p class="sub">7 days free from your first use, then ₹499 a year. Report and track fraud, the 1930 helpline and the safety checklist stay free for everyone.</p>
+   <div class="card hl" id="licStatus"></div>
+   <div class="card">
+    <h2>Get a yearly license</h2>
+    <div class="row" style="align-items:baseline"><b style="font-size:32px">₹499</b><span class="sub">per year</span></div>
+    <label for="licName">Your name (optional)</label>
+    <input type="text" id="licName" autocomplete="name" placeholder="So the license is made in your name">
+    <a class="btn full" id="licWa" target="_blank" rel="noopener" href="#">Get license on WhatsApp</a>
+    <p class="small" style="margin-top:8px">WhatsApp opens with a message ready to send to 98918 73390. You decide whether to send it. After payment you get a license code on WhatsApp.</p>
+   </div>
+   <div class="card">
+    <h2>Activate your license</h2>
+    <label for="licCode">License code</label>
+    <textarea id="licCode" placeholder="Paste the code you received" style="min-height:80px" autocomplete="off" spellcheck="false"></textarea>
+    <button class="btn full" type="button" id="btnLic">Activate license</button>
+    <div class="result" id="licRes"></div>
+   </div>
+  </section>
   </main>
 
   <nav class="tabs" aria-label="Sections">
@@ -392,6 +417,8 @@ try{const d=JSON.parse(localStorage.getItem(KEY)||'null');if(d)S=Object.assign(S
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const toast=t=>{const el=$('toast');el.textContent=t;el.classList.add('on');setTimeout(()=>el.classList.remove('on'),1800)};
 const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const addDays=(iso,n)=>{const [y,m,d]=iso.split('-').map(Number),t=new Date(y,m-1,d+n);return t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0')};
+const daysBetween=(a,b)=>{const p=x=>{const [y,m,d]=x.split('-').map(Number);return new Date(y,m-1,d)};return Math.round((p(b)-p(a))/864e5)};
 const fmtDate=s=>{if(!s)return'';const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'})};
 
 const IC={
@@ -424,6 +451,48 @@ function guard(inp,box){
  if(f.length){b.textContent='Please remove '+f.join(', ')+'. PAN Watch never needs it, and it won\'t be saved.';b.classList.add('on');return false}
  b.classList.remove('on');return true;
 }
+
+/* ---------- PLAN: 7-day trial, then yearly license ---------- */
+const LIC={PRICE:499,DAYS:7,WA:'919891873390',PUB:{"x":"JLGRL9KVqMfoRACr_KaP1JUUK1y0fcIXL47wMAwb2OE","y":"M6ebJBq_wgu9LaiyTBEgnmm1ZkOccx2Y-Z9QeiGJBDk"}};
+const lsGet=k=>{try{return localStorage.getItem(k)}catch(e){return null}},lsSet=(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}};
+let first=lsGet('pw-first');if(!first){first=today();lsSet('pw-first',first)}
+let PLAN={plan:'trial',until:addDays(first,LIC.DAYS),name:''};
+const b64=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/').padEnd(Math.ceil(s.length/4)*4,'=')),c=>c.charCodeAt(0));
+let keyP=null;
+async function checkCode(code){
+ try{
+  code=String(code||'').replace(/\s+/g,'');const [p,sg]=code.split('.');if(!p||!sg)return{ok:false,why:'The code is incomplete. Paste the whole code.'};
+  keyP=keyP||crypto.subtle.importKey('jwk',{kty:'EC',crv:'P-256',x:LIC.PUB.x,y:LIC.PUB.y,ext:true},{name:'ECDSA',namedCurve:'P-256'},false,['verify']);
+  const good=await crypto.subtle.verify({name:'ECDSA',hash:'SHA-256'},await keyP,b64(sg),b64(p));
+  if(!good)return{ok:false,why:'This license code is not valid.'};
+  const d=JSON.parse(new TextDecoder().decode(b64(p)));
+  if(d.a!=='panwatch'||!/^\d{4}-\d{2}-\d{2}$/.test(d.u||''))return{ok:false,why:'This code is not for PAN Watch.'};
+  return{ok:true,name:d.n||'',until:d.u,code};
+ }catch(e){return{ok:false,why:'This license code is not valid.'}}
+}
+const active=()=>today()<=PLAN.until;
+const left=()=>daysBetween(today(),PLAN.until);
+function lockedHTML(){return verdictHTML('warn',PLAN.plan==='trial'?'Your free trial has ended':'Your license has ended','It ended on '+fmtDate(PLAN.until)+'. Get a yearly license for ₹499 to keep using the checks.')+'<a class="btn full" href="#license">Get a license</a>'}
+function gate(id){if(active())return false;$(id).innerHTML=lockedHTML();return true}
+function renderPlan(){
+ const on=active(),l=left(),pill=$('planPill');
+ const label=PLAN.plan==='trial'?(on?'Trial · '+(l===0?'last day':l+' day'+(l>1?'s':'')+' left'):'Trial ended'):(on?'Licensed':'License ended');
+ pill.textContent=label;pill.className='pill '+(on?(PLAN.plan==='trial'&&l<=2?'warn':'ok'):'bad');
+ const line=PLAN.plan==='trial'?(on?'Free trial until '+fmtDate(PLAN.until)+'. Then ₹499 a year.':'Your free trial ended on '+fmtDate(PLAN.until)+'. Checks are paused until you get a license.'):(on?'Yearly license until '+fmtDate(PLAN.until)+(PLAN.name?' · '+PLAN.name:'')+'.':'Your license ended on '+fmtDate(PLAN.until)+'. Renew to keep using the checks.');
+ $('planCard').innerHTML=`<div class="row"><h2 style="margin:0">${PLAN.plan==='trial'?'Free trial':'Yearly license'}</h2><span class="pill ${on?'ok':'bad'}">${esc(label)}</span></div><p class="sub" style="margin:8px 0 0">${esc(line)}</p>`+(PLAN.plan==='trial'||!on||l<=30?'<a class="btn ghost sm" style="margin-top:10px" href="#license">'+(PLAN.plan==='trial'?'Get a license':'Renew license')+'</a>':'');
+ $('licStatus').innerHTML=`<h2>${PLAN.plan==='trial'?'Free trial':'Yearly license'}</h2><p class="sub" style="margin:0">${esc(line)}</p>`;
+ updWa();
+}
+function updWa(){const n=$('licName').value.trim();$('licWa').href='https://wa.me/'+LIC.WA+'?text='+encodeURIComponent('Hello, I would like to buy the PAN Watch yearly license (₹499).'+(n?' Name: '+n:''))}
+$('licName').oninput=updWa;
+$('btnLic').onclick=async()=>{
+ const r=await checkCode($('licCode').value);
+ if(!r.ok){$('licRes').innerHTML=verdictHTML('bad','Not activated',r.why);return}
+ if(r.until<today()){$('licRes').innerHTML=verdictHTML('bad','This license has ended','It was valid until '+fmtDate(r.until)+'. Ask for a renewal code.');return}
+ lsSet('pw-license',r.code);PLAN={plan:'yearly',until:r.until,name:r.name};$('licCode').value='';
+ $('licRes').innerHTML=verdictHTML('ok','License activated','Valid until '+fmtDate(r.until)+'.');renderPlan();
+};
+(async()=>{const c=lsGet('pw-license');if(c){const r=await checkCode(c);if(r.ok)PLAN={plan:'yearly',until:r.until,name:r.name}}renderPlan()})();
 
 /* ---------- LINK CHECK ---------- */
 const SHORT=['bit.ly','tinyurl.com','t.co','goo.gl','is.gd','cutt.ly','rb.gy','shorturl.at','t.ly','ow.ly','tiny.cc','s.id','rebrand.ly','bitly.ws'];
@@ -465,6 +534,7 @@ function urlVerdict(r){
  return [L,L==='bad'?'High risk link':L==='warn'?'Be careful':minor?'Low risk':'No warning signs found',L==='bad'?"Don't open it or enter any details.":L==='warn'?'Open only if you trust the sender, and never enter OTP or PIN.':minor?'A small warning sign. Open only if you trust the sender.':'This is not a guarantee. Still never share OTP or PIN.'];
 }
 $('btnUrl').onclick=()=>{
+ if(gate('urlRes'))return;
  const r=checkUrl($('url').value);if(!r){$('urlRes').innerHTML='<p class="empty">Paste a link first.</p>';return}
  const [L,t,x]=urlVerdict(r);
  $('urlRes').innerHTML=verdictHTML(L,t,x)+flagsHTML(r.fl)+`<p class="small" style="margin-top:8px">Risk ${r.score}/100 for ${esc(r.host)}</p>`;
@@ -489,6 +559,7 @@ const MRULES=[
  [/(dear customer|dear user|dear sir\/madam)/i,'warn','Generic greeting. Your bank knows your name.']
 ];
 $('btnMsg').onclick=()=>{
+ if(gate('msgRes'))return;
  const t=$('msg').value.trim();if(!t){$('msgRes').innerHTML='<p class="empty">Paste a message first.</p>';return}
  const fl=[];let sc=0;
  MRULES.forEach(([re,l,txt])=>{if(re.test(t)){fl.push({l,t:txt});sc+=l==='bad'?30:12}});
@@ -520,6 +591,7 @@ $('qs').onclick=e=>{const b=e.target.closest('button[data-q]');if(!b)return;ans[
 $('perms').innerHTML=PERMS.map(([k,n])=>`<button type="button" data-p="${k}" aria-pressed="false">${n}</button>`).join('');
 $('perms').onclick=e=>{const b=e.target.closest('button[data-p]');if(!b)return;per[b.dataset.p]=!per[b.dataset.p];b.setAttribute('aria-pressed',!!per[b.dataset.p])};
 $('btnApp').onclick=()=>{
+ if(gate('appRes'))return;
  const fl=[];let risk=0,maxr=0;
  const raw=$('appUrl').value.trim();
  if(raw){let u;try{u=new URL(/^\w+:\/\//.test(raw)?raw:'https://'+raw)}catch(e){}
@@ -561,6 +633,7 @@ function classify(n){
  return{type:'odd',d,t:'Unusual number format. It may be spoofed.'};
 }
 $('btnNum').onclick=()=>{
+ if(gate('numRes'))return;
  const c=classify($('num').value);if(!c){$('numRes').innerHTML='<p class="empty">Enter a number first.</p>';return}
  const who=$('who').value,fl=[{l:'warn',t:c.t}];let L='warn';
  const known=S.reported.find(r=>r.n===c.d);
@@ -597,6 +670,7 @@ $('repList').onclick=e=>{const b=e.target.closest('[data-del]');if(!b)return;S.r
 /* ---------- CREDIT ---------- */
 const parseAl=t=>{const l=t.split(/\n|,/).map(x=>x.trim().toUpperCase()).filter(Boolean);return l.length===1&&l[0]==='NONE'?[]:l.filter(x=>x!=='NONE')};
 $('btnCr').onclick=()=>{
+ if(gate('crRes'))return;
  const g1=guard($('crOld'),'crOldW'),g2=guard($('crNew'),'crNewW');if(!g1||!g2){$('crRes').innerHTML='';return}
  if(!$('crOld').value.trim()||!$('crNew').value.trim()){$('crRes').innerHTML='<p class="empty">Fill in both reports. Write NONE if one is empty.</p>';return}
  const a=new Set(parseAl($('crOld').value)),b=new Set(parseAl($('crNew').value));
@@ -661,7 +735,7 @@ function renderHome(){
 $('checklist').onchange=e=>{const k=e.target.dataset.k;if(k){S.chk[k]=e.target.checked;save();renderHome()}};
 
 /* ---------- ROUTER ---------- */
-const VIEWS=['home','scan','apps','calls','credit','report'];
+const VIEWS=['home','scan','apps','calls','credit','report','license'];
 function route(){const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):'home';
  VIEWS.forEach(x=>$('v-'+x).classList.toggle('on',x===v));
  document.querySelectorAll('nav.tabs a').forEach(a=>a.toggleAttribute('aria-current',a.dataset.v===v)&&a.setAttribute('aria-current','page'));
