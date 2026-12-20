@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T20:51:14.708Z",
+  "updated": "2026-12-20T21:14:28.717Z",
   "rules": {
     "topics": [
       "ai",
@@ -41,8 +41,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 35883,
-      "stars_per_day": 6116.7,
+      "stars": 35912,
+      "stars_per_day": 6104.8,
       "created_at": "2026-12-15T00:03:35Z",
       "viral": true,
       "qr": "walidboulanouar__freefall.svg"
@@ -67,8 +67,8 @@
         "render",
         "rendering"
       ],
-      "stars": 2301,
-      "stars_per_day": 1152.7,
+      "stars": 2310,
+      "stars_per_day": 1148,
       "created_at": "2026-12-18T20:56:48Z",
       "viral": true,
       "qr": "Bndrwe__bob.svg"
@@ -103,8 +103,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 6550,
-      "stars_per_day": 1103.4,
+      "stars": 6554,
+      "stars_per_day": 1101.1,
       "created_at": "2026-12-14T22:23:08Z",
       "viral": true,
       "qr": "saadkamal__opensky.svg"
@@ -132,8 +132,8 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 8240,
-      "stars_per_day": 809.1,
+      "stars": 8241,
+      "stars_per_day": 807.9,
       "created_at": "2026-12-10T16:25:28Z",
       "viral": true,
       "qr": "51bodila__all-uncensored-ai.svg"
@@ -158,8 +158,8 @@
         "multimodal",
         "pretraining"
       ],
-      "stars": 636,
-      "stars_per_day": 636,
+      "stars": 652,
+      "stars_per_day": 651.9,
       "created_at": "2026-12-19T21:14:14Z",
       "viral": true,
       "qr": "Sudhendra__pretrain-index.svg"
@@ -185,7 +185,7 @@
         "rl-environment"
       ],
       "stars": 8675,
-      "stars_per_day": 592.1,
+      "stars_per_day": 591.4,
       "created_at": "2026-12-06T05:12:35Z",
       "viral": true,
       "qr": "HKUDS__Game-Anything.svg"
@@ -214,8 +214,8 @@
         "transformer",
         "x86-64"
       ],
-      "stars": 9210,
-      "stars_per_day": 360.4,
+      "stars": 9211,
+      "stars_per_day": 360.2,
       "created_at": "2026-11-25T07:28:51Z",
       "viral": true,
       "qr": "alesha-pro__llm.asm.svg"
@@ -250,8 +250,8 @@
         "workspace",
         "xlsx"
       ],
-      "stars": 3841,
-      "stars_per_day": 209.5,
+      "stars": 3843,
+      "stars_per_day": 209.4,
       "created_at": "2026-12-02T12:46:30Z",
       "viral": true,
       "qr": "mrnote-ai__MRNote.svg"
@@ -287,7 +287,7 @@
         "vite"
       ],
       "stars": 846,
-      "stars_per_day": 198.9,
+      "stars_per_day": 198.1,
       "created_at": "2026-12-16T14:46:24Z",
       "viral": true,
       "qr": "xuliang2024__lowb.svg"
@@ -318,7 +318,7 @@
         "us-stocks"
       ],
       "stars": 394,
-      "stars_per_day": 194.1,
+      "stars_per_day": 192.6,
       "created_at": "2026-12-18T20:08:34Z",
       "viral": true,
       "qr": "vunokfertoas__ai-stocks.svg"
@@ -348,7 +348,7 @@
         "tokens"
       ],
       "stars": 2329,
-      "stars_per_day": 187.7,
+      "stars_per_day": 187.5,
       "created_at": "2026-12-08T11:07:44Z",
       "viral": true,
       "qr": "erkamyaman__sleepytoken.svg"
@@ -379,8 +379,8 @@
         "trading-agents",
         "trading-bot"
       ],
-      "stars": 1209,
-      "stars_per_day": 134.7,
+      "stars": 1210,
+      "stars_per_day": 134.6,
       "created_at": "2026-12-11T21:31:11Z",
       "viral": true,
       "qr": "51bodila__awesome-chatgpt-trading.svg"
@@ -407,37 +407,40 @@
         "side-channel",
         "swift"
       ],
-      "stars": 776,
-      "stars_per_day": 116.6,
+      "stars": 777,
+      "stars_per_day": 116.5,
       "created_at": "2026-12-14T05:09:41Z",
       "viral": true,
       "qr": "ds-kimi__keytremor.svg"
     },
     {
-      "full_name": "DanteboIz420/immersive-section-skill",
-      "name": "immersive-section-skill",
-      "owner": "DanteboIz420",
-      "avatar": "https://avatars.githubusercontent.com/u/136165957?v=4",
-      "url": "https://github.com/DanteboIz420/immersive-section-skill",
-      "description": "Free skill for Claude and ChatGPT: turn one reference image and a messy idea into a 3D, scroll-driven website section. By Oversight Supply.",
-      "language": null,
+      "full_name": "gogoymh/ontology-anything",
+      "name": "ontology-anything",
+      "owner": "gogoymh",
+      "avatar": "https://avatars.githubusercontent.com/u/42461677?v=4",
+      "url": "https://github.com/gogoymh/ontology-anything",
+      "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+      "language": "Rust",
       "topics": [
-        "3d-website",
-        "agent-skills",
-        "chatgpt",
-        "claude-code",
-        "claude-skill",
-        "codex",
-        "landing-page",
-        "scroll-animation",
-        "threejs",
-        "web-design"
+        "ai-agents",
+        "entity-extraction",
+        "grpc",
+        "information-extraction",
+        "json-ld",
+        "knowledge-graph",
+        "llm",
+        "mcp",
+        "multimodal",
+        "ontology",
+        "rag",
+        "rust",
+        "yuniverse"
       ],
-      "stars": 225,
-      "stars_per_day": 102.6,
-      "created_at": "2026-12-18T16:12:44Z",
+      "stars": 1509,
+      "stars_per_day": 102.4,
+      "created_at": "2026-12-06T03:33:08Z",
       "viral": true,
-      "qr": "DanteboIz420__immersive-section-skill.svg"
+      "qr": "gogoymh__ontology-anything.svg"
     },
     {
       "full_name": "icodehq/icode-dive",
@@ -470,39 +473,36 @@
         "windows"
       ],
       "stars": 570,
-      "stars_per_day": 102.4,
+      "stars_per_day": 102.1,
       "created_at": "2026-12-15T07:17:07Z",
       "viral": true,
       "qr": "icodehq__icode-dive.svg"
     },
     {
-      "full_name": "gogoymh/ontology-anything",
-      "name": "ontology-anything",
-      "owner": "gogoymh",
-      "avatar": "https://avatars.githubusercontent.com/u/42461677?v=4",
-      "url": "https://github.com/gogoymh/ontology-anything",
-      "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
-      "language": "Rust",
+      "full_name": "DanteboIz420/immersive-section-skill",
+      "name": "immersive-section-skill",
+      "owner": "DanteboIz420",
+      "avatar": "https://avatars.githubusercontent.com/u/136165957?v=4",
+      "url": "https://github.com/DanteboIz420/immersive-section-skill",
+      "description": "Free skill for Claude and ChatGPT: turn one reference image and a messy idea into a 3D, scroll-driven website section. By Oversight Supply.",
+      "language": null,
       "topics": [
-        "ai-agents",
-        "entity-extraction",
-        "grpc",
-        "information-extraction",
-        "json-ld",
-        "knowledge-graph",
-        "llm",
-        "mcp",
-        "multimodal",
-        "ontology",
-        "rag",
-        "rust",
-        "yuniverse"
+        "3d-website",
+        "agent-skills",
+        "chatgpt",
+        "claude-code",
+        "claude-skill",
+        "codex",
+        "landing-page",
+        "scroll-animation",
+        "threejs",
+        "web-design"
       ],
-      "stars": 1496,
-      "stars_per_day": 101.6,
-      "created_at": "2026-12-06T03:33:08Z",
+      "stars": 225,
+      "stars_per_day": 101.8,
+      "created_at": "2026-12-18T16:12:44Z",
       "viral": true,
-      "qr": "gogoymh__ontology-anything.svg"
+      "qr": "DanteboIz420__immersive-section-skill.svg"
     },
     {
       "full_name": "codeWithNitish01/OpenUltron",
@@ -531,8 +531,8 @@
         "whisper",
         "windows"
       ],
-      "stars": 2287,
-      "stars_per_day": 101.1,
+      "stars": 2294,
+      "stars_per_day": 101.4,
       "created_at": "2026-11-28T06:10:41Z",
       "viral": true,
       "qr": "codeWithNitish01__OpenUltron.svg"
@@ -585,8 +585,8 @@
         "mcp",
         "token-efficiency"
       ],
-      "stars": 1546,
-      "stars_per_day": 95.4,
+      "stars": 1549,
+      "stars_per_day": 95.5,
       "created_at": "2026-12-04T16:03:58Z",
       "viral": true,
       "qr": "NVlabs__nanolize.svg"
@@ -619,8 +619,8 @@
         "voice-assistant",
         "windows"
       ],
-      "stars": 469,
-      "stars_per_day": 82.9,
+      "stars": 471,
+      "stars_per_day": 83,
       "created_at": "2026-12-15T05:01:15Z",
       "viral": true,
       "qr": "Valen-Team__open-skydive.svg"
@@ -656,7 +656,7 @@
         "windows"
       ],
       "stars": 391,
-      "stars_per_day": 79.7,
+      "stars_per_day": 79.4,
       "created_at": "2026-12-15T23:04:07Z",
       "viral": true,
       "qr": "jie-aslan7279__phoenix-fd.svg"
@@ -692,7 +692,7 @@
         "versioning"
       ],
       "stars": 1036,
-      "stars_per_day": 76.9,
+      "stars_per_day": 76.8,
       "created_at": "2026-12-07T09:34:39Z",
       "viral": true,
       "qr": "mirabase__mirabase.svg"
@@ -717,7 +717,7 @@
         "web-audio"
       ],
       "stars": 976,
-      "stars_per_day": 75.6,
+      "stars_per_day": 75.5,
       "created_at": "2026-12-07T22:52:50Z",
       "viral": true,
       "qr": "DominikScholz__walzer.svg"
@@ -739,8 +739,8 @@
         "threejs",
         "video-editing"
       ],
-      "stars": 221,
-      "stars_per_day": 74.4,
+      "stars": 224,
+      "stars_per_day": 75,
       "created_at": "2026-12-17T21:32:42Z",
       "viral": true,
       "qr": "gmidave__ai-motion-studio.svg"
@@ -773,8 +773,8 @@
         "retry-policy",
         "system-prompt"
       ],
-      "stars": 686,
-      "stars_per_day": 65.3,
+      "stars": 687,
+      "stars_per_day": 65.2,
       "created_at": "2026-12-10T08:32:12Z",
       "viral": true,
       "qr": "hg552__magpie-armor.svg"
@@ -802,32 +802,6 @@
       "created_at": "2026-11-26T23:13:51Z",
       "viral": true,
       "qr": "Gradiated__grad.svg"
-    },
-    {
-      "full_name": "ftooling/fcode",
-      "name": "fcode",
-      "owner": "ftooling",
-      "avatar": "https://avatars.githubusercontent.com/u/370099084?v=4",
-      "url": "https://github.com/ftooling/fcode",
-      "description": "Native Rust coding-agent harness — CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
-      "language": "Rust",
-      "topics": [
-        "acp",
-        "ai",
-        "coding-agent",
-        "desktop",
-        "mcp",
-        "ratatui",
-        "rust",
-        "swarm",
-        "tauri",
-        "tui"
-      ],
-      "stars": 191,
-      "stars_per_day": 63.4,
-      "created_at": "2026-12-17T20:32:54Z",
-      "viral": true,
-      "qr": "ftooling__fcode.svg"
     },
     {
       "full_name": "zhu-j-faceonlive/Chotu-TTS",
@@ -859,11 +833,37 @@
         "wasm",
         "webassembly"
       ],
-      "stars": 62,
-      "stars_per_day": 62,
+      "stars": 64,
+      "stars_per_day": 64,
       "created_at": "2026-12-20T07:33:18Z",
       "viral": true,
       "qr": "zhu-j-faceonlive__Chotu-TTS.svg"
+    },
+    {
+      "full_name": "ftooling/fcode",
+      "name": "fcode",
+      "owner": "ftooling",
+      "avatar": "https://avatars.githubusercontent.com/u/370099084?v=4",
+      "url": "https://github.com/ftooling/fcode",
+      "description": "Native Rust coding-agent harness — CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
+      "language": "Rust",
+      "topics": [
+        "acp",
+        "ai",
+        "coding-agent",
+        "desktop",
+        "mcp",
+        "ratatui",
+        "rust",
+        "swarm",
+        "tauri",
+        "tui"
+      ],
+      "stars": 191,
+      "stars_per_day": 63.1,
+      "created_at": "2026-12-17T20:32:54Z",
+      "viral": true,
+      "qr": "ftooling__fcode.svg"
     },
     {
       "full_name": "aporiafox/AI-Xue",
@@ -883,7 +883,7 @@
         "typst"
       ],
       "stars": 974,
-      "stars_per_day": 58.5,
+      "stars_per_day": 58.4,
       "created_at": "2026-12-04T04:57:01Z",
       "viral": true,
       "qr": "aporiafox__AI-Xue.svg"
@@ -911,7 +911,7 @@
         "subagents"
       ],
       "stars": 111,
-      "stars_per_day": 56.6,
+      "stars_per_day": 56.1,
       "created_at": "2026-12-18T21:47:39Z",
       "viral": true,
       "qr": "51bodila__multi-model-cheat-codes.svg"
@@ -941,7 +941,7 @@
         "zhongzhuan"
       ],
       "stars": 334,
-      "stars_per_day": 55.4,
+      "stars_per_day": 55.2,
       "created_at": "2026-12-14T20:03:02Z",
       "viral": true,
       "qr": "getcheap-dev__get-cheap-claude.svg"
@@ -975,7 +975,7 @@
         "zhongzhuan"
       ],
       "stars": 332,
-      "stars_per_day": 55,
+      "stars_per_day": 54.9,
       "created_at": "2026-12-14T20:02:52Z",
       "viral": true,
       "qr": "getcheap-dev__get-cheap-ai.svg"
@@ -1011,7 +1011,7 @@
         "us-stocks"
       ],
       "stars": 199,
-      "stars_per_day": 53.7,
+      "stars_per_day": 53.5,
       "created_at": "2026-12-17T03:59:09Z",
       "viral": true,
       "qr": "bharinosha__best-ai-stocks.svg"
@@ -1046,7 +1046,7 @@
         "windows"
       ],
       "stars": 717,
-      "stars_per_day": 53.5,
+      "stars_per_day": 53.4,
       "created_at": "2026-12-07T11:16:52Z",
       "viral": true,
       "qr": "onuncapca1973__patchmind-free-api-for-blender.svg"
@@ -1077,7 +1077,7 @@
         "systematic-trading"
       ],
       "stars": 355,
-      "stars_per_day": 53,
+      "stars_per_day": 52.9,
       "created_at": "2026-12-14T04:07:05Z",
       "viral": true,
       "qr": "Linus-Ma__CryptoPerpML.svg"
@@ -1108,7 +1108,7 @@
         "zhongzhuan"
       ],
       "stars": 319,
-      "stars_per_day": 52.9,
+      "stars_per_day": 52.7,
       "created_at": "2026-12-14T20:02:57Z",
       "viral": true,
       "qr": "getcheap-dev__get-cheap-gpt.svg"
@@ -1133,8 +1133,8 @@
         "swiftui",
         "ui"
       ],
-      "stars": 103,
-      "stars_per_day": 51,
+      "stars": 105,
+      "stars_per_day": 51.6,
       "created_at": "2026-12-18T20:22:18Z",
       "viral": true,
       "qr": "OskarGroth__ZeroKit.svg"
@@ -1164,34 +1164,11 @@
         "self-hosted",
         "trading-bot"
       ],
-      "stars": 55,
-      "stars_per_day": 50.7,
+      "stars": 56,
+      "stars_per_day": 50.9,
       "created_at": "2026-12-19T18:49:12Z",
       "viral": true,
       "qr": "Naton1__printer.svg"
-    },
-    {
-      "full_name": "manifold-security/chicane",
-      "name": "chicane",
-      "owner": "manifold-security",
-      "avatar": "https://avatars.githubusercontent.com/u/247119705?v=4",
-      "url": "https://github.com/manifold-security/chicane",
-      "description": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
-      "language": "Go",
-      "topics": [
-        "agents",
-        "deception",
-        "envoy",
-        "ext-proc",
-        "honeypot",
-        "proxy",
-        "security"
-      ],
-      "stars": 158,
-      "stars_per_day": 46.2,
-      "created_at": "2026-12-17T10:51:39Z",
-      "viral": true,
-      "qr": "manifold-security__chicane.svg"
     },
     {
       "full_name": "zhu-j-faceonlive/diffusers.js",
@@ -1223,11 +1200,34 @@
         "typescript",
         "webgpu"
       ],
-      "stars": 46,
-      "stars_per_day": 46,
+      "stars": 47,
+      "stars_per_day": 47,
       "created_at": "2026-12-20T08:08:25Z",
       "viral": true,
       "qr": "zhu-j-faceonlive__diffusers.js.svg"
+    },
+    {
+      "full_name": "manifold-security/chicane",
+      "name": "chicane",
+      "owner": "manifold-security",
+      "avatar": "https://avatars.githubusercontent.com/u/247119705?v=4",
+      "url": "https://github.com/manifold-security/chicane",
+      "description": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
+      "language": "Go",
+      "topics": [
+        "agents",
+        "deception",
+        "envoy",
+        "ext-proc",
+        "honeypot",
+        "proxy",
+        "security"
+      ],
+      "stars": 160,
+      "stars_per_day": 46.6,
+      "created_at": "2026-12-17T10:51:39Z",
+      "viral": true,
+      "qr": "manifold-security__chicane.svg"
     },
     {
       "full_name": "sous-labs/songe",
@@ -1247,7 +1247,7 @@
         "mlx"
       ],
       "stars": 1355,
-      "stars_per_day": 44.6,
+      "stars_per_day": 44.5,
       "created_at": "2026-11-20T11:01:20Z",
       "viral": true,
       "qr": "sous-labs__songe.svg"
@@ -1308,7 +1308,7 @@
         "retrieval",
         "sqlite"
       ],
-      "stars": 973,
+      "stars": 975,
       "stars_per_day": 40.9,
       "created_at": "2026-11-27T01:20:32Z",
       "viral": true,
@@ -1334,7 +1334,7 @@
         "tutorial"
       ],
       "stars": 784,
-      "stars_per_day": 40.3,
+      "stars_per_day": 40.2,
       "created_at": "2026-12-01T09:45:30Z",
       "viral": true,
       "qr": "l0K1ngg__how-to-train-your-gpt-zh.svg"
@@ -1485,7 +1485,7 @@
         "system-design-interview"
       ],
       "stars": 345,
-      "stars_per_day": 36,
+      "stars_per_day": 35.9,
       "created_at": "2026-12-11T06:53:10Z",
       "viral": true,
       "qr": "priyankavergadia__fde-cookbook.svg"
@@ -1514,7 +1514,7 @@
         "tensorfold"
       ],
       "stars": 439,
-      "stars_per_day": 35.8,
+      "stars_per_day": 35.7,
       "created_at": "2026-12-08T14:10:39Z",
       "viral": true,
       "qr": "ThinkOffApp__tensorfold-iphone.svg"
@@ -1545,7 +1545,7 @@
         "us-stocks"
       ],
       "stars": 200,
-      "stars_per_day": 35.6,
+      "stars_per_day": 35.5,
       "created_at": "2026-12-15T06:09:53Z",
       "viral": true,
       "qr": "yyexee__stocks-agent.svg"
@@ -1597,7 +1597,7 @@
         "metal"
       ],
       "stars": 71,
-      "stars_per_day": 34.8,
+      "stars_per_day": 34.6,
       "created_at": "2026-12-18T19:56:03Z",
       "viral": true,
       "qr": "actual-computer__actual-cpp.svg"
@@ -1620,7 +1620,7 @@
         "vision-language-model"
       ],
       "stars": 167,
-      "stars_per_day": 33.8,
+      "stars_per_day": 33.7,
       "created_at": "2026-12-15T22:21:09Z",
       "viral": true,
       "qr": "TianyuCodings__NanoSkydive.svg"
@@ -1644,8 +1644,8 @@
         "vision-language-model",
         "world-model"
       ],
-      "stars": 416,
-      "stars_per_day": 32.9,
+      "stars": 417,
+      "stars_per_day": 33,
       "created_at": "2026-12-08T05:36:00Z",
       "viral": true,
       "qr": "MassLab-SII__WorldAAKit.svg"
@@ -1698,7 +1698,7 @@
         "prompts"
       ],
       "stars": 236,
-      "stars_per_day": 31.8,
+      "stars_per_day": 31.7,
       "created_at": "2026-12-13T10:42:20Z",
       "viral": true,
       "qr": "momozi1996__awesome-gpt-6.3-astra-games.svg"
@@ -1739,7 +1739,7 @@
         "swift"
       ],
       "stars": 172,
-      "stars_per_day": 31,
+      "stars_per_day": 30.9,
       "created_at": "2026-12-15T07:32:54Z",
       "viral": true,
       "qr": "kendrekaran__glide.svg"
@@ -1764,7 +1764,7 @@
         "windows"
       ],
       "stars": 104,
-      "stars_per_day": 30.7,
+      "stars_per_day": 30.6,
       "created_at": "2026-12-17T11:38:52Z",
       "viral": true,
       "qr": "jaredfreellm__ai-key-checker.svg"
@@ -1847,7 +1847,7 @@
         "wpf"
       ],
       "stars": 146,
-      "stars_per_day": 25.1,
+      "stars_per_day": 25,
       "created_at": "2026-12-15T01:17:52Z",
       "viral": true,
       "qr": "nyxflarewave-gif__codex-switcher-tool.svg"
@@ -1909,7 +1909,7 @@
         "uncensored-llm"
       ],
       "stars": 537,
-      "stars_per_day": 24.5,
+      "stars_per_day": 24.4,
       "created_at": "2026-11-28T22:02:02Z",
       "viral": true,
       "qr": "Oathbreaker-AI__oathburn.svg"
@@ -1968,7 +1968,7 @@
         "tensors"
       ],
       "stars": 131,
-      "stars_per_day": 23.1,
+      "stars_per_day": 23,
       "created_at": "2026-12-15T04:44:22Z",
       "viral": true,
       "qr": "kyegomez__Open-Neon.svg"
@@ -2003,7 +2003,7 @@
         "sora-video-ai"
       ],
       "stars": 223,
-      "stars_per_day": 22.2,
+      "stars_per_day": 22.1,
       "created_at": "2026-12-10T19:21:35Z",
       "viral": true,
       "qr": "mk456359k-ctrl__sora-ai-jailbreak.svg"
@@ -2060,7 +2060,7 @@
         "ifc"
       ],
       "stars": 93,
-      "stars_per_day": 21.6,
+      "stars_per_day": 21.5,
       "created_at": "2026-12-16T13:36:31Z",
       "viral": true,
       "qr": "chuongmep__bim-skills.svg"
@@ -2092,7 +2092,7 @@
         "uncensored"
       ],
       "stars": 200,
-      "stars_per_day": 21.6,
+      "stars_per_day": 21.5,
       "created_at": "2026-12-11T14:26:29Z",
       "viral": true,
       "qr": "Carm1ne6__jailbreak-every-ai.svg"
@@ -2164,7 +2164,7 @@
         "windows"
       ],
       "stars": 93,
-      "stars_per_day": 21.2,
+      "stars_per_day": 21.1,
       "created_at": "2026-12-16T11:29:10Z",
       "viral": true,
       "qr": "elreco__opendive.svg"
@@ -2189,7 +2189,7 @@
         "windows"
       ],
       "stars": 116,
-      "stars_per_day": 20.8,
+      "stars_per_day": 20.7,
       "created_at": "2026-12-15T07:01:21Z",
       "viral": true,
       "qr": "Abhishek764__opensky.svg"
@@ -2263,6 +2263,26 @@
       "qr": "Joker-x-dev__DeftHand.svg"
     },
     {
+      "full_name": "perplexityai/perplexity",
+      "name": "perplexity",
+      "owner": "perplexityai",
+      "avatar": "https://avatars.githubusercontent.com/u/185426709?v=4",
+      "url": "https://github.com/perplexityai/perplexity",
+      "description": "Perplexity CLI: Computer in your terminal",
+      "language": null,
+      "topics": [
+        "ai",
+        "cli",
+        "developer-tools",
+        "perplexity"
+      ],
+      "stars": 75,
+      "stars_per_day": 18.7,
+      "created_at": "2026-12-16T20:48:46Z",
+      "viral": true,
+      "qr": "perplexityai__perplexity.svg"
+    },
+    {
       "full_name": "willsshan/kaze",
       "name": "kaze",
       "owner": "willsshan",
@@ -2283,30 +2303,10 @@
         "typescript"
       ],
       "stars": 86,
-      "stars_per_day": 18.8,
+      "stars_per_day": 18.7,
       "created_at": "2026-12-16T06:59:20Z",
       "viral": true,
       "qr": "willsshan__kaze.svg"
-    },
-    {
-      "full_name": "perplexityai/perplexity",
-      "name": "perplexity",
-      "owner": "perplexityai",
-      "avatar": "https://avatars.githubusercontent.com/u/185426709?v=4",
-      "url": "https://github.com/perplexityai/perplexity",
-      "description": "Perplexity CLI: Computer in your terminal",
-      "language": null,
-      "topics": [
-        "ai",
-        "cli",
-        "developer-tools",
-        "perplexity"
-      ],
-      "stars": 75,
-      "stars_per_day": 18.7,
-      "created_at": "2026-12-16T20:48:46Z",
-      "viral": true,
-      "qr": "perplexityai__perplexity.svg"
     },
     {
       "full_name": "ConnectChats/ConnectChats",
@@ -2335,30 +2335,6 @@
       "qr": "ConnectChats__ConnectChats.svg"
     },
     {
-      "full_name": "PallavAg/skydive-mac-cli",
-      "name": "skydive-mac-cli",
-      "owner": "PallavAg",
-      "avatar": "https://avatars.githubusercontent.com/u/40081309?v=4",
-      "url": "https://github.com/PallavAg/skydive-mac-cli",
-      "description": "Run ChatGPT Skydive from your terminal or AI agent. Native macOS CLI, JSON replies, portable agent skill.",
-      "language": "Swift",
-      "topics": [
-        "agent-skills",
-        "automation",
-        "chatgpt",
-        "cli",
-        "computer-use",
-        "macos",
-        "skydive",
-        "swift"
-      ],
-      "stars": 82,
-      "stars_per_day": 18,
-      "created_at": "2026-12-16T07:20:36Z",
-      "viral": true,
-      "qr": "PallavAg__skydive-mac-cli.svg"
-    },
-    {
       "full_name": "genalyu/office-cursor",
       "name": "office-cursor",
       "owner": "genalyu",
@@ -2381,6 +2357,30 @@
       "created_at": "2026-11-21T05:26:13Z",
       "viral": true,
       "qr": "genalyu__office-cursor.svg"
+    },
+    {
+      "full_name": "PallavAg/skydive-mac-cli",
+      "name": "skydive-mac-cli",
+      "owner": "PallavAg",
+      "avatar": "https://avatars.githubusercontent.com/u/40081309?v=4",
+      "url": "https://github.com/PallavAg/skydive-mac-cli",
+      "description": "Run ChatGPT Skydive from your terminal or AI agent. Native macOS CLI, JSON replies, portable agent skill.",
+      "language": "Swift",
+      "topics": [
+        "agent-skills",
+        "automation",
+        "chatgpt",
+        "cli",
+        "computer-use",
+        "macos",
+        "skydive",
+        "swift"
+      ],
+      "stars": 82,
+      "stars_per_day": 17.9,
+      "created_at": "2026-12-16T07:20:36Z",
+      "viral": true,
+      "qr": "PallavAg__skydive-mac-cli.svg"
     },
     {
       "full_name": "ferdousmikdad/Mikuda",
@@ -2412,8 +2412,8 @@
         "whisper",
         "windows"
       ],
-      "stars": 53,
-      "stars_per_day": 17,
+      "stars": 54,
+      "stars_per_day": 17.2,
       "created_at": "2026-12-17T17:55:02Z",
       "viral": true,
       "qr": "ferdousmikdad__Mikuda.svg"
@@ -2478,7 +2478,7 @@
         "typescript"
       ],
       "stars": 83,
-      "stars_per_day": 16.5,
+      "stars_per_day": 16.4,
       "created_at": "2026-12-15T19:48:37Z",
       "viral": true,
       "qr": "AutonomOps__OpenDevv.svg"
@@ -2543,6 +2543,28 @@
       "qr": "dreamshiftdev__dreamshift.svg"
     },
     {
+      "full_name": "ProtectorDevastate/gated-deltanet-llm-engine",
+      "name": "gated-deltanet-llm-engine",
+      "owner": "ProtectorDevastate",
+      "avatar": "https://avatars.githubusercontent.com/u/363007786?v=4",
+      "url": "https://github.com/ProtectorDevastate/gated-deltanet-llm-engine",
+      "description": "Gated DeltaNet LLM Engine is a linear-attention sequence engine that updates a fixed recurrent state with delta-rule edits and decay gates to cut long-context compute and KV-cache cost. AI researchers and LLM engineers u",
+      "language": "C",
+      "topics": [
+        "compiled-weights",
+        "gated-deltanet",
+        "interpretability",
+        "llm",
+        "qwen",
+        "transformers"
+      ],
+      "stars": 47,
+      "stars_per_day": 15.8,
+      "created_at": "2026-12-17T21:41:02Z",
+      "viral": true,
+      "qr": "ProtectorDevastate__gated-deltanet-llm-engine.svg"
+    },
+    {
       "full_name": "X2X13211/BypassAppUI",
       "name": "BypassAppUI",
       "owner": "X2X13211",
@@ -2567,32 +2589,10 @@
         "windows"
       ],
       "stars": 35,
-      "stars_per_day": 15.8,
+      "stars_per_day": 15.7,
       "created_at": "2026-12-18T15:35:19Z",
       "viral": true,
       "qr": "X2X13211__BypassAppUI.svg"
-    },
-    {
-      "full_name": "ProtectorDevastate/gated-deltanet-llm-engine",
-      "name": "gated-deltanet-llm-engine",
-      "owner": "ProtectorDevastate",
-      "avatar": "https://avatars.githubusercontent.com/u/363007786?v=4",
-      "url": "https://github.com/ProtectorDevastate/gated-deltanet-llm-engine",
-      "description": "Gated DeltaNet LLM Engine is a linear-attention sequence engine that updates a fixed recurrent state with delta-rule edits and decay gates to cut long-context compute and KV-cache cost. AI researchers and LLM engineers u",
-      "language": "C",
-      "topics": [
-        "compiled-weights",
-        "gated-deltanet",
-        "interpretability",
-        "llm",
-        "qwen",
-        "transformers"
-      ],
-      "stars": 47,
-      "stars_per_day": 15.8,
-      "created_at": "2026-12-17T21:41:02Z",
-      "viral": true,
-      "qr": "ProtectorDevastate__gated-deltanet-llm-engine.svg"
     },
     {
       "full_name": "pihedy/laravel-cobol",
@@ -2683,7 +2683,7 @@
         "system-prompts"
       ],
       "stars": 148,
-      "stars_per_day": 14.5,
+      "stars_per_day": 14.4,
       "created_at": "2026-12-10T15:14:51Z",
       "viral": false,
       "qr": "AgriciDaniel__prompting-master-brain.svg"
@@ -2716,36 +2716,6 @@
       "created_at": "2026-12-06T06:04:09Z",
       "viral": false,
       "qr": "Elfonie__TypePatchLLM.svg"
-    },
-    {
-      "full_name": "banbanzhige/zeqi",
-      "name": "zeqi",
-      "owner": "banbanzhige",
-      "avatar": "https://avatars.githubusercontent.com/u/40385892?v=4",
-      "url": "https://github.com/banbanzhige/zeqi",
-      "description": "择栖 ZeQi · 面向普通人的免费本地 AI 求职决策工作台｜聚合 Boss直聘 / 智联 / 猎聘 / 51job/央国企/外聘网，打破市场信息不对称，查真实薪资与技能需求、量化筛岗推荐、自动蹲好岗即时推送抢先机，零代码零提示词一站搞定 AI 背调、专岗简历优化、面试备战与谈薪选 Offer。",
-      "language": "Java",
-      "topics": [
-        "51job",
-        "ai",
-        "boss-zhipin",
-        "career",
-        "desktop-app",
-        "interview",
-        "job-search",
-        "liepin",
-        "llm",
-        "local-first",
-        "resume",
-        "tauri",
-        "zeqi",
-        "zhilian"
-      ],
-      "stars": 283,
-      "stars_per_day": 14,
-      "created_at": "2026-11-30T14:04:57Z",
-      "viral": false,
-      "qr": "banbanzhige__zeqi.svg"
     },
     {
       "full_name": "enwove/flyx",
@@ -2808,6 +2778,36 @@
       "qr": "dmoliveira__scikit-learn-in-rust.svg"
     },
     {
+      "full_name": "banbanzhige/zeqi",
+      "name": "zeqi",
+      "owner": "banbanzhige",
+      "avatar": "https://avatars.githubusercontent.com/u/40385892?v=4",
+      "url": "https://github.com/banbanzhige/zeqi",
+      "description": "择栖 ZeQi · 面向普通人的免费本地 AI 求职决策工作台｜聚合 Boss直聘 / 智联 / 猎聘 / 51job/央国企/外聘网，打破市场信息不对称，查真实薪资与技能需求、量化筛岗推荐、自动蹲好岗即时推送抢先机，零代码零提示词一站搞定 AI 背调、专岗简历优化、面试备战与谈薪选 Offer。",
+      "language": "Java",
+      "topics": [
+        "51job",
+        "ai",
+        "boss-zhipin",
+        "career",
+        "desktop-app",
+        "interview",
+        "job-search",
+        "liepin",
+        "llm",
+        "local-first",
+        "resume",
+        "tauri",
+        "zeqi",
+        "zhilian"
+      ],
+      "stars": 283,
+      "stars_per_day": 13.9,
+      "created_at": "2026-11-30T14:04:57Z",
+      "viral": false,
+      "qr": "banbanzhige__zeqi.svg"
+    },
+    {
       "full_name": "loootai/looot",
       "name": "looot",
       "owner": "loootai",
@@ -2826,7 +2826,7 @@
         "typescript"
       ],
       "stars": 170,
-      "stars_per_day": 13.9,
+      "stars_per_day": 13.8,
       "created_at": "2026-12-08T14:23:27Z",
       "viral": false,
       "qr": "loootai__looot.svg"
@@ -2884,7 +2884,7 @@
         "scrcpy",
         "skydive-for-phones"
       ],
-      "stars": 288,
+      "stars": 289,
       "stars_per_day": 13.6,
       "created_at": "2026-11-29T15:32:52Z",
       "viral": false,
