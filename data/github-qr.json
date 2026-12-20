@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T21:17:28.291Z",
+  "updated": "2026-12-20T21:19:47.225Z",
   "rules": {
     "topics": [
       "ai",
@@ -41,8 +41,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 35918,
-      "stars_per_day": 6103.7,
+      "stars": 35920,
+      "stars_per_day": 6102.4,
       "created_at": "2026-12-15T00:03:35Z",
       "viral": true,
       "qr": "walidboulanouar__freefall.svg"
@@ -68,7 +68,7 @@
         "rendering"
       ],
       "stars": 2311,
-      "stars_per_day": 1147.3,
+      "stars_per_day": 1146.4,
       "created_at": "2026-12-18T20:56:48Z",
       "viral": true,
       "qr": "Bndrwe__bob.svg"
@@ -103,8 +103,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 6555,
-      "stars_per_day": 1100.9,
+      "stars": 6556,
+      "stars_per_day": 1100.7,
       "created_at": "2026-12-14T22:23:08Z",
       "viral": true,
       "qr": "saadkamal__opensky.svg"
@@ -133,7 +133,7 @@
         "uncensored-ai"
       ],
       "stars": 8241,
-      "stars_per_day": 807.7,
+      "stars_per_day": 807.6,
       "created_at": "2026-12-10T16:25:28Z",
       "viral": true,
       "qr": "51bodila__all-uncensored-ai.svg"
@@ -159,7 +159,7 @@
         "pretraining"
       ],
       "stars": 660,
-      "stars_per_day": 658.5,
+      "stars_per_day": 657.5,
       "created_at": "2026-12-19T21:14:14Z",
       "viral": true,
       "qr": "Sudhendra__pretrain-index.svg"
@@ -215,7 +215,7 @@
         "x86-64"
       ],
       "stars": 9211,
-      "stars_per_day": 360.2,
+      "stars_per_day": 360.1,
       "created_at": "2026-11-25T07:28:51Z",
       "viral": true,
       "qr": "alesha-pro__llm.asm.svg"
@@ -287,7 +287,7 @@
         "vite"
       ],
       "stars": 846,
-      "stars_per_day": 198.1,
+      "stars_per_day": 198,
       "created_at": "2026-12-16T14:46:24Z",
       "viral": true,
       "qr": "xuliang2024__lowb.svg"
@@ -318,7 +318,7 @@
         "us-stocks"
       ],
       "stars": 394,
-      "stars_per_day": 192.4,
+      "stars_per_day": 192.2,
       "created_at": "2026-12-18T20:08:34Z",
       "viral": true,
       "qr": "vunokfertoas__ai-stocks.svg"
@@ -348,7 +348,7 @@
         "tokens"
       ],
       "stars": 2329,
-      "stars_per_day": 187.5,
+      "stars_per_day": 187.4,
       "created_at": "2026-12-08T11:07:44Z",
       "viral": true,
       "qr": "erkamyaman__sleepytoken.svg"
@@ -408,7 +408,7 @@
         "swift"
       ],
       "stars": 777,
-      "stars_per_day": 116.5,
+      "stars_per_day": 116.4,
       "created_at": "2026-12-14T05:09:41Z",
       "viral": true,
       "qr": "ds-kimi__keytremor.svg"
@@ -620,7 +620,7 @@
         "windows"
       ],
       "stars": 471,
-      "stars_per_day": 83,
+      "stars_per_day": 82.9,
       "created_at": "2026-12-15T05:01:15Z",
       "viral": true,
       "qr": "Valen-Team__open-skydive.svg"
@@ -656,7 +656,7 @@
         "windows"
       ],
       "stars": 391,
-      "stars_per_day": 79.4,
+      "stars_per_day": 79.3,
       "created_at": "2026-12-15T23:04:07Z",
       "viral": true,
       "qr": "jie-aslan7279__phoenix-fd.svg"
@@ -740,7 +740,7 @@
         "video-editing"
       ],
       "stars": 225,
-      "stars_per_day": 75.3,
+      "stars_per_day": 75.2,
       "created_at": "2026-12-17T21:32:42Z",
       "viral": true,
       "qr": "gmidave__ai-motion-studio.svg"
@@ -780,30 +780,6 @@
       "qr": "hg552__magpie-armor.svg"
     },
     {
-      "full_name": "Gradiated/grad",
-      "name": "grad",
-      "owner": "Gradiated",
-      "avatar": "https://avatars.githubusercontent.com/u/310135902?v=4",
-      "url": "https://github.com/Gradiated/grad",
-      "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
-      "language": "Python",
-      "topics": [
-        "ai",
-        "fine-tuning",
-        "llm",
-        "lora",
-        "machine-learning",
-        "mlops",
-        "post-training",
-        "training"
-      ],
-      "stars": 1535,
-      "stars_per_day": 64.2,
-      "created_at": "2026-11-26T23:13:51Z",
-      "viral": true,
-      "qr": "Gradiated__grad.svg"
-    },
-    {
       "full_name": "zhu-j-faceonlive/Chotu-TTS",
       "name": "Chotu-TTS",
       "owner": "zhu-j-faceonlive",
@@ -833,11 +809,35 @@
         "wasm",
         "webassembly"
       ],
-      "stars": 64,
-      "stars_per_day": 64,
+      "stars": 65,
+      "stars_per_day": 65,
       "created_at": "2026-12-20T07:33:18Z",
       "viral": true,
       "qr": "zhu-j-faceonlive__Chotu-TTS.svg"
+    },
+    {
+      "full_name": "Gradiated/grad",
+      "name": "grad",
+      "owner": "Gradiated",
+      "avatar": "https://avatars.githubusercontent.com/u/310135902?v=4",
+      "url": "https://github.com/Gradiated/grad",
+      "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "fine-tuning",
+        "llm",
+        "lora",
+        "machine-learning",
+        "mlops",
+        "post-training",
+        "training"
+      ],
+      "stars": 1535,
+      "stars_per_day": 64.2,
+      "created_at": "2026-11-26T23:13:51Z",
+      "viral": true,
+      "qr": "Gradiated__grad.svg"
     },
     {
       "full_name": "ftooling/fcode",
@@ -911,7 +911,7 @@
         "subagents"
       ],
       "stars": 111,
-      "stars_per_day": 56.1,
+      "stars_per_day": 56,
       "created_at": "2026-12-18T21:47:39Z",
       "viral": true,
       "qr": "51bodila__multi-model-cheat-codes.svg"
@@ -975,7 +975,7 @@
         "zhongzhuan"
       ],
       "stars": 332,
-      "stars_per_day": 54.9,
+      "stars_per_day": 54.8,
       "created_at": "2026-12-14T20:02:52Z",
       "viral": true,
       "qr": "getcheap-dev__get-cheap-ai.svg"
@@ -1077,7 +1077,7 @@
         "systematic-trading"
       ],
       "stars": 355,
-      "stars_per_day": 52.9,
+      "stars_per_day": 52.8,
       "created_at": "2026-12-14T04:07:05Z",
       "viral": true,
       "qr": "Linus-Ma__CryptoPerpML.svg"
@@ -1114,32 +1114,6 @@
       "qr": "getcheap-dev__get-cheap-gpt.svg"
     },
     {
-      "full_name": "OskarGroth/ZeroKit",
-      "name": "ZeroKit",
-      "owner": "OskarGroth",
-      "avatar": "https://avatars.githubusercontent.com/u/1417019?v=4",
-      "url": "https://github.com/OskarGroth/ZeroKit",
-      "description": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
-      "language": "Swift",
-      "topics": [
-        "accessibility",
-        "ai",
-        "appkit",
-        "ios",
-        "macos",
-        "metal",
-        "native",
-        "swift",
-        "swiftui",
-        "ui"
-      ],
-      "stars": 105,
-      "stars_per_day": 51.5,
-      "created_at": "2026-12-18T20:22:18Z",
-      "viral": true,
-      "qr": "OskarGroth__ZeroKit.svg"
-    },
-    {
       "full_name": "Naton1/printer",
       "name": "printer",
       "owner": "Naton1",
@@ -1164,11 +1138,37 @@
         "self-hosted",
         "trading-bot"
       ],
-      "stars": 56,
-      "stars_per_day": 50.8,
+      "stars": 57,
+      "stars_per_day": 51.6,
       "created_at": "2026-12-19T18:49:12Z",
       "viral": true,
       "qr": "Naton1__printer.svg"
+    },
+    {
+      "full_name": "OskarGroth/ZeroKit",
+      "name": "ZeroKit",
+      "owner": "OskarGroth",
+      "avatar": "https://avatars.githubusercontent.com/u/1417019?v=4",
+      "url": "https://github.com/OskarGroth/ZeroKit",
+      "description": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
+      "language": "Swift",
+      "topics": [
+        "accessibility",
+        "ai",
+        "appkit",
+        "ios",
+        "macos",
+        "metal",
+        "native",
+        "swift",
+        "swiftui",
+        "ui"
+      ],
+      "stars": 105,
+      "stars_per_day": 51.5,
+      "created_at": "2026-12-18T20:22:18Z",
+      "viral": true,
+      "qr": "OskarGroth__ZeroKit.svg"
     },
     {
       "full_name": "zhu-j-faceonlive/diffusers.js",
@@ -1223,8 +1223,8 @@
         "proxy",
         "security"
       ],
-      "stars": 160,
-      "stars_per_day": 46.6,
+      "stars": 161,
+      "stars_per_day": 46.9,
       "created_at": "2026-12-17T10:51:39Z",
       "viral": true,
       "qr": "manifold-security__chicane.svg"
@@ -1308,8 +1308,8 @@
         "retrieval",
         "sqlite"
       ],
-      "stars": 975,
-      "stars_per_day": 40.9,
+      "stars": 976,
+      "stars_per_day": 41,
       "created_at": "2026-11-27T01:20:32Z",
       "viral": true,
       "qr": "StanislavV01__pdfctx.svg"
@@ -1449,7 +1449,7 @@
         "ollama"
       ],
       "stars": 360,
-      "stars_per_day": 36,
+      "stars_per_day": 35.9,
       "created_at": "2026-12-10T20:59:15Z",
       "viral": true,
       "qr": "51bodila__jailbreak-ai.svg"
@@ -2263,26 +2263,6 @@
       "qr": "Joker-x-dev__DeftHand.svg"
     },
     {
-      "full_name": "perplexityai/perplexity",
-      "name": "perplexity",
-      "owner": "perplexityai",
-      "avatar": "https://avatars.githubusercontent.com/u/185426709?v=4",
-      "url": "https://github.com/perplexityai/perplexity",
-      "description": "Perplexity CLI: Computer in your terminal",
-      "language": null,
-      "topics": [
-        "ai",
-        "cli",
-        "developer-tools",
-        "perplexity"
-      ],
-      "stars": 75,
-      "stars_per_day": 18.7,
-      "created_at": "2026-12-16T20:48:46Z",
-      "viral": true,
-      "qr": "perplexityai__perplexity.svg"
-    },
-    {
       "full_name": "willsshan/kaze",
       "name": "kaze",
       "owner": "willsshan",
@@ -2333,6 +2313,26 @@
       "created_at": "2026-12-03T03:36:27Z",
       "viral": true,
       "qr": "ConnectChats__ConnectChats.svg"
+    },
+    {
+      "full_name": "perplexityai/perplexity",
+      "name": "perplexity",
+      "owner": "perplexityai",
+      "avatar": "https://avatars.githubusercontent.com/u/185426709?v=4",
+      "url": "https://github.com/perplexityai/perplexity",
+      "description": "Perplexity CLI: Computer in your terminal",
+      "language": null,
+      "topics": [
+        "ai",
+        "cli",
+        "developer-tools",
+        "perplexity"
+      ],
+      "stars": 75,
+      "stars_per_day": 18.6,
+      "created_at": "2026-12-16T20:48:46Z",
+      "viral": true,
+      "qr": "perplexityai__perplexity.svg"
     },
     {
       "full_name": "genalyu/office-cursor",
@@ -2559,7 +2559,7 @@
         "transformers"
       ],
       "stars": 47,
-      "stars_per_day": 15.8,
+      "stars_per_day": 15.7,
       "created_at": "2026-12-17T21:41:02Z",
       "viral": true,
       "qr": "ProtectorDevastate__gated-deltanet-llm-engine.svg"
