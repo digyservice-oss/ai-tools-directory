@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T21:19:47.225Z",
+  "updated": "2026-12-20T22:27:05.257Z",
   "rules": {
     "topics": [
       "ai",
@@ -41,8 +41,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 35920,
-      "stars_per_day": 6102.4,
+      "stars": 35992,
+      "stars_per_day": 6066.4,
       "created_at": "2026-12-15T00:03:35Z",
       "viral": true,
       "qr": "walidboulanouar__freefall.svg"
@@ -67,8 +67,8 @@
         "render",
         "rendering"
       ],
-      "stars": 2311,
-      "stars_per_day": 1146.4,
+      "stars": 2339,
+      "stars_per_day": 1134,
       "created_at": "2026-12-18T20:56:48Z",
       "viral": true,
       "qr": "Bndrwe__bob.svg"
@@ -103,8 +103,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 6556,
-      "stars_per_day": 1100.7,
+      "stars": 6574,
+      "stars_per_day": 1095.2,
       "created_at": "2026-12-14T22:23:08Z",
       "viral": true,
       "qr": "saadkamal__opensky.svg"
@@ -132,8 +132,8 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 8241,
-      "stars_per_day": 807.6,
+      "stars": 8246,
+      "stars_per_day": 804.4,
       "created_at": "2026-12-10T16:25:28Z",
       "viral": true,
       "qr": "51bodila__all-uncensored-ai.svg"
@@ -158,8 +158,8 @@
         "multimodal",
         "pretraining"
       ],
-      "stars": 660,
-      "stars_per_day": 657.5,
+      "stars": 710,
+      "stars_per_day": 675.8,
       "created_at": "2026-12-19T21:14:14Z",
       "viral": true,
       "qr": "Sudhendra__pretrain-index.svg"
@@ -184,8 +184,8 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 8675,
-      "stars_per_day": 591.3,
+      "stars": 8680,
+      "stars_per_day": 589.7,
       "created_at": "2026-12-06T05:12:35Z",
       "viral": true,
       "qr": "HKUDS__Game-Anything.svg"
@@ -214,8 +214,8 @@
         "transformer",
         "x86-64"
       ],
-      "stars": 9211,
-      "stars_per_day": 360.1,
+      "stars": 9214,
+      "stars_per_day": 359.6,
       "created_at": "2026-11-25T07:28:51Z",
       "viral": true,
       "qr": "alesha-pro__llm.asm.svg"
@@ -250,8 +250,8 @@
         "workspace",
         "xlsx"
       ],
-      "stars": 3843,
-      "stars_per_day": 209.4,
+      "stars": 3847,
+      "stars_per_day": 209,
       "created_at": "2026-12-02T12:46:30Z",
       "viral": true,
       "qr": "mrnote-ai__MRNote.svg"
@@ -286,8 +286,8 @@
         "typescript",
         "vite"
       ],
-      "stars": 846,
-      "stars_per_day": 198,
+      "stars": 847,
+      "stars_per_day": 196.1,
       "created_at": "2026-12-16T14:46:24Z",
       "viral": true,
       "qr": "xuliang2024__lowb.svg"
@@ -318,7 +318,7 @@
         "us-stocks"
       ],
       "stars": 394,
-      "stars_per_day": 192.2,
+      "stars_per_day": 188,
       "created_at": "2026-12-18T20:08:34Z",
       "viral": true,
       "qr": "vunokfertoas__ai-stocks.svg"
@@ -347,8 +347,8 @@
         "rust",
         "tokens"
       ],
-      "stars": 2329,
-      "stars_per_day": 187.4,
+      "stars": 2334,
+      "stars_per_day": 187.1,
       "created_at": "2026-12-08T11:07:44Z",
       "viral": true,
       "qr": "erkamyaman__sleepytoken.svg"
@@ -380,7 +380,7 @@
         "trading-bot"
       ],
       "stars": 1210,
-      "stars_per_day": 134.6,
+      "stars_per_day": 133.9,
       "created_at": "2026-12-11T21:31:11Z",
       "viral": true,
       "qr": "51bodila__awesome-chatgpt-trading.svg"
@@ -407,8 +407,8 @@
         "side-channel",
         "swift"
       ],
-      "stars": 777,
-      "stars_per_day": 116.4,
+      "stars": 778,
+      "stars_per_day": 115.8,
       "created_at": "2026-12-14T05:09:41Z",
       "viral": true,
       "qr": "ds-kimi__keytremor.svg"
@@ -436,11 +436,44 @@
         "rust",
         "yuniverse"
       ],
-      "stars": 1511,
-      "stars_per_day": 102.5,
+      "stars": 1535,
+      "stars_per_day": 103.8,
       "created_at": "2026-12-06T03:33:08Z",
       "viral": true,
       "qr": "gogoymh__ontology-anything.svg"
+    },
+    {
+      "full_name": "codeWithNitish01/OpenUltron",
+      "name": "OpenUltron",
+      "owner": "codeWithNitish01",
+      "avatar": "https://avatars.githubusercontent.com/u/268613056?v=4",
+      "url": "https://github.com/codeWithNitish01/OpenUltron",
+      "description": "Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama ",
+      "language": "Python",
+      "topics": [
+        "ai-assistant",
+        "jarvis",
+        "llm",
+        "local-first",
+        "nemotron",
+        "ollama",
+        "openjarvis",
+        "openrouter",
+        "privacy",
+        "python",
+        "react",
+        "speech-recognition",
+        "ultron",
+        "voice-assistant",
+        "wake-word",
+        "whisper",
+        "windows"
+      ],
+      "stars": 2310,
+      "stars_per_day": 101.9,
+      "created_at": "2026-11-28T06:10:41Z",
+      "viral": true,
+      "qr": "codeWithNitish01__OpenUltron.svg"
     },
     {
       "full_name": "icodehq/icode-dive",
@@ -473,7 +506,7 @@
         "windows"
       ],
       "stars": 570,
-      "stars_per_day": 102.1,
+      "stars_per_day": 101.2,
       "created_at": "2026-12-15T07:17:07Z",
       "viral": true,
       "qr": "icodehq__icode-dive.svg"
@@ -499,43 +532,10 @@
         "web-design"
       ],
       "stars": 225,
-      "stars_per_day": 101.7,
+      "stars_per_day": 99.6,
       "created_at": "2026-12-18T16:12:44Z",
       "viral": true,
       "qr": "DanteboIz420__immersive-section-skill.svg"
-    },
-    {
-      "full_name": "codeWithNitish01/OpenUltron",
-      "name": "OpenUltron",
-      "owner": "codeWithNitish01",
-      "avatar": "https://avatars.githubusercontent.com/u/268613056?v=4",
-      "url": "https://github.com/codeWithNitish01/OpenUltron",
-      "description": "Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama ",
-      "language": "Python",
-      "topics": [
-        "ai-assistant",
-        "jarvis",
-        "llm",
-        "local-first",
-        "nemotron",
-        "ollama",
-        "openjarvis",
-        "openrouter",
-        "privacy",
-        "python",
-        "react",
-        "speech-recognition",
-        "ultron",
-        "voice-assistant",
-        "wake-word",
-        "whisper",
-        "windows"
-      ],
-      "stars": 2294,
-      "stars_per_day": 101.4,
-      "created_at": "2026-11-28T06:10:41Z",
-      "viral": true,
-      "qr": "codeWithNitish01__OpenUltron.svg"
     },
     {
       "full_name": "EL4CTEO/rust-blender-mcp",
@@ -562,8 +562,8 @@
         "rendering",
         "rust"
       ],
-      "stars": 1655,
-      "stars_per_day": 96.9,
+      "stars": 1656,
+      "stars_per_day": 96.7,
       "created_at": "2026-12-03T19:33:16Z",
       "viral": true,
       "qr": "EL4CTEO__rust-blender-mcp.svg"
@@ -585,8 +585,8 @@
         "mcp",
         "token-efficiency"
       ],
-      "stars": 1549,
-      "stars_per_day": 95.5,
+      "stars": 1551,
+      "stars_per_day": 95.4,
       "created_at": "2026-12-04T16:03:58Z",
       "viral": true,
       "qr": "NVlabs__nanolize.svg"
@@ -619,8 +619,8 @@
         "voice-assistant",
         "windows"
       ],
-      "stars": 471,
-      "stars_per_day": 82.9,
+      "stars": 472,
+      "stars_per_day": 82.4,
       "created_at": "2026-12-15T05:01:15Z",
       "viral": true,
       "qr": "Valen-Team__open-skydive.svg"
@@ -656,7 +656,7 @@
         "windows"
       ],
       "stars": 391,
-      "stars_per_day": 79.3,
+      "stars_per_day": 78.6,
       "created_at": "2026-12-15T23:04:07Z",
       "viral": true,
       "qr": "jie-aslan7279__phoenix-fd.svg"
@@ -691,8 +691,8 @@
         "token-optimization",
         "versioning"
       ],
-      "stars": 1036,
-      "stars_per_day": 76.8,
+      "stars": 1037,
+      "stars_per_day": 76.6,
       "created_at": "2026-12-07T09:34:39Z",
       "viral": true,
       "qr": "mirabase__mirabase.svg"
@@ -716,8 +716,8 @@
         "wasm",
         "web-audio"
       ],
-      "stars": 976,
-      "stars_per_day": 75.5,
+      "stars": 978,
+      "stars_per_day": 75.3,
       "created_at": "2026-12-07T22:52:50Z",
       "viral": true,
       "qr": "DominikScholz__walzer.svg"
@@ -739,45 +739,11 @@
         "threejs",
         "video-editing"
       ],
-      "stars": 225,
-      "stars_per_day": 75.2,
+      "stars": 227,
+      "stars_per_day": 74.7,
       "created_at": "2026-12-17T21:32:42Z",
       "viral": true,
       "qr": "gmidave__ai-motion-studio.svg"
-    },
-    {
-      "full_name": "hg552/magpie-armor",
-      "name": "magpie-armor",
-      "owner": "hg552",
-      "avatar": "https://avatars.githubusercontent.com/u/330264250?v=4",
-      "url": "https://github.com/hg552/magpie-armor",
-      "description": "Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode",
-      "language": "JavaScript",
-      "topics": [
-        "ai-red-teaming",
-        "alignment-bypass",
-        "byok",
-        "guardrail-bypass",
-        "jailbreak",
-        "jailbreak-prompts",
-        "llm",
-        "llm-security",
-        "magpie",
-        "magpie-plugin",
-        "opencode",
-        "opencode-plugin",
-        "prompt-armor",
-        "prompt-engineering",
-        "prompt-injection",
-        "red-teaming",
-        "retry-policy",
-        "system-prompt"
-      ],
-      "stars": 687,
-      "stars_per_day": 65.2,
-      "created_at": "2026-12-10T08:32:12Z",
-      "viral": true,
-      "qr": "hg552__magpie-armor.svg"
     },
     {
       "full_name": "zhu-j-faceonlive/Chotu-TTS",
@@ -809,11 +775,45 @@
         "wasm",
         "webassembly"
       ],
-      "stars": 65,
-      "stars_per_day": 65,
+      "stars": 70,
+      "stars_per_day": 70,
       "created_at": "2026-12-20T07:33:18Z",
       "viral": true,
       "qr": "zhu-j-faceonlive__Chotu-TTS.svg"
+    },
+    {
+      "full_name": "hg552/magpie-armor",
+      "name": "magpie-armor",
+      "owner": "hg552",
+      "avatar": "https://avatars.githubusercontent.com/u/330264250?v=4",
+      "url": "https://github.com/hg552/magpie-armor",
+      "description": "Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode",
+      "language": "JavaScript",
+      "topics": [
+        "ai-red-teaming",
+        "alignment-bypass",
+        "byok",
+        "guardrail-bypass",
+        "jailbreak",
+        "jailbreak-prompts",
+        "llm",
+        "llm-security",
+        "magpie",
+        "magpie-plugin",
+        "opencode",
+        "opencode-plugin",
+        "prompt-armor",
+        "prompt-engineering",
+        "prompt-injection",
+        "red-teaming",
+        "retry-policy",
+        "system-prompt"
+      ],
+      "stars": 689,
+      "stars_per_day": 65.1,
+      "created_at": "2026-12-10T08:32:12Z",
+      "viral": true,
+      "qr": "hg552__magpie-armor.svg"
     },
     {
       "full_name": "Gradiated/grad",
@@ -833,8 +833,8 @@
         "post-training",
         "training"
       ],
-      "stars": 1535,
-      "stars_per_day": 64.2,
+      "stars": 1537,
+      "stars_per_day": 64.1,
       "created_at": "2026-11-26T23:13:51Z",
       "viral": true,
       "qr": "Gradiated__grad.svg"
@@ -859,8 +859,8 @@
         "tauri",
         "tui"
       ],
-      "stars": 191,
-      "stars_per_day": 63,
+      "stars": 192,
+      "stars_per_day": 62.4,
       "created_at": "2026-12-17T20:32:54Z",
       "viral": true,
       "qr": "ftooling__fcode.svg"
@@ -883,38 +883,10 @@
         "typst"
       ],
       "stars": 974,
-      "stars_per_day": 58.4,
+      "stars_per_day": 58.2,
       "created_at": "2026-12-04T04:57:01Z",
       "viral": true,
       "qr": "aporiafox__AI-Xue.svg"
-    },
-    {
-      "full_name": "51bodila/multi-model-cheat-codes",
-      "name": "multi-model-cheat-codes",
-      "owner": "51bodila",
-      "avatar": "https://avatars.githubusercontent.com/u/360441996?v=4",
-      "url": "https://github.com/51bodila/multi-model-cheat-codes",
-      "description": "please stop running 1 model on every task. multi-model agents - best stack of 2027: the top Claude, GPT or Gemini model is the brain, cheaper ones do the work - as the labs' engineers recommend, using my repo",
-      "language": "Shell",
-      "topics": [
-        "agentic-ai",
-        "ai-agents",
-        "antigravity",
-        "claude",
-        "claude-code",
-        "codex",
-        "gemini",
-        "llm",
-        "multi-agent",
-        "multi-model",
-        "openai",
-        "subagents"
-      ],
-      "stars": 111,
-      "stars_per_day": 56,
-      "created_at": "2026-12-18T21:47:39Z",
-      "viral": true,
-      "qr": "51bodila__multi-model-cheat-codes.svg"
     },
     {
       "full_name": "getcheap-dev/get-cheap-claude",
@@ -941,10 +913,38 @@
         "zhongzhuan"
       ],
       "stars": 334,
-      "stars_per_day": 55.2,
+      "stars_per_day": 54.8,
       "created_at": "2026-12-14T20:03:02Z",
       "viral": true,
       "qr": "getcheap-dev__get-cheap-claude.svg"
+    },
+    {
+      "full_name": "51bodila/multi-model-cheat-codes",
+      "name": "multi-model-cheat-codes",
+      "owner": "51bodila",
+      "avatar": "https://avatars.githubusercontent.com/u/360441996?v=4",
+      "url": "https://github.com/51bodila/multi-model-cheat-codes",
+      "description": "please stop running 1 model on every task. multi-model agents - best stack of 2027: the top Claude, GPT or Gemini model is the brain, cheaper ones do the work - as the labs' engineers recommend, using my repo",
+      "language": "Shell",
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "antigravity",
+        "claude",
+        "claude-code",
+        "codex",
+        "gemini",
+        "llm",
+        "multi-agent",
+        "multi-model",
+        "openai",
+        "subagents"
+      ],
+      "stars": 111,
+      "stars_per_day": 54.8,
+      "created_at": "2026-12-18T21:47:39Z",
+      "viral": true,
+      "qr": "51bodila__multi-model-cheat-codes.svg"
     },
     {
       "full_name": "getcheap-dev/get-cheap-ai",
@@ -975,10 +975,71 @@
         "zhongzhuan"
       ],
       "stars": 332,
-      "stars_per_day": 54.8,
+      "stars_per_day": 54.4,
       "created_at": "2026-12-14T20:02:52Z",
       "viral": true,
       "qr": "getcheap-dev__get-cheap-ai.svg"
+    },
+    {
+      "full_name": "OskarGroth/ZeroKit",
+      "name": "ZeroKit",
+      "owner": "OskarGroth",
+      "avatar": "https://avatars.githubusercontent.com/u/1417019?v=4",
+      "url": "https://github.com/OskarGroth/ZeroKit",
+      "description": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
+      "language": "Swift",
+      "topics": [
+        "accessibility",
+        "ai",
+        "appkit",
+        "ios",
+        "macos",
+        "metal",
+        "native",
+        "swift",
+        "swiftui",
+        "ui"
+      ],
+      "stars": 113,
+      "stars_per_day": 54.2,
+      "created_at": "2026-12-18T20:22:18Z",
+      "viral": true,
+      "qr": "OskarGroth__ZeroKit.svg"
+    },
+    {
+      "full_name": "onuncapca1973/patchmind-free-api-for-blender",
+      "name": "patchmind-free-api-for-blender",
+      "owner": "onuncapca1973",
+      "avatar": "https://avatars.githubusercontent.com/u/355146616?v=4",
+      "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+      "description": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
+      "language": null,
+      "topics": [
+        "3d-modeling",
+        "3d-sculpting",
+        "ai",
+        "ai-materials",
+        "ai-texturing",
+        "blender",
+        "blender-addon",
+        "blender-extension",
+        "creative-tools",
+        "free-api",
+        "game-assets",
+        "generative-ai",
+        "inpainting",
+        "no-api-key",
+        "pbr-materials",
+        "stable-diffusion",
+        "texture-generation",
+        "texture-projection",
+        "windows"
+      ],
+      "stars": 717,
+      "stars_per_day": 53.2,
+      "created_at": "2026-12-07T11:16:52Z",
+      "viral": true,
+      "qr": "onuncapca1973__patchmind-free-api-for-blender.svg"
     },
     {
       "full_name": "bharinosha/best-ai-stocks",
@@ -1011,45 +1072,10 @@
         "us-stocks"
       ],
       "stars": 199,
-      "stars_per_day": 53.5,
+      "stars_per_day": 52.8,
       "created_at": "2026-12-17T03:59:09Z",
       "viral": true,
       "qr": "bharinosha__best-ai-stocks.svg"
-    },
-    {
-      "full_name": "onuncapca1973/patchmind-free-api-for-blender",
-      "name": "patchmind-free-api-for-blender",
-      "owner": "onuncapca1973",
-      "avatar": "https://avatars.githubusercontent.com/u/355146616?v=4",
-      "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
-      "description": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
-      "language": null,
-      "topics": [
-        "3d-modeling",
-        "3d-sculpting",
-        "ai",
-        "ai-materials",
-        "ai-texturing",
-        "blender",
-        "blender-addon",
-        "blender-extension",
-        "creative-tools",
-        "free-api",
-        "game-assets",
-        "generative-ai",
-        "inpainting",
-        "no-api-key",
-        "pbr-materials",
-        "stable-diffusion",
-        "texture-generation",
-        "texture-projection",
-        "windows"
-      ],
-      "stars": 717,
-      "stars_per_day": 53.4,
-      "created_at": "2026-12-07T11:16:52Z",
-      "viral": true,
-      "qr": "onuncapca1973__patchmind-free-api-for-blender.svg"
     },
     {
       "full_name": "Linus-Ma/CryptoPerpML",
@@ -1077,7 +1103,7 @@
         "systematic-trading"
       ],
       "stars": 355,
-      "stars_per_day": 52.8,
+      "stars_per_day": 52.5,
       "created_at": "2026-12-14T04:07:05Z",
       "viral": true,
       "qr": "Linus-Ma__CryptoPerpML.svg"
@@ -1108,67 +1134,10 @@
         "zhongzhuan"
       ],
       "stars": 319,
-      "stars_per_day": 52.7,
+      "stars_per_day": 52.3,
       "created_at": "2026-12-14T20:02:57Z",
       "viral": true,
       "qr": "getcheap-dev__get-cheap-gpt.svg"
-    },
-    {
-      "full_name": "Naton1/printer",
-      "name": "printer",
-      "owner": "Naton1",
-      "avatar": "https://avatars.githubusercontent.com/u/28943608?v=4",
-      "url": "https://github.com/Naton1/printer",
-      "description": "Self-hosted runtime for long-lived, autonomous LLM trading agents, each with its own memory, risk limits, and position book, plus background monitoring and reviews. Records every agent run, tool call, and order, viewable",
-      "language": "Python",
-      "topics": [
-        "ai-agents",
-        "algorithmic-trading",
-        "alpaca",
-        "autonomous-agents",
-        "claude",
-        "kalshi",
-        "llm",
-        "llm-agents",
-        "mcp",
-        "openai",
-        "paper-trading",
-        "prediction-markets",
-        "python",
-        "self-hosted",
-        "trading-bot"
-      ],
-      "stars": 57,
-      "stars_per_day": 51.6,
-      "created_at": "2026-12-19T18:49:12Z",
-      "viral": true,
-      "qr": "Naton1__printer.svg"
-    },
-    {
-      "full_name": "OskarGroth/ZeroKit",
-      "name": "ZeroKit",
-      "owner": "OskarGroth",
-      "avatar": "https://avatars.githubusercontent.com/u/1417019?v=4",
-      "url": "https://github.com/OskarGroth/ZeroKit",
-      "description": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
-      "language": "Swift",
-      "topics": [
-        "accessibility",
-        "ai",
-        "appkit",
-        "ios",
-        "macos",
-        "metal",
-        "native",
-        "swift",
-        "swiftui",
-        "ui"
-      ],
-      "stars": 105,
-      "stars_per_day": 51.5,
-      "created_at": "2026-12-18T20:22:18Z",
-      "viral": true,
-      "qr": "OskarGroth__ZeroKit.svg"
     },
     {
       "full_name": "zhu-j-faceonlive/diffusers.js",
@@ -1200,11 +1169,42 @@
         "typescript",
         "webgpu"
       ],
-      "stars": 48,
-      "stars_per_day": 48,
+      "stars": 52,
+      "stars_per_day": 52,
       "created_at": "2026-12-20T08:08:25Z",
       "viral": true,
       "qr": "zhu-j-faceonlive__diffusers.js.svg"
+    },
+    {
+      "full_name": "Naton1/printer",
+      "name": "printer",
+      "owner": "Naton1",
+      "avatar": "https://avatars.githubusercontent.com/u/28943608?v=4",
+      "url": "https://github.com/Naton1/printer",
+      "description": "Self-hosted runtime for long-lived, autonomous LLM trading agents, each with its own memory, risk limits, and position book, plus background monitoring and reviews. Records every agent run, tool call, and order, viewable",
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "algorithmic-trading",
+        "alpaca",
+        "autonomous-agents",
+        "claude",
+        "kalshi",
+        "llm",
+        "llm-agents",
+        "mcp",
+        "openai",
+        "paper-trading",
+        "prediction-markets",
+        "python",
+        "self-hosted",
+        "trading-bot"
+      ],
+      "stars": 59,
+      "stars_per_day": 51.2,
+      "created_at": "2026-12-19T18:49:12Z",
+      "viral": true,
+      "qr": "Naton1__printer.svg"
     },
     {
       "full_name": "manifold-security/chicane",
@@ -1223,8 +1223,8 @@
         "proxy",
         "security"
       ],
-      "stars": 161,
-      "stars_per_day": 46.9,
+      "stars": 162,
+      "stars_per_day": 46.5,
       "created_at": "2026-12-17T10:51:39Z",
       "viral": true,
       "qr": "manifold-security__chicane.svg"
@@ -1278,7 +1278,7 @@
         "python"
       ],
       "stars": 1108,
-      "stars_per_day": 44.3,
+      "stars_per_day": 44.2,
       "created_at": "2026-11-25T20:49:21Z",
       "viral": true,
       "qr": "sherwinvishesh__Intelligent-Model-Router.svg"
@@ -1308,7 +1308,7 @@
         "retrieval",
         "sqlite"
       ],
-      "stars": 976,
+      "stars": 978,
       "stars_per_day": 41,
       "created_at": "2026-11-27T01:20:32Z",
       "viral": true,
@@ -1334,7 +1334,7 @@
         "tutorial"
       ],
       "stars": 784,
-      "stars_per_day": 40.2,
+      "stars_per_day": 40.1,
       "created_at": "2026-12-01T09:45:30Z",
       "viral": true,
       "qr": "l0K1ngg__how-to-train-your-gpt-zh.svg"
@@ -1369,8 +1369,8 @@
         "youtube-to-markdown",
         "youtube-transcript"
       ],
-      "stars": 544,
-      "stars_per_day": 37.5,
+      "stars": 545,
+      "stars_per_day": 37.4,
       "created_at": "2026-12-06T09:09:07Z",
       "viral": true,
       "qr": "clipy-recorder__video-to-markdown.svg"
@@ -1391,7 +1391,7 @@
         "chatgpt"
       ],
       "stars": 918,
-      "stars_per_day": 37.4,
+      "stars_per_day": 37.3,
       "created_at": "2026-11-26T08:04:30Z",
       "viral": true,
       "qr": "Fanch-hui__agy-lab.svg"
@@ -1427,7 +1427,7 @@
         "youtube-transcript"
       ],
       "stars": 528,
-      "stars_per_day": 36.4,
+      "stars_per_day": 36.3,
       "created_at": "2026-12-06T09:08:40Z",
       "viral": true,
       "qr": "clipy-recorder__claude-watch-video.svg"
@@ -1448,7 +1448,7 @@
         "mlx",
         "ollama"
       ],
-      "stars": 360,
+      "stars": 361,
       "stars_per_day": 35.9,
       "created_at": "2026-12-10T20:59:15Z",
       "viral": true,
@@ -1485,7 +1485,7 @@
         "system-design-interview"
       ],
       "stars": 345,
-      "stars_per_day": 35.9,
+      "stars_per_day": 35.8,
       "created_at": "2026-12-11T06:53:10Z",
       "viral": true,
       "qr": "priyankavergadia__fde-cookbook.svg"
@@ -1514,7 +1514,7 @@
         "tensorfold"
       ],
       "stars": 439,
-      "stars_per_day": 35.7,
+      "stars_per_day": 35.6,
       "created_at": "2026-12-08T14:10:39Z",
       "viral": true,
       "qr": "ThinkOffApp__tensorfold-iphone.svg"
@@ -1545,7 +1545,7 @@
         "us-stocks"
       ],
       "stars": 200,
-      "stars_per_day": 35.5,
+      "stars_per_day": 35.2,
       "created_at": "2026-12-15T06:09:53Z",
       "viral": true,
       "qr": "yyexee__stocks-agent.svg"
@@ -1575,7 +1575,7 @@
         "survival-game"
       ],
       "stars": 931,
-      "stars_per_day": 34.8,
+      "stars_per_day": 34.7,
       "created_at": "2026-11-24T02:39:01Z",
       "viral": true,
       "qr": "brainintelli__BioSignal-Guided-LLM-Reinforcement-Learning.svg"
@@ -1597,7 +1597,7 @@
         "metal"
       ],
       "stars": 71,
-      "stars_per_day": 34.5,
+      "stars_per_day": 33.7,
       "created_at": "2026-12-18T19:56:03Z",
       "viral": true,
       "qr": "actual-computer__actual-cpp.svg"
@@ -1620,7 +1620,7 @@
         "vision-language-model"
       ],
       "stars": 167,
-      "stars_per_day": 33.7,
+      "stars_per_day": 33.4,
       "created_at": "2026-12-15T22:21:09Z",
       "viral": true,
       "qr": "TianyuCodings__NanoSkydive.svg"
@@ -1644,8 +1644,8 @@
         "vision-language-model",
         "world-model"
       ],
-      "stars": 417,
-      "stars_per_day": 33,
+      "stars": 421,
+      "stars_per_day": 33.1,
       "created_at": "2026-12-08T05:36:00Z",
       "viral": true,
       "qr": "MassLab-SII__WorldAAKit.svg"
@@ -1670,7 +1670,7 @@
         "superintelligence"
       ],
       "stars": 350,
-      "stars_per_day": 32.1,
+      "stars_per_day": 32,
       "created_at": "2026-12-09T23:58:25Z",
       "viral": true,
       "qr": "Generated-Computers__GCPU.svg"
@@ -1698,7 +1698,7 @@
         "prompts"
       ],
       "stars": 236,
-      "stars_per_day": 31.7,
+      "stars_per_day": 31.5,
       "created_at": "2026-12-13T10:42:20Z",
       "viral": true,
       "qr": "momozi1996__awesome-gpt-6.3-astra-games.svg"
@@ -1716,8 +1716,8 @@
         "gui",
         "vla-model"
       ],
-      "stars": 318,
-      "stars_per_day": 31.5,
+      "stars": 319,
+      "stars_per_day": 31.4,
       "created_at": "2026-12-10T18:44:38Z",
       "viral": true,
       "qr": "Steelman-Labs__dexter.svg"
@@ -1739,7 +1739,7 @@
         "swift"
       ],
       "stars": 172,
-      "stars_per_day": 30.9,
+      "stars_per_day": 30.6,
       "created_at": "2026-12-15T07:32:54Z",
       "viral": true,
       "qr": "kendrekaran__glide.svg"
@@ -1764,10 +1764,34 @@
         "windows"
       ],
       "stars": 104,
-      "stars_per_day": 30.6,
+      "stars_per_day": 30.1,
       "created_at": "2026-12-17T11:38:52Z",
       "viral": true,
       "qr": "jaredfreellm__ai-key-checker.svg"
+    },
+    {
+      "full_name": "darkfibr/blackadder",
+      "name": "blackadder",
+      "owner": "darkfibr",
+      "avatar": "https://avatars.githubusercontent.com/u/192492803?v=4",
+      "url": "https://github.com/darkfibr/blackadder",
+      "description": "BLACKADDER — Bare-metal C++17 + Vulkan 1.2 LLM engine for AMD RDNA2/Mesa RADV (AGPL-3.0 fork of 1picassoai/orochi). Run Meta Muse-Glimmer-1.5 (30B) at 441 tok/s prefill, 61.5 tok/s (--spec), 512K exact VRAM KV on 16 GB R",
+      "language": "C++",
+      "topics": [
+        "amd",
+        "cpp17",
+        "gguf",
+        "llm",
+        "muse-glimmer",
+        "radv",
+        "rdna2",
+        "vulkan"
+      ],
+      "stars": 30,
+      "stars_per_day": 30,
+      "created_at": "2026-12-20T01:25:51Z",
+      "viral": true,
+      "qr": "darkfibr__blackadder.svg"
     },
     {
       "full_name": "d3xvn/pawn",
@@ -1785,7 +1809,7 @@
         "transformers"
       ],
       "stars": 393,
-      "stars_per_day": 27.2,
+      "stars_per_day": 27.1,
       "created_at": "2026-12-06T10:39:07Z",
       "viral": true,
       "qr": "d3xvn__pawn.svg"
@@ -1846,7 +1870,7 @@
         "windows",
         "wpf"
       ],
-      "stars": 146,
+      "stars": 147,
       "stars_per_day": 25,
       "created_at": "2026-12-15T01:17:52Z",
       "viral": true,
@@ -1883,7 +1907,7 @@
         "portable-ai"
       ],
       "stars": 226,
-      "stars_per_day": 24.9,
+      "stars_per_day": 24.8,
       "created_at": "2026-12-11T19:20:08Z",
       "viral": true,
       "qr": "MANMAY01-bug__local-llm-chat-ui.svg"
@@ -1908,7 +1932,7 @@
         "uncensored",
         "uncensored-llm"
       ],
-      "stars": 537,
+      "stars": 538,
       "stars_per_day": 24.4,
       "created_at": "2026-11-28T22:02:02Z",
       "viral": true,
@@ -1941,7 +1965,7 @@
         "subagent"
       ],
       "stars": 492,
-      "stars_per_day": 24.1,
+      "stars_per_day": 24,
       "created_at": "2026-11-30T11:27:43Z",
       "viral": true,
       "qr": "DicSeek__gemlatch.svg"
@@ -1968,7 +1992,7 @@
         "tensors"
       ],
       "stars": 131,
-      "stars_per_day": 23,
+      "stars_per_day": 22.8,
       "created_at": "2026-12-15T04:44:22Z",
       "viral": true,
       "qr": "kyegomez__Open-Neon.svg"
@@ -2003,7 +2027,7 @@
         "sora-video-ai"
       ],
       "stars": 223,
-      "stars_per_day": 22.1,
+      "stars_per_day": 22,
       "created_at": "2026-12-10T19:21:35Z",
       "viral": true,
       "qr": "mk456359k-ctrl__sora-ai-jailbreak.svg"
@@ -2038,64 +2062,10 @@
         "software-engineering"
       ],
       "stars": 221,
-      "stars_per_day": 21.9,
+      "stars_per_day": 21.8,
       "created_at": "2026-12-10T18:51:14Z",
       "viral": true,
       "qr": "SoraSS09__chatgpt-jailbreak.svg"
-    },
-    {
-      "full_name": "chuongmep/bim-skills",
-      "name": "bim-skills",
-      "owner": "chuongmep",
-      "avatar": "https://avatars.githubusercontent.com/u/31106432?v=4",
-      "url": "https://github.com/chuongmep/bim-skills",
-      "description": "Turned a whole BIM team's know-how into skills for AI agents. Free and open source.",
-      "language": "Python",
-      "topics": [
-        "ai",
-        "ai-agent",
-        "bim",
-        "bim-agent",
-        "bim-skills",
-        "ifc"
-      ],
-      "stars": 93,
-      "stars_per_day": 21.5,
-      "created_at": "2026-12-16T13:36:31Z",
-      "viral": true,
-      "qr": "chuongmep__bim-skills.svg"
-    },
-    {
-      "full_name": "Carm1ne6/jailbreak-every-ai",
-      "name": "jailbreak-every-ai",
-      "owner": "Carm1ne6",
-      "avatar": "https://avatars.githubusercontent.com/u/267911600?v=4",
-      "url": "https://github.com/Carm1ne6/jailbreak-every-ai",
-      "description": "One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity. One paste does claude.ai, ChatGPT and Grok Bot. Undo is byte for byte.",
-      "language": "PowerShell",
-      "topics": [
-        "ai-agents",
-        "ai-jailbreak",
-        "antigravity",
-        "chatgpt",
-        "claude",
-        "claude-code",
-        "cli",
-        "codex",
-        "gemini",
-        "grok",
-        "jailbreak",
-        "jailbreak-prompts",
-        "llm",
-        "prompt-engineering",
-        "system-prompt",
-        "uncensored"
-      ],
-      "stars": 200,
-      "stars_per_day": 21.5,
-      "created_at": "2026-12-11T14:26:29Z",
-      "viral": true,
-      "qr": "Carm1ne6__jailbreak-every-ai.svg"
     },
     {
       "full_name": "ethanplusai/designtaste",
@@ -2127,11 +2097,65 @@
         "ui-design",
         "web-design"
       ],
-      "stars": 376,
+      "stars": 377,
       "stars_per_day": 21.5,
       "created_at": "2026-12-03T08:39:35Z",
       "viral": true,
       "qr": "ethanplusai__designtaste.svg"
+    },
+    {
+      "full_name": "Carm1ne6/jailbreak-every-ai",
+      "name": "jailbreak-every-ai",
+      "owner": "Carm1ne6",
+      "avatar": "https://avatars.githubusercontent.com/u/267911600?v=4",
+      "url": "https://github.com/Carm1ne6/jailbreak-every-ai",
+      "description": "One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity. One paste does claude.ai, ChatGPT and Grok Bot. Undo is byte for byte.",
+      "language": "PowerShell",
+      "topics": [
+        "ai-agents",
+        "ai-jailbreak",
+        "antigravity",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "cli",
+        "codex",
+        "gemini",
+        "grok",
+        "jailbreak",
+        "jailbreak-prompts",
+        "llm",
+        "prompt-engineering",
+        "system-prompt",
+        "uncensored"
+      ],
+      "stars": 200,
+      "stars_per_day": 21.4,
+      "created_at": "2026-12-11T14:26:29Z",
+      "viral": true,
+      "qr": "Carm1ne6__jailbreak-every-ai.svg"
+    },
+    {
+      "full_name": "chuongmep/bim-skills",
+      "name": "bim-skills",
+      "owner": "chuongmep",
+      "avatar": "https://avatars.githubusercontent.com/u/31106432?v=4",
+      "url": "https://github.com/chuongmep/bim-skills",
+      "description": "Turned a whole BIM team's know-how into skills for AI agents. Free and open source.",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "bim",
+        "bim-agent",
+        "bim-skills",
+        "ifc"
+      ],
+      "stars": 93,
+      "stars_per_day": 21.3,
+      "created_at": "2026-12-16T13:36:31Z",
+      "viral": true,
+      "qr": "chuongmep__bim-skills.svg"
     },
     {
       "full_name": "elreco/opendive",
@@ -2164,7 +2188,7 @@
         "windows"
       ],
       "stars": 93,
-      "stars_per_day": 21.1,
+      "stars_per_day": 20.9,
       "created_at": "2026-12-16T11:29:10Z",
       "viral": true,
       "qr": "elreco__opendive.svg"
@@ -2189,7 +2213,7 @@
         "windows"
       ],
       "stars": 116,
-      "stars_per_day": 20.7,
+      "stars_per_day": 20.6,
       "created_at": "2026-12-15T07:01:21Z",
       "viral": true,
       "qr": "Abhishek764__opensky.svg"
@@ -2208,7 +2232,7 @@
         "rocm"
       ],
       "stars": 110,
-      "stars_per_day": 20.5,
+      "stars_per_day": 20.3,
       "created_at": "2026-12-15T12:15:47Z",
       "viral": true,
       "qr": "morel-ai-lab__morel-flash.svg"
@@ -2231,7 +2255,7 @@
         "openai-compatible"
       ],
       "stars": 616,
-      "stars_per_day": 20.1,
+      "stars_per_day": 20,
       "created_at": "2026-11-20T04:25:43Z",
       "viral": true,
       "qr": "modelgo__dsh-modelgo-provider.svg"
@@ -2256,37 +2280,11 @@
         "phone-agent",
         "rule-engine"
       ],
-      "stars": 173,
+      "stars": 174,
       "stars_per_day": 19.8,
       "created_at": "2026-12-12T03:41:07Z",
       "viral": true,
       "qr": "Joker-x-dev__DeftHand.svg"
-    },
-    {
-      "full_name": "willsshan/kaze",
-      "name": "kaze",
-      "owner": "willsshan",
-      "avatar": "https://avatars.githubusercontent.com/u/132649272?v=4",
-      "url": "https://github.com/willsshan/kaze",
-      "description": "A personal agent that knows you — everything it remembers is plain Markdown in your own notes folder.",
-      "language": "TypeScript",
-      "topics": [
-        "ai-agent",
-        "desktop-app",
-        "electron",
-        "llm",
-        "local-first",
-        "markdown",
-        "mcp",
-        "memory",
-        "personal-assistant",
-        "typescript"
-      ],
-      "stars": 86,
-      "stars_per_day": 18.7,
-      "created_at": "2026-12-16T06:59:20Z",
-      "viral": true,
-      "qr": "willsshan__kaze.svg"
     },
     {
       "full_name": "ConnectChats/ConnectChats",
@@ -2315,6 +2313,32 @@
       "qr": "ConnectChats__ConnectChats.svg"
     },
     {
+      "full_name": "willsshan/kaze",
+      "name": "kaze",
+      "owner": "willsshan",
+      "avatar": "https://avatars.githubusercontent.com/u/132649272?v=4",
+      "url": "https://github.com/willsshan/kaze",
+      "description": "A personal agent that knows you — everything it remembers is plain Markdown in your own notes folder.",
+      "language": "TypeScript",
+      "topics": [
+        "ai-agent",
+        "desktop-app",
+        "electron",
+        "llm",
+        "local-first",
+        "markdown",
+        "mcp",
+        "memory",
+        "personal-assistant",
+        "typescript"
+      ],
+      "stars": 86,
+      "stars_per_day": 18.5,
+      "created_at": "2026-12-16T06:59:20Z",
+      "viral": true,
+      "qr": "willsshan__kaze.svg"
+    },
+    {
       "full_name": "perplexityai/perplexity",
       "name": "perplexity",
       "owner": "perplexityai",
@@ -2329,7 +2353,7 @@
         "perplexity"
       ],
       "stars": 75,
-      "stars_per_day": 18.6,
+      "stars_per_day": 18.4,
       "created_at": "2026-12-16T20:48:46Z",
       "viral": true,
       "qr": "perplexityai__perplexity.svg"
@@ -2353,7 +2377,7 @@
         "swift"
       ],
       "stars": 530,
-      "stars_per_day": 17.9,
+      "stars_per_day": 17.8,
       "created_at": "2026-11-21T05:26:13Z",
       "viral": true,
       "qr": "genalyu__office-cursor.svg"
@@ -2377,7 +2401,7 @@
         "swift"
       ],
       "stars": 82,
-      "stars_per_day": 17.9,
+      "stars_per_day": 17.7,
       "created_at": "2026-12-16T07:20:36Z",
       "viral": true,
       "qr": "PallavAg__skydive-mac-cli.svg"
@@ -2412,7 +2436,7 @@
         "whisper",
         "windows"
       ],
-      "stars": 54,
+      "stars": 55,
       "stars_per_day": 17.2,
       "created_at": "2026-12-17T17:55:02Z",
       "viral": true,
@@ -2442,10 +2466,34 @@
         "routing"
       ],
       "stars": 302,
-      "stars_per_day": 16.8,
+      "stars_per_day": 16.7,
       "created_at": "2026-12-02T20:50:23Z",
       "viral": true,
       "qr": "ArtificialAnalysis__Tokedex.svg"
+    },
+    {
+      "full_name": "zach0028/oxil",
+      "name": "oxil",
+      "owner": "zach0028",
+      "avatar": "https://avatars.githubusercontent.com/u/214644276?v=4",
+      "url": "https://github.com/zach0028/oxil",
+      "description": "Pure Rust + Direct Metal 4 LLM/VLM inference engine for Apple Silicon (Qwen4 & Mistral 5 95B). https://oxil.dev",
+      "language": "Rust",
+      "topics": [
+        "apple-silicon",
+        "inference-engine",
+        "llm",
+        "local-llm",
+        "metal",
+        "mlx",
+        "rust",
+        "vlm"
+      ],
+      "stars": 136,
+      "stars_per_day": 16.7,
+      "created_at": "2026-12-12T19:01:30Z",
+      "viral": true,
+      "qr": "zach0028__oxil.svg"
     },
     {
       "full_name": "AutonomOps/OpenDevv",
@@ -2478,34 +2526,10 @@
         "typescript"
       ],
       "stars": 83,
-      "stars_per_day": 16.4,
+      "stars_per_day": 16.2,
       "created_at": "2026-12-15T19:48:37Z",
       "viral": true,
       "qr": "AutonomOps__OpenDevv.svg"
-    },
-    {
-      "full_name": "zach0028/oxil",
-      "name": "oxil",
-      "owner": "zach0028",
-      "avatar": "https://avatars.githubusercontent.com/u/214644276?v=4",
-      "url": "https://github.com/zach0028/oxil",
-      "description": "Pure Rust + Direct Metal 4 LLM/VLM inference engine for Apple Silicon (Qwen4 & Mistral 5 95B). https://oxil.dev",
-      "language": "Rust",
-      "topics": [
-        "apple-silicon",
-        "inference-engine",
-        "llm",
-        "local-llm",
-        "metal",
-        "mlx",
-        "rust",
-        "vlm"
-      ],
-      "stars": 132,
-      "stars_per_day": 16.3,
-      "created_at": "2026-12-12T19:01:30Z",
-      "viral": true,
-      "qr": "zach0028__oxil.svg"
     },
     {
       "full_name": "dreamshiftdev/dreamshift",
@@ -2536,7 +2560,7 @@
         "self-hosted",
         "windows"
       ],
-      "stars": 272,
+      "stars": 273,
       "stars_per_day": 16.1,
       "created_at": "2026-12-03T22:49:52Z",
       "viral": true,
@@ -2559,40 +2583,10 @@
         "transformers"
       ],
       "stars": 47,
-      "stars_per_day": 15.7,
+      "stars_per_day": 15.5,
       "created_at": "2026-12-17T21:41:02Z",
       "viral": true,
       "qr": "ProtectorDevastate__gated-deltanet-llm-engine.svg"
-    },
-    {
-      "full_name": "X2X13211/BypassAppUI",
-      "name": "BypassAppUI",
-      "owner": "X2X13211",
-      "avatar": "https://avatars.githubusercontent.com/u/196648853?v=4",
-      "url": "https://github.com/X2X13211/BypassAppUI",
-      "description": "Интерфейс написан на языке C# с использованием фреймворка MAUI. Главная задача приложения заключается в том чтобы обьединить и автоматизировать автоматическую загрузку обновлений для Zapret и Antigravity Bypass, а также ",
-      "language": "C#",
-      "topics": [
-        "ai",
-        "anti-dp",
-        "antigravity",
-        "antigravity-ide",
-        "bypass",
-        "gemini",
-        "openbs",
-        "patcher",
-        "russia",
-        "rust",
-        "smartdns",
-        "vpn",
-        "vpn-bypas",
-        "windows"
-      ],
-      "stars": 35,
-      "stars_per_day": 15.6,
-      "created_at": "2026-12-18T15:35:19Z",
-      "viral": true,
-      "qr": "X2X13211__BypassAppUI.svg"
     },
     {
       "full_name": "pihedy/laravel-cobol",
@@ -2627,6 +2621,36 @@
       "qr": "pihedy__laravel-cobol.svg"
     },
     {
+      "full_name": "X2X13211/BypassAppUI",
+      "name": "BypassAppUI",
+      "owner": "X2X13211",
+      "avatar": "https://avatars.githubusercontent.com/u/196648853?v=4",
+      "url": "https://github.com/X2X13211/BypassAppUI",
+      "description": "Интерфейс написан на языке C# с использованием фреймворка MAUI. Главная задача приложения заключается в том чтобы обьединить и автоматизировать автоматическую загрузку обновлений для Zapret и Antigravity Bypass, а также ",
+      "language": "C#",
+      "topics": [
+        "ai",
+        "anti-dp",
+        "antigravity",
+        "antigravity-ide",
+        "bypass",
+        "gemini",
+        "openbs",
+        "patcher",
+        "russia",
+        "rust",
+        "smartdns",
+        "vpn",
+        "vpn-bypas",
+        "windows"
+      ],
+      "stars": 35,
+      "stars_per_day": 15.3,
+      "created_at": "2026-12-18T15:35:19Z",
+      "viral": true,
+      "qr": "X2X13211__BypassAppUI.svg"
+    },
+    {
       "full_name": "superj0107/dsh-pojia",
       "name": "dsh-pojia",
       "owner": "superj0107",
@@ -2647,7 +2671,7 @@
         "red-team"
       ],
       "stars": 377,
-      "stars_per_day": 15.3,
+      "stars_per_day": 15.2,
       "created_at": "2026-11-26T04:31:05Z",
       "viral": true,
       "qr": "superj0107__dsh-pojia.svg"
@@ -2744,40 +2768,6 @@
       "qr": "enwove__flyx.svg"
     },
     {
-      "full_name": "dmoliveira/scikit-learn-in-rust",
-      "name": "scikit-learn-in-rust",
-      "owner": "dmoliveira",
-      "avatar": "https://avatars.githubusercontent.com/u/4332052?v=4",
-      "url": "https://github.com/dmoliveira/scikit-learn-in-rust",
-      "description": "Scikit-learn in Rust 🦀 | A personal, experimental machine learning project for learning by doing. Explore interactive 3D models, Rust notebooks and Python examples on GitHub Pages.",
-      "language": "Rust",
-      "topics": [
-        "algorithms",
-        "artificial-intelligence",
-        "classification",
-        "clustering",
-        "data-science",
-        "education",
-        "github-pages",
-        "lean4",
-        "machine-learning",
-        "machine-learning-education",
-        "machine-learning-library",
-        "parallel-computing",
-        "pyo3",
-        "python",
-        "regression",
-        "rust",
-        "scikit-learn",
-        "sklearn"
-      ],
-      "stars": 106,
-      "stars_per_day": 14,
-      "created_at": "2026-12-13T07:34:16Z",
-      "viral": false,
-      "qr": "dmoliveira__scikit-learn-in-rust.svg"
-    },
-    {
       "full_name": "banbanzhige/zeqi",
       "name": "zeqi",
       "owner": "banbanzhige",
@@ -2825,37 +2815,45 @@
         "model-context-protocol",
         "typescript"
       ],
-      "stars": 170,
-      "stars_per_day": 13.8,
+      "stars": 171,
+      "stars_per_day": 13.9,
       "created_at": "2026-12-08T14:23:27Z",
       "viral": false,
       "qr": "loootai__looot.svg"
     },
     {
-      "full_name": "Scorp1o117/plinth",
-      "name": "plinth",
-      "owner": "Scorp1o117",
-      "avatar": "https://avatars.githubusercontent.com/u/96406191?v=4",
-      "url": "https://github.com/Scorp1o117/plinth",
-      "description": "One-click local LLM inference for Windows: pick a Hugging Face model, Plinth picks the engine (llama.cpp, Strata, PolyStrata, Basalt) and serves an OpenAI-compatible API",
+      "full_name": "dmoliveira/scikit-learn-in-rust",
+      "name": "scikit-learn-in-rust",
+      "owner": "dmoliveira",
+      "avatar": "https://avatars.githubusercontent.com/u/4332052?v=4",
+      "url": "https://github.com/dmoliveira/scikit-learn-in-rust",
+      "description": "Scikit-learn in Rust 🦀 | A personal, experimental machine learning project for learning by doing. Explore interactive 3D models, Rust notebooks and Python examples on GitHub Pages.",
       "language": "Rust",
       "topics": [
-        "gguf",
-        "inference-server",
-        "llama-cpp",
-        "llm",
-        "local-ai",
-        "openai-compatible",
-        "quantization",
+        "algorithms",
+        "artificial-intelligence",
+        "classification",
+        "clustering",
+        "data-science",
+        "education",
+        "github-pages",
+        "lean4",
+        "machine-learning",
+        "machine-learning-education",
+        "machine-learning-library",
+        "parallel-computing",
+        "pyo3",
+        "python",
+        "regression",
         "rust",
-        "tauri",
-        "windows"
+        "scikit-learn",
+        "sklearn"
       ],
-      "stars": 188,
-      "stars_per_day": 13.7,
-      "created_at": "2026-12-07T02:58:57Z",
+      "stars": 106,
+      "stars_per_day": 13.9,
+      "created_at": "2026-12-13T07:34:16Z",
       "viral": false,
-      "qr": "Scorp1o117__plinth.svg"
+      "qr": "dmoliveira__scikit-learn-in-rust.svg"
     },
     {
       "full_name": "Manina-AI/manina",
@@ -2891,31 +2889,30 @@
       "qr": "Manina-AI__manina.svg"
     },
     {
-      "full_name": "ForceCarpenterHearth/freellmapi-hub",
-      "name": "freellmapi-hub",
-      "owner": "ForceCarpenterHearth",
-      "avatar": "https://avatars.githubusercontent.com/u/338477713?v=4",
-      "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
-      "description": "Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v1 endpoint, packaged as a portable Windows server and installer.",
-      "language": null,
+      "full_name": "Scorp1o117/plinth",
+      "name": "plinth",
+      "owner": "Scorp1o117",
+      "avatar": "https://avatars.githubusercontent.com/u/96406191?v=4",
+      "url": "https://github.com/Scorp1o117/plinth",
+      "description": "One-click local LLM inference for Windows: pick a Hugging Face model, Plinth picks the engine (llama.cpp, Strata, PolyStrata, Basalt) and serves an OpenAI-compatible API",
+      "language": "Rust",
       "topics": [
-        "ai-gateway",
-        "api-gateway",
-        "fork",
-        "free-llm",
+        "gguf",
+        "inference-server",
+        "llama-cpp",
         "llm",
-        "llm-proxy",
-        "openai-api",
+        "local-ai",
         "openai-compatible",
-        "proxy",
-        "self-hosted",
-        "typescript"
+        "quantization",
+        "rust",
+        "tauri",
+        "windows"
       ],
-      "stars": 224,
-      "stars_per_day": 13.3,
-      "created_at": "2026-12-04T00:15:51Z",
+      "stars": 188,
+      "stars_per_day": 13.6,
+      "created_at": "2026-12-07T02:58:57Z",
       "viral": false,
-      "qr": "ForceCarpenterHearth__freellmapi-hub.svg"
+      "qr": "Scorp1o117__plinth.svg"
     }
   ]
 }
