@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T20:04:57.045Z",
+  "updated": "2026-12-20T20:16:30.712Z",
   "rules": {
     "topics": [
       "ai",
@@ -41,8 +41,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 35840,
-      "stars_per_day": 6143,
+      "stars": 35852,
+      "stars_per_day": 6136.6,
       "created_at": "2026-12-15T00:03:35Z",
       "viral": true,
       "qr": "walidboulanouar__freefall.svg"
@@ -67,8 +67,8 @@
         "render",
         "rendering"
       ],
-      "stars": 2280,
-      "stars_per_day": 1160.9,
+      "stars": 2288,
+      "stars_per_day": 1160.2,
       "created_at": "2026-12-18T20:56:48Z",
       "viral": true,
       "qr": "Bndrwe__bob.svg"
@@ -103,8 +103,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 6544,
-      "stars_per_day": 1108.4,
+      "stars": 6545,
+      "stars_per_day": 1107.1,
       "created_at": "2026-12-14T22:23:08Z",
       "viral": true,
       "qr": "saadkamal__opensky.svg"
@@ -132,8 +132,8 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 8237,
-      "stars_per_day": 811.3,
+      "stars": 8238,
+      "stars_per_day": 810.8,
       "created_at": "2026-12-10T16:25:28Z",
       "viral": true,
       "qr": "51bodila__all-uncensored-ai.svg"
@@ -158,8 +158,8 @@
         "multimodal",
         "pretraining"
       ],
-      "stars": 598,
-      "stars_per_day": 598,
+      "stars": 608,
+      "stars_per_day": 608,
       "created_at": "2026-12-19T21:14:14Z",
       "viral": true,
       "qr": "Sudhendra__pretrain-index.svg"
@@ -184,8 +184,8 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 8672,
-      "stars_per_day": 593.2,
+      "stars": 8674,
+      "stars_per_day": 593,
       "created_at": "2026-12-06T05:12:35Z",
       "viral": true,
       "qr": "HKUDS__Game-Anything.svg"
@@ -214,7 +214,7 @@
         "transformer",
         "x86-64"
       ],
-      "stars": 9203,
+      "stars": 9205,
       "stars_per_day": 360.5,
       "created_at": "2026-11-25T07:28:51Z",
       "viral": true,
@@ -251,7 +251,7 @@
         "xlsx"
       ],
       "stars": 3841,
-      "stars_per_day": 209.8,
+      "stars_per_day": 209.7,
       "created_at": "2026-12-02T12:46:30Z",
       "viral": true,
       "qr": "mrnote-ai__MRNote.svg"
@@ -287,7 +287,7 @@
         "vite"
       ],
       "stars": 845,
-      "stars_per_day": 200.2,
+      "stars_per_day": 199.8,
       "created_at": "2026-12-16T14:46:24Z",
       "viral": true,
       "qr": "xuliang2024__lowb.svg"
@@ -318,7 +318,7 @@
         "us-stocks"
       ],
       "stars": 394,
-      "stars_per_day": 197.2,
+      "stars_per_day": 196.5,
       "created_at": "2026-12-18T20:08:34Z",
       "viral": true,
       "qr": "vunokfertoas__ai-stocks.svg"
@@ -347,7 +347,7 @@
         "rust",
         "tokens"
       ],
-      "stars": 2326,
+      "stars": 2328,
       "stars_per_day": 188,
       "created_at": "2026-12-08T11:07:44Z",
       "viral": true,
@@ -380,7 +380,7 @@
         "trading-bot"
       ],
       "stars": 1209,
-      "stars_per_day": 135.2,
+      "stars_per_day": 135.1,
       "created_at": "2026-12-11T21:31:11Z",
       "viral": true,
       "qr": "51bodila__awesome-chatgpt-trading.svg"
@@ -408,7 +408,7 @@
         "swift"
       ],
       "stars": 775,
-      "stars_per_day": 117,
+      "stars_per_day": 116.9,
       "created_at": "2026-12-14T05:09:41Z",
       "viral": true,
       "qr": "ds-kimi__keytremor.svg"
@@ -434,7 +434,7 @@
         "web-design"
       ],
       "stars": 225,
-      "stars_per_day": 104.1,
+      "stars_per_day": 103.7,
       "created_at": "2026-12-18T16:12:44Z",
       "viral": true,
       "qr": "DanteboIz420__immersive-section-skill.svg"
@@ -470,7 +470,7 @@
         "windows"
       ],
       "stars": 570,
-      "stars_per_day": 103,
+      "stars_per_day": 102.9,
       "created_at": "2026-12-15T07:17:07Z",
       "viral": true,
       "qr": "icodehq__icode-dive.svg"
@@ -498,7 +498,7 @@
         "rust",
         "yuniverse"
       ],
-      "stars": 1487,
+      "stars": 1488,
       "stars_per_day": 101.2,
       "created_at": "2026-12-06T03:33:08Z",
       "viral": true,
@@ -531,8 +531,8 @@
         "whisper",
         "windows"
       ],
-      "stars": 2276,
-      "stars_per_day": 100.8,
+      "stars": 2280,
+      "stars_per_day": 100.9,
       "created_at": "2026-11-28T06:10:41Z",
       "viral": true,
       "qr": "codeWithNitish01__OpenUltron.svg"
@@ -563,7 +563,7 @@
         "rust"
       ],
       "stars": 1654,
-      "stars_per_day": 97.2,
+      "stars_per_day": 97.1,
       "created_at": "2026-12-03T19:33:16Z",
       "viral": true,
       "qr": "EL4CTEO__rust-blender-mcp.svg"
@@ -586,7 +586,7 @@
         "token-efficiency"
       ],
       "stars": 1545,
-      "stars_per_day": 95.6,
+      "stars_per_day": 95.5,
       "created_at": "2026-12-04T16:03:58Z",
       "viral": true,
       "qr": "NVlabs__nanolize.svg"
@@ -620,7 +620,7 @@
         "windows"
       ],
       "stars": 469,
-      "stars_per_day": 83.3,
+      "stars_per_day": 83.2,
       "created_at": "2026-12-15T05:01:15Z",
       "viral": true,
       "qr": "Valen-Team__open-skydive.svg"
@@ -656,7 +656,7 @@
         "windows"
       ],
       "stars": 391,
-      "stars_per_day": 80.2,
+      "stars_per_day": 80.1,
       "created_at": "2026-12-15T23:04:07Z",
       "viral": true,
       "qr": "jie-aslan7279__phoenix-fd.svg"
@@ -717,7 +717,7 @@
         "web-audio"
       ],
       "stars": 976,
-      "stars_per_day": 75.8,
+      "stars_per_day": 75.7,
       "created_at": "2026-12-07T22:52:50Z",
       "viral": true,
       "qr": "DominikScholz__walzer.svg"
@@ -739,8 +739,8 @@
         "threejs",
         "video-editing"
       ],
-      "stars": 214,
-      "stars_per_day": 72.8,
+      "stars": 217,
+      "stars_per_day": 73.6,
       "created_at": "2026-12-17T21:32:42Z",
       "viral": true,
       "qr": "gmidave__ai-motion-studio.svg"
@@ -773,8 +773,8 @@
         "retry-policy",
         "system-prompt"
       ],
-      "stars": 682,
-      "stars_per_day": 65.1,
+      "stars": 684,
+      "stars_per_day": 65.2,
       "created_at": "2026-12-10T08:32:12Z",
       "viral": true,
       "qr": "hg552__magpie-armor.svg"
@@ -798,7 +798,7 @@
         "training"
       ],
       "stars": 1534,
-      "stars_per_day": 64.3,
+      "stars_per_day": 64.2,
       "created_at": "2026-11-26T23:13:51Z",
       "viral": true,
       "qr": "Gradiated__grad.svg"
@@ -824,33 +824,10 @@
         "tui"
       ],
       "stars": 191,
-      "stars_per_day": 64.1,
+      "stars_per_day": 63.9,
       "created_at": "2026-12-17T20:32:54Z",
       "viral": true,
       "qr": "ftooling__fcode.svg"
-    },
-    {
-      "full_name": "aporiafox/AI-Xue",
-      "name": "AI-Xue",
-      "owner": "aporiafox",
-      "avatar": "https://avatars.githubusercontent.com/u/323456258?v=4",
-      "url": "https://github.com/aporiafox/AI-Xue",
-      "description": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
-      "language": "Typst",
-      "topics": [
-        "ai",
-        "chinese",
-        "education",
-        "high-school",
-        "llm",
-        "textbook",
-        "typst"
-      ],
-      "stars": 974,
-      "stars_per_day": 58.6,
-      "created_at": "2026-12-04T04:57:01Z",
-      "viral": true,
-      "qr": "aporiafox__AI-Xue.svg"
     },
     {
       "full_name": "zhu-j-faceonlive/Chotu-TTS",
@@ -882,11 +859,34 @@
         "wasm",
         "webassembly"
       ],
-      "stars": 58,
-      "stars_per_day": 58,
+      "stars": 59,
+      "stars_per_day": 59,
       "created_at": "2026-12-20T07:33:18Z",
       "viral": true,
       "qr": "zhu-j-faceonlive__Chotu-TTS.svg"
+    },
+    {
+      "full_name": "aporiafox/AI-Xue",
+      "name": "AI-Xue",
+      "owner": "aporiafox",
+      "avatar": "https://avatars.githubusercontent.com/u/323456258?v=4",
+      "url": "https://github.com/aporiafox/AI-Xue",
+      "description": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
+      "language": "Typst",
+      "topics": [
+        "ai",
+        "chinese",
+        "education",
+        "high-school",
+        "llm",
+        "textbook",
+        "typst"
+      ],
+      "stars": 974,
+      "stars_per_day": 58.5,
+      "created_at": "2026-12-04T04:57:01Z",
+      "viral": true,
+      "qr": "aporiafox__AI-Xue.svg"
     },
     {
       "full_name": "51bodila/multi-model-cheat-codes",
@@ -911,7 +911,7 @@
         "subagents"
       ],
       "stars": 111,
-      "stars_per_day": 57.6,
+      "stars_per_day": 57.3,
       "created_at": "2026-12-18T21:47:39Z",
       "viral": true,
       "qr": "51bodila__multi-model-cheat-codes.svg"
@@ -941,7 +941,7 @@
         "zhongzhuan"
       ],
       "stars": 334,
-      "stars_per_day": 55.7,
+      "stars_per_day": 55.6,
       "created_at": "2026-12-14T20:03:02Z",
       "viral": true,
       "qr": "getcheap-dev__get-cheap-claude.svg"
@@ -975,7 +975,7 @@
         "zhongzhuan"
       ],
       "stars": 332,
-      "stars_per_day": 55.3,
+      "stars_per_day": 55.2,
       "created_at": "2026-12-14T20:02:52Z",
       "viral": true,
       "qr": "getcheap-dev__get-cheap-ai.svg"
@@ -1011,7 +1011,7 @@
         "us-stocks"
       ],
       "stars": 199,
-      "stars_per_day": 54.2,
+      "stars_per_day": 54.1,
       "created_at": "2026-12-17T03:59:09Z",
       "viral": true,
       "qr": "bharinosha__best-ai-stocks.svg"
@@ -1077,7 +1077,7 @@
         "systematic-trading"
       ],
       "stars": 355,
-      "stars_per_day": 53.3,
+      "stars_per_day": 53.2,
       "created_at": "2026-12-14T04:07:05Z",
       "viral": true,
       "qr": "Linus-Ma__CryptoPerpML.svg"
@@ -1108,7 +1108,7 @@
         "zhongzhuan"
       ],
       "stars": 319,
-      "stars_per_day": 53.2,
+      "stars_per_day": 53.1,
       "created_at": "2026-12-14T20:02:57Z",
       "viral": true,
       "qr": "getcheap-dev__get-cheap-gpt.svg"
@@ -1134,7 +1134,7 @@
         "ui"
       ],
       "stars": 102,
-      "stars_per_day": 51.3,
+      "stars_per_day": 51.1,
       "created_at": "2026-12-18T20:22:18Z",
       "viral": true,
       "qr": "OskarGroth__ZeroKit.svg"
@@ -1165,7 +1165,7 @@
         "trading-bot"
       ],
       "stars": 53,
-      "stars_per_day": 50.4,
+      "stars_per_day": 50,
       "created_at": "2026-12-19T18:49:12Z",
       "viral": true,
       "qr": "Naton1__printer.svg"
@@ -1188,7 +1188,7 @@
         "security"
       ],
       "stars": 158,
-      "stars_per_day": 46.7,
+      "stars_per_day": 46.6,
       "created_at": "2026-12-17T10:51:39Z",
       "viral": true,
       "qr": "manifold-security__chicane.svg"
@@ -1241,7 +1241,7 @@
         "prompt-classification",
         "python"
       ],
-      "stars": 1109,
+      "stars": 1108,
       "stars_per_day": 44.4,
       "created_at": "2026-11-25T20:49:21Z",
       "viral": true,
@@ -1277,8 +1277,8 @@
         "typescript",
         "webgpu"
       ],
-      "stars": 43,
-      "stars_per_day": 43,
+      "stars": 44,
+      "stars_per_day": 44,
       "created_at": "2026-12-20T08:08:25Z",
       "viral": true,
       "qr": "zhu-j-faceonlive__diffusers.js.svg"
@@ -1308,7 +1308,7 @@
         "retrieval",
         "sqlite"
       ],
-      "stars": 971,
+      "stars": 970,
       "stars_per_day": 40.8,
       "created_at": "2026-11-27T01:20:32Z",
       "viral": true,
@@ -1491,35 +1491,6 @@
       "qr": "priyankavergadia__fde-cookbook.svg"
     },
     {
-      "full_name": "ThinkOffApp/tensorfold-iphone",
-      "name": "tensorfold-iphone",
-      "owner": "ThinkOffApp",
-      "avatar": "https://avatars.githubusercontent.com/u/233579950?v=4",
-      "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
-      "description": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.",
-      "language": "Swift",
-      "topics": [
-        "apple-silicon",
-        "ios",
-        "iphone",
-        "llm",
-        "local-llm",
-        "metal",
-        "mixture-of-experts",
-        "offline-ai",
-        "on-device-ai",
-        "qwen",
-        "qwen4",
-        "swift",
-        "tensorfold"
-      ],
-      "stars": 438,
-      "stars_per_day": 35.8,
-      "created_at": "2026-12-08T14:10:39Z",
-      "viral": true,
-      "qr": "ThinkOffApp__tensorfold-iphone.svg"
-    },
-    {
       "full_name": "yyexee/stocks-agent",
       "name": "stocks-agent",
       "owner": "yyexee",
@@ -1551,6 +1522,35 @@
       "qr": "yyexee__stocks-agent.svg"
     },
     {
+      "full_name": "ThinkOffApp/tensorfold-iphone",
+      "name": "tensorfold-iphone",
+      "owner": "ThinkOffApp",
+      "avatar": "https://avatars.githubusercontent.com/u/233579950?v=4",
+      "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
+      "description": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.",
+      "language": "Swift",
+      "topics": [
+        "apple-silicon",
+        "ios",
+        "iphone",
+        "llm",
+        "local-llm",
+        "metal",
+        "mixture-of-experts",
+        "offline-ai",
+        "on-device-ai",
+        "qwen",
+        "qwen4",
+        "swift",
+        "tensorfold"
+      ],
+      "stars": 438,
+      "stars_per_day": 35.7,
+      "created_at": "2026-12-08T14:10:39Z",
+      "viral": true,
+      "qr": "ThinkOffApp__tensorfold-iphone.svg"
+    },
+    {
       "full_name": "actual-computer/actual-cpp",
       "name": "actual-cpp",
       "owner": "actual-computer",
@@ -1567,7 +1567,7 @@
         "metal"
       ],
       "stars": 71,
-      "stars_per_day": 35.4,
+      "stars_per_day": 35.2,
       "created_at": "2026-12-18T19:56:03Z",
       "viral": true,
       "qr": "actual-computer__actual-cpp.svg"
@@ -2060,7 +2060,7 @@
         "ifc"
       ],
       "stars": 93,
-      "stars_per_day": 21.8,
+      "stars_per_day": 21.7,
       "created_at": "2026-12-16T13:36:31Z",
       "viral": true,
       "qr": "chuongmep__bim-skills.svg"
@@ -2092,7 +2092,7 @@
         "uncensored"
       ],
       "stars": 200,
-      "stars_per_day": 21.7,
+      "stars_per_day": 21.6,
       "created_at": "2026-12-11T14:26:29Z",
       "viral": true,
       "qr": "Carm1ne6__jailbreak-every-ai.svg"
@@ -2208,7 +2208,7 @@
         "rocm"
       ],
       "stars": 110,
-      "stars_per_day": 20.7,
+      "stars_per_day": 20.6,
       "created_at": "2026-12-15T12:15:47Z",
       "viral": true,
       "qr": "morel-ai-lab__morel-flash.svg"
@@ -2413,7 +2413,7 @@
         "windows"
       ],
       "stars": 53,
-      "stars_per_day": 17.2,
+      "stars_per_day": 17.1,
       "created_at": "2026-12-17T17:55:02Z",
       "viral": true,
       "qr": "ferdousmikdad__Mikuda.svg"
@@ -2478,40 +2478,10 @@
         "typescript"
       ],
       "stars": 83,
-      "stars_per_day": 16.6,
+      "stars_per_day": 16.5,
       "created_at": "2026-12-15T19:48:37Z",
       "viral": true,
       "qr": "AutonomOps__OpenDevv.svg"
-    },
-    {
-      "full_name": "X2X13211/BypassAppUI",
-      "name": "BypassAppUI",
-      "owner": "X2X13211",
-      "avatar": "https://avatars.githubusercontent.com/u/196648853?v=4",
-      "url": "https://github.com/X2X13211/BypassAppUI",
-      "description": "Интерфейс написан на языке C# с использованием фреймворка MAUI. Главная задача приложения заключается в том чтобы обьединить и автоматизировать автоматическую загрузку обновлений для Zapret и Antigravity Bypass, а также ",
-      "language": "C#",
-      "topics": [
-        "ai",
-        "anti-dp",
-        "antigravity",
-        "antigravity-ide",
-        "bypass",
-        "gemini",
-        "openbs",
-        "patcher",
-        "russia",
-        "rust",
-        "smartdns",
-        "vpn",
-        "vpn-bypas",
-        "windows"
-      ],
-      "stars": 35,
-      "stars_per_day": 16,
-      "created_at": "2026-12-18T15:35:19Z",
-      "viral": true,
-      "qr": "X2X13211__BypassAppUI.svg"
     },
     {
       "full_name": "zach0028/oxil",
@@ -2531,33 +2501,11 @@
         "rust",
         "vlm"
       ],
-      "stars": 129,
-      "stars_per_day": 16,
+      "stars": 130,
+      "stars_per_day": 16.1,
       "created_at": "2026-12-12T19:01:30Z",
       "viral": true,
       "qr": "zach0028__oxil.svg"
-    },
-    {
-      "full_name": "ProtectorDevastate/gated-deltanet-llm-engine",
-      "name": "gated-deltanet-llm-engine",
-      "owner": "ProtectorDevastate",
-      "avatar": "https://avatars.githubusercontent.com/u/363007786?v=4",
-      "url": "https://github.com/ProtectorDevastate/gated-deltanet-llm-engine",
-      "description": "Gated DeltaNet LLM Engine is a linear-attention sequence engine that updates a fixed recurrent state with delta-rule edits and decay gates to cut long-context compute and KV-cache cost. AI researchers and LLM engineers u",
-      "language": "C",
-      "topics": [
-        "compiled-weights",
-        "gated-deltanet",
-        "interpretability",
-        "llm",
-        "qwen",
-        "transformers"
-      ],
-      "stars": 47,
-      "stars_per_day": 16,
-      "created_at": "2026-12-17T21:41:02Z",
-      "viral": true,
-      "qr": "ProtectorDevastate__gated-deltanet-llm-engine.svg"
     },
     {
       "full_name": "dreamshiftdev/dreamshift",
@@ -2588,11 +2536,63 @@
         "self-hosted",
         "windows"
       ],
-      "stars": 268,
-      "stars_per_day": 15.9,
+      "stars": 271,
+      "stars_per_day": 16,
       "created_at": "2026-12-03T22:49:52Z",
       "viral": true,
       "qr": "dreamshiftdev__dreamshift.svg"
+    },
+    {
+      "full_name": "ProtectorDevastate/gated-deltanet-llm-engine",
+      "name": "gated-deltanet-llm-engine",
+      "owner": "ProtectorDevastate",
+      "avatar": "https://avatars.githubusercontent.com/u/363007786?v=4",
+      "url": "https://github.com/ProtectorDevastate/gated-deltanet-llm-engine",
+      "description": "Gated DeltaNet LLM Engine is a linear-attention sequence engine that updates a fixed recurrent state with delta-rule edits and decay gates to cut long-context compute and KV-cache cost. AI researchers and LLM engineers u",
+      "language": "C",
+      "topics": [
+        "compiled-weights",
+        "gated-deltanet",
+        "interpretability",
+        "llm",
+        "qwen",
+        "transformers"
+      ],
+      "stars": 47,
+      "stars_per_day": 16,
+      "created_at": "2026-12-17T21:41:02Z",
+      "viral": true,
+      "qr": "ProtectorDevastate__gated-deltanet-llm-engine.svg"
+    },
+    {
+      "full_name": "X2X13211/BypassAppUI",
+      "name": "BypassAppUI",
+      "owner": "X2X13211",
+      "avatar": "https://avatars.githubusercontent.com/u/196648853?v=4",
+      "url": "https://github.com/X2X13211/BypassAppUI",
+      "description": "Интерфейс написан на языке C# с использованием фреймворка MAUI. Главная задача приложения заключается в том чтобы обьединить и автоматизировать автоматическую загрузку обновлений для Zapret и Antigravity Bypass, а также ",
+      "language": "C#",
+      "topics": [
+        "ai",
+        "anti-dp",
+        "antigravity",
+        "antigravity-ide",
+        "bypass",
+        "gemini",
+        "openbs",
+        "patcher",
+        "russia",
+        "rust",
+        "smartdns",
+        "vpn",
+        "vpn-bypas",
+        "windows"
+      ],
+      "stars": 35,
+      "stars_per_day": 15.9,
+      "created_at": "2026-12-18T15:35:19Z",
+      "viral": true,
+      "qr": "X2X13211__BypassAppUI.svg"
     },
     {
       "full_name": "pihedy/laravel-cobol",
