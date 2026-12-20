@@ -305,7 +305,8 @@ hr{border:0;border-top:1px solid var(--line);margin:14px 0}
 
    <div class="card">
     <div class="row"><h3 style="margin:0">Automatic call screening</h3><span class="pill need">Needs Android app</span></div>
-    <p class="small" style="margin-top:6px">A website can't see or silence incoming calls. Screening and silencing calls that fail carrier verification works only in the Android app, with your permission. Until then, turn on your phone's own spam protection.</p>
+    <p class="small" style="margin-top:6px">A website can't see or silence incoming calls. Dropping fraud calls by itself works only in the Android app, with your permission. Until then, the Fraud call shield shows how to make your phone block spam and the numbers you reported.</p>
+    <a class="btn ghost sm" href="#shield">Open Fraud call shield</a>
    </div>
   </section>
 
@@ -369,6 +370,58 @@ hr{border:0;border-top:1px solid var(--line);margin:14px 0}
     <h2>Evidence checklist</h2>
     <div id="evidence"></div>
     <p class="small" style="margin-top:8px">Never share an OTP, PIN or password, even with someone who says they are from the police or your bank.</p>
+   </div>
+  </section>
+
+  <!-- SHIELD -->
+  <section class="view" id="v-shield">
+   <h1>Fraud call shield</h1>
+   <p class="sub">Do these 4 steps once and most spam and fraud calls stop reaching you. Your phone does the blocking, PAN Watch shows you how.</p>
+   <div class="card hl"><div class="row" style="flex-wrap:nowrap"><div style="flex:1"><h2>Shield status</h2><p class="sub" id="shLine" style="margin:0"></p></div><div class="gauge" id="shGauge"></div></div></div>
+
+   <div class="card">
+    <label class="check" style="padding-top:0"><input type="checkbox" data-sh="filter"><span><b>Step 1. Turn on your phone's spam call filter</b><br><span class="small">Spam and scam calls are then blocked or silenced before they ring.</span></span></label>
+    <div class="seg" role="group" aria-label="Your phone">
+     <button type="button" data-ph="g" aria-pressed="true">Android</button><button type="button" data-ph="s" aria-pressed="false">Samsung</button><button type="button" data-ph="i" aria-pressed="false">iPhone</button>
+    </div>
+    <ol class="small" id="ph-g" style="color:var(--soft);padding-left:20px">
+     <li>Open the <b>Phone</b> app (Google's Phone by Google).</li>
+     <li>Tap the three dots, then <b>Settings</b>, then <b>Caller ID and spam</b>.</li>
+     <li>Turn on <b>See caller ID &amp; spam</b>.</li>
+     <li>Turn on <b>Filter spam calls</b>. On phones with Call Screen, turn on spam blocking under <b>Call Screen</b> instead.</li>
+    </ol>
+    <ol class="small" id="ph-s" hidden style="color:var(--soft);padding-left:20px">
+     <li>Open the <b>Phone</b> app, tap the three dots, then <b>Settings</b>.</li>
+     <li>Turn on <b>Caller ID and spam protection</b> and tap <b>Agree</b>.</li>
+     <li>Tap <b>Caller ID and spam protection</b>, turn on <b>Block spam and scam calls</b>.</li>
+     <li>Choose <b>Block all spam and scam calls</b>.</li>
+    </ol>
+    <ol class="small" id="ph-i" hidden style="color:var(--soft);padding-left:20px">
+     <li>Open <b>Settings</b>, tap <b>Apps</b>, then <b>Phone</b>.</li>
+     <li>Under <b>Screen Unknown Callers</b>, choose <b>Silence</b>. Calls from numbers not in your contacts go silently to voicemail.</li>
+     <li>On older iPhones this is <b>Settings</b> → <b>Phone</b> → <b>Silence Unknown Callers</b>.</li>
+    </ol>
+   </div>
+
+   <div class="card">
+    <label class="check" style="padding-top:0"><input type="checkbox" data-sh="block"><span><b>Step 2. Block the numbers you reported</b><br><span class="small">Copy each number and block it in your phone, so it can never ring again.</span></span></label>
+    <div id="shNums"></div>
+    <p class="small" style="margin-top:8px"><b>Android:</b> Phone → Recents → tap the call → Block or report spam. <b>Samsung:</b> Phone → three dots → Settings → Block numbers → add the number. <b>iPhone:</b> Phone → Recents → tap the info button next to the call → Block Caller.</p>
+   </div>
+
+   <div class="card">
+    <label class="check" style="padding-top:0"><input type="checkbox" data-sh="dnd"><span><b>Step 3. Stop promotional calls with DND</b><br><span class="small">Call 1909 from your phone, or use the TRAI DND app or your mobile company's app, and block all categories.</span></span></label>
+    <div class="links"><a href="tel:1909">Call 1909<small>Free, from the phone number you want to protect</small></a></div>
+   </div>
+
+   <div class="card">
+    <label class="check" style="padding-top:0"><input type="checkbox" data-sh="chakshu"><span><b>Step 4. Report fraud numbers on Chakshu</b><br><span class="small">The Department of Telecom checks reported numbers and can cut them off, which protects everyone.</span></span></label>
+    <div class="links"><a href="https://sancharsaathi.gov.in/sfc/" target="_blank" rel="noopener">Report on Chakshu (Sanchar Saathi)<small>sancharsaathi.gov.in</small></a></div>
+   </div>
+
+   <div class="card">
+    <div class="row"><h3 style="margin:0">Auto-drop fraud calls</h3><span class="pill need">Needs Android app</span></div>
+    <p class="small" style="margin-top:6px">In the PAN Watch Android app, with the shield on and call screening allowed, calls from numbers you reported or from fraud lists will be cut before they ring, and listed in the Calls tab. A website can't touch your calls, so this part works only in the app.</p>
    </div>
   </section>
 
@@ -664,8 +717,8 @@ function renderRep(){
 }
 $('btnRep').onclick=()=>{const c=classify($('repNum').value);if(!c){toast('Enter a number');return}
  if(!S.reported.some(r=>r.n===c.d))S.reported.unshift({n:c.d,why:$('repWhy').value,on:today()});
- $('repNum').value='';save();renderRep();renderHome();toast('Saved on this phone');addHist('Reported number','bad','Number reported',c.d)};
-$('repList').onclick=e=>{const b=e.target.closest('[data-del]');if(!b)return;S.reported.splice(+b.dataset.del,1);save();renderRep();renderHome()};
+ $('repNum').value='';save();renderRep();renderShield();renderHome();toast('Saved on this phone');addHist('Reported number','bad','Number reported',c.d)};
+$('repList').onclick=e=>{const b=e.target.closest('[data-del]');if(!b)return;S.reported.splice(+b.dataset.del,1);save();renderRep();renderShield();renderHome()};
 
 /* ---------- CREDIT ---------- */
 const parseAl=t=>{const l=t.split(/\n|,/).map(x=>x.trim().toUpperCase()).filter(Boolean);return l.length===1&&l[0]==='NONE'?[]:l.filter(x=>x!=='NONE')};
@@ -719,29 +772,46 @@ $('evidence').innerHTML=EV.map((t,i)=>`<label class="check"><input type="checkbo
 $('evidence').onchange=e=>{const i=e.target.dataset.ev;if(i!=null){S.ev[i]=e.target.checked;save()}};
 
 /* ---------- HOME ---------- */
-const CHK=[['otp','I never share OTP, PIN or passwords with anyone',false],['spam','My phone\'s built-in spam call protection is on',false],['1930','1930 is saved in my contacts',false],['unknown','Installing apps from unknown sources is off',false],['dnd','I\'ve registered for DND to block promotional calls',false],['link','Checked a link with PAN Watch',true],['msg','Scanned a message with PAN Watch',true],['app','Scanned a loan app before using it',true],['call','Checked a caller number',true],['credit','Compared my two latest credit reports',true]];
+const CHK=[['shield','Fraud call shield is on: spam and fraud calls stop reaching me',false],['spam','My phone\'s built-in spam call protection is on',false],['1930','1930 is saved in my contacts',false],['unknown','Installing apps from unknown sources is off',false],['dnd','I\'ve registered for DND to block promotional calls',false],['link','Checked a link with PAN Watch',true],['msg','Scanned a message with PAN Watch',true],['app','Scanned a loan app before using it',true],['call','Checked a caller number',true],['credit','Compared my two latest credit reports',true]];
 function renderHome(){
  const done=CHK.filter(([k])=>S.chk[k]).length;
  gauge($('homeGauge'),done,CHK.length,'active',done>=8?'#2fd69b':done>=4?'#ffb547':'#ff6fb5');
  $('scoreLine').textContent=done===CHK.length?'All protections are on. Keep checking before you click.':`${CHK.length-done} protection${CHK.length-done>1?'s':''} still to switch on.`;
  $('chkCount').textContent=done+'/'+CHK.length;
- $('checklist').innerHTML=CHK.map(([k,t,auto])=>`<label class="check"><input type="checkbox" data-k="${k}" ${S.chk[k]?'checked':''} ${auto?'disabled':''}><span>${esc(t)}${auto&&!S.chk[k]?' <span class="small">(done when you use it)</span>':''}</span></label>`).join('');
+ $('checklist').innerHTML=CHK.map(([k,t,auto])=>`<label class="check"><input type="checkbox" data-k="${k}" ${S.chk[k]?'checked':''} ${auto?'disabled':''}><span>${esc(t)}${auto&&!S.chk[k]?' <span class="small">(done when you use it)</span>':''}${k==='shield'?' <a class="small" href="#shield">'+(S.chk[k]?'View steps':'Tick to set it up')+'</a>':''}</span></label>`).join('');
  const open=S.cases.filter(c=>!c.steps[5]).length;
  const T=[[S.counts.links,'Links checked',S.counts.risky+' risky','#scan'],[S.counts.apps,'Loan apps scanned','Before install','#apps'],[S.reported.length,'Numbers reported','On this phone','#calls'],[open,'Open cases',S.cases.length+' total','#report']];
  $('tiles').innerHTML=T.map(([v,l,s,h])=>`<a class="tile" href="${h}" style="text-decoration:none;color:inherit"><span>${esc(l)}</span><b>${v}</b><span class="small">${esc(s)}</span></a>`).join('');
  const H=S.hist.slice(0,4);
  $('alerts').innerHTML=H.length?H.map(h=>`<div class="alert ${h.level==='bad'?'':h.level}"><div><b>${esc(h.kind)}: ${esc(h.title)}</b><span>${esc(h.detail)} · ${new Date(h.at).toLocaleString('en-IN',{day:'numeric',month:'short',hour:'numeric',minute:'2-digit'})}</span></div></div>`).join(''):'<p class="empty">Nothing yet. Check a link, message, app or caller and the results show here.</p>';
 }
-$('checklist').onchange=e=>{const k=e.target.dataset.k;if(k){S.chk[k]=e.target.checked;save();renderHome()}};
+$('checklist').onchange=e=>{const k=e.target.dataset.k;if(k){S.chk[k]=e.target.checked;save();renderHome();if(k==='shield'&&e.target.checked)location.hash='shield'}};
+
+/* ---------- FRAUD CALL SHIELD ---------- */
+const SH=['filter','block','dnd','chakshu'];
+S.sh=S.sh||{};
+function renderShield(){
+ const n=SH.filter(k=>S.sh[k]).length;
+ document.querySelectorAll('[data-sh]').forEach(i=>i.checked=!!S.sh[i.dataset.sh]);
+ gauge($('shGauge'),n,SH.length,'steps done',n===SH.length?'#2fd69b':n>=2?'#ffb547':'#ff6fb5');
+ $('shLine').textContent=n===SH.length?'Shield is on. Your phone now blocks spam and the numbers you reported.':(SH.length-n)+' step'+(SH.length-n>1?'s':'')+' left to turn the shield fully on.';
+ $('shNums').innerHTML=S.reported.length?S.reported.map((r,i)=>`<div class="row" style="justify-content:space-between;padding:8px 0;border-top:1px solid var(--line)"><span><b>${esc(r.n)}</b><br><span class="small">${esc(r.why)}</span></span><button class="btn ghost sm" type="button" data-cp="${i}">Copy number</button></div>`).join(''):'<p class="empty">No reported numbers yet. Report a fraud number in the Calls tab and it shows here.</p>';
+}
+$('v-shield').addEventListener('change',e=>{const k=e.target.dataset.sh;if(k){S.sh[k]=e.target.checked;if(SH.every(x=>S.sh[x]))S.chk.shield=true;save();renderShield();renderHome()}});
+$('v-shield').addEventListener('click',async e=>{
+ const ph=e.target.closest('[data-ph]');if(ph){document.querySelectorAll('[data-ph]').forEach(b=>{b.setAttribute('aria-pressed',b===ph);$('ph-'+b.dataset.ph).hidden=b!==ph})}
+ const cp=e.target.closest('[data-cp]');if(cp){try{await navigator.clipboard.writeText(S.reported[+cp.dataset.cp].n);toast('Number copied')}catch(err){toast('Copy not allowed here')}}
+});
+(()=>{const ua=navigator.userAgent||'';const k=/iPhone|iPad|iPod/.test(ua)?'i':/SM-|Samsung/i.test(ua)?'s':'g';const b=document.querySelector(`[data-ph="${k}"]`);if(b)b.click()})();
 
 /* ---------- ROUTER ---------- */
-const VIEWS=['home','scan','apps','calls','credit','report','license'];
+const VIEWS=['home','scan','apps','calls','credit','report','license','shield'];
 function route(){const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):'home';
  VIEWS.forEach(x=>$('v-'+x).classList.toggle('on',x===v));
  document.querySelectorAll('nav.tabs a').forEach(a=>a.toggleAttribute('aria-current',a.dataset.v===v)&&a.setAttribute('aria-current','page'));
  $('main').scrollTop=0}
 addEventListener('hashchange',route);
-renderHome();renderRep();renderCases();route();
+renderHome();renderRep();renderCases();renderShield();route();
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 }
 </script>
