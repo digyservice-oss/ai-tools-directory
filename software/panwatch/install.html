@@ -23,6 +23,8 @@ h1{font-size:26px;margin:0;line-height:1.1}
 .note.warn{background:rgba(255,181,71,.15);color:#ffd9a0}.note.ok{background:rgba(47,214,155,.15);color:#a8f0d3}
 .card{background:#0f1b33;border:1px solid #24365e;border-radius:20px;padding:16px;margin:10px 0}
 .card.mine{border:2px solid #e83e9d}
+.tag{display:inline-block;font-size:12px;font-weight:800;padding:3px 9px;border-radius:99px;background:#e83e9d;color:#fff;margin-bottom:6px}
+.steps-h{font-size:18px;margin:22px 0 2px}
 .card h2{margin:0 0 6px;font-size:17px}
 ol,ul{margin:6px 0 0;padding-left:20px}li{margin:4px 0}
 :focus-visible{outline:3px solid #ff8fcb;outline-offset:2px}
@@ -40,6 +42,10 @@ ol,ul{margin:6px 0 0;padding-left:20px}li{margin:4px 0}
 <button class="btn primary big" id="inst" type="button" hidden>⬇ Install now</button>
 <div class="row"><a class="btn" href="./">Open app</a></div>
 <div id="manual" class="note" hidden>If you do not see the install button, follow the steps for your device below.</div>
+<div id="deskmode" class="note warn" hidden>Your browser is showing the desktop version of this page. For bigger text, open the browser menu and turn off <b>Desktop site</b>. You can still install from here.</div>
+
+<h2 class="steps-h">How to install</h2>
+<p class="muted" style="margin:0 0 6px">These are steps to read, not options to choose. The box marked "Your device" is for the phone or computer you are using now.</p>
 
 <div class="card" id="c-ios"><h2>iPhone / iPad</h2><ol>
 <li>Open this page in <b>Safari</b>.</li>
@@ -49,7 +55,8 @@ ol,ul{margin:6px 0 0;padding-left:20px}li{margin:4px 0}
 <div class="card" id="c-android"><h2>Android phone</h2><ol>
 <li>Open this page in <b>Chrome</b>.</li>
 <li>Tap <b>Install now</b> above, then <b>Install</b>.</li>
-<li>If you do not see the button, use the ⋮ menu at the top right → <b>Install app</b> or <b>Add to Home screen</b> → <b>Install</b>.</li></ol></div>
+<li>If you do not see the button, use the ⋮ menu at the top right → <b>Install app</b> or <b>Add to Home screen</b> → <b>Install</b>.</li>
+<li>Samsung Internet: tap the menu (☰ or ⋮) at the bottom right → <b>Add page to</b> → <b>Home screen</b>, or tap the install icon in the address bar.</li></ol></div>
 <div class="card" id="c-desktop"><h2>Laptop / desktop (Windows, Mac)</h2><ol>
 <li>Open this page in <b>Chrome</b> or <b>Microsoft Edge</b>.</li>
 <li>Click <b>Install now</b> above, or the install icon at the right of the address bar.</li>
@@ -66,13 +73,18 @@ ol,ul{margin:6px 0 0;padding-left:20px}li{margin:4px 0}
 (function(){
   var ua = navigator.userAgent || '';
   var ios = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-  var android = /Android/i.test(ua);
+  var uad = navigator.userAgentData || null;
+  var touch = (navigator.maxTouchPoints || 0) > 1 || matchMedia('(pointer: coarse)').matches;
+  var android = /Android/i.test(ua) || (uad && /Android/i.test(uad.platform || '')) ||
+    (!ios && touch && /Linux|X11/i.test(ua + ' ' + (navigator.platform || '')) && !/CrOS/.test(ua));
+  var deskMode = android && !/Android/i.test(ua); // phone browser set to "Desktop site"
   var inApp = /FBAN|FBAV|FB_IAB|Instagram|WhatsApp|Line\/|Snapchat|; wv\)/i.test(ua);
   var iosNotSafari = ios && /CriOS|FxiOS|EdgiOS|OPiOS/.test(ua);
   var standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
   var $ = function(id){ return document.getElementById(id); };
   var mine = ios ? 'c-ios' : android ? 'c-android' : 'c-desktop';
-  var c = $(mine); c.classList.add('mine'); c.parentNode.insertBefore(c, $('c-ios'));
+  var c = $(mine); c.classList.add('mine'); c.insertAdjacentHTML('afterbegin', '<span class="tag">Your device</span>'); c.parentNode.insertBefore(c, $('c-ios'));
+  if (deskMode) $('deskmode').hidden = false;
   if (standalone) $('done').hidden = false;
   else if (inApp) $('inapp').hidden = false;
   else if (iosNotSafari) $('iosother').hidden = false;
