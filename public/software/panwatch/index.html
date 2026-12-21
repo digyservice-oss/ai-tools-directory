@@ -179,6 +179,12 @@ hr{border:0;border-top:1px solid var(--line);margin:14px 0}
   <main id="main">
   <!-- HOME -->
   <section class="view" id="v-home">
+   <div class="card" id="clipBanner" hidden>
+    <div class="row" style="flex-wrap:nowrap;align-items:center;gap:10px">
+     <p class="small" style="margin:0;flex:1">Copied a suspicious link or message? Check it before you open it.</p>
+     <button class="btn sm" type="button" id="btnClip2">Check copied text</button>
+    </div>
+   </div>
    <div class="card hl">
     <div class="row" style="flex-wrap:nowrap;align-items:center">
      <div style="flex:1">
@@ -218,6 +224,11 @@ hr{border:0;border-top:1px solid var(--line);margin:14px 0}
   <section class="view" id="v-scan">
    <h1>Scan a link or message</h1>
    <p class="sub">PAN Watch never opens the link you check. It reads the text for warning signs and asks Google's list of unsafe sites about the link address.</p>
+   <div class="card hl" id="shareHelp">
+    <h3 style="margin:0 0 4px">Share any message or link to PAN Watch to check it before you open it</h3>
+    <p class="small" style="margin:0 0 8px">On Android: long-press the message or link, tap <b>Share</b>, then choose <b>PAN Watch</b>. The check starts by itself. If PAN Watch is not in the share list, open it once from its home screen icon. If it still isn't there, remove the app and install it again from Chrome. iPhone doesn't list web apps when sharing, so copy the text and use the button below.</p>
+    <button class="btn ghost sm full" type="button" id="btnClip">Check what I copied</button>
+   </div>
    <div class="seg" role="group" aria-label="What to scan">
     <button type="button" id="segLink" aria-pressed="true">Link</button>
     <button type="button" id="segMsg" aria-pressed="false">SMS or WhatsApp text</button>
@@ -1010,6 +1021,27 @@ $('v-shield').addEventListener('click',async e=>{
 });
 (()=>{const ua=navigator.userAgent||'';const k=/iPhone|iPad|iPod/.test(ua)?'i':/SM-|Samsung/i.test(ua)?'s':'g';const b=document.querySelector(`[data-ph="${k}"]`);if(b)b.click()})();
 
+/* ---------- SHARE TO PAN WATCH + COPIED TEXT ---------- */
+// Android's share list sends the text here as ?share_title=&share_text=&share_url=. Read it once,
+// then clear it from the address bar so it isn't kept in history or reloaded.
+let SHARED=null;
+(()=>{try{const q=new URLSearchParams(location.search);if(!['share_title','share_text','share_url'].some(k=>q.has(k)))return;
+ const parts=[q.get('share_text')||'',q.get('share_url')||''].map(x=>x.trim()).filter(Boolean);
+ let t=parts.join(' ').trim();if(!t)t=(q.get('share_title')||'').trim();
+ SHARED=t.slice(0,5000)||null;history.replaceState(null,'',location.pathname+'#scan')}catch(e){}})();
+function scanText(t){
+ t=String(t||'').trim();if(!t){toast('Nothing to check');return}
+ location.hash='scan';
+ const oneLink=!/\s/.test(t)&&/^((https?:\/\/)|www\.)?[a-z0-9-]+(\.[a-z0-9-]+)+([\/?#][^\s]*)?$/i.test(t);
+ if(oneLink){seg('l');$('url').value=t;$('btnUrl').click()}else{seg('m');$('msg').value=t;$('btnMsg').click()}
+ $('clipBanner').hidden=true;
+}
+async function checkClip(){
+ try{const t=await navigator.clipboard.readText();if(!t||!t.trim()){toast('Nothing copied yet. Copy a link or message first.');return}scanText(t.slice(0,5000))}
+ catch(e){location.hash='scan';toast('Your browser didn\'t allow reading what you copied. Paste it in the box instead.')}
+}
+$('btnClip').onclick=checkClip;$('btnClip2').onclick=checkClip;
+
 /* ---------- ROUTER ---------- */
 const VIEWS=['home','scan','apps','calls','credit','report','license','shield','helpline','settings','terms','disclaimer','privacy'];
 function route(){const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):'home';
@@ -1057,7 +1089,8 @@ function renderSettings(){$('autoLock').value=String(S.autoLock||5);const c=cons
 const stages=['stTerms','stSet','stUnlock','stForgot'];
 function stage(id){stages.forEach(x=>$(x).hidden=x!==id);$('lock').hidden=false;const f=$(id).querySelector('input');if(f)setTimeout(()=>f.focus(),50)}
 function gateNext(){if(!consent())return stage('stTerms');if(!lsG(VKEY))return stage('stSet');stage('stUnlock')}
-function opened(){$('lock').hidden=true;['pinA','pinB','pinU'].forEach(i=>$(i).value='');renderAll();loadPlan();lastAct=Date.now()}
+function opened(){$('lock').hidden=true;['pinA','pinB','pinU'].forEach(i=>$(i).value='');renderAll();loadPlan();lastAct=Date.now();
+ if(SHARED){const t=SHARED;SHARED=null;setTimeout(()=>scanText(t),60)}else if(navigator.clipboard&&navigator.clipboard.readText)$('clipBanner').hidden=false}
 const pinOk=p=>/^\d{6,12}$/.test(p);
 $('agree').onchange=()=>{$('btnAgree').disabled=!$('agree').checked};
 $('btnAgree').onclick=()=>{if(!$('agree').checked)return;lsS('pw-consent',JSON.stringify({v:TERMS_V,at:new Date().toISOString()}));gateNext()};
