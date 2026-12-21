@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T22:11:25.548Z",
+  "updated": "2026-12-21T22:17:47.869Z",
   "rules": {
     "topics": [
       "ai",
@@ -41,8 +41,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 38412,
-      "stars_per_day": 5549.2,
+      "stars": 38422,
+      "stars_per_day": 5547.1,
       "created_at": "2026-12-15T00:03:35Z",
       "viral": true,
       "qr": "walidboulanouar__freefall.svg"
@@ -78,7 +78,7 @@
         "windows"
       ],
       "stars": 7037,
-      "stars_per_day": 1006.5,
+      "stars_per_day": 1005.8,
       "created_at": "2026-12-14T22:23:08Z",
       "viral": true,
       "qr": "saadkamal__opensky.svg"
@@ -104,7 +104,7 @@
         "rendering"
       ],
       "stars": 2804,
-      "stars_per_day": 918.8,
+      "stars_per_day": 917.5,
       "created_at": "2026-12-18T20:56:48Z",
       "viral": true,
       "qr": "Bndrwe__bob.svg"
@@ -130,7 +130,7 @@
         "pretraining"
       ],
       "stars": 1623,
-      "stars_per_day": 795.7,
+      "stars_per_day": 794,
       "created_at": "2026-12-19T21:14:14Z",
       "viral": true,
       "qr": "Sudhendra__pretrain-index.svg"
@@ -159,7 +159,7 @@
         "uncensored-ai"
       ],
       "stars": 8345,
-      "stars_per_day": 742.4,
+      "stars_per_day": 742.1,
       "created_at": "2026-12-10T16:25:28Z",
       "viral": true,
       "qr": "51bodila__all-uncensored-ai.svg"
@@ -185,7 +185,7 @@
         "rl-environment"
       ],
       "stars": 8848,
-      "stars_per_day": 563.3,
+      "stars_per_day": 563.1,
       "created_at": "2026-12-06T05:12:35Z",
       "viral": true,
       "qr": "HKUDS__Game-Anything.svg"
@@ -215,7 +215,7 @@
         "x86-64"
       ],
       "stars": 9332,
-      "stars_per_day": 350.7,
+      "stars_per_day": 350.6,
       "created_at": "2026-11-25T07:28:51Z",
       "viral": true,
       "qr": "alesha-pro__llm.asm.svg"
@@ -245,8 +245,8 @@
         "voice-control",
         "webrtc"
       ],
-      "stars": 344,
-      "stars_per_day": 279.4,
+      "stars": 345,
+      "stars_per_day": 279.2,
       "created_at": "2026-12-20T16:38:28Z",
       "viral": true,
       "qr": "qybaihe__skyphone.svg"
@@ -282,7 +282,7 @@
         "xlsx"
       ],
       "stars": 3952,
-      "stars_per_day": 203.8,
+      "stars_per_day": 203.7,
       "created_at": "2026-12-02T12:46:30Z",
       "viral": true,
       "qr": "mrnote-ai__MRNote.svg"
@@ -311,8 +311,8 @@
         "rust",
         "tokens"
       ],
-      "stars": 2445,
-      "stars_per_day": 181.6,
+      "stars": 2446,
+      "stars_per_day": 181.7,
       "created_at": "2026-12-08T11:07:44Z",
       "viral": true,
       "qr": "erkamyaman__sleepytoken.svg"
@@ -348,7 +348,7 @@
         "vite"
       ],
       "stars": 877,
-      "stars_per_day": 165.2,
+      "stars_per_day": 165.1,
       "created_at": "2026-12-16T14:46:24Z",
       "viral": true,
       "qr": "xuliang2024__lowb.svg"
@@ -379,7 +379,7 @@
         "us-stocks"
       ],
       "stars": 392,
-      "stars_per_day": 127.1,
+      "stars_per_day": 126.9,
       "created_at": "2026-12-18T20:08:34Z",
       "viral": true,
       "qr": "vunokfertoas__ai-stocks.svg"
@@ -411,7 +411,7 @@
         "trading-bot"
       ],
       "stars": 1221,
-      "stars_per_day": 121.8,
+      "stars_per_day": 121.7,
       "created_at": "2026-12-11T21:31:11Z",
       "viral": true,
       "qr": "51bodila__awesome-chatgpt-trading.svg"
@@ -443,8 +443,8 @@
         "whisper",
         "windows"
       ],
-      "stars": 2675,
-      "stars_per_day": 113,
+      "stars": 2678,
+      "stars_per_day": 113.1,
       "created_at": "2026-11-28T06:10:41Z",
       "viral": true,
       "qr": "codeWithNitish01__OpenUltron.svg"
@@ -479,8 +479,8 @@
         "wasm",
         "webassembly"
       ],
-      "stars": 178,
-      "stars_per_day": 110.6,
+      "stars": 179,
+      "stars_per_day": 110.9,
       "created_at": "2026-12-20T07:33:18Z",
       "viral": true,
       "qr": "zhu-j-faceonlive__Chotu-TTS.svg"
@@ -509,7 +509,7 @@
         "yuniverse"
       ],
       "stars": 1738,
-      "stars_per_day": 110.2,
+      "stars_per_day": 110.1,
       "created_at": "2026-12-06T03:33:08Z",
       "viral": true,
       "qr": "gogoymh__ontology-anything.svg"
@@ -537,7 +537,7 @@
         "swift"
       ],
       "stars": 797,
-      "stars_per_day": 103.4,
+      "stars_per_day": 103.3,
       "created_at": "2026-12-14T05:09:41Z",
       "viral": true,
       "qr": "ds-kimi__keytremor.svg"
@@ -582,7 +582,7 @@
         "video-editing"
       ],
       "stars": 388,
-      "stars_per_day": 96.4,
+      "stars_per_day": 96.2,
       "created_at": "2026-12-17T21:32:42Z",
       "viral": true,
       "qr": "gmidave__ai-motion-studio.svg"
@@ -612,7 +612,7 @@
         "zhongzhuan"
       ],
       "stars": 660,
-      "stars_per_day": 93.1,
+      "stars_per_day": 93,
       "created_at": "2026-12-14T20:03:02Z",
       "viral": true,
       "qr": "getcheap-dev__get-cheap-claude.svg"
@@ -677,7 +677,7 @@
         "zhongzhuan"
       ],
       "stars": 657,
-      "stars_per_day": 92.7,
+      "stars_per_day": 92.6,
       "created_at": "2026-12-14T20:02:52Z",
       "viral": true,
       "qr": "getcheap-dev__get-cheap-ai.svg"
@@ -700,7 +700,7 @@
         "token-efficiency"
       ],
       "stars": 1578,
-      "stars_per_day": 91.5,
+      "stars_per_day": 91.4,
       "created_at": "2026-12-04T16:03:58Z",
       "viral": true,
       "qr": "NVlabs__nanolize.svg"
@@ -731,7 +731,7 @@
         "zhongzhuan"
       ],
       "stars": 647,
-      "stars_per_day": 91.3,
+      "stars_per_day": 91.2,
       "created_at": "2026-12-14T20:02:57Z",
       "viral": true,
       "qr": "getcheap-dev__get-cheap-gpt.svg"
@@ -801,7 +801,7 @@
         "windows"
       ],
       "stars": 556,
-      "stars_per_day": 82.8,
+      "stars_per_day": 82.7,
       "created_at": "2026-12-15T05:01:15Z",
       "viral": true,
       "qr": "Valen-Team__open-skydive.svg"
@@ -837,7 +837,7 @@
         "webgpu"
       ],
       "stars": 130,
-      "stars_per_day": 82,
+      "stars_per_day": 81.8,
       "created_at": "2026-12-20T08:08:25Z",
       "viral": true,
       "qr": "zhu-j-faceonlive__diffusers.js.svg"
@@ -863,7 +863,7 @@
         "web-design"
       ],
       "stars": 244,
-      "stars_per_day": 75.1,
+      "stars_per_day": 75,
       "created_at": "2026-12-18T16:12:44Z",
       "viral": true,
       "qr": "DanteboIz420__immersive-section-skill.svg"
@@ -899,7 +899,7 @@
         "versioning"
       ],
       "stars": 1089,
-      "stars_per_day": 75,
+      "stars_per_day": 74.9,
       "created_at": "2026-12-07T09:34:39Z",
       "viral": true,
       "qr": "mirabase__mirabase.svg"
@@ -958,7 +958,7 @@
         "system-prompt"
       ],
       "stars": 769,
-      "stars_per_day": 66.5,
+      "stars_per_day": 66.4,
       "created_at": "2026-12-10T08:32:12Z",
       "viral": true,
       "qr": "hg552__magpie-armor.svg"
@@ -994,7 +994,7 @@
         "windows"
       ],
       "stars": 391,
-      "stars_per_day": 65.6,
+      "stars_per_day": 65.5,
       "created_at": "2026-12-15T23:04:07Z",
       "viral": true,
       "qr": "jie-aslan7279__phoenix-fd.svg"
@@ -1020,7 +1020,7 @@
         "ui"
       ],
       "stars": 194,
-      "stars_per_day": 63.1,
+      "stars_per_day": 63,
       "created_at": "2026-12-18T20:22:18Z",
       "viral": true,
       "qr": "OskarGroth__ZeroKit.svg"
@@ -1067,7 +1067,7 @@
         "typst"
       ],
       "stars": 988,
-      "stars_per_day": 55.8,
+      "stars_per_day": 55.7,
       "created_at": "2026-12-04T04:57:01Z",
       "viral": true,
       "qr": "aporiafox__AI-Xue.svg"
@@ -1445,7 +1445,7 @@
         "survival-game"
       ],
       "stars": 1089,
-      "stars_per_day": 39.2,
+      "stars_per_day": 39.1,
       "created_at": "2026-11-24T02:39:01Z",
       "viral": true,
       "qr": "brainintelli__BioSignal-Guided-LLM-Reinforcement-Learning.svg"
@@ -1474,6 +1474,40 @@
       "created_at": "2026-12-01T09:45:30Z",
       "viral": true,
       "qr": "l0K1ngg__how-to-train-your-gpt-zh.svg"
+    },
+    {
+      "full_name": "Limbo0x01/osm",
+      "name": "osm",
+      "owner": "Limbo0x01",
+      "avatar": "https://avatars.githubusercontent.com/u/41475273?v=4",
+      "url": "https://github.com/Limbo0x01/osm",
+      "description": "The terminal AI agent for bug bounty, pentesting and CTF. Sandboxed commands, any model (local or API), flags proven from real output, learns from its wins. Pure Go, zero dependencies.",
+      "language": "Go",
+      "topics": [
+        "ai-agent",
+        "bug-bounty",
+        "cli",
+        "ctf",
+        "golang",
+        "hacking-tool",
+        "llama-cpp",
+        "llm",
+        "llm-agent",
+        "local-llm",
+        "mcp",
+        "offensive-security",
+        "ollama",
+        "pentesting",
+        "red-team",
+        "sandbox",
+        "security",
+        "tui"
+      ],
+      "stars": 38,
+      "stars_per_day": 38,
+      "created_at": "2026-12-21T11:06:27Z",
+      "viral": true,
+      "qr": "Limbo0x01__osm.svg"
     },
     {
       "full_name": "Naton1/printer",
@@ -1529,44 +1563,10 @@
         "subagents"
       ],
       "stars": 113,
-      "stars_per_day": 37.5,
+      "stars_per_day": 37.4,
       "created_at": "2026-12-18T21:47:39Z",
       "viral": true,
       "qr": "51bodila__multi-model-cheat-codes.svg"
-    },
-    {
-      "full_name": "Limbo0x01/osm",
-      "name": "osm",
-      "owner": "Limbo0x01",
-      "avatar": "https://avatars.githubusercontent.com/u/41475273?v=4",
-      "url": "https://github.com/Limbo0x01/osm",
-      "description": "The terminal AI agent for bug bounty, pentesting and CTF. Sandboxed commands, any model (local or API), flags proven from real output, learns from its wins. Pure Go, zero dependencies.",
-      "language": "Go",
-      "topics": [
-        "ai-agent",
-        "bug-bounty",
-        "cli",
-        "ctf",
-        "golang",
-        "hacking-tool",
-        "llama-cpp",
-        "llm",
-        "llm-agent",
-        "local-llm",
-        "mcp",
-        "offensive-security",
-        "ollama",
-        "pentesting",
-        "red-team",
-        "sandbox",
-        "security",
-        "tui"
-      ],
-      "stars": 37,
-      "stars_per_day": 37,
-      "created_at": "2026-12-21T11:06:27Z",
-      "viral": true,
-      "qr": "Limbo0x01__osm.svg"
     },
     {
       "full_name": "Fanch-hui/agy-lab",
@@ -1719,7 +1719,7 @@
         "vision-language-model"
       ],
       "stars": 182,
-      "stars_per_day": 30.4,
+      "stars_per_day": 30.3,
       "created_at": "2026-12-15T22:21:09Z",
       "viral": true,
       "qr": "TianyuCodings__NanoSkydive.svg"
@@ -1891,7 +1891,7 @@
         "transformers"
       ],
       "stars": 394,
-      "stars_per_day": 25.5,
+      "stars_per_day": 25.4,
       "created_at": "2026-12-06T10:39:07Z",
       "viral": true,
       "qr": "d3xvn__pawn.svg"
@@ -1996,7 +1996,7 @@
         "metal"
       ],
       "stars": 72,
-      "stars_per_day": 23.3,
+      "stars_per_day": 23.2,
       "created_at": "2026-12-18T19:56:03Z",
       "viral": true,
       "qr": "actual-computer__actual-cpp.svg"
@@ -2038,42 +2038,6 @@
       "qr": "MANMAY01-bug__local-llm-chat-ui.svg"
     },
     {
-      "full_name": "nyxflarewave-gif/codex-switcher-tool",
-      "name": "codex-switcher-tool",
-      "owner": "nyxflarewave-gif",
-      "avatar": "https://avatars.githubusercontent.com/u/256875083?v=4",
-      "url": "https://github.com/nyxflarewave-gif/codex-switcher-tool",
-      "description": "Codex account switcher and quota monitor for Windows. Compare 5-hour and weekly usage limits across multiple ChatGPT accounts. Pin profiles and sort the rest by quota. Auto-switch and auto-resume for Codex Desktop. Неско",
-      "language": "C#",
-      "topics": [
-        "account-manager",
-        "account-switcher",
-        "auto-resume",
-        "chatgpt",
-        "codex",
-        "codex-account-switcher",
-        "codex-cli",
-        "codex-desktop",
-        "codex-switcher",
-        "codex-usage",
-        "csharp",
-        "multi-account",
-        "multiple-accounts",
-        "openai-codex",
-        "quota-monitor",
-        "quota-tracker",
-        "system-tray",
-        "usage-monitor",
-        "windows",
-        "wpf"
-      ],
-      "stars": 146,
-      "stars_per_day": 21.3,
-      "created_at": "2026-12-15T01:17:52Z",
-      "viral": true,
-      "qr": "nyxflarewave-gif__codex-switcher-tool.svg"
-    },
-    {
       "full_name": "elreco/opendive",
       "name": "opendive",
       "owner": "elreco",
@@ -2108,6 +2072,42 @@
       "created_at": "2026-12-16T11:29:10Z",
       "viral": true,
       "qr": "elreco__opendive.svg"
+    },
+    {
+      "full_name": "nyxflarewave-gif/codex-switcher-tool",
+      "name": "codex-switcher-tool",
+      "owner": "nyxflarewave-gif",
+      "avatar": "https://avatars.githubusercontent.com/u/256875083?v=4",
+      "url": "https://github.com/nyxflarewave-gif/codex-switcher-tool",
+      "description": "Codex account switcher and quota monitor for Windows. Compare 5-hour and weekly usage limits across multiple ChatGPT accounts. Pin profiles and sort the rest by quota. Auto-switch and auto-resume for Codex Desktop. Неско",
+      "language": "C#",
+      "topics": [
+        "account-manager",
+        "account-switcher",
+        "auto-resume",
+        "chatgpt",
+        "codex",
+        "codex-account-switcher",
+        "codex-cli",
+        "codex-desktop",
+        "codex-switcher",
+        "codex-usage",
+        "csharp",
+        "multi-account",
+        "multiple-accounts",
+        "openai-codex",
+        "quota-monitor",
+        "quota-tracker",
+        "system-tray",
+        "usage-monitor",
+        "windows",
+        "wpf"
+      ],
+      "stars": 146,
+      "stars_per_day": 21.2,
+      "created_at": "2026-12-15T01:17:52Z",
+      "viral": true,
+      "qr": "nyxflarewave-gif__codex-switcher-tool.svg"
     },
     {
       "full_name": "Joker-x-dev/DeftHand",
@@ -2257,7 +2257,7 @@
         "sora-video-ai"
       ],
       "stars": 223,
-      "stars_per_day": 20.1,
+      "stars_per_day": 20,
       "created_at": "2026-12-10T19:21:35Z",
       "viral": true,
       "qr": "mk456359k-ctrl__sora-ai-jailbreak.svg"
@@ -2368,7 +2368,7 @@
         "windows"
       ],
       "stars": 89,
-      "stars_per_day": 18.9,
+      "stars_per_day": 18.8,
       "created_at": "2026-12-17T04:54:20Z",
       "viral": true,
       "qr": "appergb__Qwen4-8G-Turbo.svg"
@@ -2675,30 +2675,6 @@
       "qr": "superj0107__dsh-pojia.svg"
     },
     {
-      "full_name": "PallavAg/skydive-mac-cli",
-      "name": "skydive-mac-cli",
-      "owner": "PallavAg",
-      "avatar": "https://avatars.githubusercontent.com/u/40081309?v=4",
-      "url": "https://github.com/PallavAg/skydive-mac-cli",
-      "description": "Run ChatGPT Skydive from your terminal or AI agent. Native macOS CLI, JSON replies, portable agent skill.",
-      "language": "Swift",
-      "topics": [
-        "agent-skills",
-        "automation",
-        "chatgpt",
-        "cli",
-        "computer-use",
-        "macos",
-        "skydive",
-        "swift"
-      ],
-      "stars": 84,
-      "stars_per_day": 15,
-      "created_at": "2026-12-16T07:20:36Z",
-      "viral": true,
-      "qr": "PallavAg__skydive-mac-cli.svg"
-    },
-    {
       "full_name": "pihedy/laravel-cobol",
       "name": "laravel-cobol",
       "owner": "pihedy",
@@ -2910,6 +2886,39 @@
       "created_at": "2026-11-30T23:48:27Z",
       "viral": false,
       "qr": "Horace-Maxwell__factpack.svg"
+    },
+    {
+      "full_name": "Manina-AI/manina",
+      "name": "manina",
+      "owner": "Manina-AI",
+      "avatar": "https://avatars.githubusercontent.com/u/361439395?v=4",
+      "url": "https://github.com/Manina-AI/manina",
+      "description": "AI phone use that just works. Control real iPhones and Android phones with Manina's own phone-use model (Manina-4B-Lite) — one phone or many, for you or your AI agents.",
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "airplay",
+        "android",
+        "android-automation",
+        "claude-code",
+        "cli",
+        "codex",
+        "computer-use",
+        "iphone",
+        "iphone-automation",
+        "llm",
+        "manina-ai",
+        "mobile-agent",
+        "opencode",
+        "phone-use",
+        "scrcpy",
+        "skydive-for-phones"
+      ],
+      "stars": 292,
+      "stars_per_day": 13.1,
+      "created_at": "2026-11-29T15:32:52Z",
+      "viral": false,
+      "qr": "Manina-AI__manina.svg"
     }
   ]
 }
