@@ -75,7 +75,15 @@ curl_setopt_array($ch, [CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 8, CU
 $res = curl_exec($ch);
 $code = (int)curl_getinfo($ch, CURLINFO_HTTP_CODE);
 curl_close($ch);
-if ($res === false || $code !== 200) out(502, ['ok' => false, 'reason' => 'google_error', 'status' => $code]);
+if ($res === false || $code !== 200) {
+  // Pass back only Google's error codes (never the message text, which can name the project).
+  $e = json_decode((string)$res, true); $why = '';
+  if (is_array($e) && isset($e['error'])) {
+    $why = (string)($e['error']['status'] ?? '');
+    foreach ((array)($e['error']['details'] ?? []) as $d) if (is_array($d) && !empty($d['reason'])) { $why .= ' ' . preg_replace('/[^A-Z_]/', '', (string)$d['reason']); break; }
+  }
+  out(502, ['ok' => false, 'reason' => 'google_error', 'status' => $code, 'why' => trim(preg_replace('/[^A-Z_ ]/', '', $why))]);
+}
 $j = json_decode((string)$res, true);
 $types = (is_array($j) && isset($j['threat']['threatTypes']) && is_array($j['threat']['threatTypes'])) ? array_values(array_intersect($j['threat']['threatTypes'], ['MALWARE', 'SOCIAL_ENGINEERING', 'UNWANTED_SOFTWARE'])) : [];
 $listed = count($types) > 0;
