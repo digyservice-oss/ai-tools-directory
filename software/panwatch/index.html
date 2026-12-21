@@ -128,6 +128,10 @@ ul.flags i.bad{background:var(--bad)}ul.flags i.warn{background:var(--warn)}ul.f
 .lock{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:20px;background:radial-gradient(120% 80% at 10% 0%,#6a1167 0%,#3a0a43 35%,#120c2e 100%);overflow-y:auto}
 .lock[hidden]{display:none}
 [hidden]{display:none!important}
+.plans{display:grid;gap:8px;margin:8px 0 4px}
+.plan{display:flex;gap:10px;align-items:flex-start;border:1px solid #24365e;border-radius:14px;padding:12px;cursor:pointer;background:#0a1430}
+.plan input{margin-top:4px;accent-color:#e83e9d;width:18px;height:18px;flex:none}
+.plan:has(input:checked){border:2px solid #e83e9d}
 .lockbox{width:100%;max-width:420px;margin:auto}
 .lockbox h1{font-size:26px}
 .pin{letter-spacing:.4em;font-size:22px!important;text-align:center}
@@ -266,6 +270,7 @@ hr{border:0;border-top:1px solid var(--line);margin:14px 0}
     <input type="email" id="em" placeholder="you@example.com" autocomplete="email" inputmode="email">
     <button class="btn full" type="button" id="btnEm">Check email</button>
     <div class="result" id="emRes"></div>
+    <div id="emSaved" style="margin-top:14px"></div>
    </div>
    <div class="card">
     <div class="row"><h3 style="margin:0">Google unsafe sites check</h3><span class="pill need" id="gsPill">Checking</span></div>
@@ -507,15 +512,18 @@ hr{border:0;border-top:1px solid var(--line);margin:14px 0}
   <!-- LICENSE -->
   <section class="view" id="v-license">
    <h1>Your plan</h1>
-   <p class="sub">7 days free from your first use, then ₹499 a year. Report and track fraud, the 1930 helpline and the safety checklist stay free for everyone.</p>
+   <p class="sub">7 days free from your first use. Then Basic is ₹499 a year, or Family is ₹999 a year for up to 4 people. Report and track fraud, the 1930 helpline and the safety checklist stay free for everyone.</p>
    <div class="card hl" id="licStatus"></div>
    <div class="card">
     <h2>Get a yearly license</h2>
-    <div class="row" style="align-items:baseline"><b style="font-size:32px">₹499</b><span class="sub">per year</span></div>
+    <div class="plans" role="radiogroup" aria-label="Choose a plan">
+     <label class="plan"><input type="radio" name="licPlan" value="yearly" checked><span><b>Basic · ₹499</b> <small>per year</small><br><small>1 person on 1 phone. All checks, and 1 saved email for the data leak check.</small></span></label>
+     <label class="plan"><input type="radio" name="licPlan" value="family"><span><b>Family · ₹999</b> <small>per year</small><br><small>Up to 4 family members, each on their own phone. All checks, and up to 4 saved emails for the data leak check.</small></span></label>
+    </div>
     <label for="licName">Your name (optional)</label>
     <input type="text" id="licName" autocomplete="name" placeholder="So the license is made in your name">
     <a class="btn full" id="licWa" target="_blank" rel="noopener" href="#">Get license on WhatsApp</a>
-    <p class="small" style="margin-top:8px">WhatsApp opens with a message ready to send to 98918 73390. You decide whether to send it. After payment you get a license code on WhatsApp.</p>
+    <p class="small" style="margin-top:8px">WhatsApp opens with a message ready to send to 98918 73390. You decide whether to send it. After payment you get a license code on WhatsApp. With Family, each member enters the same code on their own phone.</p>
    </div>
    <div class="card">
     <h2>Activate your license</h2>
@@ -582,7 +590,7 @@ hr{border:0;border-top:1px solid var(--line);margin:14px 0}
    <h1>Before you start</h1>
    <p class="sub">PAN Watch checks links, messages, loan apps and callers for fraud signs, and helps you report fraud in one tap. It can't guarantee that every fraud is caught or stopped, and it never holds your money or accounts.</p>
    <div class="legal" id="legalBox" tabindex="0"></div>
-   <label class="check" style="margin-top:10px"><input type="checkbox" id="agree"><span>I have read and agree to the Terms of Use, Disclaimer and Privacy (version 1.3)</span></label>
+   <label class="check" style="margin-top:10px"><input type="checkbox" id="agree"><span>I have read and agree to the Terms of Use, Disclaimer and Privacy (version 1.4)</span></label>
    <button class="btn full" type="button" id="btnAgree" disabled>Continue</button>
   </div>
 
@@ -622,9 +630,9 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 /* ---------- ENCRYPTED STORAGE ---------- */
 // Everything the person saves lives in one AES-GCM blob ('pw-vault'), keyed by PBKDF2 from their PIN.
 // The PIN and the key are never stored. Only the trial start date and the Terms acceptance stay unencrypted.
-const OLDKEY='panwatch-v1',VKEY='pw-vault',TERMS_V='1.3',ITER=310000;
-const fresh=()=>({hist:[],chk:{},reported:[],cases:[],ev:{},sh:{},counts:{links:0,risky:0,msgs:0,apps:0,calls:0},lic:null,autoLock:5});
-const fill=d=>{const f=fresh();d=d||{};return Object.assign(f,d,{counts:Object.assign(f.counts,d.counts||{}),sh:d.sh||{},chk:d.chk||{},ev:d.ev||{}})};
+const OLDKEY='panwatch-v1',VKEY='pw-vault',TERMS_V='1.4',ITER=310000;
+const fresh=()=>({hist:[],chk:{},reported:[],cases:[],ev:{},sh:{},counts:{links:0,risky:0,msgs:0,apps:0,calls:0},lic:null,autoLock:5,emails:[]});
+const fill=d=>{const f=fresh();d=d||{};return Object.assign(f,d,{counts:Object.assign(f.counts,d.counts||{}),sh:d.sh||{},chk:d.chk||{},ev:d.ev||{},emails:Array.isArray(d.emails)?d.emails:[]})};
 let S=fresh(),VK=null,VSALT=null;
 const lsG=k=>{try{return localStorage.getItem(k)}catch(e){return null}},lsS=(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}};
 const u8=b=>new Uint8Array(b),toB=b=>btoa(String.fromCharCode(...u8(b))),fromB=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
@@ -672,7 +680,7 @@ function guard(inp,box){
 }
 
 /* ---------- PLAN: 7-day trial, then yearly license ---------- */
-const LIC={PRICE:499,DAYS:7,WA:'919891873390',PUB:{"x":"JLGRL9KVqMfoRACr_KaP1JUUK1y0fcIXL47wMAwb2OE","y":"M6ebJBq_wgu9LaiyTBEgnmm1ZkOccx2Y-Z9QeiGJBDk"}};
+const LIC={PRICE:499,FAMILY:999,EMAILS:{trial:1,yearly:1,family:4},DAYS:7,WA:'919891873390',PUB:{"x":"JLGRL9KVqMfoRACr_KaP1JUUK1y0fcIXL47wMAwb2OE","y":"M6ebJBq_wgu9LaiyTBEgnmm1ZkOccx2Y-Z9QeiGJBDk"}};
 const lsGet=lsG,lsSet=lsS;
 let first=lsGet('pw-first');if(!first){first=today();lsSet('pw-first',first)}
 let PLAN={plan:'trial',until:addDays(first,LIC.DAYS),name:''};
@@ -686,32 +694,35 @@ async function checkCode(code){
   if(!good)return{ok:false,why:'This license code is not valid.'};
   const d=JSON.parse(new TextDecoder().decode(b64(p)));
   if(d.a!=='panwatch'||!/^\d{4}-\d{2}-\d{2}$/.test(d.u||''))return{ok:false,why:'This code is not for PAN Watch.'};
-  return{ok:true,name:d.n||'',until:d.u,code};
+  return{ok:true,name:d.n||'',until:d.u,plan:d.p==='family'?'family':'yearly',code};
  }catch(e){return{ok:false,why:'This license code is not valid.'}}
 }
 const active=()=>today()<=PLAN.until;
 const left=()=>daysBetween(today(),PLAN.until);
-function lockedHTML(){return verdictHTML('warn',PLAN.plan==='trial'?'Your free trial has ended':'Your license has ended','It ended on '+fmtDate(PLAN.until)+'. Get a yearly license for ₹499 to keep using the checks.')+'<a class="btn full" href="#license">Get a license</a>'}
+const planName=()=>PLAN.plan==='family'?'Family license':'Basic yearly license';
+function lockedHTML(){return verdictHTML('warn',PLAN.plan==='trial'?'Your free trial has ended':'Your license has ended','It ended on '+fmtDate(PLAN.until)+'. Get a yearly license (Basic ₹499 or Family ₹999) to keep using the checks.')+'<a class="btn full" href="#license">Get a license</a>'}
 function gate(id){if(active())return false;$(id).innerHTML=lockedHTML();return true}
 function renderPlan(){
  const on=active(),l=left(),pill=$('planPill');
  const label=PLAN.plan==='trial'?(on?'Trial · '+(l===0?'last day':l+' day'+(l>1?'s':'')+' left'):'Trial ended'):(on?'Licensed':'License ended');
  pill.textContent=label;pill.className='pill '+(on?(PLAN.plan==='trial'&&l<=2?'warn':'ok'):'bad');
- const line=PLAN.plan==='trial'?(on?'Free trial until '+fmtDate(PLAN.until)+'. Then ₹499 a year.':'Your free trial ended on '+fmtDate(PLAN.until)+'. Checks are paused until you get a license.'):(on?'Yearly license until '+fmtDate(PLAN.until)+(PLAN.name?' · '+PLAN.name:'')+'.':'Your license ended on '+fmtDate(PLAN.until)+'. Renew to keep using the checks.');
- $('planCard').innerHTML=`<div class="row"><h2 style="margin:0">${PLAN.plan==='trial'?'Free trial':'Yearly license'}</h2><span class="pill ${on?'ok':'bad'}">${esc(label)}</span></div><p class="sub" style="margin:8px 0 0">${esc(line)}</p>`+(PLAN.plan==='trial'||!on||l<=30?'<a class="btn ghost sm" style="margin-top:10px" href="#license">'+(PLAN.plan==='trial'?'Get a license':'Renew license')+'</a>':'');
- $('licStatus').innerHTML=`<h2>${PLAN.plan==='trial'?'Free trial':'Yearly license'}</h2><p class="sub" style="margin:0">${esc(line)}</p>`;
+ const line=PLAN.plan==='trial'?(on?'Free trial until '+fmtDate(PLAN.until)+'. Then ₹499 a year, or ₹999 for a family of up to 4.':'Your free trial ended on '+fmtDate(PLAN.until)+'. Checks are paused until you get a license.'):(on?planName()+' until '+fmtDate(PLAN.until)+(PLAN.name?' · '+PLAN.name:'')+'.':'Your license ended on '+fmtDate(PLAN.until)+'. Renew to keep using the checks.');
+ $('planCard').innerHTML=`<div class="row"><h2 style="margin:0">${PLAN.plan==='trial'?'Free trial':planName()}</h2><span class="pill ${on?'ok':'bad'}">${esc(label)}</span></div><p class="sub" style="margin:8px 0 0">${esc(line)}</p>`+(PLAN.plan==='trial'||!on||l<=30?'<a class="btn ghost sm" style="margin-top:10px" href="#license">'+(PLAN.plan==='trial'?'Get a license':'Renew license')+'</a>':'');
+ $('licStatus').innerHTML=`<h2>${PLAN.plan==='trial'?'Free trial':planName()}</h2><p class="sub" style="margin:0">${esc(line)}</p>`;
  updWa();
 }
-function updWa(){const n=$('licName').value.trim(),c=consent();$('licWa').href='https://wa.me/'+LIC.WA+'?text='+encodeURIComponent('Hello, I would like to buy the PAN Watch yearly license (₹499).'+(n?' Name: '+n+'.':'')+(c?' I accepted the PAN Watch Terms of Use version '+c.v+' on '+fmtWhen(c.at)+'.':''))}
+const pickedPlan=()=>{const r=document.querySelector('input[name=licPlan]:checked');return r&&r.value==='family'?'family':'yearly'};
+document.querySelectorAll('input[name=licPlan]').forEach(r=>r.addEventListener('change',()=>updWa()));
+function updWa(){const n=$('licName').value.trim(),c=consent(),fam=pickedPlan()==='family';$('licWa').href='https://wa.me/'+LIC.WA+'?text='+encodeURIComponent((fam?'Hello, I would like to buy the PAN Watch Family license (₹999 a year, up to 4 family members).':'Hello, I would like to buy the PAN Watch Basic yearly license (₹499 a year).')+(n?' Name: '+n+'.':'')+(c?' I accepted the PAN Watch Terms of Use version '+c.v+' on '+fmtWhen(c.at)+'.':''))}
 $('licName').oninput=updWa;
 $('btnLic').onclick=async()=>{
  const r=await checkCode($('licCode').value);
  if(!r.ok){$('licRes').innerHTML=verdictHTML('bad','Not activated',r.why);return}
  if(r.until<today()){$('licRes').innerHTML=verdictHTML('bad','This license has ended','It was valid until '+fmtDate(r.until)+'. Ask for a renewal code.');return}
- S.lic=r.code;save();PLAN={plan:'yearly',until:r.until,name:r.name};$('licCode').value='';
- $('licRes').innerHTML=verdictHTML('ok','License activated','Valid until '+fmtDate(r.until)+'.');renderPlan();
+ S.lic=r.code;save();PLAN={plan:r.plan,until:r.until,name:r.name};$('licCode').value='';
+ $('licRes').innerHTML=verdictHTML('ok',(r.plan==='family'?'Family license':'License')+' activated','Valid until '+fmtDate(r.until)+'.'+(r.plan==='family'?' Family members can enter the same code on their own phones.':''));renderPlan();if(typeof renderEmSaved==='function')renderEmSaved();
 };
-async function loadPlan(){PLAN={plan:'trial',until:addDays(first,LIC.DAYS),name:''};if(S.lic){const r=await checkCode(S.lic);if(r.ok)PLAN={plan:'yearly',until:r.until,name:r.name}}renderPlan()}
+async function loadPlan(){PLAN={plan:'trial',until:addDays(first,LIC.DAYS),name:''};if(S.lic){const r=await checkCode(S.lic);if(r.ok)PLAN={plan:r.plan,until:r.until,name:r.name}}renderPlan();if(typeof renderEmSaved==='function')renderEmSaved()}
 renderPlan();
 
 /* ---------- FRAUD ALERTS (1930) ---------- */
@@ -859,7 +870,7 @@ $('btnMsg').onclick=async()=>{
  S.counts.msgs++;S.chk.msg=true;addHist('Message',L,title,maskNums(t.slice(0,60)));if(L==='bad')fraudAlert('msgRes','Scam message',maskNums(t.slice(0,120).replace(/\s+/g,' ')),fl);
 };
 const SEGS={l:['segLink','boxLink'],m:['segMsg','boxMsg'],q:['segQr','boxQr'],e:['segEm','boxEm']};
-const seg=w=>{Object.entries(SEGS).forEach(([k,[b,x]])=>{$(b).setAttribute('aria-pressed',k===w);$(x).hidden=k!==w});if(w!=='q')qrStop();if(w==='e')emPing()};
+const seg=w=>{Object.entries(SEGS).forEach(([k,[b,x]])=>{$(b).setAttribute('aria-pressed',k===w);$(x).hidden=k!==w});if(w!=='q')qrStop();if(w==='e'){emPing();renderEmSaved()}};
 $('segLink').onclick=()=>seg('l');$('segMsg').onclick=()=>seg('m');$('segQr').onclick=()=>seg('q');$('segEm').onclick=()=>seg('e');
 
 /* ---------- QR CODE CHECK (decoded on the phone; nothing is opened or paid) ---------- */
@@ -928,9 +939,27 @@ function emPill(){const m={on:['ok','On'],off:['need','Being set up'],offline:['
 let emPinged=false;async function emPing(){if(emPinged&&EM_STATE!=='unknown')return;emPinged=true;const j=await emCall({ping:1});EM_STATE=j.ok?'on':j.reason==='not_configured'?'off':j.reason==='offline'?'offline':'unknown';emPill();
  if(EM_STATE==='off')$('emRes').innerHTML='<p class="empty">The email leak check is being set up and will switch on soon. The other checks work as usual.</p>'}
 function maskEmail(e){const [u,d]=String(e).split('@');return (u?u[0]:'')+'***@'+(d||'')}
+const emLimit=()=>LIC.EMAILS[PLAN.plan]||1;
+function emRecord(e,n){const x=S.emails.find(z=>z.e===e);if(x){x.n=n;x.at=Date.now();save()}renderEmSaved()}
+function renderEmSaved(){
+ const box=$('emSaved');if(!box)return;const lim=emLimit(),list=S.emails||[];
+ const cur=$('em').value.trim().toLowerCase(),canSave=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(cur)&&!list.some(z=>z.e===cur);
+ let h=`<div class="row" style="align-items:center"><h3 style="margin:0;font-size:15px">Saved emails (${list.length} of ${lim})</h3>${list.length?'<button class="btn ghost sm" type="button" id="btnEmAll">Check all</button>':''}</div>`;
+ h+=list.length?`<ul class="flags">${list.map((z,i)=>`<li><i class="${z.n==null?'warn':z.n>0?'bad':'ok'}"></i><span style="flex:1"><b>${esc(z.e)}</b><br><small>${z.n==null?'Not checked yet':z.n>0?'Found in '+z.n+' breach'+(z.n>1?'es':''):'Not found in known breaches'}${z.at?' · '+esc(fmtWhen(new Date(z.at).toISOString())):''}</small></span><button class="btn ghost sm" type="button" data-emchk="${i}">Check</button><button class="btn ghost sm" type="button" data-emdel="${i}" aria-label="Remove ${esc(z.e)}">Remove</button></li>`).join('')}</ul>`:'<p class="small" style="margin:6px 0">Save your email to check it again in one tap.</p>';
+ if(canSave){h+=list.length<lim?`<button class="btn ghost sm full" type="button" id="btnEmSave">Save ${esc(cur)}</button>`:`<p class="small">Your plan saves ${lim} email${lim>1?'s':''}. ${PLAN.plan==='family'?'Remove one to add another.':'The Family plan saves up to 4. <a href="#license">See plans</a>'}</p>`}
+ box.innerHTML=h;
+ const sv=$('btnEmSave');if(sv)sv.onclick=()=>{if(S.emails.length>=emLimit())return;S.emails.push({e:cur,n:null,at:0});save();renderEmSaved();toast('Email saved on this phone')};
+ const all=$('btnEmAll');if(all)all.onclick=async()=>{if(gate('emRes'))return;for(const z of S.emails.slice()){$('em').value=z.e;await emCheck(z.e)}};
+}
+document.addEventListener('click',e=>{const c=e.target.closest('[data-emchk]'),d=e.target.closest('[data-emdel]');
+ if(c){const z=S.emails[+c.dataset.emchk];if(z){$('em').value=z.e;$('btnEm').click()}}
+ if(d){S.emails.splice(+d.dataset.emdel,1);save();renderEmSaved()}});
+$('em').addEventListener('input',()=>renderEmSaved());
 $('btnEm').onclick=async()=>{
  if(gate('emRes'))return;
  const e=$('em').value.trim().toLowerCase();
+ await emCheck(e)};
+async function emCheck(e){
  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)){$('emRes').innerHTML='<p class="empty">Type a full email address, like name@gmail.com.</p>';return}
  const b=$('btnEm');b.disabled=true;$('emRes').innerHTML='<p class="empty">Checking…</p>';
  const j=await emCall({email:e});b.disabled=false;
@@ -938,7 +967,7 @@ $('btnEm').onclick=async()=>{
   else $('emRes').innerHTML='<p class="empty">'+esc(j.reason==='limit'?'You\'ve done a lot of email checks. Try again in an hour.':j.reason==='busy'?'The check is busy right now. Try again in a minute.':j.reason==='offline'?'You\'re offline. Connect to the internet and try again.':j.reason==='bad_email'?'That email address doesn\'t look right.':'The check didn\'t answer this time. Try again later.')+'</p>';return}
  EM_STATE='on';emPill();
  const src=j.provider==='hibp'?'<p class="small" style="margin-top:10px">Breach data from <a href="https://haveibeenpwned.com" target="_blank" rel="noopener">Have I Been Pwned</a>.</p>':'<p class="small" style="margin-top:10px">Breach data from <a href="https://xposedornot.com" target="_blank" rel="noopener">XposedOrNot</a>.</p>';
- if(!j.found){$('emRes').innerHTML=verdictHTML('ok','Not found in known data breaches','This is not a guarantee. Keep using a different password for each site and 2-step verification.')+src;addHist('Email check','ok','Not found in breaches',maskEmail(e));return}
+ if(!j.found){$('emRes').innerHTML=verdictHTML('ok','Not found in known data breaches','This is not a guarantee. Keep using a different password for each site and 2-step verification.')+src;addHist('Email check','ok','Not found in breaches',maskEmail(e));emRecord(e,0);return}
  const n=j.count||j.breaches.length,pw=j.breaches.some(x=>(x.data||[]).some(d=>/password/i.test(d)));
  const list=`<ul class="flags">${j.breaches.slice(0,15).map(x=>`<li><i class="bad"></i><span><b>${esc(x.name||x.domain||'Unknown')}</b>${x.date?' · '+esc(x.date):''}${(x.data||[]).length?'<br><small>Exposed: '+esc(x.data.join(', '))+'</small>':''}</span></li>`).join('')}</ul>${n>15?`<p class="small">And ${n-15} more.</p>`:''}`;
  const steps=`<div class="note" style="margin-top:12px"><b>What to do now</b><ol style="margin:6px 0 0;padding-left:20px">
@@ -947,8 +976,8 @@ $('btnEm').onclick=async()=>{
 <li>Expect fake emails and calls that mention these sites. Never share an OTP or PIN, whoever asks.</li>
 ${pw?'<li>Passwords were part of at least one leak, so treat any old password you used with this email as known to criminals.</li>':''}</ol></div>`;
  $('emRes').innerHTML=verdictHTML(n>=1?'bad':'warn','Found in '+n+' data breach'+(n>1?'es':''),'Your email address was part of these leaks. It doesn\'t mean your accounts were broken into, but act now.')+list+steps+src;
- addHist('Email check','bad','Found in '+n+' breaches',maskEmail(e));
-};
+ addHist('Email check','bad','Found in '+n+' breaches',maskEmail(e));emRecord(e,n);
+}
 
 /* ---------- LOAN APP SCANNER ---------- */
 const QS=[
@@ -1167,23 +1196,23 @@ const LEGAL={terms:`<div class="benefits"><h2>Top 5 benefits of PAN Watch</h2><o
 <li>Finds unknown loans or accounts in your credit report</li>
 <li>If fraud happens, prepares your complaint text, evidence checklist and case, so you only have to submit it</li></ol></div>
 <h2>Terms of Use</h2>
-<p class="small">Version 1.3 · 20 December 2026</p>
+<p class="small">Version 1.4 · 21 December 2026</p>
 <h3>1. No guarantee</h3><p>PAN Watch works only from warning signs and the answers you give. It can miss a fraud and it can flag something that is safe. It cannot guarantee that any fraud is found, stopped or that any money is recovered. A result with no warning signs is not proof that something is safe.</p>
 <h3>2. What PAN Watch is not</h3><p>PAN Watch does not hold, move or manage your money, bank accounts, cards or loans. It is not a bank, lender, credit bureau, police service or government body, and it is not connected to them or to the 1930 helpline. It never contacts them for you. It does not give financial, legal or investment advice.</p>
 <h3>3. Keeping yourself safe</h3><p>Keep your PIN, OTPs and passwords to yourself. PAN Watch will never ask for them. Payments and loan decisions stay in your hands, so before you act, check with your bank or lender on their official website or number.</p>
 <h3>4. Reporting fraud</h3><p>PAN Watch helps you report fast: one tap to call 1930, a ready complaint text to paste on cybercrime.gov.in, and a case tracker and evidence checklist so nothing is missed. The law needs the complaint to be filed by you, so PAN Watch prepares it and you just submit it. Using the app on its own is not a complaint to any authority, so if you lose money, call 1930 and tell your bank straight away.</p>
 <h3>5. Your data</h3><p>What you save in PAN Watch stays on your device, encrypted with your PIN. The seller does not receive it. If you forget your PIN, the data cannot be recovered. See the Privacy page.</p>
-<h3>6. Trial and license</h3><p>PAN Watch is free for 7 days from first use. After that the checks need a yearly license (₹499 a year). A license is for the person it is issued to and must not be shared or resold. Refunds are as agreed with the seller at the time of purchase.</p>
+<h3>6. Trial and license</h3><p>PAN Watch is free for 7 days from first use. After that the checks need a yearly license: Basic (₹499 a year) for one person, or Family (₹999 a year) for up to 4 members of one family, each on their own phone. A license is for the person or family it is issued to and must not be shared outside it or resold. Refunds are as agreed with the seller at the time of purchase.</p>
 <h3>7. Limitation of liability</h3><p>As far as the law allows, the seller is not liable for any loss or damage caused by fraud, scams, theft, a lost or misused device or PIN, or by using or relying on PAN Watch. The seller's total liability for any claim is limited to the license fee you paid in the 12 months before the claim.</p>
 <h3>8. Changes</h3><p>These terms may change. A new version is shown in the app and you must accept it to keep using PAN Watch.</p>
 <h3>9. Governing law and courts</h3><p>These terms are governed by the laws of India. Any dispute about PAN Watch or these terms is subject to the courts at Faridabad, Haryana.</p>
 <h3>10. Seller and contact</h3><p>PAN Watch is provided by Digy Service, a proprietorship of Amit Saha (the "seller"). Address: 46, 1st Floor, DLF Complex, Bata Mord, Faridabad, Haryana 121001. Email: digyservice@outlook.com. WhatsApp: 98918 73390.</p>`,disclaimer:`<h2>Disclaimer</h2>
-<p class="small">Version 1.3 · 20 December 2026</p>
+<p class="small">Version 1.4 · 21 December 2026</p>
 <p>PAN Watch is an awareness and self-protection aid. It cannot guarantee that every fraud is caught or stopped. Its results are guidance based on warning signs, not a final verdict on any person, number, app, link or company.</p>
 <p>PAN Watch does not hold your money or accounts and cannot reverse any payment. Keep your PIN, phone, OTPs and passwords safe. If fraud happens, call 1930, report on cybercrime.gov.in and tell your bank immediately.</p>
 <p>The seller's liability is limited to the license fee you paid, as set out in the Terms of Use.</p>`,privacy:`<h2>Privacy</h2>
-<p class="small">Version 1.3 · 20 December 2026</p>
-<h3>What is saved</h3><p>Your checklist, scan history, numbers you report, fraud cases, credit report short names and your license code. PAN Watch never asks for PAN, Aadhaar, passwords or OTPs, blocks them in notes, and masks long numbers in saved history to the last 4 digits.</p>
+<p class="small">Version 1.4 · 21 December 2026</p>
+<h3>What is saved</h3><p>Your checklist, scan history, numbers you report, fraud cases, credit report short names, email addresses you save for the data leak check, and your license code. PAN Watch never asks for PAN, Aadhaar, passwords or OTPs, blocks them in notes, and masks long numbers in saved history to the last 4 digits.</p>
 <h3>Where it is saved</h3><p>Only on this device, inside this browser, encrypted with AES-GCM using a key made from your PIN. Your PIN is never saved. Without the PIN, the saved data cannot be read.</p>
 <h3>What is not encrypted</h3><p>The date you first used PAN Watch (for the free trial) and the date you accepted the Terms. Neither contains personal details.</p>
 <h3>What leaves your device</h3><p>Nothing is sent automatically. Data leaves only when you choose: a WhatsApp message you send to buy a license, a call you place, or a government site you open. The app loads its font from Google Fonts, which sees your device's internet address.</p>
