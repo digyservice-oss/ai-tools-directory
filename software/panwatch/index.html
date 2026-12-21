@@ -217,7 +217,7 @@ hr{border:0;border-top:1px solid var(--line);margin:14px 0}
   <!-- SCAN -->
   <section class="view" id="v-scan">
    <h1>Scan a link or message</h1>
-   <p class="sub">PAN Watch reads the text only. It never opens or fetches the link you check.</p>
+   <p class="sub">PAN Watch never opens the link you check. It reads the text for warning signs and asks Google's list of unsafe sites about the link address.</p>
    <div class="seg" role="group" aria-label="What to scan">
     <button type="button" id="segLink" aria-pressed="true">Link</button>
     <button type="button" id="segMsg" aria-pressed="false">SMS or WhatsApp text</button>
@@ -235,8 +235,8 @@ hr{border:0;border-top:1px solid var(--line);margin:14px 0}
     <div class="result" id="msgRes"></div>
    </div>
    <div class="card">
-    <div class="row"><h3 style="margin:0">Live threat lists</h3><span class="pill need">Needs data source</span></div>
-    <p class="small" style="margin-top:6px">Checks against Google Safe Browsing or other threat feeds need a server key. These results come from warning signs in the text itself.</p>
+    <div class="row"><h3 style="margin:0">Google unsafe sites check</h3><span class="pill need" id="gsPill">Checking</span></div>
+    <p class="small" style="margin-top:6px" id="gsLine">Every link you check is also looked up in Google Web Risk, Google's live list of phishing, malware and harmful download sites. Only the link address is sent, through the PAN Watch server.</p>
    </div>
   </section>
 
@@ -716,6 +716,33 @@ $('btnAlerts').onclick=async()=>{
  renderHelpline();
 };
 
+/* ---------- GOOGLE WEB RISK (through our server, key stays on the server) ---------- */
+const GS_API='api/check.php';let GS_STATE='unknown';
+const GS_NAMES={MALWARE:'malware',SOCIAL_ENGINEERING:'phishing or a fake login page',UNWANTED_SOFTWARE:'harmful downloads'};
+async function gsCall(body){
+ const ctl=new AbortController(),tm=setTimeout(()=>ctl.abort(),10000);
+ try{const r=await fetch(GS_API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),signal:ctl.signal,cache:'no-store'});
+  const j=await r.json();return j&&typeof j==='object'?j:{ok:false,reason:'unavailable'}}
+ catch(e){return{ok:false,reason:navigator.onLine===false?'offline':'unavailable'}}finally{clearTimeout(tm)}
+}
+function gsPill(){
+ const p=$('gsPill'),l=$('gsLine');if(!p)return;
+ const m={on:['ok','On'],off:['need','Being set up'],offline:['warn','Offline'],unknown:['need','Not available']}[GS_STATE]||['need','Not available'];
+ p.className='pill '+m[0];p.textContent=m[1];
+ if(GS_STATE==='off')l.textContent='The Google check is being switched on. Until then, results come from warning signs in the link and message text.';
+}
+async function gsPing(){const j=await gsCall({ping:1});GS_STATE=j.ok?'on':j.reason==='not_configured'?'off':j.reason==='offline'?'offline':'unknown';gsPill()}
+function gsLink(raw){let s=String(raw||'').trim();if(!s)return null;if(!/^[a-z][a-z0-9+.-]*:\/\//i.test(s))s='http://'+s;
+ try{const u=new URL(s);if(!['http:','https:'].includes(u.protocol)||!u.hostname.includes('.'))return null;return u.href.slice(0,2048)}catch(e){return null}}
+async function gsCheck(raw){const url=gsLink(raw);if(!url||GS_STATE==='off')return null;const j=await gsCall({url});
+ if(j.ok){GS_STATE='on';gsPill();return{listed:!!j.listed,types:(j.types||[]).map(t=>GS_NAMES[t]||t)}}
+ if(j.reason==='not_configured'){GS_STATE='off';gsPill();return null}
+ return{error:j.reason==='limit'||j.reason==='daily_limit'?'The Google check is busy right now. Try again in a while.':j.reason==='offline'?'You\'re offline, so the Google check didn\'t run.':'The Google check didn\'t answer this time.'}}
+function gsNote(g){return g&&g.error?`<p class="small" style="margin-top:8px">${esc(g.error)}</p>`:''}
+function gsFlag(g,host){if(!g||g.error)return null;
+ return g.listed?{l:'bad',t:'Google lists '+host+' as unsafe ('+g.types.join(', ')+'). Don\'t open it.'}:{l:'ok',t:'Not on Google\'s list of unsafe sites (checked just now). New scam sites can take time to be listed.'}}
+gsPing();
+
 /* ---------- LINK CHECK ---------- */
 const SHORT=['bit.ly','tinyurl.com','t.co','goo.gl','is.gd','cutt.ly','rb.gy','shorturl.at','t.ly','ow.ly','tiny.cc','s.id','rebrand.ly','bitly.ws'];
 const BADTLD=['xyz','top','club','icu','buzz','shop','live','online','site','click','link','cfd','sbs','vip','loan','win','work','rest','monster','cyou','info','fun','space','store','pw','tk','ml','ga','cf','gq'];
@@ -755,11 +782,14 @@ function urlVerdict(r){
  const L=lvl(r.score),minor=L==='ok'&&r.fl.some(f=>f.l!=='ok');
  return [L,L==='bad'?'High risk link':L==='warn'?'Be careful':minor?'Low risk':'No warning signs found',L==='bad'?"Don't open it or enter any details.":L==='warn'?'Open only if you trust the sender, and never enter OTP or PIN.':minor?'A small warning sign. Open only if you trust the sender.':'This is not a guarantee. Still never share OTP or PIN.'];
 }
-$('btnUrl').onclick=()=>{
+$('btnUrl').onclick=async()=>{
  if(gate('urlRes'))return;
- const r=checkUrl($('url').value);if(!r){$('urlRes').innerHTML='<p class="empty">Paste a link first.</p>';return}
+ const raw=$('url').value,r=checkUrl(raw);if(!r){$('urlRes').innerHTML='<p class="empty">Paste a link first.</p>';return}
+ const b=$('btnUrl');b.disabled=true;$('urlRes').innerHTML='<p class="empty">Checking…</p>';
+ const g=await gsCheck(raw);b.disabled=false;const gf=gsFlag(g,r.host);
+ if(gf){if(gf.l==='bad'){r.score=Math.max(r.score,90);r.fl=r.fl.filter(f=>f.l!=='ok')}r.fl.unshift(gf)}
  const [L,t,x]=urlVerdict(r);
- $('urlRes').innerHTML=verdictHTML(L,t,x)+flagsHTML(r.fl)+`<p class="small" style="margin-top:8px">Risk ${r.score}/100 for ${esc(r.host)}</p>`;
+ $('urlRes').innerHTML=verdictHTML(L,t,x)+flagsHTML(r.fl)+`<p class="small" style="margin-top:8px">Risk ${r.score}/100 for ${esc(r.host)}</p>`+gsNote(g);
  S.counts.links++;if(L==='bad')S.counts.risky++;S.chk.link=true;addHist('Link',L,t,r.host);if(L==='bad')fraudAlert('urlRes','Risky link',r.host,r.fl);
 };
 
@@ -780,16 +810,19 @@ const MRULES=[
  [/(contacts?|photos?|family|relatives).{0,40}(share|send|call|morph|viral)/i,'bad','Threatens to contact your family or share photos. Report this harassment to 1930.'],
  [/(dear customer|dear user|dear sir\/madam)/i,'warn','Generic greeting. Your bank knows your name.']
 ];
-$('btnMsg').onclick=()=>{
+$('btnMsg').onclick=async()=>{
  if(gate('msgRes'))return;
  const t=$('msg').value.trim();if(!t){$('msgRes').innerHTML='<p class="empty">Paste a message first.</p>';return}
  const fl=[];let sc=0;
  MRULES.forEach(([re,l,txt])=>{if(re.test(t)){fl.push({l,t:txt});sc+=l==='bad'?30:12}});
  const urls=t.match(/((https?:\/\/)|www\.)[^\s<>"']+|\b[a-z0-9-]+\.(com|in|xyz|top|ly|io|co|net|org|info|site|online|live|click|link|shop|app)(\/[^\s]*)?/gi)||[];
- let worst=0;urls.slice(0,5).forEach(x=>{const r=checkUrl(x);if(r){worst=Math.max(worst,r.score);fl.push({l:lvl(r.score),t:'Link '+r.host+': '+(r.fl.find(f=>f.l!=='ok')||r.fl[0]||{t:'checked'}).t})}});
+ let worst=0;const b=$('btnMsg');b.disabled=true;$('msgRes').innerHTML='<p class="empty">Checking…</p>';
+ const gs=await Promise.all(urls.slice(0,3).map(x=>gsCheck(x)));b.disabled=false;
+ urls.slice(0,5).forEach((x,i)=>{const r=checkUrl(x);if(r){const g=gs[i];if(g&&g.listed){r.score=Math.max(r.score,90);fl.push({l:'bad',t:'Link '+r.host+': Google lists it as unsafe ('+g.types.join(', ')+').'})}else{fl.push({l:lvl(r.score),t:'Link '+r.host+': '+(r.fl.find(f=>f.l!=='ok')||r.fl[0]||{t:'checked'}).t})}worst=Math.max(worst,r.score)}});
+ if(gs.some(g=>g&&g.listed===false)&&!gs.some(g=>g&&g.listed))fl.push({l:'ok',t:'The links are not on Google\'s list of unsafe sites (checked just now).'});
  sc=Math.min(100,sc+Math.round(worst/2));
  const L=lvl(sc),title=L==='bad'?'Likely scam message':L==='warn'?'Suspicious message':'No warning signs found';
- $('msgRes').innerHTML=verdictHTML(L,title,L==='bad'?"Don't reply, call back or click. Report it on Chakshu.":L==='warn'?'Check with the sender through their official number first.':'This is not a guarantee. Stay alert.')+flagsHTML(fl);
+ $('msgRes').innerHTML=verdictHTML(L,title,L==='bad'?"Don't reply, call back or click. Report it on Chakshu.":L==='warn'?'Check with the sender through their official number first.':'This is not a guarantee. Stay alert.')+flagsHTML(fl)+gsNote(gs.find(g=>g&&g.error));
  S.counts.msgs++;S.chk.msg=true;addHist('Message',L,title,maskNums(t.slice(0,60)));if(L==='bad')fraudAlert('msgRes','Scam message',maskNums(t.slice(0,120).replace(/\s+/g,' ')),fl);
 };
 const seg=w=>{$('segLink').setAttribute('aria-pressed',w==='l');$('segMsg').setAttribute('aria-pressed',w==='m');$('boxLink').hidden=w!=='l';$('boxMsg').hidden=w!=='m'};
@@ -1011,6 +1044,7 @@ const LEGAL={terms:`<div class="benefits"><h2>Top 5 benefits of PAN Watch</h2><o
 <h3>Where it is saved</h3><p>Only on this device, inside this browser, encrypted with AES-GCM using a key made from your PIN. Your PIN is never saved. Without the PIN, the saved data cannot be read.</p>
 <h3>What is not encrypted</h3><p>The date you first used PAN Watch (for the free trial) and the date you accepted the Terms. Neither contains personal details.</p>
 <h3>What leaves your device</h3><p>Nothing is sent automatically. Data leaves only when you choose: a WhatsApp message you send to buy a license, a call you place, or a government site you open. The app loads its font from Google Fonts, which sees your device's internet address.</p>
+<p>When you check a link, or scan a message that contains links, only the link address goes to the PAN Watch server at tools.zapplink.in, which asks Google Web Risk whether the site is on its list of unsafe sites. Google's own privacy policy applies to that lookup. The server keeps the answer for up to 30 minutes under a scrambled code of the link, not the link itself, and counts checks under a scrambled code of your internet address to stop misuse. The message text, your PIN and your other data never leave your device.</p>
 <h3>Deleting your data</h3><p>Use Settings → Delete all my data, or Forgot PIN on the lock screen. Deleted data cannot be recovered.</p>`};
 ['terms','disclaimer','privacy'].forEach(k=>{$('v-'+k).innerHTML='<div class="card">'+LEGAL[k]+'</div>'});
 $('legalBox').innerHTML=LEGAL.terms+'<hr>'+LEGAL.disclaimer+'<hr>'+LEGAL.privacy;
