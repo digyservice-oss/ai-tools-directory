@@ -710,7 +710,7 @@ function guard(inp,box){
 }
 
 /* ---------- PLAN: 7-day trial, then yearly license ---------- */
-const LIC={PRICE:499,FAMILY:999,EMAILS:{trial:1,yearly:1,family:4,lifetime:4},DAYS:7,WA:'919891873390',PUB:{"x":"JLGRL9KVqMfoRACr_KaP1JUUK1y0fcIXL47wMAwb2OE","y":"M6ebJBq_wgu9LaiyTBEgnmm1ZkOccx2Y-Z9QeiGJBDk"},PUB2:null};
+const LIC={PRICE:499,FAMILY:999,EMAILS:{trial:1,yearly:1,family:4,lifetime:4},DAYS:7,WA:'919891873390',PUB:{"x":"JLGRL9KVqMfoRACr_KaP1JUUK1y0fcIXL47wMAwb2OE","y":"M6ebJBq_wgu9LaiyTBEgnmm1ZkOccx2Y-Z9QeiGJBDk"},PUB2:{"x":"TzX12E7IHYrfg2xuicf_IHMc5yvt7YdWIX9CQB8PQpQ","y":"lYf4jJTKOlSaZtgdhwP_zVCxiGeaaXZkzY0_rV9xAwE"}};
 const lsGet=lsG,lsSet=lsS;
 let first=lsGet('pw-first'),NEWTRIAL=false;if(!first){first=today();lsSet('pw-first',first);NEWTRIAL=true}
 let PLAN={plan:'trial',until:addDays(first,LIC.DAYS),name:''};
