@@ -127,6 +127,7 @@ ul.flags i.bad{background:var(--bad)}ul.flags i.warn{background:var(--warn)}ul.f
 .fa .links a{background:rgba(0,0,0,.25)}
 .lock{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:20px;background:radial-gradient(120% 80% at 10% 0%,#6a1167 0%,#3a0a43 35%,#120c2e 100%);overflow-y:auto}
 .lock[hidden]{display:none}
+[hidden]{display:none!important}
 .lockbox{width:100%;max-width:420px;margin:auto}
 .lockbox h1{font-size:26px}
 .pin{letter-spacing:.4em;font-size:22px!important;text-align:center}
@@ -231,7 +232,9 @@ hr{border:0;border-top:1px solid var(--line);margin:14px 0}
    </div>
    <div class="seg" role="group" aria-label="What to scan">
     <button type="button" id="segLink" aria-pressed="true">Link</button>
-    <button type="button" id="segMsg" aria-pressed="false">SMS or WhatsApp text</button>
+    <button type="button" id="segMsg" aria-pressed="false">Message</button>
+    <button type="button" id="segQr" aria-pressed="false">QR code</button>
+    <button type="button" id="segEm" aria-pressed="false">Email leak</button>
    </div>
    <div class="card" id="boxLink">
     <label for="url">Website link</label>
@@ -240,10 +243,29 @@ hr{border:0;border-top:1px solid var(--line);margin:14px 0}
     <div class="result" id="urlRes"></div>
    </div>
    <div class="card" id="boxMsg" hidden>
-    <label for="msg">Message text</label>
+    <label for="msg">SMS or WhatsApp message text</label>
     <textarea id="msg" placeholder="Paste the full message, as you received it"></textarea>
     <button class="btn full" type="button" id="btnMsg">Scan message</button>
     <div class="result" id="msgRes"></div>
+   </div>
+   <div class="card" id="boxQr" hidden>
+    <p class="small" style="margin:0 0 10px">Check a QR code before you pay or open it. PAN Watch reads the code only. It never pays or opens anything.</p>
+    <div id="qrCam" hidden><video id="qrVid" playsinline muted style="width:100%;border-radius:14px;background:#000;max-height:60vh"></video>
+     <button class="btn ghost sm full" type="button" id="btnQrStop" style="margin-top:8px">Stop camera</button></div>
+    <div class="row" style="gap:8px;flex-wrap:wrap">
+     <button class="btn" type="button" id="btnQrCam" style="flex:1">Scan with camera</button>
+     <label class="btn ghost" for="qrFile" style="flex:1;text-align:center">Choose a photo</label>
+    </div>
+    <input type="file" id="qrFile" accept="image/*" hidden>
+    <div class="result" id="qrRes"></div>
+   </div>
+   <div class="card" id="boxEm" hidden>
+    <div class="row" style="align-items:center"><h3 style="margin:0">Email data leak check</h3><span class="pill need" id="emPill">Checking</span></div>
+    <p class="small" style="margin:6px 0 10px">See if an email address shows up in known data breaches, and what to do about it.</p>
+    <label for="em">Email address</label>
+    <input type="email" id="em" placeholder="you@example.com" autocomplete="email" inputmode="email">
+    <button class="btn full" type="button" id="btnEm">Check email</button>
+    <div class="result" id="emRes"></div>
    </div>
    <div class="card">
     <div class="row"><h3 style="margin:0">Google unsafe sites check</h3><span class="pill need" id="gsPill">Checking</span></div>
@@ -836,8 +858,97 @@ $('btnMsg').onclick=async()=>{
  $('msgRes').innerHTML=verdictHTML(L,title,L==='bad'?"Don't reply, call back or click. Report it on Chakshu.":L==='warn'?'Check with the sender through their official number first.':'This is not a guarantee. Stay alert.')+flagsHTML(fl)+gsNote(gs.find(g=>g&&g.error));
  S.counts.msgs++;S.chk.msg=true;addHist('Message',L,title,maskNums(t.slice(0,60)));if(L==='bad')fraudAlert('msgRes','Scam message',maskNums(t.slice(0,120).replace(/\s+/g,' ')),fl);
 };
-const seg=w=>{$('segLink').setAttribute('aria-pressed',w==='l');$('segMsg').setAttribute('aria-pressed',w==='m');$('boxLink').hidden=w!=='l';$('boxMsg').hidden=w!=='m'};
-$('segLink').onclick=()=>seg('l');$('segMsg').onclick=()=>seg('m');
+const SEGS={l:['segLink','boxLink'],m:['segMsg','boxMsg'],q:['segQr','boxQr'],e:['segEm','boxEm']};
+const seg=w=>{Object.entries(SEGS).forEach(([k,[b,x]])=>{$(b).setAttribute('aria-pressed',k===w);$(x).hidden=k!==w});if(w!=='q')qrStop();if(w==='e')emPing()};
+$('segLink').onclick=()=>seg('l');$('segMsg').onclick=()=>seg('m');$('segQr').onclick=()=>seg('q');$('segEm').onclick=()=>seg('e');
+
+/* ---------- QR CODE CHECK (decoded on the phone; nothing is opened or paid) ---------- */
+let qrStream=null,qrTimer=null,qrDet=null,qrBusy=false;
+function qrDetector(){if(qrDet!==null)return qrDet;try{qrDet=('BarcodeDetector' in window)?new BarcodeDetector({formats:['qr_code']}):false}catch(e){qrDet=false}return qrDet}
+let jsqrP=null;
+function loadJsQR(){if(window.jsQR)return Promise.resolve(window.jsQR);if(!jsqrP)jsqrP=new Promise((ok,no)=>{const sc=document.createElement('script');sc.src='lib/jsqr.min.js';sc.onload=()=>window.jsQR?ok(window.jsQR):no(new Error('jsqr'));sc.onerror=()=>{jsqrP=null;no(new Error('jsqr'))};document.head.appendChild(sc)});return jsqrP}
+async function qrDecode(src,w,h){
+ const d=qrDetector();
+ if(d){try{const r=await d.detect(src);if(r&&r[0]&&r[0].rawValue)return r[0].rawValue}catch(e){}}
+ const max=1000,sc=Math.min(1,max/Math.max(w,h)),cw=Math.max(1,Math.round(w*sc)),ch=Math.max(1,Math.round(h*sc));
+ const cv=document.createElement('canvas');cv.width=cw;cv.height=ch;const cx=cv.getContext('2d',{willReadFrequently:true});cx.drawImage(src,0,0,cw,ch);
+ const jq=await loadJsQR();const im=cx.getImageData(0,0,cw,ch);const r=jq(im.data,cw,ch,{inversionAttempts:'attemptBoth'});return r&&r.data?r.data:null}
+function qrStop(){if(qrTimer){clearInterval(qrTimer);qrTimer=null}if(qrStream){qrStream.getTracks().forEach(t=>t.stop());qrStream=null}const v=$('qrVid');if(v)v.srcObject=null;if($('qrCam'))$('qrCam').hidden=true;if($('btnQrCam'))$('btnQrCam').hidden=false}
+$('btnQrStop').onclick=qrStop;
+$('btnQrCam').onclick=async()=>{
+ if(gate('qrRes'))return;
+ if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){$('qrRes').innerHTML='<p class="empty">This browser can\'t open the camera here. Take a photo of the QR code and use Choose a photo.</p>';return}
+ try{qrStream=await navigator.mediaDevices.getUserMedia({video:{facingMode:'environment'},audio:false})}
+ catch(e){$('qrRes').innerHTML='<p class="empty">The camera was not allowed. Allow camera access for this site in your browser settings, or use Choose a photo.</p>';return}
+ const v=$('qrVid');v.srcObject=qrStream;$('qrCam').hidden=false;$('btnQrCam').hidden=true;$('qrRes').innerHTML='<p class="empty">Point the camera at the QR code.</p>';
+ try{await v.play()}catch(e){}
+ const t0=Date.now();
+ qrTimer=setInterval(async()=>{if(qrBusy||!qrStream)return;if(Date.now()-t0>90000){qrStop();$('qrRes').innerHTML='<p class="empty">No QR code found. Try again closer, or use Choose a photo.</p>';return}
+  if(!v.videoWidth)return;qrBusy=true;try{const txt=await qrDecode(v,v.videoWidth,v.videoHeight);if(txt){qrStop();qrHandle(txt)}}catch(e){}finally{qrBusy=false}},300);
+};
+$('qrFile').onchange=async e=>{
+ const f=e.target.files&&e.target.files[0];e.target.value='';if(!f)return;if(gate('qrRes'))return;qrStop();
+ $('qrRes').innerHTML='<p class="empty">Reading the photo…</p>';
+ try{const url=URL.createObjectURL(f);const img=new Image();await new Promise((ok,no)=>{img.onload=ok;img.onerror=no;img.src=url});
+  const txt=await qrDecode(img,img.naturalWidth,img.naturalHeight);URL.revokeObjectURL(url);
+  if(txt)qrHandle(txt);else $('qrRes').innerHTML='<p class="empty">No QR code found in this photo. Try a sharper photo where the code fills more of the picture.</p>'}
+ catch(err){$('qrRes').innerHTML='<p class="empty">Couldn\'t read this photo. Try another one.</p>'}
+};
+const UPI_BAIT=/refund|cash ?back|prize|reward|lottery|lucky|winner|won|gift|bonus|claim|receive|credit(ed)?|kyc|verify|unblock|penalty|fine|customs|electricity|job|deposit back|return/i;
+function qrHandle(txt){
+ txt=String(txt).trim().slice(0,5000);
+ if(/^upi:\/\/(pay|mandate|collect)/i.test(txt))return upiShow(txt);
+ $('qrRes').innerHTML=`<p class="small">QR code contains: <b>${esc(txt.slice(0,200))}${txt.length>200?'…':''}</b></p>`;
+ toast('QR code read. Checking it now.');
+ setTimeout(()=>scanText(txt),300);
+}
+function upiShow(txt){
+ let q;try{q=new URLSearchParams(txt.slice(txt.indexOf('?')+1))}catch(e){q=new URLSearchParams()}
+ const pa=(q.get('pa')||'').trim(),pn=(q.get('pn')||'').trim(),am=(q.get('am')||'').trim(),cu=(q.get('cu')||'INR').trim(),tn=(q.get('tn')||'').trim(),mandate=/^upi:\/\/mandate/i.test(txt);
+ const fl=[{l:'warn',t:'Scanning a UPI QR always sends money FROM your account. You never need to scan a QR or enter your UPI PIN to receive money.'}];
+ if(!pa)fl.push({l:'bad',t:'There is no UPI ID in this QR code. Don\'t pay.'});
+ if(UPI_BAIT.test(tn+' '+pn))fl.push({l:'bad',t:'The name or note talks about a refund, prize, cashback or money for you, but this QR takes money from you. This is a common scam.'});
+ if(mandate)fl.push({l:'bad',t:'This QR sets up a mandate (AutoPay), so money can be taken from your account again and again.'});
+ const brand=BRANDS.find(b=>(pn+' '+pa).toLowerCase().includes(b));
+ if(brand&&!mandate)fl.push({l:'warn',t:'The payee uses the name "'+brand+'". Banks and government offices don\'t collect money through a personal QR code.'});
+ if(am)fl.push({l:'warn',t:'The amount is already filled in: '+(cu==='INR'?'₹':cu+' ')+am+'. Check it before you pay.'});
+ const bad=fl.some(f=>f.l==='bad'),L=bad?'bad':'warn';
+ const title=bad?'Likely scam QR code':'Payment QR: check before you pay',sub=bad?"Don't pay. If someone sent this to give you money, it's a scam.":'Pay only if the name and UPI ID match the shop or person you meant to pay.';
+ const rows=[['Payee name',pn||'Not given'],['UPI ID',pa||'Not given'],['Amount',am?((cu==='INR'?'₹':cu+' ')+am):'Not filled in'],['Note',tn||'None']];
+ $('qrRes').innerHTML=verdictHTML(L,title,sub)+`<ul class="flags">${rows.map(r=>`<li><i class="ok"></i><span><b>${esc(r[0])}:</b> ${esc(r[1].slice(0,120))}</span></li>`).join('')}</ul>`+flagsHTML(fl);
+ S.counts.risky+=bad?1:0;addHist('QR code',L,title,(pa||'No UPI ID').slice(0,60));if(bad)fraudAlert('qrRes','Scam UPI QR code',(pa||'No UPI ID')+(pn?' ('+pn.slice(0,40)+')':''),fl);
+}
+
+/* ---------- EMAIL DATA LEAK CHECK (through our server; the key stays on the server) ---------- */
+let EM_STATE='unknown';
+async function emCall(body){const ctl=new AbortController(),tm=setTimeout(()=>ctl.abort(),15000);
+ try{const r=await fetch('api/breach.php',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),signal:ctl.signal,cache:'no-store'});const j=await r.json();return j&&typeof j==='object'?j:{ok:false,reason:'unavailable'}}
+ catch(e){return{ok:false,reason:navigator.onLine===false?'offline':'unavailable'}}finally{clearTimeout(tm)}}
+function emPill(){const m={on:['ok','On'],off:['need','Being set up'],offline:['warn','Offline'],unknown:['need','Not available']}[EM_STATE]||['need','Not available'];$('emPill').className='pill '+m[0];$('emPill').textContent=m[1];$('btnEm').disabled=EM_STATE==='off'}
+let emPinged=false;async function emPing(){if(emPinged&&EM_STATE!=='unknown')return;emPinged=true;const j=await emCall({ping:1});EM_STATE=j.ok?'on':j.reason==='not_configured'?'off':j.reason==='offline'?'offline':'unknown';emPill();
+ if(EM_STATE==='off')$('emRes').innerHTML='<p class="empty">The email leak check is being set up and will switch on soon. The other checks work as usual.</p>'}
+function maskEmail(e){const [u,d]=String(e).split('@');return (u?u[0]:'')+'***@'+(d||'')}
+$('btnEm').onclick=async()=>{
+ if(gate('emRes'))return;
+ const e=$('em').value.trim().toLowerCase();
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)){$('emRes').innerHTML='<p class="empty">Type a full email address, like name@gmail.com.</p>';return}
+ const b=$('btnEm');b.disabled=true;$('emRes').innerHTML='<p class="empty">Checking…</p>';
+ const j=await emCall({email:e});b.disabled=false;
+ if(!j.ok){if(j.reason==='not_configured'){EM_STATE='off';emPill();$('emRes').innerHTML='<p class="empty">The email leak check is being set up and will switch on soon.</p>'}
+  else $('emRes').innerHTML='<p class="empty">'+esc(j.reason==='limit'?'You\'ve done a lot of email checks. Try again in an hour.':j.reason==='busy'?'The check is busy right now. Try again in a minute.':j.reason==='offline'?'You\'re offline. Connect to the internet and try again.':j.reason==='bad_email'?'That email address doesn\'t look right.':'The check didn\'t answer this time. Try again later.')+'</p>';return}
+ EM_STATE='on';emPill();
+ const src=j.provider==='hibp'?'<p class="small" style="margin-top:10px">Breach data from <a href="https://haveibeenpwned.com" target="_blank" rel="noopener">Have I Been Pwned</a>.</p>':'<p class="small" style="margin-top:10px">Breach data from <a href="https://xposedornot.com" target="_blank" rel="noopener">XposedOrNot</a>.</p>';
+ if(!j.found){$('emRes').innerHTML=verdictHTML('ok','Not found in known data breaches','This is not a guarantee. Keep using a different password for each site and 2-step verification.')+src;addHist('Email check','ok','Not found in breaches',maskEmail(e));return}
+ const n=j.count||j.breaches.length,pw=j.breaches.some(x=>(x.data||[]).some(d=>/password/i.test(d)));
+ const list=`<ul class="flags">${j.breaches.slice(0,15).map(x=>`<li><i class="bad"></i><span><b>${esc(x.name||x.domain||'Unknown')}</b>${x.date?' · '+esc(x.date):''}${(x.data||[]).length?'<br><small>Exposed: '+esc(x.data.join(', '))+'</small>':''}</span></li>`).join('')}</ul>${n>15?`<p class="small">And ${n-15} more.</p>`:''}`;
+ const steps=`<div class="note" style="margin-top:12px"><b>What to do now</b><ol style="margin:6px 0 0;padding-left:20px">
+<li>Change the password on each site above, and on any other site where you used the same password.</li>
+<li>Turn on 2-step verification for this email account first, then for your bank, UPI and shopping apps.</li>
+<li>Expect fake emails and calls that mention these sites. Never share an OTP or PIN, whoever asks.</li>
+${pw?'<li>Passwords were part of at least one leak, so treat any old password you used with this email as known to criminals.</li>':''}</ol></div>`;
+ $('emRes').innerHTML=verdictHTML(n>=1?'bad':'warn','Found in '+n+' data breach'+(n>1?'es':''),'Your email address was part of these leaks. It doesn\'t mean your accounts were broken into, but act now.')+list+steps+src;
+ addHist('Email check','bad','Found in '+n+' breaches',maskEmail(e));
+};
 
 /* ---------- LOAN APP SCANNER ---------- */
 const QS=[
@@ -1044,7 +1155,7 @@ $('btnClip').onclick=checkClip;$('btnClip2').onclick=checkClip;
 
 /* ---------- ROUTER ---------- */
 const VIEWS=['home','scan','apps','calls','credit','report','license','shield','helpline','settings','terms','disclaimer','privacy'];
-function route(){const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):'home';
+function route(){const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):'home';if(v!=='scan'&&typeof qrStop==='function')qrStop();
  VIEWS.forEach(x=>$('v-'+x).classList.toggle('on',x===v));
  document.querySelectorAll('nav.tabs a').forEach(a=>a.toggleAttribute('aria-current',a.dataset.v===v)&&a.setAttribute('aria-current','page'));
  $('main').scrollTop=0}
@@ -1077,6 +1188,7 @@ const LEGAL={terms:`<div class="benefits"><h2>Top 5 benefits of PAN Watch</h2><o
 <h3>What is not encrypted</h3><p>The date you first used PAN Watch (for the free trial) and the date you accepted the Terms. Neither contains personal details.</p>
 <h3>What leaves your device</h3><p>Nothing is sent automatically. Data leaves only when you choose: a WhatsApp message you send to buy a license, a call you place, or a government site you open. The app loads its font from Google Fonts, which sees your device's internet address.</p>
 <p>When you check a link, or scan a message that contains links, only the link address goes to the PAN Watch server at tools.zapplink.in, which asks Google Web Risk whether the site is on its list of unsafe sites. Google's own privacy policy applies to that lookup. The server keeps the answer for up to 30 minutes under a scrambled code of the link, not the link itself, and counts checks under a scrambled code of your internet address to stop misuse. The message text, your PIN and your other data never leave your device.</p>
+<p>When you check an email address for data leaks, the address goes to the PAN Watch server and on to a breach lookup service (Have I Been Pwned or XposedOrNot) for that one check. The PAN Watch server does not save the address. QR codes are read on your device; nothing in the code is opened or paid by PAN Watch.</p>
 <h3>Deleting your data</h3><p>Use Settings → Delete all my data, or Forgot PIN on the lock screen. Deleted data cannot be recovered.</p>`};
 ['terms','disclaimer','privacy'].forEach(k=>{$('v-'+k).innerHTML='<div class="card">'+LEGAL[k]+'</div>'});
 $('legalBox').innerHTML=LEGAL.terms+'<hr>'+LEGAL.disclaimer+'<hr>'+LEGAL.privacy;
