@@ -680,7 +680,7 @@ function guard(inp,box){
 }
 
 /* ---------- PLAN: 7-day trial, then yearly license ---------- */
-const LIC={PRICE:499,FAMILY:999,EMAILS:{trial:1,yearly:1,family:4},DAYS:7,WA:'919891873390',PUB:{"x":"JLGRL9KVqMfoRACr_KaP1JUUK1y0fcIXL47wMAwb2OE","y":"M6ebJBq_wgu9LaiyTBEgnmm1ZkOccx2Y-Z9QeiGJBDk"}};
+const LIC={PRICE:499,FAMILY:999,EMAILS:{trial:1,yearly:1,family:4,lifetime:4},DAYS:7,WA:'919891873390',PUB:{"x":"JLGRL9KVqMfoRACr_KaP1JUUK1y0fcIXL47wMAwb2OE","y":"M6ebJBq_wgu9LaiyTBEgnmm1ZkOccx2Y-Z9QeiGJBDk"}};
 const lsGet=lsG,lsSet=lsS;
 let first=lsGet('pw-first');if(!first){first=today();lsSet('pw-first',first)}
 let PLAN={plan:'trial',until:addDays(first,LIC.DAYS),name:''};
@@ -694,19 +694,19 @@ async function checkCode(code){
   if(!good)return{ok:false,why:'This license code is not valid.'};
   const d=JSON.parse(new TextDecoder().decode(b64(p)));
   if(d.a!=='panwatch'||!/^\d{4}-\d{2}-\d{2}$/.test(d.u||''))return{ok:false,why:'This code is not for PAN Watch.'};
-  return{ok:true,name:d.n||'',until:d.u,plan:d.p==='family'?'family':'yearly',code};
+  return{ok:true,name:d.n||'',until:d.u,plan:d.p==='family'?'family':d.p==='lifetime'?'lifetime':'yearly',code};
  }catch(e){return{ok:false,why:'This license code is not valid.'}}
 }
 const active=()=>today()<=PLAN.until;
 const left=()=>daysBetween(today(),PLAN.until);
-const planName=()=>PLAN.plan==='family'?'Family license':'Basic yearly license';
+const planName=()=>PLAN.plan==='family'?'Family license':PLAN.plan==='lifetime'?'Lifetime license':'Basic yearly license';
 function lockedHTML(){return verdictHTML('warn',PLAN.plan==='trial'?'Your free trial has ended':'Your license has ended','It ended on '+fmtDate(PLAN.until)+'. Get a yearly license (Basic ₹499 or Family ₹999) to keep using the checks.')+'<a class="btn full" href="#license">Get a license</a>'}
 function gate(id){if(active())return false;$(id).innerHTML=lockedHTML();return true}
 function renderPlan(){
  const on=active(),l=left(),pill=$('planPill');
  const label=PLAN.plan==='trial'?(on?'Trial · '+(l===0?'last day':l+' day'+(l>1?'s':'')+' left'):'Trial ended'):(on?'Licensed':'License ended');
  pill.textContent=label;pill.className='pill '+(on?(PLAN.plan==='trial'&&l<=2?'warn':'ok'):'bad');
- const line=PLAN.plan==='trial'?(on?'Free trial until '+fmtDate(PLAN.until)+'. Then ₹499 a year, or ₹999 for a family of up to 4.':'Your free trial ended on '+fmtDate(PLAN.until)+'. Checks are paused until you get a license.'):(on?planName()+' until '+fmtDate(PLAN.until)+(PLAN.name?' · '+PLAN.name:'')+'.':'Your license ended on '+fmtDate(PLAN.until)+'. Renew to keep using the checks.');
+ const line=PLAN.plan==='trial'?(on?'Free trial until '+fmtDate(PLAN.until)+'. Then ₹499 a year, or ₹999 for a family of up to 4.':'Your free trial ended on '+fmtDate(PLAN.until)+'. Checks are paused until you get a license.'):(on?(PLAN.plan==='lifetime'?'Lifetime license, no fee and no renewal needed':planName()+' until '+fmtDate(PLAN.until))+(PLAN.name?' · '+PLAN.name:'')+'.':'Your license ended on '+fmtDate(PLAN.until)+'. Renew to keep using the checks.');
  $('planCard').innerHTML=`<div class="row"><h2 style="margin:0">${PLAN.plan==='trial'?'Free trial':planName()}</h2><span class="pill ${on?'ok':'bad'}">${esc(label)}</span></div><p class="sub" style="margin:8px 0 0">${esc(line)}</p>`+(PLAN.plan==='trial'||!on||l<=30?'<a class="btn ghost sm" style="margin-top:10px" href="#license">'+(PLAN.plan==='trial'?'Get a license':'Renew license')+'</a>':'');
  $('licStatus').innerHTML=`<h2>${PLAN.plan==='trial'?'Free trial':planName()}</h2><p class="sub" style="margin:0">${esc(line)}</p>`;
  updWa();
@@ -720,7 +720,7 @@ $('btnLic').onclick=async()=>{
  if(!r.ok){$('licRes').innerHTML=verdictHTML('bad','Not activated',r.why);return}
  if(r.until<today()){$('licRes').innerHTML=verdictHTML('bad','This license has ended','It was valid until '+fmtDate(r.until)+'. Ask for a renewal code.');return}
  S.lic=r.code;save();PLAN={plan:r.plan,until:r.until,name:r.name};$('licCode').value='';
- $('licRes').innerHTML=verdictHTML('ok',(r.plan==='family'?'Family license':'License')+' activated','Valid until '+fmtDate(r.until)+'.'+(r.plan==='family'?' Family members can enter the same code on their own phones.':''));renderPlan();if(typeof renderEmSaved==='function')renderEmSaved();
+ $('licRes').innerHTML=verdictHTML('ok',(r.plan==='family'?'Family license':r.plan==='lifetime'?'Lifetime license':'License')+' activated',r.plan==='lifetime'?'No fee and no renewal needed.':'Valid until '+fmtDate(r.until)+'.'+(r.plan==='family'?' Family members can enter the same code on their own phones.':''));renderPlan();if(typeof renderEmSaved==='function')renderEmSaved();
 };
 async function loadPlan(){PLAN={plan:'trial',until:addDays(first,LIC.DAYS),name:''};if(S.lic){const r=await checkCode(S.lic);if(r.ok)PLAN={plan:r.plan,until:r.until,name:r.name}}renderPlan();if(typeof renderEmSaved==='function')renderEmSaved()}
 renderPlan();
