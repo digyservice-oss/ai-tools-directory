@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><title>PAN Watch Google check test</title>
+<pre id="o">Running…</pre>
+<script>
+(async()=>{const o=document.getElementById('o');o.textContent='';
+for(const b of [{ping:1},{url:'http://testsafebrowsing.appspot.com/s/phishing.html'},{url:'http://testsafebrowsing.appspot.com/s/malware.html'},{url:'https://www.hdfcbank.com/'}]){
+ try{const r=await fetch('api/check.php',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b),cache:'no-store'});o.textContent+=JSON.stringify(b)+' => '+r.status+' '+(await r.text())+'\n'}catch(e){o.textContent+=JSON.stringify(b)+' => error '+e+'\n'}}
+o.textContent+='DONE';})();
+</script>
