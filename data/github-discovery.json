@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T07:06:54.351Z",
+  "updated": "2026-12-21T01:51:48.138Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -695,19 +695,64 @@
       "status": "added",
       "slug": "affectui",
       "at": "2026-12-20"
+    },
+    "lmdk321321/gpt-rankings": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-21"
+    },
+    "jackwener/dsh-android": {
+      "status": "skipped",
+      "reason": "no clear English description",
+      "at": "2026-12-21"
+    },
+    "51bodila/awesome-chatgpt-trading": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-21"
+    },
+    "bndrwe/bob": {
+      "status": "added",
+      "slug": "bob",
+      "at": "2026-12-21"
+    },
+    "web-casa/divemakeup": {
+      "status": "added",
+      "slug": "divemakeup",
+      "at": "2026-12-21"
+    },
+    "chen9965/shift": {
+      "status": "added",
+      "slug": "shift",
+      "at": "2026-12-21"
+    },
+    "gradiated/grad": {
+      "status": "added",
+      "slug": "grad",
+      "at": "2026-12-21"
+    },
+    "chanke17/kurocat": {
+      "status": "added",
+      "slug": "kurocat",
+      "at": "2026-12-21"
+    },
+    "hyperionaidev/smolmaxxing": {
+      "status": "added",
+      "slug": "smolmaxxing",
+      "at": "2026-12-21"
     }
   },
   "lastRun": {
-    "at": "2026-12-20T07:06:54.351Z",
-    "searched": 480,
+    "at": "2026-12-21T01:51:48.138Z",
+    "searched": 477,
     "candidates": 24,
     "added": [
-      "Ontology Anything (gogoymh/ontology-anything, coding)",
-      "Dictator Win (sarvarbekabdupattoyev/dictator-win, ai-assistants-agents)",
-      "Songe (sous-labs/songe, other)",
-      "Dsh Game Studio (ZSeven-W/dsh-game-studio, ai-assistants-agents)",
-      "lolPing (darrenprx/lolPing, coding)",
-      "Affectui (flohoeller/affectui, ai-assistants-agents)"
+      "Bob (Bndrwe/bob, design)",
+      "Divemakeup (web-casa/divemakeup, coding)",
+      "Shift (chen9965/shift, coding)",
+      "Grad (Gradiated/grad, other)",
+      "KuroCat (chanke17/KuroCat, coding)",
+      "Smolmaxxing (hyperionaidev/smolmaxxing, other)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
