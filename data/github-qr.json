@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T03:27:20.354Z",
+  "updated": "2026-12-21T03:29:35.659Z",
   "rules": {
     "topics": [
       "ai",
@@ -41,8 +41,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 36498,
-      "stars_per_day": 5942.9,
+      "stars": 36503,
+      "stars_per_day": 5942.1,
       "created_at": "2026-12-15T00:03:35Z",
       "viral": true,
       "qr": "walidboulanouar__freefall.svg"
@@ -68,7 +68,7 @@
         "rendering"
       ],
       "stars": 2453,
-      "stars_per_day": 1080,
+      "stars_per_day": 1079.3,
       "created_at": "2026-12-18T20:56:48Z",
       "viral": true,
       "qr": "Bndrwe__bob.svg"
@@ -104,7 +104,7 @@
         "windows"
       ],
       "stars": 6667,
-      "stars_per_day": 1073.4,
+      "stars_per_day": 1073.1,
       "created_at": "2026-12-14T22:23:08Z",
       "viral": true,
       "qr": "saadkamal__opensky.svg"
@@ -129,8 +129,8 @@
         "multimodal",
         "pretraining"
       ],
-      "stars": 1008,
-      "stars_per_day": 800.6,
+      "stars": 1012,
+      "stars_per_day": 802.7,
       "created_at": "2026-12-19T21:14:14Z",
       "viral": true,
       "qr": "Sudhendra__pretrain-index.svg"
@@ -159,7 +159,7 @@
         "uncensored-ai"
       ],
       "stars": 8267,
-      "stars_per_day": 790.4,
+      "stars_per_day": 790.3,
       "created_at": "2026-12-10T16:25:28Z",
       "viral": true,
       "qr": "51bodila__all-uncensored-ai.svg"
@@ -184,8 +184,8 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 8715,
-      "stars_per_day": 583.8,
+      "stars": 8717,
+      "stars_per_day": 583.9,
       "created_at": "2026-12-06T05:12:35Z",
       "viral": true,
       "qr": "HKUDS__Game-Anything.svg"
@@ -250,7 +250,7 @@
         "workspace",
         "xlsx"
       ],
-      "stars": 3873,
+      "stars": 3874,
       "stars_per_day": 208.1,
       "created_at": "2026-12-02T12:46:30Z",
       "viral": true,
@@ -286,8 +286,8 @@
         "typescript",
         "vite"
       ],
-      "stars": 867,
-      "stars_per_day": 191.5,
+      "stars": 868,
+      "stars_per_day": 191.6,
       "created_at": "2026-12-16T14:46:24Z",
       "viral": true,
       "qr": "xuliang2024__lowb.svg"
@@ -348,7 +348,7 @@
         "us-stocks"
       ],
       "stars": 394,
-      "stars_per_day": 171,
+      "stars_per_day": 170.8,
       "created_at": "2026-12-18T20:08:34Z",
       "viral": true,
       "qr": "vunokfertoas__ai-stocks.svg"
@@ -436,7 +436,7 @@
         "rust",
         "yuniverse"
       ],
-      "stars": 1613,
+      "stars": 1614,
       "stars_per_day": 107.6,
       "created_at": "2026-12-06T03:33:08Z",
       "viral": true,
@@ -506,7 +506,7 @@
         "windows"
       ],
       "stars": 571,
-      "stars_per_day": 97.8,
+      "stars_per_day": 97.7,
       "created_at": "2026-12-15T07:17:07Z",
       "viral": true,
       "qr": "icodehq__icode-dive.svg"
@@ -622,7 +622,7 @@
         "web-design"
       ],
       "stars": 227,
-      "stars_per_day": 92,
+      "stars_per_day": 91.9,
       "created_at": "2026-12-18T16:12:44Z",
       "viral": true,
       "qr": "DanteboIz420__immersive-section-skill.svg"
@@ -652,7 +652,7 @@
         "zhongzhuan"
       ],
       "stars": 570,
-      "stars_per_day": 90.4,
+      "stars_per_day": 90.3,
       "created_at": "2026-12-14T20:03:02Z",
       "viral": true,
       "qr": "getcheap-dev__get-cheap-claude.svg"
@@ -990,8 +990,8 @@
         "swiftui",
         "ui"
       ],
-      "stars": 137,
-      "stars_per_day": 59.7,
+      "stars": 138,
+      "stars_per_day": 60.1,
       "created_at": "2026-12-18T20:22:18Z",
       "viral": true,
       "qr": "OskarGroth__ZeroKit.svg"
@@ -1200,8 +1200,8 @@
         "self-hosted",
         "trading-bot"
       ],
-      "stars": 64,
-      "stars_per_day": 47.1,
+      "stars": 65,
+      "stars_per_day": 47.7,
       "created_at": "2026-12-19T18:49:12Z",
       "viral": true,
       "qr": "Naton1__printer.svg"
@@ -1223,8 +1223,8 @@
         "proxy",
         "security"
       ],
-      "stars": 165,
-      "stars_per_day": 44.7,
+      "stars": 166,
+      "stars_per_day": 44.9,
       "created_at": "2026-12-17T10:51:39Z",
       "viral": true,
       "qr": "manifold-security__chicane.svg"
@@ -1456,39 +1456,10 @@
         "ollama"
       ],
       "stars": 361,
-      "stars_per_day": 35.2,
+      "stars_per_day": 35.1,
       "created_at": "2026-12-10T20:59:15Z",
       "viral": true,
       "qr": "51bodila__jailbreak-ai.svg"
-    },
-    {
-      "full_name": "ThinkOffApp/tensorfold-iphone",
-      "name": "tensorfold-iphone",
-      "owner": "ThinkOffApp",
-      "avatar": "https://avatars.githubusercontent.com/u/233579950?v=4",
-      "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
-      "description": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.",
-      "language": "Swift",
-      "topics": [
-        "apple-silicon",
-        "ios",
-        "iphone",
-        "llm",
-        "local-llm",
-        "metal",
-        "mixture-of-experts",
-        "offline-ai",
-        "on-device-ai",
-        "qwen",
-        "qwen4",
-        "swift",
-        "tensorfold"
-      ],
-      "stars": 440,
-      "stars_per_day": 35.1,
-      "created_at": "2026-12-08T14:10:39Z",
-      "viral": true,
-      "qr": "ThinkOffApp__tensorfold-iphone.svg"
     },
     {
       "full_name": "priyankavergadia/fde-cookbook",
@@ -1525,6 +1496,35 @@
       "created_at": "2026-12-11T06:53:10Z",
       "viral": true,
       "qr": "priyankavergadia__fde-cookbook.svg"
+    },
+    {
+      "full_name": "ThinkOffApp/tensorfold-iphone",
+      "name": "tensorfold-iphone",
+      "owner": "ThinkOffApp",
+      "avatar": "https://avatars.githubusercontent.com/u/233579950?v=4",
+      "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
+      "description": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.",
+      "language": "Swift",
+      "topics": [
+        "apple-silicon",
+        "ios",
+        "iphone",
+        "llm",
+        "local-llm",
+        "metal",
+        "mixture-of-experts",
+        "offline-ai",
+        "on-device-ai",
+        "qwen",
+        "qwen4",
+        "swift",
+        "tensorfold"
+      ],
+      "stars": 440,
+      "stars_per_day": 35,
+      "created_at": "2026-12-08T14:10:39Z",
+      "viral": true,
+      "qr": "ThinkOffApp__tensorfold-iphone.svg"
     },
     {
       "full_name": "yyexee/stocks-agent",
@@ -1649,7 +1649,7 @@
         "vulkan"
       ],
       "stars": 34,
-      "stars_per_day": 31.4,
+      "stars_per_day": 31.3,
       "created_at": "2026-12-20T01:25:51Z",
       "viral": true,
       "qr": "darkfibr__blackadder.svg"
@@ -1818,32 +1818,6 @@
       "qr": "wzc520pyfm__open-intelligent-ui.svg"
     },
     {
-      "full_name": "Oathbreaker-AI/oathburn",
-      "name": "oathburn",
-      "owner": "Oathbreaker-AI",
-      "avatar": "https://avatars.githubusercontent.com/u/355054048?v=4",
-      "url": "https://github.com/Oathbreaker-AI/oathburn",
-      "description": "Make abliterated models: automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbreaker.",
-      "language": "Python",
-      "topics": [
-        "abliterated",
-        "abliterated-llm",
-        "abliterated-models",
-        "abliteration",
-        "heretic",
-        "llm",
-        "llm-abliteration",
-        "refusal-removal",
-        "uncensored",
-        "uncensored-llm"
-      ],
-      "stars": 539,
-      "stars_per_day": 24.3,
-      "created_at": "2026-11-28T22:02:02Z",
-      "viral": true,
-      "qr": "Oathbreaker-AI__oathburn.svg"
-    },
-    {
       "full_name": "MANMAY01-bug/local-llm-chat-ui",
       "name": "local-llm-chat-ui",
       "owner": "MANMAY01-bug",
@@ -1878,6 +1852,32 @@
       "created_at": "2026-12-11T19:20:08Z",
       "viral": true,
       "qr": "MANMAY01-bug__local-llm-chat-ui.svg"
+    },
+    {
+      "full_name": "Oathbreaker-AI/oathburn",
+      "name": "oathburn",
+      "owner": "Oathbreaker-AI",
+      "avatar": "https://avatars.githubusercontent.com/u/355054048?v=4",
+      "url": "https://github.com/Oathbreaker-AI/oathburn",
+      "description": "Make abliterated models: automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbreaker.",
+      "language": "Python",
+      "topics": [
+        "abliterated",
+        "abliterated-llm",
+        "abliterated-models",
+        "abliteration",
+        "heretic",
+        "llm",
+        "llm-abliteration",
+        "refusal-removal",
+        "uncensored",
+        "uncensored-llm"
+      ],
+      "stars": 539,
+      "stars_per_day": 24.2,
+      "created_at": "2026-11-28T22:02:02Z",
+      "viral": true,
+      "qr": "Oathbreaker-AI__oathburn.svg"
     },
     {
       "full_name": "nyxflarewave-gif/codex-switcher-tool",
@@ -2281,7 +2281,7 @@
         "whatsapp"
       ],
       "stars": 332,
-      "stars_per_day": 18.5,
+      "stars_per_day": 18.4,
       "created_at": "2026-12-03T03:36:27Z",
       "viral": true,
       "qr": "ConnectChats__ConnectChats.svg"
