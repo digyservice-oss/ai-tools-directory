@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T01:51:48.138Z",
+  "updated": "2026-12-21T07:54:20.477Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -740,19 +740,69 @@
       "status": "added",
       "slug": "smolmaxxing",
       "at": "2026-12-21"
+    },
+    "fourzkw/dsh-drawai": {
+      "status": "skipped",
+      "reason": "no clear English description",
+      "at": "2026-12-21"
+    },
+    "usamahz/cpu-performance-engineering": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-21"
+    },
+    "weworker/weworker": {
+      "status": "skipped",
+      "reason": "too few forks for its stars",
+      "at": "2026-12-21"
+    },
+    "agents-universe/agents-universe": {
+      "status": "skipped",
+      "reason": "no clear English description",
+      "at": "2026-12-21"
+    },
+    "sudhendra/pretrain-index": {
+      "status": "added",
+      "slug": "pretrain-index",
+      "at": "2026-12-21"
+    },
+    "stencil-hq/tern": {
+      "status": "added",
+      "slug": "tern",
+      "at": "2026-12-21"
+    },
+    "bilibili/index-translate": {
+      "status": "added",
+      "slug": "index-translate",
+      "at": "2026-12-21"
+    },
+    "whitecircle/halo": {
+      "status": "added",
+      "slug": "halo",
+      "at": "2026-12-21"
+    },
+    "rustxng/rustxng": {
+      "status": "added",
+      "slug": "rustxng",
+      "at": "2026-12-21"
+    },
+    "chenxiachan/textfold": {
+      "status": "added",
+      "slug": "textfold",
+      "at": "2026-12-21"
     }
   },
   "lastRun": {
-    "at": "2026-12-21T01:51:48.138Z",
-    "searched": 477,
+    "at": "2026-12-21T07:54:20.477Z",
+    "searched": 479,
     "candidates": 24,
     "added": [
-      "Bob (Bndrwe/bob, design)",
-      "Divemakeup (web-casa/divemakeup, coding)",
-      "Shift (chen9965/shift, coding)",
-      "Grad (Gradiated/grad, other)",
-      "KuroCat (chanke17/KuroCat, coding)",
-      "Smolmaxxing (hyperionaidev/smolmaxxing, other)"
+      "Pretrain Index (Sudhendra/pretrain-index, coding)",
+      "Tern (stencil-hq/tern, coding)",
+      "Index-Translate (bilibili/Index-Translate, writing)",
+      "Halo (whitecircle/halo, ai-assistants-agents)",
+      "RustXNG (RustXNG/RustXNG, ai-assistants-agents)",
+      "Textfold (chenxiachan/textfold, education)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
