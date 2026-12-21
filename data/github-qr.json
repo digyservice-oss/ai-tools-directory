@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T01:52:35.016Z",
+  "updated": "2026-12-21T02:11:03.006Z",
   "rules": {
     "topics": [
       "ai",
@@ -41,8 +41,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 36261,
-      "stars_per_day": 5968.2,
+      "stars": 36304,
+      "stars_per_day": 5962.7,
       "created_at": "2026-12-15T00:03:35Z",
       "viral": true,
       "qr": "walidboulanouar__freefall.svg"
@@ -67,8 +67,8 @@
         "render",
         "rendering"
       ],
-      "stars": 2406,
-      "stars_per_day": 1091,
+      "stars": 2415,
+      "stars_per_day": 1088.7,
       "created_at": "2026-12-18T20:56:48Z",
       "viral": true,
       "qr": "Bndrwe__bob.svg"
@@ -103,8 +103,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 6624,
-      "stars_per_day": 1077.9,
+      "stars": 6631,
+      "stars_per_day": 1076.8,
       "created_at": "2026-12-14T22:23:08Z",
       "viral": true,
       "qr": "saadkamal__opensky.svg"
@@ -132,8 +132,8 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 8263,
-      "stars_per_day": 795,
+      "stars": 8264,
+      "stars_per_day": 794.1,
       "created_at": "2026-12-10T16:25:28Z",
       "viral": true,
       "qr": "51bodila__all-uncensored-ai.svg"
@@ -158,8 +158,8 @@
         "multimodal",
         "pretraining"
       ],
-      "stars": 917,
-      "stars_per_day": 768.5,
+      "stars": 936,
+      "stars_per_day": 776,
       "created_at": "2026-12-19T21:14:14Z",
       "viral": true,
       "qr": "Sudhendra__pretrain-index.svg"
@@ -184,8 +184,8 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 8695,
-      "stars_per_day": 585.1,
+      "stars": 8696,
+      "stars_per_day": 584.6,
       "created_at": "2026-12-06T05:12:35Z",
       "viral": true,
       "qr": "HKUDS__Game-Anything.svg"
@@ -215,7 +215,7 @@
         "x86-64"
       ],
       "stars": 9226,
-      "stars_per_day": 358.1,
+      "stars_per_day": 357.9,
       "created_at": "2026-11-25T07:28:51Z",
       "viral": true,
       "qr": "alesha-pro__llm.asm.svg"
@@ -250,8 +250,8 @@
         "workspace",
         "xlsx"
       ],
-      "stars": 3863,
-      "stars_per_day": 208.3,
+      "stars": 3864,
+      "stars_per_day": 208.2,
       "created_at": "2026-12-02T12:46:30Z",
       "viral": true,
       "qr": "mrnote-ai__MRNote.svg"
@@ -286,8 +286,8 @@
         "typescript",
         "vite"
       ],
-      "stars": 856,
-      "stars_per_day": 191.8,
+      "stars": 858,
+      "stars_per_day": 191.7,
       "created_at": "2026-12-16T14:46:24Z",
       "viral": true,
       "qr": "xuliang2024__lowb.svg"
@@ -316,8 +316,8 @@
         "rust",
         "tokens"
       ],
-      "stars": 2345,
-      "stars_per_day": 185.9,
+      "stars": 2346,
+      "stars_per_day": 185.8,
       "created_at": "2026-12-08T11:07:44Z",
       "viral": true,
       "qr": "erkamyaman__sleepytoken.svg"
@@ -348,7 +348,7 @@
         "us-stocks"
       ],
       "stars": 394,
-      "stars_per_day": 176,
+      "stars_per_day": 175,
       "created_at": "2026-12-18T20:08:34Z",
       "viral": true,
       "qr": "vunokfertoas__ai-stocks.svg"
@@ -380,7 +380,7 @@
         "trading-bot"
       ],
       "stars": 1212,
-      "stars_per_day": 132,
+      "stars_per_day": 131.8,
       "created_at": "2026-12-11T21:31:11Z",
       "viral": true,
       "qr": "51bodila__awesome-chatgpt-trading.svg"
@@ -407,7 +407,7 @@
         "side-channel",
         "swift"
       ],
-      "stars": 782,
+      "stars": 783,
       "stars_per_day": 113.9,
       "created_at": "2026-12-14T05:09:41Z",
       "viral": true,
@@ -436,8 +436,8 @@
         "rust",
         "yuniverse"
       ],
-      "stars": 1580,
-      "stars_per_day": 105.8,
+      "stars": 1585,
+      "stars_per_day": 106.1,
       "created_at": "2026-12-06T03:33:08Z",
       "viral": true,
       "qr": "gogoymh__ontology-anything.svg"
@@ -469,7 +469,7 @@
         "whisper",
         "windows"
       ],
-      "stars": 2345,
+      "stars": 2347,
       "stars_per_day": 102.8,
       "created_at": "2026-11-28T06:10:41Z",
       "viral": true,
@@ -505,7 +505,7 @@
         "voice-control",
         "windows"
       ],
-      "stars": 569,
+      "stars": 570,
       "stars_per_day": 98.5,
       "created_at": "2026-12-15T07:17:07Z",
       "viral": true,
@@ -536,8 +536,8 @@
         "rendering",
         "rust"
       ],
-      "stars": 1660,
-      "stars_per_day": 96.2,
+      "stars": 1661,
+      "stars_per_day": 96.1,
       "created_at": "2026-12-03T19:33:16Z",
       "viral": true,
       "qr": "EL4CTEO__rust-blender-mcp.svg"
@@ -559,7 +559,7 @@
         "mcp",
         "token-efficiency"
       ],
-      "stars": 1555,
+      "stars": 1556,
       "stars_per_day": 94.8,
       "created_at": "2026-12-04T16:03:58Z",
       "viral": true,
@@ -586,7 +586,7 @@
         "web-design"
       ],
       "stars": 226,
-      "stars_per_day": 94.1,
+      "stars_per_day": 93.6,
       "created_at": "2026-12-18T16:12:44Z",
       "viral": true,
       "qr": "DanteboIz420__immersive-section-skill.svg"
@@ -615,45 +615,11 @@
         "uptime",
         "zhongzhuan"
       ],
-      "stars": 559,
-      "stars_per_day": 89.5,
+      "stars": 562,
+      "stars_per_day": 89.8,
       "created_at": "2026-12-14T20:03:02Z",
       "viral": true,
       "qr": "getcheap-dev__get-cheap-claude.svg"
-    },
-    {
-      "full_name": "getcheap-dev/get-cheap-ai",
-      "name": "get-cheap-ai",
-      "owner": "getcheap-dev",
-      "avatar": "https://avatars.githubusercontent.com/u/369137199?v=4",
-      "url": "https://github.com/getcheap-dev/get-cheap-ai",
-      "description": "AI中转站推荐｜API中转站测评排行榜",
-      "language": "Astro",
-      "topics": [
-        "ai",
-        "ai-gateway",
-        "ai-relay",
-        "api-price-comparison",
-        "api-pricing",
-        "api-relay",
-        "benchmark",
-        "claude",
-        "claude-api",
-        "gemini",
-        "gemini-api",
-        "gpt",
-        "llm",
-        "llm-api",
-        "model-comparison",
-        "openai-api",
-        "ranking",
-        "zhongzhuan"
-      ],
-      "stars": 553,
-      "stars_per_day": 88.6,
-      "created_at": "2026-12-14T20:02:52Z",
-      "viral": true,
-      "qr": "getcheap-dev__get-cheap-ai.svg"
     },
     {
       "full_name": "zhu-j-faceonlive/Chotu-TTS",
@@ -685,11 +651,45 @@
         "wasm",
         "webassembly"
       ],
-      "stars": 88,
-      "stars_per_day": 88,
+      "stars": 89,
+      "stars_per_day": 89,
       "created_at": "2026-12-20T07:33:18Z",
       "viral": true,
       "qr": "zhu-j-faceonlive__Chotu-TTS.svg"
+    },
+    {
+      "full_name": "getcheap-dev/get-cheap-ai",
+      "name": "get-cheap-ai",
+      "owner": "getcheap-dev",
+      "avatar": "https://avatars.githubusercontent.com/u/369137199?v=4",
+      "url": "https://github.com/getcheap-dev/get-cheap-ai",
+      "description": "AI中转站推荐｜API中转站测评排行榜",
+      "language": "Astro",
+      "topics": [
+        "ai",
+        "ai-gateway",
+        "ai-relay",
+        "api-price-comparison",
+        "api-pricing",
+        "api-relay",
+        "benchmark",
+        "claude",
+        "claude-api",
+        "gemini",
+        "gemini-api",
+        "gpt",
+        "llm",
+        "llm-api",
+        "model-comparison",
+        "openai-api",
+        "ranking",
+        "zhongzhuan"
+      ],
+      "stars": 556,
+      "stars_per_day": 88.9,
+      "created_at": "2026-12-14T20:02:52Z",
+      "viral": true,
+      "qr": "getcheap-dev__get-cheap-ai.svg"
     },
     {
       "full_name": "getcheap-dev/get-cheap-gpt",
@@ -716,8 +716,8 @@
         "uptime",
         "zhongzhuan"
       ],
-      "stars": 540,
-      "stars_per_day": 86.5,
+      "stars": 542,
+      "stars_per_day": 86.6,
       "created_at": "2026-12-14T20:02:57Z",
       "viral": true,
       "qr": "getcheap-dev__get-cheap-gpt.svg"
@@ -750,8 +750,8 @@
         "voice-assistant",
         "windows"
       ],
-      "stars": 480,
-      "stars_per_day": 81.8,
+      "stars": 482,
+      "stars_per_day": 81.9,
       "created_at": "2026-12-15T05:01:15Z",
       "viral": true,
       "qr": "Valen-Team__open-skydive.svg"
@@ -774,7 +774,7 @@
         "video-editing"
       ],
       "stars": 246,
-      "stars_per_day": 77.3,
+      "stars_per_day": 77,
       "created_at": "2026-12-17T21:32:42Z",
       "viral": true,
       "qr": "gmidave__ai-motion-studio.svg"
@@ -810,7 +810,7 @@
         "windows"
       ],
       "stars": 391,
-      "stars_per_day": 76.4,
+      "stars_per_day": 76.2,
       "created_at": "2026-12-15T23:04:07Z",
       "viral": true,
       "qr": "jie-aslan7279__phoenix-fd.svg"
@@ -846,7 +846,7 @@
         "versioning"
       ],
       "stars": 1037,
-      "stars_per_day": 75.8,
+      "stars_per_day": 75.7,
       "created_at": "2026-12-07T09:34:39Z",
       "viral": true,
       "qr": "mirabase__mirabase.svg"
@@ -871,7 +871,7 @@
         "web-audio"
       ],
       "stars": 978,
-      "stars_per_day": 74.5,
+      "stars_per_day": 74.4,
       "created_at": "2026-12-07T22:52:50Z",
       "viral": true,
       "qr": "DominikScholz__walzer.svg"
@@ -904,7 +904,7 @@
         "retry-policy",
         "system-prompt"
       ],
-      "stars": 702,
+      "stars": 703,
       "stars_per_day": 65.5,
       "created_at": "2026-12-10T08:32:12Z",
       "viral": true,
@@ -940,8 +940,8 @@
         "typescript",
         "webgpu"
       ],
-      "stars": 64,
-      "stars_per_day": 64,
+      "stars": 65,
+      "stars_per_day": 65,
       "created_at": "2026-12-20T08:08:25Z",
       "viral": true,
       "qr": "zhu-j-faceonlive__diffusers.js.svg"
@@ -964,7 +964,7 @@
         "post-training",
         "training"
       ],
-      "stars": 1539,
+      "stars": 1540,
       "stars_per_day": 63.8,
       "created_at": "2026-11-26T23:13:51Z",
       "viral": true,
@@ -991,7 +991,7 @@
         "tui"
       ],
       "stars": 195,
-      "stars_per_day": 60.5,
+      "stars_per_day": 60.3,
       "created_at": "2026-12-17T20:32:54Z",
       "viral": true,
       "qr": "ftooling__fcode.svg"
@@ -1039,8 +1039,8 @@
         "swiftui",
         "ui"
       ],
-      "stars": 127,
-      "stars_per_day": 57,
+      "stars": 128,
+      "stars_per_day": 57.1,
       "created_at": "2026-12-18T20:22:18Z",
       "viral": true,
       "qr": "OskarGroth__ZeroKit.svg"
@@ -1075,7 +1075,7 @@
         "windows"
       ],
       "stars": 718,
-      "stars_per_day": 52.8,
+      "stars_per_day": 52.7,
       "created_at": "2026-12-07T11:16:52Z",
       "viral": true,
       "qr": "onuncapca1973__patchmind-free-api-for-blender.svg"
@@ -1106,7 +1106,7 @@
         "systematic-trading"
       ],
       "stars": 355,
-      "stars_per_day": 51.4,
+      "stars_per_day": 51.3,
       "created_at": "2026-12-14T04:07:05Z",
       "viral": true,
       "qr": "Linus-Ma__CryptoPerpML.svg"
@@ -1134,7 +1134,7 @@
         "subagents"
       ],
       "stars": 111,
-      "stars_per_day": 51.1,
+      "stars_per_day": 50.8,
       "created_at": "2026-12-18T21:47:39Z",
       "viral": true,
       "qr": "51bodila__multi-model-cheat-codes.svg"
@@ -1170,7 +1170,7 @@
         "us-stocks"
       ],
       "stars": 199,
-      "stars_per_day": 50.9,
+      "stars_per_day": 50.7,
       "created_at": "2026-12-17T03:59:09Z",
       "viral": true,
       "qr": "bharinosha__best-ai-stocks.svg"
@@ -1201,7 +1201,7 @@
         "trading-bot"
       ],
       "stars": 64,
-      "stars_per_day": 49.5,
+      "stars_per_day": 49,
       "created_at": "2026-12-19T18:49:12Z",
       "viral": true,
       "qr": "Naton1__printer.svg"
@@ -1224,7 +1224,7 @@
         "security"
       ],
       "stars": 163,
-      "stars_per_day": 45,
+      "stars_per_day": 44.8,
       "created_at": "2026-12-17T10:51:39Z",
       "viral": true,
       "qr": "manifold-security__chicane.svg"
@@ -1254,7 +1254,7 @@
         "prompt-classification",
         "python"
       ],
-      "stars": 1108,
+      "stars": 1107,
       "stars_per_day": 43.9,
       "created_at": "2026-11-25T20:49:21Z",
       "viral": true,
@@ -1311,10 +1311,31 @@
         "tutorial"
       ],
       "stars": 784,
-      "stars_per_day": 39.9,
+      "stars_per_day": 39.8,
       "created_at": "2026-12-01T09:45:30Z",
       "viral": true,
       "qr": "l0K1ngg__how-to-train-your-gpt-zh.svg"
+    },
+    {
+      "full_name": "Fanch-hui/agy-lab",
+      "name": "agy-lab",
+      "owner": "Fanch-hui",
+      "avatar": "https://avatars.githubusercontent.com/u/261723985?v=4",
+      "url": "https://github.com/Fanch-hui/agy-lab",
+      "description": "将你的GPT订阅、第三方模型接入agy    Isolated local experiment harness for Antigravity on macOS (Apple Silicon and Intel), Windows x64, and Linux x64 with native third-party OpenAI-compatible models, ChatGPT subscription sign-in, mult",
+      "language": "JavaScript",
+      "topics": [
+        "antigravity",
+        "antigravity-cli",
+        "antigravity-plugin",
+        "antigravity-plugins",
+        "chatgpt"
+      ],
+      "stars": 920,
+      "stars_per_day": 37.2,
+      "created_at": "2026-11-26T08:04:30Z",
+      "viral": true,
+      "qr": "Fanch-hui__agy-lab.svg"
     },
     {
       "full_name": "clipy-recorder/video-to-markdown",
@@ -1347,31 +1368,10 @@
         "youtube-transcript"
       ],
       "stars": 546,
-      "stars_per_day": 37.2,
+      "stars_per_day": 37.1,
       "created_at": "2026-12-06T09:09:07Z",
       "viral": true,
       "qr": "clipy-recorder__video-to-markdown.svg"
-    },
-    {
-      "full_name": "Fanch-hui/agy-lab",
-      "name": "agy-lab",
-      "owner": "Fanch-hui",
-      "avatar": "https://avatars.githubusercontent.com/u/261723985?v=4",
-      "url": "https://github.com/Fanch-hui/agy-lab",
-      "description": "将你的GPT订阅、第三方模型接入agy    Isolated local experiment harness for Antigravity on macOS (Apple Silicon and Intel), Windows x64, and Linux x64 with native third-party OpenAI-compatible models, ChatGPT subscription sign-in, mult",
-      "language": "JavaScript",
-      "topics": [
-        "antigravity",
-        "antigravity-cli",
-        "antigravity-plugin",
-        "antigravity-plugins",
-        "chatgpt"
-      ],
-      "stars": 920,
-      "stars_per_day": 37.2,
-      "created_at": "2026-11-26T08:04:30Z",
-      "viral": true,
-      "qr": "Fanch-hui__agy-lab.svg"
     },
     {
       "full_name": "clipy-recorder/claude-watch-video",
@@ -1433,8 +1433,8 @@
         "reproducible-research",
         "survival-game"
       ],
-      "stars": 956,
-      "stars_per_day": 35.4,
+      "stars": 960,
+      "stars_per_day": 35.6,
       "created_at": "2026-11-24T02:39:01Z",
       "viral": true,
       "qr": "brainintelli__BioSignal-Guided-LLM-Reinforcement-Learning.svg"
@@ -1456,7 +1456,7 @@
         "ollama"
       ],
       "stars": 361,
-      "stars_per_day": 35.4,
+      "stars_per_day": 35.3,
       "created_at": "2026-12-10T20:59:15Z",
       "viral": true,
       "qr": "51bodila__jailbreak-ai.svg"
@@ -1552,7 +1552,7 @@
         "us-stocks"
       ],
       "stars": 200,
-      "stars_per_day": 34.4,
+      "stars_per_day": 34.3,
       "created_at": "2026-12-15T06:09:53Z",
       "viral": true,
       "qr": "yyexee__stocks-agent.svg"
@@ -1576,34 +1576,11 @@
         "vision-language-model",
         "world-model"
       ],
-      "stars": 429,
+      "stars": 430,
       "stars_per_day": 33.4,
       "created_at": "2026-12-08T05:36:00Z",
       "viral": true,
       "qr": "MassLab-SII__WorldAAKit.svg"
-    },
-    {
-      "full_name": "TianyuCodings/NanoSkydive",
-      "name": "NanoSkydive",
-      "owner": "TianyuCodings",
-      "avatar": "https://avatars.githubusercontent.com/u/48460209?v=4",
-      "url": "https://github.com/TianyuCodings/NanoSkydive",
-      "description": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.",
-      "language": "Python",
-      "topics": [
-        "ai-agents",
-        "computer-use",
-        "llm",
-        "macos",
-        "mujoco",
-        "robotics",
-        "vision-language-model"
-      ],
-      "stars": 168,
-      "stars_per_day": 32.6,
-      "created_at": "2026-12-15T22:21:09Z",
-      "viral": true,
-      "qr": "TianyuCodings__NanoSkydive.svg"
     },
     {
       "full_name": "darkfibr/blackadder",
@@ -1623,11 +1600,34 @@
         "rdna2",
         "vulkan"
       ],
-      "stars": 33,
-      "stars_per_day": 32.4,
+      "stars": 34,
+      "stars_per_day": 33,
       "created_at": "2026-12-20T01:25:51Z",
       "viral": true,
       "qr": "darkfibr__blackadder.svg"
+    },
+    {
+      "full_name": "TianyuCodings/NanoSkydive",
+      "name": "NanoSkydive",
+      "owner": "TianyuCodings",
+      "avatar": "https://avatars.githubusercontent.com/u/48460209?v=4",
+      "url": "https://github.com/TianyuCodings/NanoSkydive",
+      "description": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.",
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "computer-use",
+        "llm",
+        "macos",
+        "mujoco",
+        "robotics",
+        "vision-language-model"
+      ],
+      "stars": 169,
+      "stars_per_day": 32.8,
+      "created_at": "2026-12-15T22:21:09Z",
+      "viral": true,
+      "qr": "TianyuCodings__NanoSkydive.svg"
     },
     {
       "full_name": "Generated-Computers/GCPU",
@@ -1649,7 +1649,7 @@
         "superintelligence"
       ],
       "stars": 351,
-      "stars_per_day": 31.7,
+      "stars_per_day": 31.6,
       "created_at": "2026-12-09T23:58:25Z",
       "viral": true,
       "qr": "Generated-Computers__GCPU.svg"
@@ -1671,7 +1671,7 @@
         "metal"
       ],
       "stars": 71,
-      "stars_per_day": 31.6,
+      "stars_per_day": 31.4,
       "created_at": "2026-12-18T19:56:03Z",
       "viral": true,
       "qr": "actual-computer__actual-cpp.svg"
@@ -1690,7 +1690,7 @@
         "vla-model"
       ],
       "stars": 320,
-      "stars_per_day": 31.1,
+      "stars_per_day": 31,
       "created_at": "2026-12-10T18:44:38Z",
       "viral": true,
       "qr": "Steelman-Labs__dexter.svg"
@@ -1765,7 +1765,7 @@
         "windows"
       ],
       "stars": 104,
-      "stars_per_day": 28.9,
+      "stars_per_day": 28.8,
       "created_at": "2026-12-17T11:38:52Z",
       "viral": true,
       "qr": "jaredfreellm__ai-key-checker.svg"
@@ -1786,7 +1786,7 @@
         "transformers"
       ],
       "stars": 393,
-      "stars_per_day": 26.9,
+      "stars_per_day": 26.8,
       "created_at": "2026-12-06T10:39:07Z",
       "viral": true,
       "qr": "d3xvn__pawn.svg"
@@ -1816,42 +1816,6 @@
       "created_at": "2026-11-22T06:22:10Z",
       "viral": true,
       "qr": "wzc520pyfm__open-intelligent-ui.svg"
-    },
-    {
-      "full_name": "MANMAY01-bug/local-llm-chat-ui",
-      "name": "local-llm-chat-ui",
-      "owner": "MANMAY01-bug",
-      "avatar": "https://avatars.githubusercontent.com/u/349232287?v=4",
-      "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
-      "description": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.",
-      "language": "CMake",
-      "topics": [
-        "ai",
-        "artificial-intelligence",
-        "chatbot",
-        "desktop-ai",
-        "edge-ai",
-        "ggml",
-        "gguf-models",
-        "ggufs",
-        "gpt",
-        "llama-cpp",
-        "llm",
-        "llm-inference",
-        "local-ai",
-        "local-first",
-        "local-first-ai",
-        "local-llms",
-        "mistral-ai",
-        "offline-ai",
-        "open-source",
-        "portable-ai"
-      ],
-      "stars": 226,
-      "stars_per_day": 24.4,
-      "created_at": "2026-12-11T19:20:08Z",
-      "viral": true,
-      "qr": "MANMAY01-bug__local-llm-chat-ui.svg"
     },
     {
       "full_name": "nyxflarewave-gif/codex-switcher-tool",
@@ -1888,6 +1852,42 @@
       "created_at": "2026-12-15T01:17:52Z",
       "viral": true,
       "qr": "nyxflarewave-gif__codex-switcher-tool.svg"
+    },
+    {
+      "full_name": "MANMAY01-bug/local-llm-chat-ui",
+      "name": "local-llm-chat-ui",
+      "owner": "MANMAY01-bug",
+      "avatar": "https://avatars.githubusercontent.com/u/349232287?v=4",
+      "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
+      "description": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.",
+      "language": "CMake",
+      "topics": [
+        "ai",
+        "artificial-intelligence",
+        "chatbot",
+        "desktop-ai",
+        "edge-ai",
+        "ggml",
+        "gguf-models",
+        "ggufs",
+        "gpt",
+        "llama-cpp",
+        "llm",
+        "llm-inference",
+        "local-ai",
+        "local-first",
+        "local-first-ai",
+        "local-llms",
+        "mistral-ai",
+        "offline-ai",
+        "open-source",
+        "portable-ai"
+      ],
+      "stars": 226,
+      "stars_per_day": 24.3,
+      "created_at": "2026-12-11T19:20:08Z",
+      "viral": true,
+      "qr": "MANMAY01-bug__local-llm-chat-ui.svg"
     },
     {
       "full_name": "Oathbreaker-AI/oathburn",
@@ -1969,7 +1969,7 @@
         "tensors"
       ],
       "stars": 131,
-      "stars_per_day": 22.3,
+      "stars_per_day": 22.2,
       "created_at": "2026-12-15T04:44:22Z",
       "viral": true,
       "qr": "kyegomez__Open-Neon.svg"
@@ -2039,7 +2039,7 @@
         "software-engineering"
       ],
       "stars": 221,
-      "stars_per_day": 21.5,
+      "stars_per_day": 21.4,
       "created_at": "2026-12-10T18:51:14Z",
       "viral": true,
       "qr": "SoraSS09__chatgpt-jailbreak.svg"
@@ -2143,7 +2143,7 @@
         "windows"
       ],
       "stars": 97,
-      "stars_per_day": 21.1,
+      "stars_per_day": 21,
       "created_at": "2026-12-16T11:29:10Z",
       "viral": true,
       "qr": "elreco__opendive.svg"
@@ -2215,7 +2215,7 @@
         "phone-agent",
         "rule-engine"
       ],
-      "stars": 179,
+      "stars": 180,
       "stars_per_day": 20.1,
       "created_at": "2026-12-12T03:41:07Z",
       "viral": true,
@@ -2255,7 +2255,7 @@
         "perplexity"
       ],
       "stars": 79,
-      "stars_per_day": 18.8,
+      "stars_per_day": 18.7,
       "created_at": "2026-12-16T20:48:46Z",
       "viral": true,
       "qr": "perplexityai__perplexity.svg"
@@ -2307,7 +2307,7 @@
         "typescript"
       ],
       "stars": 86,
-      "stars_per_day": 18,
+      "stars_per_day": 17.9,
       "created_at": "2026-12-16T06:59:20Z",
       "viral": true,
       "qr": "willsshan__kaze.svg"
@@ -2331,7 +2331,7 @@
         "swift"
       ],
       "stars": 530,
-      "stars_per_day": 17.8,
+      "stars_per_day": 17.7,
       "created_at": "2026-11-21T05:26:13Z",
       "viral": true,
       "qr": "genalyu__office-cursor.svg"
@@ -2355,7 +2355,7 @@
         "swift"
       ],
       "stars": 82,
-      "stars_per_day": 17.2,
+      "stars_per_day": 17.1,
       "created_at": "2026-12-16T07:20:36Z",
       "viral": true,
       "qr": "PallavAg__skydive-mac-cli.svg"
@@ -2415,7 +2415,7 @@
         "windows"
       ],
       "stars": 56,
-      "stars_per_day": 16.8,
+      "stars_per_day": 16.7,
       "created_at": "2026-12-17T17:55:02Z",
       "viral": true,
       "qr": "ferdousmikdad__Mikuda.svg"
@@ -2704,30 +2704,6 @@
       "qr": "banbanzhige__zeqi.svg"
     },
     {
-      "full_name": "loootai/looot",
-      "name": "looot",
-      "owner": "loootai",
-      "avatar": "https://avatars.githubusercontent.com/u/332314415?v=4",
-      "url": "https://github.com/loootai/looot",
-      "description": "The #1 router for tools. 4,500+ APIs. Start with $2 free.",
-      "language": "TypeScript",
-      "topics": [
-        "agent-wallet",
-        "ai",
-        "ai-agents",
-        "api-gateway",
-        "connectors",
-        "developer-tools",
-        "model-context-protocol",
-        "typescript"
-      ],
-      "stars": 173,
-      "stars_per_day": 13.9,
-      "created_at": "2026-12-08T14:23:27Z",
-      "viral": false,
-      "qr": "loootai__looot.svg"
-    },
-    {
       "full_name": "enwove/flyx",
       "name": "flyx",
       "owner": "enwove",
@@ -2752,6 +2728,30 @@
       "created_at": "2026-11-23T08:48:17Z",
       "viral": false,
       "qr": "enwove__flyx.svg"
+    },
+    {
+      "full_name": "loootai/looot",
+      "name": "looot",
+      "owner": "loootai",
+      "avatar": "https://avatars.githubusercontent.com/u/332314415?v=4",
+      "url": "https://github.com/loootai/looot",
+      "description": "The #1 router for tools. 4,500+ APIs. Start with $2 free.",
+      "language": "TypeScript",
+      "topics": [
+        "agent-wallet",
+        "ai",
+        "ai-agents",
+        "api-gateway",
+        "connectors",
+        "developer-tools",
+        "model-context-protocol",
+        "typescript"
+      ],
+      "stars": 173,
+      "stars_per_day": 13.8,
+      "created_at": "2026-12-08T14:23:27Z",
+      "viral": false,
+      "qr": "loootai__looot.svg"
     },
     {
       "full_name": "dmoliveira/scikit-learn-in-rust",
@@ -2782,7 +2782,7 @@
         "sklearn"
       ],
       "stars": 106,
-      "stars_per_day": 13.7,
+      "stars_per_day": 13.6,
       "created_at": "2026-12-13T07:34:16Z",
       "viral": false,
       "qr": "dmoliveira__scikit-learn-in-rust.svg"
