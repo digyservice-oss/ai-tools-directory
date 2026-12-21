@@ -435,6 +435,12 @@ https://tools.zapplink.in/tool/shift/
 https://tools.zapplink.in/tool/grad/
 https://tools.zapplink.in/tool/kurocat/
 https://tools.zapplink.in/tool/smolmaxxing/
+https://tools.zapplink.in/tool/pretrain-index/
+https://tools.zapplink.in/tool/tern/
+https://tools.zapplink.in/tool/index-translate/
+https://tools.zapplink.in/tool/halo/
+https://tools.zapplink.in/tool/rustxng/
+https://tools.zapplink.in/tool/textfold/
 https://tools.zapplink.in/agents/
 https://tools.zapplink.in/agents/research/
 https://tools.zapplink.in/agents/leads-sales/
