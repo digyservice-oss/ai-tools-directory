@@ -39,7 +39,14 @@ if (!preg_match('/^[A-Za-z0-9_\-]{20,80}$/', $key)) out(200, ['ok' => false, 're
 
 $in = json_decode((string)file_get_contents('php://input', false, null, 0, 4096), true);
 if (!is_array($in)) out(400, ['ok' => false, 'reason' => 'bad_request']);
-if (!empty($in['ping'])) out(200, ['ok' => true, 'ready' => true]);
+// Google state: while Google refuses the key (billing or setup not finished), say "not_configured"
+// and try Google again at most every 10 minutes, so the app switches on by itself once it works.
+$now = time();
+$gsFile = $priv . '/gstate.json';
+$gs = json_decode((string)@file_get_contents($gsFile), true);
+if (!is_array($gs)) $gs = [];
+$gBad = !empty($gs['bad']);
+if (!empty($in['ping'])) out(200, $gBad ? ['ok' => false, 'reason' => 'not_configured'] : ['ok' => true, 'ready' => true]);
 
 $url = trim((string)($in['url'] ?? ''));
 if ($url === '' || strlen($url) > 2048) out(400, ['ok' => false, 'reason' => 'bad_url']);
@@ -48,8 +55,9 @@ $scheme = strtolower((string)parse_url($url, PHP_URL_SCHEME));
 $host = (string)parse_url($url, PHP_URL_HOST);
 if (!in_array($scheme, ['http', 'https'], true) || $host === '' || strpos($host, '.') === false) out(400, ['ok' => false, 'reason' => 'bad_url']);
 
+if ($gBad && ($gs['retry'] ?? 0) > $now) out(200, ['ok' => false, 'reason' => 'not_configured']);
+
 // Counts, kept in one small file with a lock.
-$now = time();
 $ipHash = substr(hash('sha256', ($_SERVER['REMOTE_ADDR'] ?? '') . '|' . $key), 0, 16);
 $fh = @fopen($priv . '/counts.json', 'c+');
 if (!$fh) out(503, ['ok' => false, 'reason' => 'unavailable']);
@@ -75,6 +83,9 @@ curl_setopt_array($ch, [CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 8, CU
 $res = curl_exec($ch);
 $code = (int)curl_getinfo($ch, CURLINFO_HTTP_CODE);
 curl_close($ch);
+$cfg = in_array($code, [401, 403], true) || ($code === 400 && is_string($res) && strpos($res, 'API_KEY') !== false);
+if ($cfg) { @file_put_contents($gsFile, json_encode(['bad' => true, 'retry' => $now + 600, 'code' => $code]), LOCK_EX); out(200, ['ok' => false, 'reason' => 'not_configured']); }
+if ($code === 200 && $gBad) @file_put_contents($gsFile, json_encode(['bad' => false, 'since' => $now]), LOCK_EX);
 if ($res === false || $code !== 200) {
   // Pass back only Google's error codes (never the message text, which can name the project).
   $e = json_decode((string)$res, true); $why = '';

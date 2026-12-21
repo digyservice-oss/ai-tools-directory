@@ -734,7 +734,7 @@ function gsPill(){
 async function gsPing(){const j=await gsCall({ping:1});GS_STATE=j.ok?'on':j.reason==='not_configured'?'off':j.reason==='offline'?'offline':'unknown';gsPill()}
 function gsLink(raw){let s=String(raw||'').trim();if(!s)return null;if(!/^[a-z][a-z0-9+.-]*:\/\//i.test(s))s='http://'+s;
  try{const u=new URL(s);if(!['http:','https:'].includes(u.protocol)||!u.hostname.includes('.'))return null;return u.href.slice(0,2048)}catch(e){return null}}
-async function gsCheck(raw){const url=gsLink(raw);if(!url||GS_STATE==='off')return null;const j=await gsCall({url});
+async function gsCheck(raw){const url=gsLink(raw);if(!url)return null;const j=await gsCall({url});
  if(j.ok){GS_STATE='on';gsPill();return{listed:!!j.listed,types:(j.types||[]).map(t=>GS_NAMES[t]||t)}}
  if(j.reason==='not_configured'){GS_STATE='off';gsPill();return null}
  return{error:j.reason==='limit'||j.reason==='daily_limit'?'The Google check is busy right now. Try again in a while.':j.reason==='offline'?'You\'re offline, so the Google check didn\'t run.':'The Google check didn\'t answer this time.'}}
