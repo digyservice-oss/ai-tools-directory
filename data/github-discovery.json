@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T01:51:57.776Z",
+  "updated": "2026-12-22T07:57:51.578Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -825,19 +825,54 @@
       "status": "added",
       "slug": "talorys",
       "at": "2026-12-22"
+    },
+    "yungsnat/reformed-agent": {
+      "status": "skipped",
+      "reason": "owner account too new",
+      "at": "2026-12-22"
+    },
+    "yushu-ing/macoverseas": {
+      "status": "added",
+      "slug": "macoverseas",
+      "at": "2026-12-22"
+    },
+    "pibotspace/pibot": {
+      "status": "added",
+      "slug": "pibot",
+      "at": "2026-12-22"
+    },
+    "renakoni/voicebag": {
+      "status": "added",
+      "slug": "voicebag",
+      "at": "2026-12-22"
+    },
+    "wici-ai/inferssd": {
+      "status": "added",
+      "slug": "inferssd",
+      "at": "2026-12-22"
+    },
+    "stashdock/stashdock": {
+      "status": "added",
+      "slug": "stashdock",
+      "at": "2026-12-22"
+    },
+    "thinkflowlab/opendirector": {
+      "status": "added",
+      "slug": "opendirector",
+      "at": "2026-12-22"
     }
   },
   "lastRun": {
-    "at": "2026-12-22T01:51:57.776Z",
-    "searched": 479,
-    "candidates": 24,
+    "at": "2026-12-22T07:57:51.578Z",
+    "searched": 481,
+    "candidates": 23,
     "added": [
-      "Rustyard (rustyardorg/rustyard, coding)",
-      "Mirabase (mirabase/mirabase, coding)",
-      "Tiny Voca (n4ze3m/tiny-voca, voice-music)",
-      "Octopus-SI-OS (miuuyy/Octopus-SI-OS, ai-assistants-agents)",
-      "StartLux-Decision (StartLuxLabs/StartLux-Decision, ai-assistants-agents)",
-      "Talorys (rociiu/talorys, ai-assistants-agents)"
+      "MacOverseas (yushu-ing/MacOverseas, other)",
+      "PiBot (pibotspace/PiBot, coding)",
+      "VoiceBag (Renakoni/VoiceBag, voice-music)",
+      "Inferssd (wici-ai/inferssd, other)",
+      "StashDock (StashDock/StashDock, coding)",
+      "OpenDirector (ThinkFlowLab/OpenDirector, video)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"

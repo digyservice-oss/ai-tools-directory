@@ -4734,7 +4734,7 @@
       "added": "2026-12-12",
       "source": "github-discovery",
       "github": "wrong-nebula/sculta",
-      "stars": 35302
+      "stars": 35513
     },
     {
       "slug": "artex",
@@ -4755,7 +4755,7 @@
       "added": "2026-12-12",
       "source": "github-discovery",
       "github": "BaaRai/ARTEX",
-      "stars": 48827
+      "stars": 49088
     },
     {
       "slug": "magpie",
@@ -4776,7 +4776,7 @@
       "added": "2026-12-12",
       "source": "github-discovery",
       "github": "yetone/magpie",
-      "stars": 51069
+      "stars": 51200
     },
     {
       "slug": "freehand",
@@ -4797,7 +4797,7 @@
       "added": "2026-12-12",
       "source": "github-discovery",
       "github": "microsoft/FreeHand",
-      "stars": 14066
+      "stars": 14119
     },
     {
       "slug": "rea-video",
@@ -4818,7 +4818,7 @@
       "added": "2026-12-12",
       "source": "github-discovery",
       "github": "JuneYaooo/rea-video",
-      "stars": 20910
+      "stars": 20963
     },
     {
       "slug": "llm-asm",
@@ -4839,7 +4839,7 @@
       "added": "2026-12-12",
       "source": "github-discovery",
       "github": "alesha-pro/llm.asm",
-      "stars": 9340
+      "stars": 9360
     },
     {
       "slug": "game-anything",
@@ -4860,7 +4860,7 @@
       "added": "2026-12-13",
       "source": "github-discovery",
       "github": "HKUDS/Game-Anything",
-      "stars": 8871
+      "stars": 8939
     },
     {
       "slug": "opengame",
@@ -4881,7 +4881,7 @@
       "added": "2026-12-13",
       "source": "github-discovery",
       "github": "nexu-io/opengame",
-      "stars": 7397
+      "stars": 7432
     },
     {
       "slug": "lemo-opuscar",
@@ -4902,7 +4902,7 @@
       "added": "2026-12-13",
       "source": "github-discovery",
       "github": "lemomo-ai/lemo-opuscar",
-      "stars": 31693
+      "stars": 31799
     },
     {
       "slug": "fast-anything",
@@ -4923,7 +4923,7 @@
       "added": "2026-12-13",
       "source": "github-discovery",
       "github": "EL4CTEO/fast-anything",
-      "stars": 8143
+      "stars": 8157
     },
     {
       "slug": "elephant-goldfish-model",
@@ -4944,7 +4944,7 @@
       "added": "2026-12-13",
       "source": "github-discovery",
       "github": "google/elephant-goldfish-model",
-      "stars": 27849
+      "stars": 27869
     },
     {
       "slug": "mika",
@@ -4965,7 +4965,7 @@
       "added": "2026-12-13",
       "source": "github-discovery",
       "github": "wangzan101/Mika",
-      "stars": 11955
+      "stars": 11979
     },
     {
       "slug": "f-ck-data-brokers",
@@ -4986,7 +4986,7 @@
       "added": "2026-12-13",
       "source": "github-discovery",
       "github": "gary23w/f-ck_data_brokers",
-      "stars": 11239
+      "stars": 11262
     },
     {
       "slug": "soduwork",
@@ -5007,7 +5007,7 @@
       "added": "2026-12-13",
       "source": "github-discovery",
       "github": "mdiri-ai/SoduWork",
-      "stars": 10433
+      "stars": 10435
     },
     {
       "slug": "agy-fast",
@@ -5028,7 +5028,7 @@
       "added": "2026-12-13",
       "source": "github-discovery",
       "github": "INK-Q/agy-fast",
-      "stars": 6130
+      "stars": 6156
     },
     {
       "slug": "linger",
@@ -5049,7 +5049,7 @@
       "added": "2026-12-13",
       "source": "github-discovery",
       "github": "simplexai-labs/linger",
-      "stars": 6943
+      "stars": 6951
     },
     {
       "slug": "bla",
@@ -5070,7 +5070,7 @@
       "added": "2026-12-13",
       "source": "github-discovery",
       "github": "qybaihe/bla",
-      "stars": 9079
+      "stars": 9082
     },
     {
       "slug": "exact",
@@ -5091,7 +5091,7 @@
       "added": "2026-12-13",
       "source": "github-discovery",
       "github": "expo/exact",
-      "stars": 6376
+      "stars": 6378
     },
     {
       "slug": "mroffice",
@@ -5112,7 +5112,7 @@
       "added": "2026-12-14",
       "source": "github-discovery",
       "github": "XinaTian/MROffice",
-      "stars": 4631
+      "stars": 4716
     },
     {
       "slug": "tokeneconomizer",
@@ -5133,7 +5133,7 @@
       "added": "2026-12-14",
       "source": "github-discovery",
       "github": "microsoft/TokenEconomizer",
-      "stars": 9577
+      "stars": 9593
     },
     {
       "slug": "yogurt",
@@ -5154,7 +5154,7 @@
       "added": "2026-12-14",
       "source": "github-discovery",
       "github": "FrigadeHQ/yogurt",
-      "stars": 5182
+      "stars": 5185
     },
     {
       "slug": "openbot",
@@ -5175,7 +5175,7 @@
       "added": "2026-12-14",
       "source": "github-discovery",
       "github": "CopilotKit/OpenBot",
-      "stars": 16663
+      "stars": 16677
     },
     {
       "slug": "raea",
@@ -5196,7 +5196,7 @@
       "added": "2026-12-14",
       "source": "github-discovery",
       "github": "shinyobjectz/raea",
-      "stars": 6498
+      "stars": 6500
     },
     {
       "slug": "open-seo-mcp-claude-skills",
@@ -5217,7 +5217,7 @@
       "added": "2026-12-14",
       "source": "github-discovery",
       "github": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
-      "stars": 13083
+      "stars": 13089
     },
     {
       "slug": "clipy",
@@ -5238,7 +5238,7 @@
       "added": "2026-12-14",
       "source": "github-discovery",
       "github": "clipy-recorder/clipy",
-      "stars": 4951
+      "stars": 4989
     },
     {
       "slug": "neonclipping",
@@ -5259,7 +5259,7 @@
       "added": "2026-12-14",
       "source": "github-discovery",
       "github": "iamajmeena/neonclipping",
-      "stars": 3727
+      "stars": 3730
     },
     {
       "slug": "inference-optimisation-skill",
@@ -5280,7 +5280,7 @@
       "added": "2026-12-14",
       "source": "github-discovery",
       "github": "sybil-solutions/inference-optimisation-skill",
-      "stars": 3827
+      "stars": 3830
     },
     {
       "slug": "coucou",
@@ -5301,7 +5301,7 @@
       "added": "2026-12-14",
       "source": "github-discovery",
       "github": "Louis-CFM/coucou",
-      "stars": 7735
+      "stars": 7736
     },
     {
       "slug": "geo-sleuth",
@@ -5322,7 +5322,7 @@
       "added": "2026-12-14",
       "source": "github-discovery",
       "github": "Oldcircle/geo-sleuth",
-      "stars": 8809
+      "stars": 8818
     },
     {
       "slug": "blender-skills",
@@ -5343,7 +5343,7 @@
       "added": "2026-12-14",
       "source": "github-discovery",
       "github": "EL4CTEO/blender-skills",
-      "stars": 7041
+      "stars": 7054
     },
     {
       "slug": "openset-llm",
@@ -5364,7 +5364,7 @@
       "added": "2026-12-15",
       "source": "github-discovery",
       "github": "opensetlabs/openset-llm",
-      "stars": 1925
+      "stars": 1927
     },
     {
       "slug": "answer-me-with-html",
@@ -5385,7 +5385,7 @@
       "added": "2026-12-15",
       "source": "github-discovery",
       "github": "QingYunA/answer-me-with-html",
-      "stars": 7065
+      "stars": 7066
     },
     {
       "slug": "nod",
@@ -5406,7 +5406,7 @@
       "added": "2026-12-15",
       "source": "github-discovery",
       "github": "n8n-io/nod",
-      "stars": 7887
+      "stars": 7899
     },
     {
       "slug": "pinky",
@@ -5427,7 +5427,7 @@
       "added": "2026-12-15",
       "source": "github-discovery",
       "github": "DIYgod/pinky",
-      "stars": 3579
+      "stars": 3581
     },
     {
       "slug": "vapi-network",
@@ -5448,7 +5448,7 @@
       "added": "2026-12-15",
       "source": "github-discovery",
       "github": "vAPI-Network/vapi-network",
-      "stars": 6729
+      "stars": 6733
     },
     {
       "slug": "dossier",
@@ -5469,7 +5469,7 @@
       "added": "2026-12-15",
       "source": "github-discovery",
       "github": "AienTech/dossier",
-      "stars": 6271
+      "stars": 6275
     },
     {
       "slug": "freefall",
@@ -5490,7 +5490,7 @@
       "added": "2026-12-15",
       "source": "github-discovery",
       "github": "walidboulanouar/freefall",
-      "stars": 38609
+      "stars": 39088
     },
     {
       "slug": "motty",
@@ -5511,7 +5511,7 @@
       "added": "2026-12-15",
       "source": "github-discovery",
       "github": "t8y2/motty",
-      "stars": 5112
+      "stars": 5205
     },
     {
       "slug": "reef",
@@ -5532,7 +5532,7 @@
       "added": "2026-12-15",
       "source": "github-discovery",
       "github": "Human-Agent-Society/reef",
-      "stars": 7616
+      "stars": 7618
     },
     {
       "slug": "codex-with-chatgpt",
@@ -5553,7 +5553,7 @@
       "added": "2026-12-15",
       "source": "github-discovery",
       "github": "XiaoDuoYa/codex-with-chatgpt",
-      "stars": 7798
+      "stars": 7796
     },
     {
       "slug": "freevideo",
@@ -5574,7 +5574,7 @@
       "added": "2026-12-15",
       "source": "github-discovery",
       "github": "FlashML-org/FreeVideo",
-      "stars": 6511
+      "stars": 6521
     },
     {
       "slug": "sapper-v2",
@@ -5595,7 +5595,7 @@
       "added": "2026-12-15",
       "source": "github-discovery",
       "github": "N1nEmAn/sapper-v2",
-      "stars": 3140
+      "stars": 3142
     },
     {
       "slug": "vork",
@@ -5616,7 +5616,7 @@
       "added": "2026-12-16",
       "source": "github-discovery",
       "github": "voyager-so/vork",
-      "stars": 2766
+      "stars": 2774
     },
     {
       "slug": "poki",
@@ -5637,7 +5637,7 @@
       "added": "2026-12-16",
       "source": "github-discovery",
       "github": "JosssphZhou/poki",
-      "stars": 2891
+      "stars": 2900
     },
     {
       "slug": "sand3d",
@@ -5658,7 +5658,7 @@
       "added": "2026-12-16",
       "source": "github-discovery",
       "github": "Sandflow-ai/sand3d",
-      "stars": 2827
+      "stars": 2829
     },
     {
       "slug": "muse4ai",
@@ -5679,7 +5679,7 @@
       "added": "2026-12-16",
       "source": "github-discovery",
       "github": "andrew-babo/muse4ai",
-      "stars": 2800
+      "stars": 2801
     },
     {
       "slug": "posewear",
@@ -5700,7 +5700,7 @@
       "added": "2026-12-16",
       "source": "github-discovery",
       "github": "atuizz/posewear",
-      "stars": 2778
+      "stars": 2782
     },
     {
       "slug": "project-maya",
@@ -5721,7 +5721,7 @@
       "added": "2026-12-16",
       "source": "github-discovery",
       "github": "mw00/project-maya",
-      "stars": 4356
+      "stars": 4366
     },
     {
       "slug": "mimvox",
@@ -5742,7 +5742,7 @@
       "added": "2026-12-16",
       "source": "github-discovery",
       "github": "tarpetos/mimvox",
-      "stars": 2683
+      "stars": 2688
     },
     {
       "slug": "api-anything",
@@ -5763,7 +5763,7 @@
       "added": "2026-12-16",
       "source": "github-discovery",
       "github": "goodnight000/api-anything",
-      "stars": 4614
+      "stars": 4616
     },
     {
       "slug": "nanomuse",
@@ -5784,7 +5784,7 @@
       "added": "2026-12-16",
       "source": "github-discovery",
       "github": "nano-muse/nanoMuse",
-      "stars": 4782
+      "stars": 4788
     },
     {
       "slug": "moss-image",
@@ -5805,7 +5805,7 @@
       "added": "2026-12-16",
       "source": "github-discovery",
       "github": "OpenMOSS/MOSS-Image",
-      "stars": 3338
+      "stars": 3340
     },
     {
       "slug": "monid",
@@ -5824,7 +5824,7 @@
       "added": "2026-12-16",
       "source": "github-discovery",
       "github": "monid-ai/monid",
-      "stars": 6064
+      "stars": 6073
     },
     {
       "slug": "chat-on-steroids",
@@ -5845,7 +5845,7 @@
       "added": "2026-12-16",
       "source": "github-discovery",
       "github": "totec448-spec/chat-on-steroids",
-      "stars": 5979
+      "stars": 5980
     },
     {
       "slug": "opensky",
@@ -5866,7 +5866,7 @@
       "added": "2026-12-17",
       "source": "github-discovery",
       "github": "saadkamal/opensky",
-      "stars": 7087
+      "stars": 7188
     },
     {
       "slug": "explainer-video",
@@ -5887,7 +5887,7 @@
       "added": "2026-12-17",
       "source": "github-discovery",
       "github": "doorlessai/explainer-video",
-      "stars": 5082
+      "stars": 5178
     },
     {
       "slug": "popost",
@@ -5908,7 +5908,7 @@
       "added": "2026-12-17",
       "source": "github-discovery",
       "github": "PopostAI/popost",
-      "stars": 8131
+      "stars": 8299
     },
     {
       "slug": "agentes-chat",
@@ -5929,7 +5929,7 @@
       "added": "2026-12-17",
       "source": "github-discovery",
       "github": "agentes-chat/agentes-chat",
-      "stars": 2428
+      "stars": 2429
     },
     {
       "slug": "andee",
@@ -5971,7 +5971,7 @@
       "added": "2026-12-17",
       "source": "github-discovery",
       "github": "shaongitbd/doory",
-      "stars": 3258
+      "stars": 3261
     },
     {
       "slug": "visualize",
@@ -5992,7 +5992,7 @@
       "added": "2026-12-17",
       "source": "github-discovery",
       "github": "Aaryan1524/Visualize",
-      "stars": 2495
+      "stars": 2523
     },
     {
       "slug": "kubai-icons",
@@ -6013,7 +6013,7 @@
       "added": "2026-12-17",
       "source": "github-discovery",
       "github": "kubai087/kubai-icons",
-      "stars": 2268
+      "stars": 2275
     },
     {
       "slug": "frontieragent",
@@ -6055,7 +6055,7 @@
       "added": "2026-12-17",
       "source": "github-discovery",
       "github": "DozenTwelve/Papermorph",
-      "stars": 3351
+      "stars": 3363
     },
     {
       "slug": "anything2explainer",
@@ -6076,7 +6076,7 @@
       "added": "2026-12-17",
       "source": "github-discovery",
       "github": "Vincentwei1021/anything2explainer",
-      "stars": 4217
+      "stars": 4221
     },
     {
       "slug": "claude-guardian",
@@ -6097,7 +6097,7 @@
       "added": "2026-12-17",
       "source": "github-discovery",
       "github": "Claude-Guardian/Claude-Guardian",
-      "stars": 2551
+      "stars": 2554
     },
     {
       "slug": "sleepytoken",
@@ -6118,7 +6118,7 @@
       "added": "2026-12-18",
       "source": "github-discovery",
       "github": "erkamyaman/sleepytoken",
-      "stars": 2459
+      "stars": 2474
     },
     {
       "slug": "kensaku",
@@ -6139,7 +6139,7 @@
       "added": "2026-12-18",
       "source": "github-discovery",
       "github": "yjid/kensaku",
-      "stars": 2178
+      "stars": 2180
     },
     {
       "slug": "polystrata",
@@ -6160,7 +6160,7 @@
       "added": "2026-12-18",
       "source": "github-discovery",
       "github": "simplexai-labs/PolyStrata",
-      "stars": 3027
+      "stars": 3041
     },
     {
       "slug": "hatamoto",
@@ -6181,7 +6181,7 @@
       "added": "2026-12-18",
       "source": "github-discovery",
       "github": "Zen-Labs-Corp/hatamoto",
-      "stars": 2255
+      "stars": 2259
     },
     {
       "slug": "freefield",
@@ -6202,7 +6202,7 @@
       "added": "2026-12-18",
       "source": "github-discovery",
       "github": "neuregex/freefield",
-      "stars": 2327
+      "stars": 2337
     },
     {
       "slug": "helix-foundry",
@@ -6223,7 +6223,7 @@
       "added": "2026-12-18",
       "source": "github-discovery",
       "github": "HelixDB/helix-foundry",
-      "stars": 2777
+      "stars": 2792
     },
     {
       "slug": "antialgorithm",
@@ -6244,7 +6244,7 @@
       "added": "2026-12-18",
       "source": "github-discovery",
       "github": "mankidev/antialgorithm",
-      "stars": 2092
+      "stars": 2112
     },
     {
       "slug": "sepia",
@@ -6265,7 +6265,7 @@
       "added": "2026-12-18",
       "source": "github-discovery",
       "github": "Nanako0129/sepia",
-      "stars": 4128
+      "stars": 4129
     },
     {
       "slug": "sag-wiki",
@@ -6286,7 +6286,7 @@
       "added": "2026-12-18",
       "source": "github-discovery",
       "github": "Zleap-AI/SAG-Wiki",
-      "stars": 2220
+      "stars": 2225
     },
     {
       "slug": "new-term-radar",
@@ -6307,7 +6307,7 @@
       "added": "2026-12-18",
       "source": "github-discovery",
       "github": "zhuyansen/new-term-radar",
-      "stars": 2300
+      "stars": 2302
     },
     {
       "slug": "winshun",
@@ -6328,7 +6328,7 @@
       "added": "2026-12-18",
       "source": "github-discovery",
       "github": "LingCore/WinShun",
-      "stars": 2304
+      "stars": 2315
     },
     {
       "slug": "reason-network",
@@ -6349,7 +6349,7 @@
       "added": "2026-12-18",
       "source": "github-discovery",
       "github": "reason-machines/reason-network",
-      "stars": 1926
+      "stars": 1927
     },
     {
       "slug": "omega",
@@ -6370,7 +6370,7 @@
       "added": "2026-12-19",
       "source": "github-discovery",
       "github": "future-agi/omega",
-      "stars": 2662
+      "stars": 2691
     },
     {
       "slug": "basalt",
@@ -6391,7 +6391,7 @@
       "added": "2026-12-19",
       "source": "github-discovery",
       "github": "jesdga95/basalt",
-      "stars": 9192
+      "stars": 9263
     },
     {
       "slug": "rust-blender-mcp",
@@ -6412,7 +6412,7 @@
       "added": "2026-12-19",
       "source": "github-discovery",
       "github": "EL4CTEO/rust-blender-mcp",
-      "stars": 1683
+      "stars": 1689
     },
     {
       "slug": "openultron",
@@ -6433,7 +6433,7 @@
       "added": "2026-12-19",
       "source": "github-discovery",
       "github": "codeWithNitish01/OpenUltron",
-      "stars": 2721
+      "stars": 2798
     },
     {
       "slug": "stringers",
@@ -6454,7 +6454,7 @@
       "added": "2026-12-19",
       "source": "github-discovery",
       "github": "komako-workshop/stringers",
-      "stars": 1972
+      "stars": 1993
     },
     {
       "slug": "cloudroom",
@@ -6475,7 +6475,7 @@
       "added": "2026-12-19",
       "source": "github-discovery",
       "github": "davidondrej/cloudroom",
-      "stars": 2879
+      "stars": 2885
     },
     {
       "slug": "opentv",
@@ -6496,7 +6496,7 @@
       "added": "2026-12-19",
       "source": "github-discovery",
       "github": "nexu-io/opentv",
-      "stars": 2009
+      "stars": 2074
     },
     {
       "slug": "yovoice",
@@ -6517,7 +6517,7 @@
       "added": "2026-12-19",
       "source": "github-discovery",
       "github": "leemysw/yovoice",
-      "stars": 2609
+      "stars": 2610
     },
     {
       "slug": "sheprd",
@@ -6559,7 +6559,7 @@
       "added": "2026-12-19",
       "source": "github-discovery",
       "github": "tigerless-labs/agent-memory",
-      "stars": 2987
+      "stars": 2996
     },
     {
       "slug": "mailcheap",
@@ -6580,7 +6580,7 @@
       "added": "2026-12-19",
       "source": "github-discovery",
       "github": "marclou/mailcheap",
-      "stars": 1853
+      "stars": 1855
     },
     {
       "slug": "reverse-engineer-marketing",
@@ -6601,7 +6601,7 @@
       "added": "2026-12-19",
       "source": "github-discovery",
       "github": "dansugc/reverse-engineer-marketing",
-      "stars": 1671
+      "stars": 1672
     },
     {
       "slug": "earshot",
@@ -6622,7 +6622,7 @@
       "added": "2026-12-20",
       "source": "github-discovery",
       "github": "Leonxlnx/earshot",
-      "stars": 7615
+      "stars": 7628
     },
     {
       "slug": "nanolize",
@@ -6643,7 +6643,7 @@
       "added": "2026-12-20",
       "source": "github-discovery",
       "github": "NVlabs/nanolize",
-      "stars": 1581
+      "stars": 1633
     },
     {
       "slug": "weavon",
@@ -6664,7 +6664,7 @@
       "added": "2026-12-20",
       "source": "github-discovery",
       "github": "weavon/weavon",
-      "stars": 1385
+      "stars": 1387
     },
     {
       "slug": "llama-modchip",
@@ -6706,7 +6706,7 @@
       "added": "2026-12-20",
       "source": "github-discovery",
       "github": "emanuele-em/kanzo",
-      "stars": 1514
+      "stars": 1515
     },
     {
       "slug": "ovis",
@@ -6727,7 +6727,7 @@
       "added": "2026-12-20",
       "source": "github-discovery",
       "github": "ovis-sh/ovis",
-      "stars": 2460
+      "stars": 2464
     },
     {
       "slug": "ontology-anything",
@@ -6748,7 +6748,7 @@
       "added": "2026-12-20",
       "source": "github-discovery",
       "github": "gogoymh/ontology-anything",
-      "stars": 1746
+      "stars": 1764
     },
     {
       "slug": "dictator-win",
@@ -6853,7 +6853,7 @@
       "added": "2026-12-20",
       "source": "github-discovery",
       "github": "flohoeller/affectui",
-      "stars": 2044
+      "stars": 2057
     },
     {
       "slug": "bob",
@@ -6874,7 +6874,7 @@
       "added": "2026-12-21",
       "source": "github-discovery",
       "github": "Bndrwe/bob",
-      "stars": 2833
+      "stars": 2907
     },
     {
       "slug": "divemakeup",
@@ -6895,7 +6895,7 @@
       "added": "2026-12-21",
       "source": "github-discovery",
       "github": "web-casa/divemakeup",
-      "stars": 1284
+      "stars": 1314
     },
     {
       "slug": "shift",
@@ -6916,7 +6916,7 @@
       "added": "2026-12-21",
       "source": "github-discovery",
       "github": "chen9965/shift",
-      "stars": 1392
+      "stars": 1391
     },
     {
       "slug": "grad",
@@ -6937,7 +6937,7 @@
       "added": "2026-12-21",
       "source": "github-discovery",
       "github": "Gradiated/grad",
-      "stars": 1577
+      "stars": 1581
     },
     {
       "slug": "kurocat",
@@ -6958,7 +6958,7 @@
       "added": "2026-12-21",
       "source": "github-discovery",
       "github": "chanke17/KuroCat",
-      "stars": 1193
+      "stars": 1196
     },
     {
       "slug": "smolmaxxing",
@@ -7000,7 +7000,7 @@
       "added": "2026-12-21",
       "source": "github-discovery",
       "github": "Sudhendra/pretrain-index",
-      "stars": 1652
+      "stars": 1694
     },
     {
       "slug": "tern",
@@ -7021,7 +7021,7 @@
       "added": "2026-12-21",
       "source": "github-discovery",
       "github": "stencil-hq/tern",
-      "stars": 2550
+      "stars": 2683
     },
     {
       "slug": "index-translate",
@@ -7040,7 +7040,7 @@
       "added": "2026-12-21",
       "source": "github-discovery",
       "github": "bilibili/Index-Translate",
-      "stars": 2312
+      "stars": 2315
     },
     {
       "slug": "halo",
@@ -7082,7 +7082,7 @@
       "added": "2026-12-21",
       "source": "github-discovery",
       "github": "RustXNG/RustXNG",
-      "stars": 1557
+      "stars": 1589
     },
     {
       "slug": "textfold",
@@ -7102,7 +7102,7 @@
       "added": "2026-12-21",
       "source": "github-discovery",
       "github": "chenxiachan/textfold",
-      "stars": 1744
+      "stars": 1745
     },
     {
       "slug": "rustyard",
@@ -7123,7 +7123,7 @@
       "added": "2026-12-22",
       "source": "github-discovery",
       "github": "rustyardorg/rustyard",
-      "stars": 1089
+      "stars": 1114
     },
     {
       "slug": "mirabase",
@@ -7144,7 +7144,7 @@
       "added": "2026-12-22",
       "source": "github-discovery",
       "github": "mirabase/mirabase",
-      "stars": 1111
+      "stars": 1161
     },
     {
       "slug": "tiny-voca",
@@ -7164,7 +7164,7 @@
       "added": "2026-12-22",
       "source": "github-discovery",
       "github": "n4ze3m/tiny-voca",
-      "stars": 1054
+      "stars": 1055
     },
     {
       "slug": "octopus-si-os",
@@ -7185,7 +7185,7 @@
       "added": "2026-12-22",
       "source": "github-discovery",
       "github": "miuuyy/Octopus-SI-OS",
-      "stars": 1602
+      "stars": 1606
     },
     {
       "slug": "startlux-decision",
@@ -7227,7 +7227,133 @@
       "added": "2026-12-22",
       "source": "github-discovery",
       "github": "rociiu/talorys",
-      "stars": 1505
+      "stars": 1504
+    },
+    {
+      "slug": "macoverseas",
+      "name": "MacOverseas",
+      "url": "https://yushu-ing.github.io/MacOverseas/",
+      "category": "other",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "A free, open-source AI project. Built in Swift, with 1,330 stars on GitHub.",
+      "tags": [
+        "appkit",
+        "apple-intelligence",
+        "apple-maps",
+        "apple-news",
+        "open-source"
+      ],
+      "added": "2026-12-22",
+      "source": "github-discovery",
+      "github": "yushu-ing/MacOverseas",
+      "stars": 1330
+    },
+    {
+      "slug": "pibot",
+      "name": "PiBot",
+      "url": "https://pibot.space",
+      "category": "coding",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "A free, open-source AI coding agent. Built in TypeScript, with 1,027 stars on GitHub.",
+      "tags": [
+        "acp",
+        "ai-agent",
+        "ai-team",
+        "antigravity",
+        "open-source"
+      ],
+      "added": "2026-12-22",
+      "source": "github-discovery",
+      "github": "pibotspace/PiBot",
+      "stars": 1027
+    },
+    {
+      "slug": "voicebag",
+      "name": "VoiceBag",
+      "url": "https://github.com/Renakoni/VoiceBag",
+      "category": "voice-music",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "A free, open-source text-to-speech tool. Built in Kotlin, with 1,036 stars on GitHub.",
+      "tags": [
+        "android",
+        "android-app",
+        "android-tts",
+        "edge-ai",
+        "open-source"
+      ],
+      "added": "2026-12-22",
+      "source": "github-discovery",
+      "github": "Renakoni/VoiceBag",
+      "stars": 1036
+    },
+    {
+      "slug": "inferssd",
+      "name": "Inferssd",
+      "url": "https://wici.ai/wici-infer",
+      "category": "other",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "A free, open-source tool for running AI models on your own computer. Built in C++, with 1,176 stars on GitHub.",
+      "tags": [
+        "cuda",
+        "gguf",
+        "linux",
+        "llama-cpp",
+        "open-source"
+      ],
+      "added": "2026-12-22",
+      "source": "github-discovery",
+      "github": "wici-ai/inferssd",
+      "stars": 1176
+    },
+    {
+      "slug": "stashdock",
+      "name": "StashDock",
+      "url": "https://stashdock.app",
+      "category": "coding",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "A free, open-source MCP server that plugs into AI assistants. Built in HTML, with 1,205 stars on GitHub.",
+      "tags": [
+        "ai",
+        "bookmark-manager",
+        "chatgpt",
+        "chrome-extension",
+        "open-source"
+      ],
+      "added": "2026-12-22",
+      "source": "github-discovery",
+      "github": "StashDock/StashDock",
+      "stars": 1205
+    },
+    {
+      "slug": "opendirector",
+      "name": "OpenDirector",
+      "url": "https://thinkflowlab.github.io/OpenDirector/",
+      "category": "video",
+      "pricing": "free",
+      "popular": false,
+      "featured": false,
+      "short": "A free, open-source AI video tool. Built in Python, with 1,048 stars on GitHub.",
+      "tags": [
+        "agentic-workflow",
+        "claude-code",
+        "codex",
+        "deepseek-harness",
+        "open-source"
+      ],
+      "added": "2026-12-22",
+      "source": "github-discovery",
+      "github": "ThinkFlowLab/OpenDirector",
+      "stars": 1048
     }
   ]
 }
