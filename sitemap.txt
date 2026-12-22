@@ -441,6 +441,12 @@ https://tools.zapplink.in/tool/index-translate/
 https://tools.zapplink.in/tool/halo/
 https://tools.zapplink.in/tool/rustxng/
 https://tools.zapplink.in/tool/textfold/
+https://tools.zapplink.in/tool/rustyard/
+https://tools.zapplink.in/tool/mirabase/
+https://tools.zapplink.in/tool/tiny-voca/
+https://tools.zapplink.in/tool/octopus-si-os/
+https://tools.zapplink.in/tool/startlux-decision/
+https://tools.zapplink.in/tool/talorys/
 https://tools.zapplink.in/agents/
 https://tools.zapplink.in/agents/research/
 https://tools.zapplink.in/agents/leads-sales/
