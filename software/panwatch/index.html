@@ -532,6 +532,7 @@ hr{border:0;border-top:1px solid var(--line);margin:14px 0}
      <div class="result" id="payRes"></div>
     </div>
     <a class="btn full" id="licWa" target="_blank" rel="noopener" href="#">Get license on WhatsApp</a>
+    <p class="small" style="margin-top:8px"><b>Buying for a bank, school or company?</b> 50 or more licenses are ₹299 each. Write to us on WhatsApp for a bulk order.</p>
     <p class="small" style="margin-top:8px">WhatsApp opens with a message ready to send to 98918 73390. You decide whether to send it. After payment you get a license code on WhatsApp. With Family, each member enters the same code on their own phone.</p>
    </div>
    <div class="card">
@@ -620,7 +621,7 @@ hr{border:0;border-top:1px solid var(--line);margin:14px 0}
    <h1>Before you start</h1>
    <p class="sub">PAN Watch checks links, messages, loan apps and callers for fraud signs, and helps you report fraud in one tap. It can't guarantee that every fraud is caught or stopped, and it never holds your money or accounts.</p>
    <div class="legal" id="legalBox" tabindex="0"></div>
-   <label class="check" style="margin-top:10px"><input type="checkbox" id="agree"><span>I have read and agree to the Terms of Use, Disclaimer and Privacy (version 1.5)</span></label>
+   <label class="check" style="margin-top:10px"><input type="checkbox" id="agree"><span>I have read and agree to the Terms of Use, Disclaimer and Privacy (version 1.6)</span></label>
    <button class="btn full" type="button" id="btnAgree" disabled>Continue</button>
   </div>
 
@@ -660,7 +661,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 /* ---------- ENCRYPTED STORAGE ---------- */
 // Everything the person saves lives in one AES-GCM blob ('pw-vault'), keyed by PBKDF2 from their PIN.
 // The PIN and the key are never stored. Only the trial start date and the Terms acceptance stay unencrypted.
-const OLDKEY='panwatch-v1',VKEY='pw-vault',TERMS_V='1.5',ITER=310000;
+const OLDKEY='panwatch-v1',VKEY='pw-vault',TERMS_V='1.6',ITER=310000;
 const fresh=()=>({hist:[],chk:{},reported:[],cases:[],ev:{},sh:{},counts:{links:0,risky:0,msgs:0,apps:0,calls:0},lic:null,autoLock:5,emails:[]});
 const fill=d=>{const f=fresh();d=d||{};return Object.assign(f,d,{counts:Object.assign(f.counts,d.counts||{}),sh:d.sh||{},chk:d.chk||{},ev:d.ev||{},emails:Array.isArray(d.emails)?d.emails:[]})};
 let S=fresh(),VK=null,VSALT=null;
@@ -1287,22 +1288,23 @@ const LEGAL={terms:`<div class="benefits"><h2>Top 5 benefits of PAN Watch</h2><o
 <li>Finds unknown loans or accounts in your credit report</li>
 <li>If fraud happens, prepares your complaint text, evidence checklist and case, so you only have to submit it</li></ol></div>
 <h2>Terms of Use</h2>
-<p class="small">Version 1.5 · 22 December 2026</p>
+<p class="small">Version 1.6 · 22 December 2026</p>
 <h3>1. No guarantee</h3><p>PAN Watch works only from warning signs and the answers you give. It can miss a fraud and it can flag something that is safe. It cannot guarantee that any fraud is found, stopped or that any money is recovered. A result with no warning signs is not proof that something is safe.</p>
 <h3>2. What PAN Watch is not</h3><p>PAN Watch does not hold, move or manage your money, bank accounts, cards or loans. It is not a bank, lender, credit bureau, police service or government body, and it is not connected to them or to the 1930 helpline. It never contacts them for you. It does not give financial, legal or investment advice.</p>
 <h3>3. Keeping yourself safe</h3><p>Keep your PIN, OTPs and passwords to yourself. PAN Watch will never ask for them. Payments and loan decisions stay in your hands, so before you act, check with your bank or lender on their official website or number.</p>
 <h3>4. Reporting fraud</h3><p>PAN Watch helps you report fast: one tap to call 1930, a ready complaint text to paste on cybercrime.gov.in, and a case tracker and evidence checklist so nothing is missed. The law needs the complaint to be filed by you, so PAN Watch prepares it and you just submit it. Using the app on its own is not a complaint to any authority, so if you lose money, call 1930 and tell your bank straight away.</p>
 <h3>5. Your data</h3><p>What you save in PAN Watch stays on your device, encrypted with your PIN. The seller does not receive it. If you forget your PIN, the data cannot be recovered. See the Privacy page.</p>
-<h3>6. Trial and license</h3><p>PAN Watch is free for 7 days from first use. After that the checks need a yearly license: Basic (₹499 a year) for one person, or Family (₹999 a year) for up to 4 members of one family, each on their own phone. A license is for the person or family it is issued to and must not be shared outside it or resold. You can pay online through Cashfree, a licensed payment company, or buy on WhatsApp. A license bought online appears right after payment, and you can get it again with your mobile number and order ID. Refunds are as agreed with the seller at the time of purchase.</p>
-<h3>7. Limitation of liability</h3><p>As far as the law allows, the seller is not liable for any loss or damage caused by fraud, scams, theft, a lost or misused device or PIN, or by using or relying on PAN Watch. The seller's total liability for any claim is limited to the license fee you paid in the 12 months before the claim.</p>
-<h3>8. Changes</h3><p>These terms may change. A new version is shown in the app and you must accept it to keep using PAN Watch.</p>
-<h3>9. Governing law and courts</h3><p>These terms are governed by the laws of India. Any dispute about PAN Watch or these terms is subject to the courts at Faridabad, Haryana.</p>
-<h3>10. Seller and contact</h3><p>PAN Watch is provided by Digy Service, a proprietorship of Amit Saha (the "seller"). Address: 46, 1st Floor, DLF Complex, Bata Mord, Faridabad, Haryana 121001. Email: digyservice@outlook.com. WhatsApp: 98918 73390.</p>`,disclaimer:`<h2>Disclaimer</h2>
-<p class="small">Version 1.5 · 22 December 2026</p>
+<h3>6. Trial and license</h3><p>PAN Watch is free for 7 days from first use. After that the checks need a yearly license: Basic (₹499 a year) for one person, or Family (₹999 a year) for up to 4 members of one family, each on their own phone. A license is for the person or family it is issued to and must not be shared outside it or resold. You can pay online through Cashfree, a licensed payment company, or buy on WhatsApp. A license bought online appears right after payment, and you can get it again with your mobile number and order ID. Refunds: see section 7.</p>
+<h3>7. Refunds and cancellation</h3><p>PAN Watch gives a 7-day free trial so you can try every check before you pay. Because of this, a license fee is not refunded after payment, and a yearly license can't be cancelled part way for a refund. Two exceptions: if you were charged more than once for the same order, or if your payment went through but you didn't get a license code and we can't give it to you within 2 working days, the extra or full amount is refunded to the same account or UPI ID within 7 working days. Write to digyservice@outlook.com or WhatsApp 98918 73390 with your order ID.</p>
+<h3>8. Limitation of liability</h3><p>As far as the law allows, the seller is not liable for any loss or damage caused by fraud, scams, theft, a lost or misused device or PIN, or by using or relying on PAN Watch. The seller's total liability for any claim is limited to the license fee you paid in the 12 months before the claim.</p>
+<h3>9. Changes</h3><p>These terms may change. A new version is shown in the app and you must accept it to keep using PAN Watch.</p>
+<h3>10. Governing law and courts</h3><p>These terms are governed by the laws of India. Any dispute about PAN Watch or these terms is subject to the courts at Faridabad, Haryana.</p>
+<h3>11. Seller and contact</h3><p>PAN Watch is provided by Digy Service, a proprietorship of Amit Saha (the "seller"). Address: 46, 1st Floor, DLF Complex, Bata Mord, Faridabad, Haryana 121001. Email: digyservice@outlook.com. WhatsApp: 98918 73390.</p>`,disclaimer:`<h2>Disclaimer</h2>
+<p class="small">Version 1.6 · 22 December 2026</p>
 <p>PAN Watch is an awareness and self-protection aid. It cannot guarantee that every fraud is caught or stopped. Its results are guidance based on warning signs, not a final verdict on any person, number, app, link or company.</p>
 <p>PAN Watch does not hold your money or accounts and cannot reverse any payment. Keep your PIN, phone, OTPs and passwords safe. If fraud happens, call 1930, report on cybercrime.gov.in and tell your bank immediately.</p>
 <p>The seller's liability is limited to the license fee you paid, as set out in the Terms of Use.</p>`,privacy:`<h2>Privacy</h2>
-<p class="small">Version 1.5 · 22 December 2026</p>
+<p class="small">Version 1.6 · 22 December 2026</p>
 <h3>What is saved</h3><p>Your checklist, scan history, numbers you report, fraud cases, credit report short names, email addresses you save for the data leak check, and your license code. PAN Watch never asks for PAN, Aadhaar, passwords or OTPs, blocks them in notes, and masks long numbers in saved history to the last 4 digits.</p>
 <h3>Where it is saved</h3><p>Only on this device, inside this browser, encrypted with AES-GCM using a key made from your PIN. Your PIN is never saved. Without the PIN, the saved data cannot be read.</p>
 <h3>What is not encrypted</h3><p>The date you first used PAN Watch (for the free trial) and the date you accepted the Terms. Neither contains personal details.</p>
