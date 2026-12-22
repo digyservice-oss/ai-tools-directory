@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T05:57:43.672Z",
+  "updated": "2026-12-22T07:58:26.643Z",
   "rules": {
     "topics": [
       "ai",
@@ -41,8 +41,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 38911,
-      "stars_per_day": 5370,
+      "stars": 39091,
+      "stars_per_day": 5333.2,
       "created_at": "2026-12-15T00:03:35Z",
       "viral": true,
       "qr": "walidboulanouar__freefall.svg"
@@ -77,8 +77,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 7149,
-      "stars_per_day": 977.2,
+      "stars": 7190,
+      "stars_per_day": 971.7,
       "created_at": "2026-12-14T22:23:08Z",
       "viral": true,
       "qr": "saadkamal__opensky.svg"
@@ -103,8 +103,8 @@
         "render",
         "rendering"
       ],
-      "stars": 2885,
-      "stars_per_day": 854.7,
+      "stars": 2907,
+      "stars_per_day": 840.3,
       "created_at": "2026-12-18T20:56:48Z",
       "viral": true,
       "qr": "Bndrwe__bob.svg"
@@ -132,8 +132,8 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 8360,
-      "stars_per_day": 722.9,
+      "stars": 8365,
+      "stars_per_day": 718.2,
       "created_at": "2026-12-10T16:25:28Z",
       "viral": true,
       "qr": "51bodila__all-uncensored-ai.svg"
@@ -158,8 +158,8 @@
         "multimodal",
         "pretraining"
       ],
-      "stars": 1687,
-      "stars_per_day": 713.8,
+      "stars": 1695,
+      "stars_per_day": 692.6,
       "created_at": "2026-12-19T21:14:14Z",
       "viral": true,
       "qr": "Sudhendra__pretrain-index.svg"
@@ -184,8 +184,8 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 8916,
-      "stars_per_day": 556.2,
+      "stars": 8940,
+      "stars_per_day": 554.8,
       "created_at": "2026-12-06T05:12:35Z",
       "viral": true,
       "qr": "HKUDS__Game-Anything.svg"
@@ -214,8 +214,8 @@
         "transformer",
         "x86-64"
       ],
-      "stars": 9356,
-      "stars_per_day": 347.3,
+      "stars": 9360,
+      "stars_per_day": 346.4,
       "created_at": "2026-11-25T07:28:51Z",
       "viral": true,
       "qr": "alesha-pro__llm.asm.svg"
@@ -245,8 +245,8 @@
         "voice-control",
         "webrtc"
       ],
-      "stars": 491,
-      "stars_per_day": 315.7,
+      "stars": 556,
+      "stars_per_day": 339.3,
       "created_at": "2026-12-20T16:38:28Z",
       "viral": true,
       "qr": "qybaihe__skyphone.svg"
@@ -257,7 +257,7 @@
       "owner": "yushu-ing",
       "avatar": "https://avatars.githubusercontent.com/u/362967112?v=4",
       "url": "https://github.com/yushu-ing/MacOverseas",
-      "description": "【Mac解锁助手 / MacOverseas】原生 macOS 跨区解锁与 AI 伴侣：一键解锁 Apple 智能 / Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理 · Unlock Apple Intelligence, Any AI for Siri, Apple News & Global Maps on Mac (Liquid Glass · 中文/日本",
+      "description": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private R",
       "language": "Swift",
       "topics": [
         "appkit",
@@ -273,16 +273,16 @@
         "icloud-private-relay",
         "liquid-glass",
         "llm",
-        "mac",
         "macos",
         "macos-app",
+        "macos-utility",
         "qwen",
         "siri",
         "swift",
         "unlock"
       ],
-      "stars": 1311,
-      "stars_per_day": 221.1,
+      "stars": 1330,
+      "stars_per_day": 221.2,
       "created_at": "2026-12-16T07:40:07Z",
       "viral": true,
       "qr": "yushu-ing__MacOverseas.svg"
@@ -317,8 +317,8 @@
         "workspace",
         "xlsx"
       ],
-      "stars": 3967,
-      "stars_per_day": 201.2,
+      "stars": 3974,
+      "stars_per_day": 200.7,
       "created_at": "2026-12-02T12:46:30Z",
       "viral": true,
       "qr": "mrnote-ai__MRNote.svg"
@@ -347,8 +347,8 @@
         "rust",
         "tokens"
       ],
-      "stars": 2466,
-      "stars_per_day": 178.9,
+      "stars": 2474,
+      "stars_per_day": 178.4,
       "created_at": "2026-12-08T11:07:44Z",
       "viral": true,
       "qr": "erkamyaman__sleepytoken.svg"
@@ -383,8 +383,8 @@
         "typescript",
         "vite"
       ],
-      "stars": 907,
-      "stars_per_day": 161,
+      "stars": 928,
+      "stars_per_day": 162.3,
       "created_at": "2026-12-16T14:46:24Z",
       "viral": true,
       "qr": "xuliang2024__lowb.svg"
@@ -395,7 +395,7 @@
       "owner": "getcheap-dev",
       "avatar": "https://avatars.githubusercontent.com/u/369137199?v=4",
       "url": "https://github.com/getcheap-dev/get-cheap-claude",
-      "description": "Claude API 中转测评｜AI中转站分组对比",
+      "description": "Claude中转站测评｜Claude Code 中转站选型｜AI中转站分组对比",
       "language": "Astro",
       "topics": [
         "ai-relay",
@@ -403,18 +403,23 @@
         "api-price-comparison",
         "api-pricing",
         "api-relay",
+        "benchmark",
         "claude",
         "claude-api",
         "claude-code",
+        "claude-opus",
+        "claude-sonnet",
+        "leaderboard",
         "llm",
         "llm-api",
         "llm-evaluation",
         "model-comparison",
+        "ranking",
         "uptime",
         "zhongzhuan"
       ],
-      "stars": 894,
-      "stars_per_day": 120.6,
+      "stars": 898,
+      "stars_per_day": 119.8,
       "created_at": "2026-12-14T20:03:02Z",
       "viral": true,
       "qr": "getcheap-dev__get-cheap-claude.svg"
@@ -425,7 +430,7 @@
       "owner": "getcheap-dev",
       "avatar": "https://avatars.githubusercontent.com/u/369137199?v=4",
       "url": "https://github.com/getcheap-dev/get-cheap-ai",
-      "description": "AI中转站推荐｜API中转站测评排行榜",
+      "description": "AI中转站推荐｜API中转站测评｜中转站排行榜",
       "language": "Astro",
       "topics": [
         "ai",
@@ -437,9 +442,11 @@
         "benchmark",
         "claude",
         "claude-api",
+        "deepseek",
         "gemini",
         "gemini-api",
         "gpt",
+        "leaderboard",
         "llm",
         "llm-api",
         "model-comparison",
@@ -447,8 +454,8 @@
         "ranking",
         "zhongzhuan"
       ],
-      "stars": 891,
-      "stars_per_day": 120.2,
+      "stars": 895,
+      "stars_per_day": 119.4,
       "created_at": "2026-12-14T20:02:52Z",
       "viral": true,
       "qr": "getcheap-dev__get-cheap-ai.svg"
@@ -459,27 +466,31 @@
       "owner": "getcheap-dev",
       "avatar": "https://avatars.githubusercontent.com/u/369137199?v=4",
       "url": "https://github.com/getcheap-dev/get-cheap-gpt",
-      "description": "GPT / Codex 中转测评｜AI中转站七日走势与 API 价格",
+      "description": "GPT中转站七日实测｜Codex 中转站选型｜AI中转站比价",
       "language": "Astro",
       "topics": [
         "ai-relay",
         "api-monitoring",
+        "api-price-comparison",
         "api-pricing",
         "api-relay",
+        "benchmark",
         "chatgpt",
         "codex",
         "gpt",
         "gpt-api",
+        "leaderboard",
         "llm",
         "llm-api",
         "openai",
         "openai-api",
+        "openai-codex",
         "ranking",
         "uptime",
         "zhongzhuan"
       ],
-      "stars": 881,
-      "stars_per_day": 118.8,
+      "stars": 885,
+      "stars_per_day": 118,
       "created_at": "2026-12-14T20:02:57Z",
       "viral": true,
       "qr": "getcheap-dev__get-cheap-gpt.svg"
@@ -511,7 +522,7 @@
         "trading-bot"
       ],
       "stars": 1224,
-      "stars_per_day": 118.2,
+      "stars_per_day": 117.3,
       "created_at": "2026-12-11T21:31:11Z",
       "viral": true,
       "qr": "51bodila__awesome-chatgpt-trading.svg"
@@ -543,59 +554,11 @@
         "whisper",
         "windows"
       ],
-      "stars": 2771,
-      "stars_per_day": 115.5,
+      "stars": 2799,
+      "stars_per_day": 116.3,
       "created_at": "2026-11-28T06:10:41Z",
       "viral": true,
       "qr": "codeWithNitish01__OpenUltron.svg"
-    },
-    {
-      "full_name": "biomklfasery/decepticon",
-      "name": "decepticon",
-      "owner": "biomklfasery",
-      "avatar": "https://avatars.githubusercontent.com/u/272184145?v=4",
-      "url": "https://github.com/biomklfasery/decepticon",
-      "description": "decepticon: an autonomous AI red-team agent that orchestrates the full pentest workflow with LangGraph — planning, recon, verification and a reviewable evidence chain.",
-      "language": "Python",
-      "topics": [
-        "ai-agent",
-        "autonomous",
-        "cybersecurity",
-        "decepticon",
-        "langgraph",
-        "llm",
-        "pentest",
-        "red-team"
-      ],
-      "stars": 393,
-      "stars_per_day": 115.3,
-      "created_at": "2026-12-18T20:07:57Z",
-      "viral": true,
-      "qr": "biomklfasery__decepticon.svg"
-    },
-    {
-      "full_name": "zeeekh35k/skills",
-      "name": "skills",
-      "owner": "zeeekh35k",
-      "avatar": "https://avatars.githubusercontent.com/u/277678417?v=4",
-      "url": "https://github.com/zeeekh35k/skills",
-      "description": "skills: a collection of engineer skills organized per the .agents directory convention — out-of-the-box, copy-paste ready, covering code, review, debug and release.",
-      "language": "Python",
-      "topics": [
-        "agents",
-        "claude-code",
-        "codex",
-        "developer-tools",
-        "prompt",
-        "prompt-engineering",
-        "shell",
-        "skills"
-      ],
-      "stars": 392,
-      "stars_per_day": 115,
-      "created_at": "2026-12-18T20:07:16Z",
-      "viral": true,
-      "qr": "zeeekh35k__skills.svg"
     },
     {
       "full_name": "zhu-j-faceonlive/Chotu-TTS",
@@ -627,11 +590,59 @@
         "wasm",
         "webassembly"
       ],
-      "stars": 218,
-      "stars_per_day": 112.7,
+      "stars": 230,
+      "stars_per_day": 114,
       "created_at": "2026-12-20T07:33:18Z",
       "viral": true,
       "qr": "zhu-j-faceonlive__Chotu-TTS.svg"
+    },
+    {
+      "full_name": "biomklfasery/decepticon",
+      "name": "decepticon",
+      "owner": "biomklfasery",
+      "avatar": "https://avatars.githubusercontent.com/u/272184145?v=4",
+      "url": "https://github.com/biomklfasery/decepticon",
+      "description": "decepticon: an autonomous AI red-team agent that orchestrates the full pentest workflow with LangGraph — planning, recon, verification and a reviewable evidence chain.",
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "autonomous",
+        "cybersecurity",
+        "decepticon",
+        "langgraph",
+        "llm",
+        "pentest",
+        "red-team"
+      ],
+      "stars": 393,
+      "stars_per_day": 112.5,
+      "created_at": "2026-12-18T20:07:57Z",
+      "viral": true,
+      "qr": "biomklfasery__decepticon.svg"
+    },
+    {
+      "full_name": "zeeekh35k/skills",
+      "name": "skills",
+      "owner": "zeeekh35k",
+      "avatar": "https://avatars.githubusercontent.com/u/277678417?v=4",
+      "url": "https://github.com/zeeekh35k/skills",
+      "description": "skills: a collection of engineer skills organized per the .agents directory convention — out-of-the-box, copy-paste ready, covering code, review, debug and release.",
+      "language": "Python",
+      "topics": [
+        "agents",
+        "claude-code",
+        "codex",
+        "developer-tools",
+        "prompt",
+        "prompt-engineering",
+        "shell",
+        "skills"
+      ],
+      "stars": 392,
+      "stars_per_day": 112.2,
+      "created_at": "2026-12-18T20:07:16Z",
+      "viral": true,
+      "qr": "zeeekh35k__skills.svg"
     },
     {
       "full_name": "gogoymh/ontology-anything",
@@ -656,8 +667,8 @@
         "rust",
         "yuniverse"
       ],
-      "stars": 1761,
-      "stars_per_day": 109.4,
+      "stars": 1764,
+      "stars_per_day": 109,
       "created_at": "2026-12-06T03:33:08Z",
       "viral": true,
       "qr": "gogoymh__ontology-anything.svg"
@@ -684,8 +695,8 @@
         "side-channel",
         "swift"
       ],
-      "stars": 798,
-      "stars_per_day": 99.3,
+      "stars": 799,
+      "stars_per_day": 98.4,
       "created_at": "2026-12-14T05:09:41Z",
       "viral": true,
       "qr": "ds-kimi__keytremor.svg"
@@ -707,11 +718,34 @@
         "threejs",
         "video-editing"
       ],
-      "stars": 406,
-      "stars_per_day": 93.3,
+      "stars": 411,
+      "stars_per_day": 92.7,
       "created_at": "2026-12-17T21:32:42Z",
       "viral": true,
       "qr": "gmidave__ai-motion-studio.svg"
+    },
+    {
+      "full_name": "NVlabs/nanolize",
+      "name": "nanolize",
+      "owner": "NVlabs",
+      "avatar": "https://avatars.githubusercontent.com/u/2695301?v=4",
+      "url": "https://github.com/NVlabs/nanolize",
+      "description": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "llm",
+        "mcp",
+        "token-efficiency"
+      ],
+      "stars": 1633,
+      "stars_per_day": 92.5,
+      "created_at": "2026-12-04T16:03:58Z",
+      "viral": true,
+      "qr": "NVlabs__nanolize.svg"
     },
     {
       "full_name": "EL4CTEO/rust-blender-mcp",
@@ -738,34 +772,11 @@
         "rendering",
         "rust"
       ],
-      "stars": 1684,
-      "stars_per_day": 91.4,
+      "stars": 1689,
+      "stars_per_day": 91.2,
       "created_at": "2026-12-03T19:33:16Z",
       "viral": true,
       "qr": "EL4CTEO__rust-blender-mcp.svg"
-    },
-    {
-      "full_name": "NVlabs/nanolize",
-      "name": "nanolize",
-      "owner": "NVlabs",
-      "avatar": "https://avatars.githubusercontent.com/u/2695301?v=4",
-      "url": "https://github.com/NVlabs/nanolize",
-      "description": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
-      "language": "Python",
-      "topics": [
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "coding-agents",
-        "llm",
-        "mcp",
-        "token-efficiency"
-      ],
-      "stars": 1597,
-      "stars_per_day": 90.8,
-      "created_at": "2026-12-04T16:03:58Z",
-      "viral": true,
-      "qr": "NVlabs__nanolize.svg"
     },
     {
       "full_name": "RNA4219/NemoSand",
@@ -783,8 +794,8 @@
         "llm",
         "moe"
       ],
-      "stars": 113,
-      "stars_per_day": 85.6,
+      "stars": 118,
+      "stars_per_day": 84.1,
       "created_at": "2026-12-20T22:17:08Z",
       "viral": true,
       "qr": "RNA4219__NemoSand.svg"
@@ -819,8 +830,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 590,
-      "stars_per_day": 85,
+      "stars": 591,
+      "stars_per_day": 84.1,
       "created_at": "2026-12-15T07:17:07Z",
       "viral": true,
       "qr": "icodehq__icode-dive.svg"
@@ -855,7 +866,7 @@
         "typescript",
         "webgpu"
       ],
-      "stars": 158,
+      "stars": 165,
       "stars_per_day": 82.8,
       "created_at": "2026-12-20T08:08:25Z",
       "viral": true,
@@ -889,8 +900,8 @@
         "voice-assistant",
         "windows"
       ],
-      "stars": 571,
-      "stars_per_day": 81.1,
+      "stars": 579,
+      "stars_per_day": 81.3,
       "created_at": "2026-12-15T05:01:15Z",
       "viral": true,
       "qr": "Valen-Team__open-skydive.svg"
@@ -925,11 +936,35 @@
         "token-optimization",
         "versioning"
       ],
-      "stars": 1144,
-      "stars_per_day": 77,
+      "stars": 1162,
+      "stars_per_day": 77.8,
       "created_at": "2026-12-07T09:34:39Z",
       "viral": true,
       "qr": "mirabase__mirabase.svg"
+    },
+    {
+      "full_name": "OpenSourceAds/developer-spotlight",
+      "name": "developer-spotlight",
+      "owner": "OpenSourceAds",
+      "avatar": "https://avatars.githubusercontent.com/u/369805550?v=4",
+      "url": "https://github.com/OpenSourceAds/developer-spotlight",
+      "description": "AI judges your GitHub profile on things nobody thought were worth judging. New categories every day. Add yourself with one tiny pull request.",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "awesome-profile-readme",
+        "developers",
+        "gemini",
+        "github-actions",
+        "github-profile",
+        "profile-readme",
+        "readme"
+      ],
+      "stars": 73,
+      "stars_per_day": 73,
+      "created_at": "2026-12-21T16:13:41Z",
+      "viral": true,
+      "qr": "OpenSourceAds__developer-spotlight.svg"
     },
     {
       "full_name": "DominikScholz/walzer",
@@ -951,7 +986,7 @@
         "web-audio"
       ],
       "stars": 998,
-      "stars_per_day": 69.8,
+      "stars_per_day": 69.4,
       "created_at": "2026-12-07T22:52:50Z",
       "viral": true,
       "qr": "DominikScholz__walzer.svg"
@@ -976,8 +1011,8 @@
         "threejs",
         "web-design"
       ],
-      "stars": 248,
-      "stars_per_day": 69.4,
+      "stars": 250,
+      "stars_per_day": 68.4,
       "created_at": "2026-12-18T16:12:44Z",
       "viral": true,
       "qr": "DanteboIz420__immersive-section-skill.svg"
@@ -1010,11 +1045,45 @@
         "retry-policy",
         "system-prompt"
       ],
-      "stars": 783,
-      "stars_per_day": 65.8,
+      "stars": 786,
+      "stars_per_day": 65.6,
       "created_at": "2026-12-10T08:32:12Z",
       "viral": true,
       "qr": "hg552__magpie-armor.svg"
+    },
+    {
+      "full_name": "Limbo0x01/osm",
+      "name": "osm",
+      "owner": "Limbo0x01",
+      "avatar": "https://avatars.githubusercontent.com/u/41475273?v=4",
+      "url": "https://github.com/Limbo0x01/osm",
+      "description": "The terminal AI agent for bug bounty, pentesting and CTF. Sandboxed commands, any model (local or API), flags proven from real output, learns from its wins. Pure Go, zero dependencies.",
+      "language": "Go",
+      "topics": [
+        "ai-agent",
+        "bug-bounty",
+        "cli",
+        "ctf",
+        "golang",
+        "hacking-tool",
+        "llama-cpp",
+        "llm",
+        "llm-agent",
+        "local-llm",
+        "mcp",
+        "offensive-security",
+        "ollama",
+        "pentesting",
+        "red-team",
+        "sandbox",
+        "security",
+        "tui"
+      ],
+      "stars": 64,
+      "stars_per_day": 64,
+      "created_at": "2026-12-21T11:06:27Z",
+      "viral": true,
+      "qr": "Limbo0x01__osm.svg"
     },
     {
       "full_name": "Gradiated/grad",
@@ -1034,8 +1103,8 @@
         "post-training",
         "training"
       ],
-      "stars": 1578,
-      "stars_per_day": 62.4,
+      "stars": 1581,
+      "stars_per_day": 62.3,
       "created_at": "2026-11-26T23:13:51Z",
       "viral": true,
       "qr": "Gradiated__grad.svg"
@@ -1071,68 +1140,10 @@
         "windows"
       ],
       "stars": 391,
-      "stars_per_day": 62.2,
+      "stars_per_day": 61.4,
       "created_at": "2026-12-15T23:04:07Z",
       "viral": true,
       "qr": "jie-aslan7279__phoenix-fd.svg"
-    },
-    {
-      "full_name": "OpenSourceAds/developer-spotlight",
-      "name": "developer-spotlight",
-      "owner": "OpenSourceAds",
-      "avatar": "https://avatars.githubusercontent.com/u/369805550?v=4",
-      "url": "https://github.com/OpenSourceAds/developer-spotlight",
-      "description": "AI judges your GitHub profile on things nobody thought were worth judging. New categories every day. Add yourself with one tiny pull request.",
-      "language": "Python",
-      "topics": [
-        "ai",
-        "awesome-profile-readme",
-        "developers",
-        "gemini",
-        "github-actions",
-        "github-profile",
-        "profile-readme",
-        "readme"
-      ],
-      "stars": 62,
-      "stars_per_day": 62,
-      "created_at": "2026-12-21T16:13:41Z",
-      "viral": true,
-      "qr": "OpenSourceAds__developer-spotlight.svg"
-    },
-    {
-      "full_name": "Limbo0x01/osm",
-      "name": "osm",
-      "owner": "Limbo0x01",
-      "avatar": "https://avatars.githubusercontent.com/u/41475273?v=4",
-      "url": "https://github.com/Limbo0x01/osm",
-      "description": "The terminal AI agent for bug bounty, pentesting and CTF. Sandboxed commands, any model (local or API), flags proven from real output, learns from its wins. Pure Go, zero dependencies.",
-      "language": "Go",
-      "topics": [
-        "ai-agent",
-        "bug-bounty",
-        "cli",
-        "ctf",
-        "golang",
-        "hacking-tool",
-        "llama-cpp",
-        "llm",
-        "llm-agent",
-        "local-llm",
-        "mcp",
-        "offensive-security",
-        "ollama",
-        "pentesting",
-        "red-team",
-        "sandbox",
-        "security",
-        "tui"
-      ],
-      "stars": 61,
-      "stars_per_day": 61,
-      "created_at": "2026-12-21T11:06:27Z",
-      "viral": true,
-      "qr": "Limbo0x01__osm.svg"
     },
     {
       "full_name": "OskarGroth/ZeroKit",
@@ -1154,8 +1165,8 @@
         "swiftui",
         "ui"
       ],
-      "stars": 201,
-      "stars_per_day": 59.1,
+      "stars": 204,
+      "stars_per_day": 58.6,
       "created_at": "2026-12-18T20:22:18Z",
       "viral": true,
       "qr": "OskarGroth__ZeroKit.svg"
@@ -1177,8 +1188,8 @@
         "textbook",
         "typst"
       ],
-      "stars": 988,
-      "stars_per_day": 54.8,
+      "stars": 989,
+      "stars_per_day": 54.6,
       "created_at": "2026-12-04T04:57:01Z",
       "viral": true,
       "qr": "aporiafox__AI-Xue.svg"
@@ -1266,7 +1277,7 @@
         "windows"
       ],
       "stars": 718,
-      "stars_per_day": 48.6,
+      "stars_per_day": 48.3,
       "created_at": "2026-12-07T11:16:52Z",
       "viral": true,
       "qr": "onuncapca1973__patchmind-free-api-for-blender.svg"
@@ -1301,8 +1312,8 @@
         "tui",
         "worktree"
       ],
-      "stars": 205,
-      "stars_per_day": 46.7,
+      "stars": 204,
+      "stars_per_day": 45.6,
       "created_at": "2026-12-17T20:32:54Z",
       "viral": true,
       "qr": "ftooling__fcode.svg"
@@ -1338,7 +1349,7 @@
         "youtube-transcript"
       ],
       "stars": 727,
-      "stars_per_day": 45.8,
+      "stars_per_day": 45.6,
       "created_at": "2026-12-06T09:09:07Z",
       "viral": true,
       "qr": "clipy-recorder__video-to-markdown.svg"
@@ -1373,8 +1384,8 @@
         "youtube",
         "youtube-transcript"
       ],
-      "stars": 713,
-      "stars_per_day": 44.9,
+      "stars": 721,
+      "stars_per_day": 45.2,
       "created_at": "2026-12-06T09:08:40Z",
       "viral": true,
       "qr": "clipy-recorder__claude-watch-video.svg"
@@ -1405,7 +1416,7 @@
         "systematic-trading"
       ],
       "stars": 355,
-      "stars_per_day": 44,
+      "stars_per_day": 43.5,
       "created_at": "2026-12-14T04:07:05Z",
       "viral": true,
       "qr": "Linus-Ma__CryptoPerpML.svg"
@@ -1435,34 +1446,41 @@
         "retrieval",
         "sqlite"
       ],
-      "stars": 1065,
+      "stars": 1068,
       "stars_per_day": 42.3,
       "created_at": "2026-11-27T01:20:32Z",
       "viral": true,
       "qr": "StanislavV01__pdfctx.svg"
     },
     {
-      "full_name": "manifold-security/chicane",
-      "name": "chicane",
-      "owner": "manifold-security",
-      "avatar": "https://avatars.githubusercontent.com/u/247119705?v=4",
-      "url": "https://github.com/manifold-security/chicane",
-      "description": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
-      "language": "Go",
+      "full_name": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+      "name": "BioSignal-Guided-LLM-Reinforcement-Learning",
+      "owner": "brainintelli",
+      "avatar": "https://avatars.githubusercontent.com/u/360476253?v=4",
+      "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+      "description": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
+      "language": "Python",
       "topics": [
-        "agents",
-        "deception",
-        "envoy",
-        "ext-proc",
-        "honeypot",
-        "proxy",
-        "security"
+        "biorxiv",
+        "biosignals",
+        "electrophysiology",
+        "godot",
+        "language-models",
+        "llm",
+        "llm-agents",
+        "microelectrode-arrays",
+        "neural-signals",
+        "organoid",
+        "preprint",
+        "reinforcement-learning",
+        "reproducible-research",
+        "survival-game"
       ],
-      "stars": 203,
-      "stars_per_day": 42.3,
-      "created_at": "2026-12-17T10:51:39Z",
+      "stars": 1190,
+      "stars_per_day": 42.2,
+      "created_at": "2026-11-24T02:39:01Z",
       "viral": true,
-      "qr": "manifold-security__chicane.svg"
+      "qr": "brainintelli__BioSignal-Guided-LLM-Reinforcement-Learning.svg"
     },
     {
       "full_name": "sherwinvishesh/Intelligent-Model-Router",
@@ -1490,40 +1508,33 @@
         "python"
       ],
       "stars": 1110,
-      "stars_per_day": 42.1,
+      "stars_per_day": 41.9,
       "created_at": "2026-11-25T20:49:21Z",
       "viral": true,
       "qr": "sherwinvishesh__Intelligent-Model-Router.svg"
     },
     {
-      "full_name": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-      "name": "BioSignal-Guided-LLM-Reinforcement-Learning",
-      "owner": "brainintelli",
-      "avatar": "https://avatars.githubusercontent.com/u/360476253?v=4",
-      "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-      "description": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
-      "language": "Python",
+      "full_name": "manifold-security/chicane",
+      "name": "chicane",
+      "owner": "manifold-security",
+      "avatar": "https://avatars.githubusercontent.com/u/247119705?v=4",
+      "url": "https://github.com/manifold-security/chicane",
+      "description": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
+      "language": "Go",
       "topics": [
-        "biorxiv",
-        "biosignals",
-        "electrophysiology",
-        "godot",
-        "language-models",
-        "llm",
-        "llm-agents",
-        "microelectrode-arrays",
-        "neural-signals",
-        "organoid",
-        "preprint",
-        "reinforcement-learning",
-        "reproducible-research",
-        "survival-game"
+        "agents",
+        "deception",
+        "envoy",
+        "ext-proc",
+        "honeypot",
+        "proxy",
+        "security"
       ],
-      "stars": 1164,
-      "stars_per_day": 41.4,
-      "created_at": "2026-11-24T02:39:01Z",
+      "stars": 204,
+      "stars_per_day": 41.8,
+      "created_at": "2026-12-17T10:51:39Z",
       "viral": true,
-      "qr": "brainintelli__BioSignal-Guided-LLM-Reinforcement-Learning.svg"
+      "qr": "manifold-security__chicane.svg"
     },
     {
       "full_name": "bharinosha/best-ai-stocks",
@@ -1556,7 +1567,7 @@
         "us-stocks"
       ],
       "stars": 198,
-      "stars_per_day": 39,
+      "stars_per_day": 38.3,
       "created_at": "2026-12-17T03:59:09Z",
       "viral": true,
       "qr": "bharinosha__best-ai-stocks.svg"
@@ -1580,8 +1591,8 @@
         "transformer",
         "tutorial"
       ],
-      "stars": 796,
-      "stars_per_day": 38.2,
+      "stars": 798,
+      "stars_per_day": 38.1,
       "created_at": "2026-12-01T09:45:30Z",
       "viral": true,
       "qr": "l0K1ngg__how-to-train-your-gpt-zh.svg"
@@ -1605,8 +1616,8 @@
         "vision-language-model",
         "world-model"
       ],
-      "stars": 503,
-      "stars_per_day": 35.9,
+      "stars": 509,
+      "stars_per_day": 36.1,
       "created_at": "2026-12-08T05:36:00Z",
       "viral": true,
       "qr": "MassLab-SII__WorldAAKit.svg"
@@ -1626,7 +1637,7 @@
         "antigravity-plugins",
         "chatgpt"
       ],
-      "stars": 925,
+      "stars": 927,
       "stars_per_day": 35.7,
       "created_at": "2026-11-26T08:04:30Z",
       "viral": true,
@@ -1657,8 +1668,8 @@
         "self-hosted",
         "trading-bot"
       ],
-      "stars": 84,
-      "stars_per_day": 34.1,
+      "stars": 85,
+      "stars_per_day": 33.4,
       "created_at": "2026-12-19T18:49:12Z",
       "viral": true,
       "qr": "Naton1__printer.svg"
@@ -1685,8 +1696,8 @@
         "openai",
         "subagents"
       ],
-      "stars": 113,
-      "stars_per_day": 33.8,
+      "stars": 114,
+      "stars_per_day": 33.3,
       "created_at": "2026-12-18T21:47:39Z",
       "viral": true,
       "qr": "51bodila__multi-model-cheat-codes.svg"
@@ -1715,7 +1726,7 @@
         "tensorfold"
       ],
       "stars": 441,
-      "stars_per_day": 32.3,
+      "stars_per_day": 32.1,
       "created_at": "2026-12-08T14:10:39Z",
       "viral": true,
       "qr": "ThinkOffApp__tensorfold-iphone.svg"
@@ -1737,7 +1748,7 @@
         "ollama"
       ],
       "stars": 365,
-      "stars_per_day": 32.1,
+      "stars_per_day": 31.9,
       "created_at": "2026-12-10T20:59:15Z",
       "viral": true,
       "qr": "51bodila__jailbreak-ai.svg"
@@ -1772,8 +1783,8 @@
         "system-design",
         "system-design-interview"
       ],
-      "stars": 350,
-      "stars_per_day": 31.9,
+      "stars": 351,
+      "stars_per_day": 31.8,
       "created_at": "2026-12-11T06:53:10Z",
       "viral": true,
       "qr": "priyankavergadia__fde-cookbook.svg"
@@ -1795,8 +1806,8 @@
         "robotics",
         "vision-language-model"
       ],
-      "stars": 184,
-      "stars_per_day": 29.1,
+      "stars": 188,
+      "stars_per_day": 29.4,
       "created_at": "2026-12-15T22:21:09Z",
       "viral": true,
       "qr": "TianyuCodings__NanoSkydive.svg"
@@ -1823,8 +1834,8 @@
         "prompt-engineering",
         "prompts"
       ],
-      "stars": 255,
-      "stars_per_day": 29,
+      "stars": 259,
+      "stars_per_day": 29.1,
       "created_at": "2026-12-13T10:42:20Z",
       "viral": true,
       "qr": "momozi1996__awesome-gpt-6.3-astra-games.svg"
@@ -1848,8 +1859,8 @@
         "sandboxing",
         "superintelligence"
       ],
-      "stars": 354,
-      "stars_per_day": 28.9,
+      "stars": 355,
+      "stars_per_day": 28.8,
       "created_at": "2026-12-09T23:58:25Z",
       "viral": true,
       "qr": "Generated-Computers__GCPU.svg"
@@ -1880,7 +1891,7 @@
         "us-stocks"
       ],
       "stars": 199,
-      "stars_per_day": 28.5,
+      "stars_per_day": 28.1,
       "created_at": "2026-12-15T06:09:53Z",
       "viral": true,
       "qr": "yyexee__stocks-agent.svg"
@@ -1899,7 +1910,7 @@
         "vla-model"
       ],
       "stars": 325,
-      "stars_per_day": 28.3,
+      "stars_per_day": 28.1,
       "created_at": "2026-12-10T18:44:38Z",
       "viral": true,
       "qr": "Steelman-Labs__dexter.svg"
@@ -1925,7 +1936,7 @@
         "vue"
       ],
       "stars": 782,
-      "stars_per_day": 26.1,
+      "stars_per_day": 26,
       "created_at": "2026-11-22T06:22:10Z",
       "viral": true,
       "qr": "wzc520pyfm__open-intelligent-ui.svg"
@@ -1947,7 +1958,7 @@
         "swift"
       ],
       "stars": 176,
-      "stars_per_day": 25.4,
+      "stars_per_day": 25.1,
       "created_at": "2026-12-15T07:32:54Z",
       "viral": true,
       "qr": "kendrekaran__glide.svg"
@@ -1968,7 +1979,7 @@
         "transformers"
       ],
       "stars": 394,
-      "stars_per_day": 24.9,
+      "stars_per_day": 24.8,
       "created_at": "2026-12-06T10:39:07Z",
       "viral": true,
       "qr": "d3xvn__pawn.svg"
@@ -2000,7 +2011,7 @@
         "subagent"
       ],
       "stars": 509,
-      "stars_per_day": 23.4,
+      "stars_per_day": 23.3,
       "created_at": "2026-11-30T11:27:43Z",
       "viral": true,
       "qr": "DicSeek__gemlatch.svg"
@@ -2025,11 +2036,33 @@
         "uncensored",
         "uncensored-llm"
       ],
-      "stars": 542,
+      "stars": 544,
       "stars_per_day": 23.2,
       "created_at": "2026-11-28T22:02:02Z",
       "viral": true,
       "qr": "Oathbreaker-AI__oathburn.svg"
+    },
+    {
+      "full_name": "actual-computer/actual-cpp",
+      "name": "actual-cpp",
+      "owner": "actual-computer",
+      "avatar": "https://avatars.githubusercontent.com/u/200724634?v=4",
+      "url": "https://github.com/actual-computer/actual-cpp",
+      "description": "Actual's fork of llama.cpp: the engine in the Actual client",
+      "language": "C++",
+      "topics": [
+        "cuda",
+        "gguf",
+        "inference",
+        "llama-cpp",
+        "llm",
+        "metal"
+      ],
+      "stars": 75,
+      "stars_per_day": 21.4,
+      "created_at": "2026-12-18T19:56:03Z",
+      "viral": true,
+      "qr": "actual-computer__actual-cpp.svg"
     },
     {
       "full_name": "FangKuaiAAA/DSDiveX",
@@ -2058,32 +2091,10 @@
         "skydive-openai"
       ],
       "stars": 31,
-      "stars_per_day": 22.6,
+      "stars_per_day": 21.3,
       "created_at": "2026-12-20T21:00:20Z",
       "viral": true,
       "qr": "FangKuaiAAA__DSDiveX.svg"
-    },
-    {
-      "full_name": "actual-computer/actual-cpp",
-      "name": "actual-cpp",
-      "owner": "actual-computer",
-      "avatar": "https://avatars.githubusercontent.com/u/200724634?v=4",
-      "url": "https://github.com/actual-computer/actual-cpp",
-      "description": "Actual's fork of llama.cpp: the engine in the Actual client",
-      "language": "C++",
-      "topics": [
-        "cuda",
-        "gguf",
-        "inference",
-        "llama-cpp",
-        "llm",
-        "metal"
-      ],
-      "stars": 75,
-      "stars_per_day": 21.9,
-      "created_at": "2026-12-18T19:56:03Z",
-      "viral": true,
-      "qr": "actual-computer__actual-cpp.svg"
     },
     {
       "full_name": "Joker-x-dev/DeftHand",
@@ -2105,8 +2116,8 @@
         "phone-agent",
         "rule-engine"
       ],
-      "stars": 210,
-      "stars_per_day": 20.8,
+      "stars": 214,
+      "stars_per_day": 21,
       "created_at": "2026-12-12T03:41:07Z",
       "viral": true,
       "qr": "Joker-x-dev__DeftHand.svg"
@@ -2141,8 +2152,8 @@
         "whisper",
         "windows"
       ],
-      "stars": 119,
-      "stars_per_day": 20.6,
+      "stars": 120,
+      "stars_per_day": 20.5,
       "created_at": "2026-12-16T11:29:10Z",
       "viral": true,
       "qr": "elreco__opendive.svg"
@@ -2178,7 +2189,7 @@
         "portable-ai"
       ],
       "stars": 212,
-      "stars_per_day": 20.3,
+      "stars_per_day": 20.1,
       "created_at": "2026-12-11T19:20:08Z",
       "viral": true,
       "qr": "MANMAY01-bug__local-llm-chat-ui.svg"
@@ -2214,7 +2225,7 @@
         "wpf"
       ],
       "stars": 146,
-      "stars_per_day": 20.3,
+      "stars_per_day": 20.1,
       "created_at": "2026-12-15T01:17:52Z",
       "viral": true,
       "qr": "nyxflarewave-gif__codex-switcher-tool.svg"
@@ -2250,7 +2261,7 @@
         "web-design"
       ],
       "stars": 380,
-      "stars_per_day": 20.1,
+      "stars_per_day": 20,
       "created_at": "2026-12-03T08:39:35Z",
       "viral": true,
       "qr": "ethanplusai__designtaste.svg"
@@ -2281,7 +2292,7 @@
         "system-prompt",
         "uncensored"
       ],
-      "stars": 210,
+      "stars": 211,
       "stars_per_day": 19.7,
       "created_at": "2026-12-11T14:26:29Z",
       "viral": true,
@@ -2317,7 +2328,7 @@
         "sora-video-ai"
       ],
       "stars": 223,
-      "stars_per_day": 19.5,
+      "stars_per_day": 19.3,
       "created_at": "2026-12-10T19:21:35Z",
       "viral": true,
       "qr": "mk456359k-ctrl__sora-ai-jailbreak.svg"
@@ -2352,7 +2363,7 @@
         "software-engineering"
       ],
       "stars": 221,
-      "stars_per_day": 19.3,
+      "stars_per_day": 19.1,
       "created_at": "2026-12-10T18:51:14Z",
       "viral": true,
       "qr": "SoraSS09__chatgpt-jailbreak.svg"
@@ -2379,34 +2390,10 @@
         "tensors"
       ],
       "stars": 133,
-      "stars_per_day": 18.9,
+      "stars_per_day": 18.6,
       "created_at": "2026-12-15T04:44:22Z",
       "viral": true,
       "qr": "kyegomez__Open-Neon.svg"
-    },
-    {
-      "full_name": "darkfibr/blackadder",
-      "name": "blackadder",
-      "owner": "darkfibr",
-      "avatar": "https://avatars.githubusercontent.com/u/192492803?v=4",
-      "url": "https://github.com/darkfibr/blackadder",
-      "description": "BLACKADDER — Bare-metal C++17 + Vulkan 1.2 LLM engine for AMD RDNA2/Mesa RADV (AGPL-3.0 fork of 1picassoai/orochi). Run Meta Muse-Glimmer-1.5 (30B) at 441 tok/s prefill, 61.5 tok/s (--spec), 512K exact VRAM KV on 16 GB R",
-      "language": "C++",
-      "topics": [
-        "amd",
-        "cpp17",
-        "gguf",
-        "llm",
-        "muse-glimmer",
-        "radv",
-        "rdna2",
-        "vulkan"
-      ],
-      "stars": 40,
-      "stars_per_day": 18.3,
-      "created_at": "2026-12-20T01:25:51Z",
-      "viral": true,
-      "qr": "darkfibr__blackadder.svg"
     },
     {
       "full_name": "dreamshiftdev/dreamshift",
@@ -2437,7 +2424,7 @@
         "self-hosted",
         "windows"
       ],
-      "stars": 329,
+      "stars": 331,
       "stars_per_day": 18,
       "created_at": "2026-12-03T22:49:52Z",
       "viral": true,
@@ -2466,7 +2453,7 @@
         "windows"
       ],
       "stars": 91,
-      "stars_per_day": 18,
+      "stars_per_day": 17.7,
       "created_at": "2026-12-17T04:54:20Z",
       "viral": true,
       "qr": "appergb__Qwen4-8G-Turbo.svg"
@@ -2491,29 +2478,58 @@
         "windows"
       ],
       "stars": 124,
-      "stars_per_day": 17.8,
+      "stars_per_day": 17.6,
       "created_at": "2026-12-15T07:01:21Z",
       "viral": true,
       "qr": "Abhishek764__opensky.svg"
     },
     {
-      "full_name": "morel-ai-lab/morel-flash",
-      "name": "morel-flash",
-      "owner": "morel-ai-lab",
-      "avatar": "https://avatars.githubusercontent.com/u/368197383?v=4",
-      "url": "https://github.com/morel-ai-lab/morel-flash",
-      "description": "Open linear-time language model research by MoreL AI / 墨理AI — delta-rule matrix memory + decay gating + half sliding-window attention.",
-      "language": "Python",
+      "full_name": "darkfibr/blackadder",
+      "name": "blackadder",
+      "owner": "darkfibr",
+      "avatar": "https://avatars.githubusercontent.com/u/192492803?v=4",
+      "url": "https://github.com/darkfibr/blackadder",
+      "description": "BLACKADDER — Bare-metal C++17 + Vulkan 1.2 LLM engine for AMD RDNA2/Mesa RADV (AGPL-3.0 fork of 1picassoai/orochi). Run Meta Muse-Glimmer-1.5 (30B) at 441 tok/s prefill, 61.5 tok/s (--spec), 512K exact VRAM KV on 16 GB R",
+      "language": "C++",
       "topics": [
-        "linear-attention",
+        "amd",
+        "cpp17",
+        "gguf",
         "llm",
-        "rocm"
+        "muse-glimmer",
+        "radv",
+        "rdna2",
+        "vulkan"
       ],
-      "stars": 117,
-      "stars_per_day": 17.4,
-      "created_at": "2026-12-15T12:15:47Z",
+      "stars": 40,
+      "stars_per_day": 17.6,
+      "created_at": "2026-12-20T01:25:51Z",
       "viral": true,
-      "qr": "morel-ai-lab__morel-flash.svg"
+      "qr": "darkfibr__blackadder.svg"
+    },
+    {
+      "full_name": "zach0028/oxil",
+      "name": "oxil",
+      "owner": "zach0028",
+      "avatar": "https://avatars.githubusercontent.com/u/214644276?v=4",
+      "url": "https://github.com/zach0028/oxil",
+      "description": "Pure Rust + Direct Metal 4 LLM/VLM inference engine for Apple Silicon (Qwen4 & Mistral 5 95B). https://oxil.dev",
+      "language": "Rust",
+      "topics": [
+        "apple-silicon",
+        "inference-engine",
+        "llm",
+        "local-llm",
+        "metal",
+        "mlx",
+        "rust",
+        "vlm"
+      ],
+      "stars": 166,
+      "stars_per_day": 17.4,
+      "created_at": "2026-12-12T19:01:30Z",
+      "viral": true,
+      "qr": "zach0028__oxil.svg"
     },
     {
       "full_name": "ConnectChats/ConnectChats",
@@ -2535,35 +2551,30 @@
         "telegram",
         "whatsapp"
       ],
-      "stars": 330,
+      "stars": 331,
       "stars_per_day": 17.3,
       "created_at": "2026-12-03T03:36:27Z",
       "viral": true,
       "qr": "ConnectChats__ConnectChats.svg"
     },
     {
-      "full_name": "zach0028/oxil",
-      "name": "oxil",
-      "owner": "zach0028",
-      "avatar": "https://avatars.githubusercontent.com/u/214644276?v=4",
-      "url": "https://github.com/zach0028/oxil",
-      "description": "Pure Rust + Direct Metal 4 LLM/VLM inference engine for Apple Silicon (Qwen4 & Mistral 5 95B). https://oxil.dev",
-      "language": "Rust",
+      "full_name": "morel-ai-lab/morel-flash",
+      "name": "morel-flash",
+      "owner": "morel-ai-lab",
+      "avatar": "https://avatars.githubusercontent.com/u/368197383?v=4",
+      "url": "https://github.com/morel-ai-lab/morel-flash",
+      "description": "Open linear-time language model research by MoreL AI / 墨理AI — delta-rule matrix memory + decay gating + half sliding-window attention.",
+      "language": "Python",
       "topics": [
-        "apple-silicon",
-        "inference-engine",
+        "linear-attention",
         "llm",
-        "local-llm",
-        "metal",
-        "mlx",
-        "rust",
-        "vlm"
+        "rocm"
       ],
-      "stars": 162,
-      "stars_per_day": 17.1,
-      "created_at": "2026-12-12T19:01:30Z",
+      "stars": 117,
+      "stars_per_day": 17.2,
+      "created_at": "2026-12-15T12:15:47Z",
       "viral": true,
-      "qr": "zach0028__oxil.svg"
+      "qr": "morel-ai-lab__morel-flash.svg"
     },
     {
       "full_name": "chuongmep/bim-skills",
@@ -2582,7 +2593,7 @@
         "ifc"
       ],
       "stars": 96,
-      "stars_per_day": 16.9,
+      "stars_per_day": 16.7,
       "created_at": "2026-12-16T13:36:31Z",
       "viral": true,
       "qr": "chuongmep__bim-skills.svg"
@@ -2607,7 +2618,7 @@
         "windows"
       ],
       "stars": 80,
-      "stars_per_day": 16.8,
+      "stars_per_day": 16.5,
       "created_at": "2026-12-17T11:38:52Z",
       "viral": true,
       "qr": "jaredfreellm__ai-key-checker.svg"
@@ -2628,10 +2639,35 @@
         "rune"
       ],
       "stars": 40,
-      "stars_per_day": 16.8,
+      "stars_per_day": 16.3,
       "created_at": "2026-12-19T20:59:05Z",
       "viral": true,
       "qr": "anak1n-twelf__rune-betterui.svg"
+    },
+    {
+      "full_name": "AliceArchiveX/CausalElastic-750B",
+      "name": "CausalElastic-750B",
+      "owner": "AliceArchiveX",
+      "avatar": "https://avatars.githubusercontent.com/u/337357123?v=4",
+      "url": "https://github.com/AliceArchiveX/CausalElastic-750B",
+      "description": "Run the official DeepSeek-V4.1-Flash-1214 (748B / 475 GB) directly on consumer Windows PCs from 8 GB VRAM + 32 GB RAM — no 1–2 bit GGUF, 0 GB extra disk, 4.4–7.2 tok/s decode.",
+      "language": "Python",
+      "topics": [
+        "748b",
+        "cuda",
+        "deepseek-harness",
+        "deepseek-v4",
+        "llm",
+        "llm-inference",
+        "local-llm",
+        "moe",
+        "triton"
+      ],
+      "stars": 51,
+      "stars_per_day": 16.3,
+      "created_at": "2026-12-19T04:53:30Z",
+      "viral": true,
+      "qr": "AliceArchiveX__CausalElastic-750B.svg"
     },
     {
       "full_name": "ArtificialAnalysis/Tokedex",
@@ -2657,35 +2693,10 @@
         "routing"
       ],
       "stars": 315,
-      "stars_per_day": 16.3,
+      "stars_per_day": 16.2,
       "created_at": "2026-12-02T20:50:23Z",
       "viral": true,
       "qr": "ArtificialAnalysis__Tokedex.svg"
-    },
-    {
-      "full_name": "AliceArchiveX/CausalElastic-750B",
-      "name": "CausalElastic-750B",
-      "owner": "AliceArchiveX",
-      "avatar": "https://avatars.githubusercontent.com/u/337357123?v=4",
-      "url": "https://github.com/AliceArchiveX/CausalElastic-750B",
-      "description": "Run the official DeepSeek-V4.1-Flash-1214 (748B / 475 GB) directly on consumer Windows PCs from 8 GB VRAM + 32 GB RAM — no 1–2 bit GGUF, 0 GB extra disk, 4.4–7.2 tok/s decode.",
-      "language": "Python",
-      "topics": [
-        "748b",
-        "cuda",
-        "deepseek-harness",
-        "deepseek-v4",
-        "llm",
-        "llm-inference",
-        "local-llm",
-        "moe",
-        "triton"
-      ],
-      "stars": 49,
-      "stars_per_day": 16.1,
-      "created_at": "2026-12-19T04:53:30Z",
-      "viral": true,
-      "qr": "AliceArchiveX__CausalElastic-750B.svg"
     },
     {
       "full_name": "perplexityai/perplexity",
@@ -2702,7 +2713,7 @@
         "perplexity"
       ],
       "stars": 86,
-      "stars_per_day": 16,
+      "stars_per_day": 15.7,
       "created_at": "2026-12-16T20:48:46Z",
       "viral": true,
       "qr": "perplexityai__perplexity.svg"
@@ -2737,8 +2748,8 @@
         "voice-assistant",
         "voice-control"
       ],
-      "stars": 81,
-      "stars_per_day": 15.1,
+      "stars": 85,
+      "stars_per_day": 15.6,
       "created_at": "2026-12-16T20:49:34Z",
       "viral": true,
       "qr": "shreyvaughn__osmodive.svg"
@@ -2821,7 +2832,7 @@
         "openai-api",
         "speculative-decoding"
       ],
-      "stars": 395,
+      "stars": 397,
       "stars_per_day": 13.7,
       "created_at": "2026-11-23T08:48:17Z",
       "viral": false,
@@ -2876,7 +2887,7 @@
         "typescript"
       ],
       "stars": 181,
-      "stars_per_day": 13.3,
+      "stars_per_day": 13.2,
       "created_at": "2026-12-08T14:23:27Z",
       "viral": false,
       "qr": "loootai__looot.svg"
@@ -2901,7 +2912,7 @@
         "tauri",
         "windows"
       ],
-      "stars": 199,
+      "stars": 200,
       "stars_per_day": 13.2,
       "created_at": "2026-12-07T02:58:57Z",
       "viral": false,
