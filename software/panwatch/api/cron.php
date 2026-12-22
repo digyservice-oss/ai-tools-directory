@@ -81,7 +81,7 @@ $out = ['generated' => date('c'), 'today' => $sum(1), 'last7' => $sum(7), 'last3
   'totals' => ['sales' => count($sales), 'by_plan' => $byPlan, 'revenue_30d' => $rev30, 'active_licenses' => $active, 'renewals_due_30d' => $due30,
     'reminder_list' => count(array_filter($leads, fn($r) => empty($r['stop']))), 'whatsapp_contacts' => count($wa)],
   'open_handoffs' => $hand,
-  'setup' => ['cashfree' => !empty(pw_cfg('cashfree.json')['client_id']), 'mail' => !empty(pw_cfg('mail.json')['from']), 'whatsapp' => !empty(pw_cfg('whatsapp.json')['token'])]];
+  'setup' => ['cashfree_file' => pw_cfg_diag('cashfree.json', ['client_id', 'client_secret']), 'cashfree' => pw_cf_keycheck(true), 'mail' => !empty(pw_cfg('mail.json')['from']), 'whatsapp' => !empty(pw_cfg('whatsapp.json')['token'])]];
 file_put_contents(pw_priv() . '/summary.json', json_encode($out, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES));
 $log[] = 'summary written';
 echo date('c') . ' ' . $mode . ': ' . implode('; ', $log) . "\n";
