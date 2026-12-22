@@ -40,7 +40,10 @@ function pw_origin(): void {
 function pw_json_in(int $max = 4096): array { $j = json_decode((string)file_get_contents('php://input', false, null, 0, $max), true); if (!is_array($j)) pw_out(400, ['ok' => false, 'reason' => 'bad_request']); return $j; }
 
 // Small JSON stores with a file lock.
-function pw_read(string $name, $def = []) { $f = pw_priv() . '/' . $name; if (!is_readable($f)) return $def; $j = json_decode((string)file_get_contents($f), true); return is_array($j) ? $j : $def; }
+function pw_read(string $name, $def = []) { $f = pw_priv() . '/' . $name; if (!is_readable($f)) return $def; $raw = (string)file_get_contents($f);
+  // Files typed in a phone or web editor can start with an invisible BOM or carry no-break spaces; JSON can't read either.
+  if (substr($raw, 0, 3) === "\xEF\xBB\xBF") $raw = substr($raw, 3); $raw = str_replace(["\xC2\xA0", "\xE2\x80\x8B"], [' ', ''], $raw);
+  $j = json_decode($raw, true); return is_array($j) ? $j : $def; }
 function pw_update(string $name, callable $fn) {
   $priv = pw_priv(); if ($priv === '') return null;
   $fh = @fopen($priv . '/' . $name, 'c+'); if (!$fh) return null;
@@ -122,6 +125,26 @@ function pw_cf(string $method, string $path, ?array $body = null): array {
   $j = json_decode((string)$res, true); $j = is_array($j) ? $j : []; $j['_code'] = $code; return $j;
 }
 function pw_cf_mode(): string { $c = pw_cfg('cashfree.json'); return (($c['mode'] ?? 'production') === 'sandbox') ? 'sandbox' : 'production'; }
+// Says what is wrong with a config file, without showing any value: ok, missing, unreadable, bom, bad_json, fields, disabled.
+function pw_cfg_diag(string $name, array $need): string {
+  $f = pw_priv() . '/' . $name; if (!file_exists($f)) return 'missing'; if (!is_readable($f)) return 'unreadable';
+  $raw = (string)file_get_contents($f); $bom = substr($raw, 0, 3) === "\xEF\xBB\xBF";
+  $j = pw_read($name, null); if (!is_array($j)) return 'bad_json';
+  foreach ($need as $k) if (!isset($j[$k]) || !is_string($j[$k]) || trim($j[$k]) === '' || trim($j[$k]) !== $j[$k]) return 'fields';
+  return (($j['enabled'] ?? true) === false) ? 'disabled' : ($bom ? 'ok_bom' : 'ok');
+}
+// Checks that the Cashfree keys are accepted, without making an order or a payment: asks for an order id that
+// can't exist. 404 = keys work, 401/403 = keys refused. Only the result is kept (cf-check.json), never the keys.
+function pw_cf_keycheck(bool $force = false): string {
+  $c = pw_cfg('cashfree.json'); if (empty($c['client_id']) || empty($c['client_secret'])) return 'missing';
+  $sig = substr(hash('sha256', $c['client_id'] . '|' . ($c['mode'] ?? '')), 0, 12);
+  $old = pw_read('cf-check.json', []);
+  if (!$force && ($old['sig'] ?? '') === $sig && time() - (int)($old['at'] ?? 0) < 21600) return (string)($old['res'] ?? 'unknown');
+  $r = pw_cf('GET', '/orders/pw-00000000-0000000000'); $code = (int)($r['_code'] ?? 0);
+  $res = $code === 404 ? 'ok' : (($code === 401 || $code === 403) ? 'bad' : 'unknown');
+  pw_update('cf-check.json', function (array &$d) use ($sig, $res, $code) { $d = ['sig' => $sig, 'at' => time(), 'res' => $res, 'http' => $code, 'checked' => date('c')]; });
+  return $res;
+}
 function pw_order_id_ok(string $id): bool { return (bool)preg_match('/^pw-\d{8}-[a-f0-9]{10}$/', $id); }
 
 // Make (once) the license for a paid order. Returns the sale record, or null if the order isn't paid.

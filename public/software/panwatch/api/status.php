@@ -4,6 +4,8 @@ require __DIR__ . '/_lib.php';
 pw_origin();
 pw_server_key();
 $cf = pw_cfg('cashfree.json'); $mail = pw_cfg('mail.json'); $wa = pw_cfg('whatsapp.json');
-pw_out(200, ['ok' => true, 'pay' => !empty($cf['client_id']) && !empty($cf['client_secret']), 'mode' => pw_cf_mode(),
+$cfgDiag = pw_cfg_diag('cashfree.json', ['client_id', 'client_secret']);
+$keys = in_array($cfgDiag, ['ok', 'ok_bom'], true) ? pw_cf_keycheck() : 'missing';
+pw_out(200, ['ok' => true, 'pay' => $keys === 'ok' || $keys === 'unknown', 'keys' => $keys, 'cfg' => $cfgDiag, 'mode' => pw_cf_mode(),
   'remind' => !empty($mail['from']) || (!empty($wa['token']) && !empty($wa['templates']['trial_d3'])), 'wa' => !empty($wa['token']),
   'prices' => ['yearly' => PW_PLANS['yearly']['amount'], 'family' => PW_PLANS['family']['amount']]]);
