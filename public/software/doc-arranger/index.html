@@ -1,0 +1,69 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Doc Arranger</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+  <style>
+    body { font-family: Arial; max-width: 800px; margin: 40px auto; padding: 20px; }
+    h1 { color: #1e3a8a; }
+    .box { border: 2px dashed #1e3a8a; padding: 30px; text-align: center; border-radius: 10px; }
+    button { background: #1e3a8a; color: white; padding: 12px 24px; border: none; border-radius: 6px; font-size: 16px; cursor: pointer; margin: 4px; }
+    .status { margin-top: 20px; }
+    .file-item { padding: 6px; border-bottom: 1px solid #eee; }
+  </style>
+</head>
+<body>
+  <h1>Document Arranger</h1>
+  <p>Select multiple documents. They will be categorized into folders and zipped for download.</p>
+  <div class="box">
+    <input type="file" id="files" multiple>
+    <br><br>
+    <button onclick="process()">Upload & Arrange</button>
+  </div>
+  <div class="status" id="status"></div>
+
+<script>
+const CATEGORIES = ["banking","financial","property","kyc","loan","other"];
+
+async function categorize(filename, textPreview) {
+  try {
+    const r = await fetch("http://189.72.188.18:5011/categorize", {
+      method: "POST",
+      headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({filename: filename, preview: textPreview})
+    });
+    const j = await r.json();
+    return j.category || "other";
+  } catch(e) { return "other"; }
+}
+
+async function process() {
+  const files = document.getElementById("files").files;
+  if (!files.length) { alert("No files selected"); return; }
+  const zip = new JSZip();
+  const status = document.getElementById("status");
+  status.innerHTML = "";
+  for (const f of files) {
+    const ext = f.name.split(".").pop().toLowerCase();
+    if (["mp4","mov","avi","mkv"].includes(ext)) {
+      status.innerHTML += `<div class="file-item">SKIPPED VIDEO: ${f.name}</div>`;
+      continue;
+    }
+    status.innerHTML += `<div class="file-item">Processing: ${f.name}...</div>`;
+    const cat = await categorize(f.name, "");
+    const folder = zip.folder(cat);
+    folder.file(f.name, f);
+    status.innerHTML = status.innerHTML.replace(`Processing: ${f.name}...`, `${cat}/ ← ${f.name}`);
+  }
+  status.innerHTML += "<p>Creating ZIP...</p>";
+  const blob = await zip.generateAsync({ type:"blob" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "arranged_docs.zip";
+  a.click();
+  status.innerHTML += "<p><b>ZIP downloaded!</b></p>";
+}
+</script>
+</body>
+</html>
