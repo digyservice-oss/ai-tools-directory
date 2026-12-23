@@ -459,6 +459,12 @@ https://tools.zapplink.in/tool/mcp-superassistant-g/
 https://tools.zapplink.in/tool/apksim/
 https://tools.zapplink.in/tool/blender-plugin/
 https://tools.zapplink.in/tool/imagination-studio-by-keys-wasserman/
+https://tools.zapplink.in/tool/kelvin/
+https://tools.zapplink.in/tool/agy-lab/
+https://tools.zapplink.in/tool/movieroll/
+https://tools.zapplink.in/tool/openamika/
+https://tools.zapplink.in/tool/ollaya/
+https://tools.zapplink.in/tool/crucible/
 https://tools.zapplink.in/agents/
 https://tools.zapplink.in/agents/research/
 https://tools.zapplink.in/agents/leads-sales/
