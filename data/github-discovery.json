@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T07:57:51.578Z",
+  "updated": "2026-12-23T01:52:16.943Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -860,19 +860,59 @@
       "status": "added",
       "slug": "opendirector",
       "at": "2026-12-22"
+    },
+    "xuliang2024/lowb": {
+      "status": "skipped",
+      "reason": "no clear English description",
+      "at": "2026-12-23"
+    },
+    "luoyangdekai/chatgpt-plus-pro-recharge-china": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-23"
+    },
+    "jamesdimachkie/make-the-film": {
+      "status": "added",
+      "slug": "make-the-film",
+      "at": "2026-12-23"
+    },
+    "lumtekvn/lumreels": {
+      "status": "added",
+      "slug": "lumreels",
+      "at": "2026-12-23"
+    },
+    "andrewngcanton-gif/mcp-superassistant-g": {
+      "status": "added",
+      "slug": "mcp-superassistant-g",
+      "at": "2026-12-23"
+    },
+    "aglose/apksim": {
+      "status": "added",
+      "slug": "apksim",
+      "at": "2026-12-23"
+    },
+    "scenario-labs/blender-plugin": {
+      "status": "added",
+      "slug": "blender-plugin",
+      "at": "2026-12-23"
+    },
+    "keys-wasserman/imagination-studio-by-keys-wasserman": {
+      "status": "added",
+      "slug": "imagination-studio-by-keys-wasserman",
+      "at": "2026-12-23"
     }
   },
   "lastRun": {
-    "at": "2026-12-22T07:57:51.578Z",
-    "searched": 481,
-    "candidates": 23,
+    "at": "2026-12-23T01:52:16.943Z",
+    "searched": 485,
+    "candidates": 24,
     "added": [
-      "MacOverseas (yushu-ing/MacOverseas, other)",
-      "PiBot (pibotspace/PiBot, coding)",
-      "VoiceBag (Renakoni/VoiceBag, voice-music)",
-      "Inferssd (wici-ai/inferssd, other)",
-      "StashDock (StashDock/StashDock, coding)",
-      "OpenDirector (ThinkFlowLab/OpenDirector, video)"
+      "Make The Film (JamesDimachkie/make-the-film, video)",
+      "Lumreels (lumtekvn/lumreels, coding)",
+      "MCP-SuperAssistant-G (andrewngcanton-gif/MCP-SuperAssistant-G, coding)",
+      "Apksim (aglose/apksim, coding)",
+      "Blender Plugin (scenario-labs/blender-plugin, coding)",
+      "Imagination-Studio-by-keys-Wasserman (Keys-Wasserman/Imagination-Studio-by-keys-Wasserman, voice-music)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
