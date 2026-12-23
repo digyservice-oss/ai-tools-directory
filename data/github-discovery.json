@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T01:52:16.943Z",
+  "updated": "2026-12-23T07:51:53.585Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -900,19 +900,54 @@
       "status": "added",
       "slug": "imagination-studio-by-keys-wasserman",
       "at": "2026-12-23"
+    },
+    "chu0119/pojun": {
+      "status": "skipped",
+      "reason": "no clear English description",
+      "at": "2026-12-23"
+    },
+    "hridaya423/kelvin": {
+      "status": "added",
+      "slug": "kelvin",
+      "at": "2026-12-23"
+    },
+    "fanch-hui/agy-lab": {
+      "status": "added",
+      "slug": "agy-lab",
+      "at": "2026-12-23"
+    },
+    "tencent-hunyuan/movieroll": {
+      "status": "added",
+      "slug": "movieroll",
+      "at": "2026-12-23"
+    },
+    "zeekk0/openamika": {
+      "status": "added",
+      "slug": "openamika",
+      "at": "2026-12-23"
+    },
+    "ollaya-dev/ollaya": {
+      "status": "added",
+      "slug": "ollaya",
+      "at": "2026-12-23"
+    },
+    "codepawl/crucible": {
+      "status": "added",
+      "slug": "crucible",
+      "at": "2026-12-23"
     }
   },
   "lastRun": {
-    "at": "2026-12-23T01:52:16.943Z",
-    "searched": 485,
+    "at": "2026-12-23T07:51:53.585Z",
+    "searched": 488,
     "candidates": 24,
     "added": [
-      "Make The Film (JamesDimachkie/make-the-film, video)",
-      "Lumreels (lumtekvn/lumreels, coding)",
-      "MCP-SuperAssistant-G (andrewngcanton-gif/MCP-SuperAssistant-G, coding)",
-      "Apksim (aglose/apksim, coding)",
-      "Blender Plugin (scenario-labs/blender-plugin, coding)",
-      "Imagination-Studio-by-keys-Wasserman (Keys-Wasserman/Imagination-Studio-by-keys-Wasserman, voice-music)"
+      "Kelvin (hridaya423/kelvin, coding)",
+      "Agy Lab (Fanch-hui/agy-lab, other)",
+      "MovieRoll (Tencent-Hunyuan/MovieRoll, video)",
+      "OpenAmika (zeekk0/OpenAmika, voice-music)",
+      "Ollaya (ollaya-dev/ollaya, coding)",
+      "Crucible (codepawl/crucible, coding)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
