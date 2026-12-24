@@ -465,6 +465,12 @@ https://tools.zapplink.in/tool/movieroll/
 https://tools.zapplink.in/tool/openamika/
 https://tools.zapplink.in/tool/ollaya/
 https://tools.zapplink.in/tool/crucible/
+https://tools.zapplink.in/tool/skyphone/
+https://tools.zapplink.in/tool/droidpod/
+https://tools.zapplink.in/tool/insomnia/
+https://tools.zapplink.in/tool/usb-rea/
+https://tools.zapplink.in/tool/tarobird/
+https://tools.zapplink.in/tool/rustingstrata/
 https://tools.zapplink.in/agents/
 https://tools.zapplink.in/agents/research/
 https://tools.zapplink.in/agents/leads-sales/
