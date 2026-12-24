@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T01:51:57.423Z",
+  "updated": "2026-12-24T07:53:39.317Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -985,19 +985,74 @@
       "status": "added",
       "slug": "rustingstrata",
       "at": "2026-12-24"
+    },
+    "jgrfw/comfyui-aicg3d": {
+      "status": "skipped",
+      "reason": "no clear English description",
+      "at": "2026-12-24"
+    },
+    "langchain-ai/design-agent": {
+      "status": "skipped",
+      "reason": "template repo",
+      "at": "2026-12-24"
+    },
+    "crispens/fanqiecli": {
+      "status": "skipped",
+      "reason": "no clear English description",
+      "at": "2026-12-24"
+    },
+    "donglai-wang/scholar-board": {
+      "status": "skipped",
+      "reason": "too few forks for its stars",
+      "at": "2026-12-24"
+    },
+    "brainintelli/biosignal-guided-llm-reinforcement-learning": {
+      "status": "skipped",
+      "reason": "owner account too new",
+      "at": "2026-12-24"
+    },
+    "huizhi-ai/ai-iam": {
+      "status": "added",
+      "slug": "ai-iam",
+      "at": "2026-12-24"
+    },
+    "danielou1208/stardive": {
+      "status": "added",
+      "slug": "stardive",
+      "at": "2026-12-24"
+    },
+    "arwidcool/betterspice": {
+      "status": "added",
+      "slug": "betterspice",
+      "at": "2026-12-24"
+    },
+    "agentvivekkumar/dontbemichael": {
+      "status": "added",
+      "slug": "dontbemichael",
+      "at": "2026-12-24"
+    },
+    "open-net-worth-ai/open-net-worth": {
+      "status": "added",
+      "slug": "open-net-worth",
+      "at": "2026-12-24"
+    },
+    "nace-ai/kapitsa": {
+      "status": "added",
+      "slug": "kapitsa",
+      "at": "2026-12-24"
     }
   },
   "lastRun": {
-    "at": "2026-12-24T01:51:57.423Z",
-    "searched": 486,
-    "candidates": 24,
+    "at": "2026-12-24T07:53:39.317Z",
+    "searched": 487,
+    "candidates": 23,
     "added": [
-      "Skyphone (qybaihe/skyphone, coding)",
-      "Droidpod (HyunSeob/droidpod, ai-assistants-agents)",
-      "Insomnia (krishhgg/Insomnia, ai-assistants-agents)",
-      "Usb Rea (emirmrkaljevic/usb-rea, coding)",
-      "Tarobird (cloveric/tarobird, ai-assistants-agents)",
-      "RustingStrata (RustingStudio/RustingStrata, other)"
+      "AI-IAM (huizhi-ai/AI-IAM, ai-assistants-agents)",
+      "Stardive (DanielOu1208/stardive, ai-assistants-agents)",
+      "BetterSPICE (arwidcool/BetterSPICE, coding)",
+      "Dontbemichael (agentvivekkumar/dontbemichael, ai-assistants-agents)",
+      "Open Net Worth (open-net-worth-ai/open-net-worth, ai-assistants-agents)",
+      "Kapitsa (nace-ai/kapitsa, other)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
