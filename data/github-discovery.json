@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T07:51:53.585Z",
+  "updated": "2026-12-24T01:51:57.423Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -935,19 +935,69 @@
       "status": "added",
       "slug": "crucible",
       "at": "2026-12-23"
+    },
+    "100yenadmin/hermes-plan-mode": {
+      "status": "skipped",
+      "reason": "too few forks for its stars",
+      "at": "2026-12-24"
+    },
+    "wzc520pyfm/open-intelligent-ui": {
+      "status": "skipped",
+      "reason": "too few forks for its stars",
+      "at": "2026-12-24"
+    },
+    "saos-3624/dsh-see-now": {
+      "status": "skipped",
+      "reason": "no clear English description",
+      "at": "2026-12-24"
+    },
+    "bohr109/cs329z-learning-notes": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-24"
+    },
+    "qybaihe/skyphone": {
+      "status": "added",
+      "slug": "skyphone",
+      "at": "2026-12-24"
+    },
+    "hyunseob/droidpod": {
+      "status": "added",
+      "slug": "droidpod",
+      "at": "2026-12-24"
+    },
+    "krishhgg/insomnia": {
+      "status": "added",
+      "slug": "insomnia",
+      "at": "2026-12-24"
+    },
+    "emirmrkaljevic/usb-rea": {
+      "status": "added",
+      "slug": "usb-rea",
+      "at": "2026-12-24"
+    },
+    "cloveric/tarobird": {
+      "status": "added",
+      "slug": "tarobird",
+      "at": "2026-12-24"
+    },
+    "rustingstudio/rustingstrata": {
+      "status": "added",
+      "slug": "rustingstrata",
+      "at": "2026-12-24"
     }
   },
   "lastRun": {
-    "at": "2026-12-23T07:51:53.585Z",
-    "searched": 488,
+    "at": "2026-12-24T01:51:57.423Z",
+    "searched": 486,
     "candidates": 24,
     "added": [
-      "Kelvin (hridaya423/kelvin, coding)",
-      "Agy Lab (Fanch-hui/agy-lab, other)",
-      "MovieRoll (Tencent-Hunyuan/MovieRoll, video)",
-      "OpenAmika (zeekk0/OpenAmika, voice-music)",
-      "Ollaya (ollaya-dev/ollaya, coding)",
-      "Crucible (codepawl/crucible, coding)"
+      "Skyphone (qybaihe/skyphone, coding)",
+      "Droidpod (HyunSeob/droidpod, ai-assistants-agents)",
+      "Insomnia (krishhgg/Insomnia, ai-assistants-agents)",
+      "Usb Rea (emirmrkaljevic/usb-rea, coding)",
+      "Tarobird (cloveric/tarobird, ai-assistants-agents)",
+      "RustingStrata (RustingStudio/RustingStrata, other)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
