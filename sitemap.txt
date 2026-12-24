@@ -471,6 +471,12 @@ https://tools.zapplink.in/tool/insomnia/
 https://tools.zapplink.in/tool/usb-rea/
 https://tools.zapplink.in/tool/tarobird/
 https://tools.zapplink.in/tool/rustingstrata/
+https://tools.zapplink.in/tool/ai-iam/
+https://tools.zapplink.in/tool/stardive/
+https://tools.zapplink.in/tool/betterspice/
+https://tools.zapplink.in/tool/dontbemichael/
+https://tools.zapplink.in/tool/open-net-worth/
+https://tools.zapplink.in/tool/kapitsa/
 https://tools.zapplink.in/agents/
 https://tools.zapplink.in/agents/research/
 https://tools.zapplink.in/agents/leads-sales/
