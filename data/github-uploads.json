@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T18:48:15.186Z",
+  "updated": "2026-12-24T23:29:14.661Z",
   "watch": [
     "digyservice-oss"
   ],
@@ -32,14 +32,14 @@
         "web-utilities"
       ],
       "created_at": "2026-12-07T01:10:01Z",
-      "pushed_at": "2026-12-24T11:32:29Z",
+      "pushed_at": "2026-12-24T18:48:23Z",
       "release": null,
       "first_seen": "2026-12-12T22:34:54.444Z",
       "qr_png": "ai-tools-directory.png",
       "qr_svg": "ai-tools-directory.svg",
       "card": "ai-tools-directory.png",
       "is_new": true,
-      "sig": "75af1e3f0b30"
+      "sig": "7075f5e6b492"
     },
     {
       "full_name": "digyservice-oss/Dhun",
