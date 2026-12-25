@@ -483,6 +483,12 @@ https://tools.zapplink.in/tool/video-to-markdown/
 https://tools.zapplink.in/tool/kettu/
 https://tools.zapplink.in/tool/registerhub/
 https://tools.zapplink.in/tool/aiconnect/
+https://tools.zapplink.in/tool/open-skydive/
+https://tools.zapplink.in/tool/open-higgsfield/
+https://tools.zapplink.in/tool/pomerado/
+https://tools.zapplink.in/tool/remote-control/
+https://tools.zapplink.in/tool/mobiinfer-android/
+https://tools.zapplink.in/tool/boardui/
 https://tools.zapplink.in/agents/
 https://tools.zapplink.in/agents/research/
 https://tools.zapplink.in/agents/leads-sales/
