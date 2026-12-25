@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T07:53:39.317Z",
+  "updated": "2026-12-25T01:52:13.770Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -1040,19 +1040,64 @@
       "status": "added",
       "slug": "kapitsa",
       "at": "2026-12-24"
+    },
+    "meka-im/google-trends-for-agent": {
+      "status": "skipped",
+      "reason": "too few forks for its stars",
+      "at": "2026-12-25"
+    },
+    "clipy-recorder/claude-watch-video": {
+      "status": "skipped",
+      "reason": "too few forks for its stars",
+      "at": "2026-12-25"
+    },
+    "assafkip/claudemy": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-25"
+    },
+    "sfumato-ai/tela": {
+      "status": "added",
+      "slug": "tela",
+      "at": "2026-12-25"
+    },
+    "sfumato-ai/seppia": {
+      "status": "added",
+      "slug": "seppia",
+      "at": "2026-12-25"
+    },
+    "clipy-recorder/video-to-markdown": {
+      "status": "added",
+      "slug": "video-to-markdown",
+      "at": "2026-12-25"
+    },
+    "kettuai/kettu": {
+      "status": "added",
+      "slug": "kettu",
+      "at": "2026-12-25"
+    },
+    "waw666waw666/registerhub": {
+      "status": "added",
+      "slug": "registerhub",
+      "at": "2026-12-25"
+    },
+    "tensorpass/aiconnect": {
+      "status": "added",
+      "slug": "aiconnect",
+      "at": "2026-12-25"
     }
   },
   "lastRun": {
-    "at": "2026-12-24T07:53:39.317Z",
-    "searched": 487,
-    "candidates": 23,
+    "at": "2026-12-25T01:52:13.770Z",
+    "searched": 499,
+    "candidates": 24,
     "added": [
-      "AI-IAM (huizhi-ai/AI-IAM, ai-assistants-agents)",
-      "Stardive (DanielOu1208/stardive, ai-assistants-agents)",
-      "BetterSPICE (arwidcool/BetterSPICE, coding)",
-      "Dontbemichael (agentvivekkumar/dontbemichael, ai-assistants-agents)",
-      "Open Net Worth (open-net-worth-ai/open-net-worth, ai-assistants-agents)",
-      "Kapitsa (nace-ai/kapitsa, other)"
+      "Tela (sfumato-ai/tela, video)",
+      "Seppia (sfumato-ai/seppia, coding)",
+      "Video To Markdown (clipy-recorder/video-to-markdown, voice-music)",
+      "Kettu (KettuAI/Kettu, coding)",
+      "RegisterHub (waw666waw666/RegisterHub, business)",
+      "Aiconnect (tensorpass/aiconnect, coding)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
