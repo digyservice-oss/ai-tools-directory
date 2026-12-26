@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T01:51:56.852Z",
+  "updated": "2026-12-26T07:50:48.983Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -1170,19 +1170,74 @@
       "status": "added",
       "slug": "panache",
       "at": "2026-12-26"
+    },
+    "clipy-recorder/codex-screen-recorder": {
+      "status": "skipped",
+      "reason": "too few forks for its stars",
+      "at": "2026-12-26"
+    },
+    "corpdock-ai/corpdock": {
+      "status": "skipped",
+      "reason": "no clear English description",
+      "at": "2026-12-26"
+    },
+    "zhaoyang51/vpn-tizi-fanqiang": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-26"
+    },
+    "indras-mirror/xolotl": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-26"
+    },
+    "0xcoach/taosheng": {
+      "status": "skipped",
+      "reason": "no clear English description",
+      "at": "2026-12-26"
+    },
+    "eschatialabs/localdive": {
+      "status": "added",
+      "slug": "localdive",
+      "at": "2026-12-26"
+    },
+    "erictechpro/jarvis": {
+      "status": "added",
+      "slug": "jarvis",
+      "at": "2026-12-26"
+    },
+    "masonmosen/muse-video-prompt-skill": {
+      "status": "added",
+      "slug": "muse-video-prompt-skill",
+      "at": "2026-12-26"
+    },
+    "acane0320/tomoru": {
+      "status": "added",
+      "slug": "tomoru",
+      "at": "2026-12-26"
+    },
+    "tannermidd/pi-pocket": {
+      "status": "added",
+      "slug": "pi-pocket",
+      "at": "2026-12-26"
+    },
+    "kenkaiii/roamies": {
+      "status": "added",
+      "slug": "roamies",
+      "at": "2026-12-26"
     }
   },
   "lastRun": {
-    "at": "2026-12-26T01:51:56.852Z",
+    "at": "2026-12-26T07:50:48.983Z",
     "searched": 499,
     "candidates": 24,
     "added": [
-      "Wearact (TaobaoTmall-AlgorithmProducts/wearact, video)",
-      "Respan Gateway (respanai/respan-gateway, coding)",
-      "Pi-Bolt (opensec-git/Pi-Bolt, coding)",
-      "Dsh Mobile Plugin (WNLUO/dsh-mobile-plugin, ai-assistants-agents)",
-      "Awwwards-mcp (INSANE0777/Awwwards-mcp, coding)",
-      "Panache (SXP-Simon/Panache, coding)"
+      "Localdive (EschatiaLabs/localdive, coding)",
+      "Jarvis (EricTechPro/jarvis, ai-assistants-agents)",
+      "Muse Video Prompt Skill (masonmosen/muse-video-prompt-skill, video)",
+      "Tomoru (ACAne0320/Tomoru, voice-music)",
+      "Pi Pocket (TannerMidd/pi-pocket, ai-assistants-agents)",
+      "Roamies (KenKaiii/Roamies, ai-assistants-agents)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
