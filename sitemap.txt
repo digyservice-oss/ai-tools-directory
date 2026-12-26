@@ -489,6 +489,12 @@ https://tools.zapplink.in/tool/pomerado/
 https://tools.zapplink.in/tool/remote-control/
 https://tools.zapplink.in/tool/mobiinfer-android/
 https://tools.zapplink.in/tool/boardui/
+https://tools.zapplink.in/tool/wearact/
+https://tools.zapplink.in/tool/respan-gateway/
+https://tools.zapplink.in/tool/pi-bolt/
+https://tools.zapplink.in/tool/dsh-mobile-plugin/
+https://tools.zapplink.in/tool/awwwards-mcp/
+https://tools.zapplink.in/tool/panache/
 https://tools.zapplink.in/agents/
 https://tools.zapplink.in/agents/research/
 https://tools.zapplink.in/agents/leads-sales/
