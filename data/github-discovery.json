@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T08:06:59.225Z",
+  "updated": "2026-12-26T01:51:56.852Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -1135,19 +1135,54 @@
       "status": "added",
       "slug": "boardui",
       "at": "2026-12-25"
+    },
+    "starixs/stardive": {
+      "status": "skipped",
+      "reason": "no clear English description",
+      "at": "2026-12-26"
+    },
+    "taobaotmall-algorithmproducts/wearact": {
+      "status": "added",
+      "slug": "wearact",
+      "at": "2026-12-26"
+    },
+    "respanai/respan-gateway": {
+      "status": "added",
+      "slug": "respan-gateway",
+      "at": "2026-12-26"
+    },
+    "opensec-git/pi-bolt": {
+      "status": "added",
+      "slug": "pi-bolt",
+      "at": "2026-12-26"
+    },
+    "wnluo/dsh-mobile-plugin": {
+      "status": "added",
+      "slug": "dsh-mobile-plugin",
+      "at": "2026-12-26"
+    },
+    "insane0777/awwwards-mcp": {
+      "status": "added",
+      "slug": "awwwards-mcp",
+      "at": "2026-12-26"
+    },
+    "sxp-simon/panache": {
+      "status": "added",
+      "slug": "panache",
+      "at": "2026-12-26"
     }
   },
   "lastRun": {
-    "at": "2026-12-25T08:06:59.225Z",
-    "searched": 500,
+    "at": "2026-12-26T01:51:56.852Z",
+    "searched": 499,
     "candidates": 24,
     "added": [
-      "Open Skydive (Valen-Team/open-skydive, ai-assistants-agents)",
-      "Open-Higgsfield (synvia-corp/Open-Higgsfield, video)",
-      "Pomerado (Pomerado/pomerado, coding)",
-      "Remote Control (Peteroooooooo/remote-control, ai-assistants-agents)",
-      "Mobiinfer-Android (IPADS-SAI/Mobiinfer-Android, other)",
-      "Boardui (BoardUI/boardui, ai-assistants-agents)"
+      "Wearact (TaobaoTmall-AlgorithmProducts/wearact, video)",
+      "Respan Gateway (respanai/respan-gateway, coding)",
+      "Pi-Bolt (opensec-git/Pi-Bolt, coding)",
+      "Dsh Mobile Plugin (WNLUO/dsh-mobile-plugin, ai-assistants-agents)",
+      "Awwwards-mcp (INSANE0777/Awwwards-mcp, coding)",
+      "Panache (SXP-Simon/Panache, coding)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
