@@ -495,6 +495,12 @@ https://tools.zapplink.in/tool/pi-bolt/
 https://tools.zapplink.in/tool/dsh-mobile-plugin/
 https://tools.zapplink.in/tool/awwwards-mcp/
 https://tools.zapplink.in/tool/panache/
+https://tools.zapplink.in/tool/localdive/
+https://tools.zapplink.in/tool/jarvis/
+https://tools.zapplink.in/tool/muse-video-prompt-skill/
+https://tools.zapplink.in/tool/tomoru/
+https://tools.zapplink.in/tool/pi-pocket/
+https://tools.zapplink.in/tool/roamies/
 https://tools.zapplink.in/agents/
 https://tools.zapplink.in/agents/research/
 https://tools.zapplink.in/agents/leads-sales/
