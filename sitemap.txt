@@ -501,6 +501,12 @@ https://tools.zapplink.in/tool/muse-video-prompt-skill/
 https://tools.zapplink.in/tool/tomoru/
 https://tools.zapplink.in/tool/pi-pocket/
 https://tools.zapplink.in/tool/roamies/
+https://tools.zapplink.in/tool/k-graph-saas/
+https://tools.zapplink.in/tool/icode-dive/
+https://tools.zapplink.in/tool/tinyasr/
+https://tools.zapplink.in/tool/genex-desktop/
+https://tools.zapplink.in/tool/kwant/
+https://tools.zapplink.in/tool/deepseekbot/
 https://tools.zapplink.in/agents/
 https://tools.zapplink.in/agents/research/
 https://tools.zapplink.in/agents/leads-sales/
