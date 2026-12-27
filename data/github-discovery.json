@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T01:52:07.229Z",
+  "updated": "2026-12-27T07:47:48.429Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -1255,19 +1255,59 @@
       "status": "added",
       "slug": "deepseekbot",
       "at": "2026-12-27"
+    },
+    "mizorewww/course2md": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-27"
+    },
+    "wiseaser/qwen4-35b-on-8gb-vram-80toks": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-27"
+    },
+    "onlyterp/terppilot": {
+      "status": "added",
+      "slug": "terppilot",
+      "at": "2026-12-27"
+    },
+    "ssesweb/local-mcp": {
+      "status": "added",
+      "slug": "local-mcp",
+      "at": "2026-12-27"
+    },
+    "oneboxcream/dylomo-dit": {
+      "status": "added",
+      "slug": "dylomo-dit",
+      "at": "2026-12-27"
+    },
+    "yushui2022/moltskin-browser": {
+      "status": "added",
+      "slug": "moltskin-browser",
+      "at": "2026-12-27"
+    },
+    "lokicorvus/crosspet": {
+      "status": "added",
+      "slug": "crosspet",
+      "at": "2026-12-27"
+    },
+    "givemotion/givemotion": {
+      "status": "added",
+      "slug": "givemotion",
+      "at": "2026-12-27"
     }
   },
   "lastRun": {
-    "at": "2026-12-27T01:52:07.229Z",
+    "at": "2026-12-27T07:47:48.429Z",
     "searched": 505,
     "candidates": 24,
     "added": [
-      "K Graph Saas (KrisWuli006/k-graph-saas, coding)",
-      "Icode Dive (icodehq/icode-dive, coding)",
-      "Tinyasr (dkaraush/tinyasr, voice-music)",
-      "Genex Desktop (genex-games/genex-desktop, coding)",
-      "Kwant (alexsergivan/kwant, ai-assistants-agents)",
-      "DeepSeekBot (BotHarness/DeepSeekBot, ai-assistants-agents)"
+      "TerpPilot (OnlyTerp/TerpPilot, ai-assistants-agents)",
+      "Local MCP (ssesweb/local-mcp, coding)",
+      "DyLoMo-DiT (OneBoxCream/DyLoMo-DiT, design)",
+      "Moltskin-Browser (yushui2022/Moltskin-Browser, coding)",
+      "Crosspet (lokicorvus/crosspet, coding)",
+      "Givemotion (givemotion/givemotion, video)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
