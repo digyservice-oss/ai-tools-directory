@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T07:50:48.983Z",
+  "updated": "2026-12-27T01:52:07.229Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -1225,19 +1225,49 @@
       "status": "added",
       "slug": "roamies",
       "at": "2026-12-26"
+    },
+    "kriswuli006/k-graph-saas": {
+      "status": "added",
+      "slug": "k-graph-saas",
+      "at": "2026-12-27"
+    },
+    "icodehq/icode-dive": {
+      "status": "added",
+      "slug": "icode-dive",
+      "at": "2026-12-27"
+    },
+    "dkaraush/tinyasr": {
+      "status": "added",
+      "slug": "tinyasr",
+      "at": "2026-12-27"
+    },
+    "genex-games/genex-desktop": {
+      "status": "added",
+      "slug": "genex-desktop",
+      "at": "2026-12-27"
+    },
+    "alexsergivan/kwant": {
+      "status": "added",
+      "slug": "kwant",
+      "at": "2026-12-27"
+    },
+    "botharness/deepseekbot": {
+      "status": "added",
+      "slug": "deepseekbot",
+      "at": "2026-12-27"
     }
   },
   "lastRun": {
-    "at": "2026-12-26T07:50:48.983Z",
-    "searched": 499,
+    "at": "2026-12-27T01:52:07.229Z",
+    "searched": 505,
     "candidates": 24,
     "added": [
-      "Localdive (EschatiaLabs/localdive, coding)",
-      "Jarvis (EricTechPro/jarvis, ai-assistants-agents)",
-      "Muse Video Prompt Skill (masonmosen/muse-video-prompt-skill, video)",
-      "Tomoru (ACAne0320/Tomoru, voice-music)",
-      "Pi Pocket (TannerMidd/pi-pocket, ai-assistants-agents)",
-      "Roamies (KenKaiii/Roamies, ai-assistants-agents)"
+      "K Graph Saas (KrisWuli006/k-graph-saas, coding)",
+      "Icode Dive (icodehq/icode-dive, coding)",
+      "Tinyasr (dkaraush/tinyasr, voice-music)",
+      "Genex Desktop (genex-games/genex-desktop, coding)",
+      "Kwant (alexsergivan/kwant, ai-assistants-agents)",
+      "DeepSeekBot (BotHarness/DeepSeekBot, ai-assistants-agents)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
