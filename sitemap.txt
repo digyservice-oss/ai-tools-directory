@@ -507,6 +507,12 @@ https://tools.zapplink.in/tool/tinyasr/
 https://tools.zapplink.in/tool/genex-desktop/
 https://tools.zapplink.in/tool/kwant/
 https://tools.zapplink.in/tool/deepseekbot/
+https://tools.zapplink.in/tool/terppilot/
+https://tools.zapplink.in/tool/local-mcp/
+https://tools.zapplink.in/tool/dylomo-dit/
+https://tools.zapplink.in/tool/moltskin-browser/
+https://tools.zapplink.in/tool/crosspet/
+https://tools.zapplink.in/tool/givemotion/
 https://tools.zapplink.in/agents/
 https://tools.zapplink.in/agents/research/
 https://tools.zapplink.in/agents/leads-sales/
