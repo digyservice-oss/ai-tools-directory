@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T07:47:48.429Z",
+  "updated": "2026-12-28T01:52:19.146Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -1295,19 +1295,59 @@
       "status": "added",
       "slug": "givemotion",
       "at": "2026-12-27"
+    },
+    "ziyang0116/gpt-plus-daichong": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-28"
+    },
+    "patchsenator/capri-ai-desktop": {
+      "status": "skipped",
+      "reason": "owner account too new",
+      "at": "2026-12-28"
+    },
+    "targetzero1/paperbat": {
+      "status": "added",
+      "slug": "paperbat",
+      "at": "2026-12-28"
+    },
+    "daugf2527/maiyulao-cad": {
+      "status": "added",
+      "slug": "maiyulao-cad",
+      "at": "2026-12-28"
+    },
+    "joker-x-dev/defthand": {
+      "status": "added",
+      "slug": "defthand",
+      "at": "2026-12-28"
+    },
+    "duskbotai/duskbot": {
+      "status": "added",
+      "slug": "duskbot",
+      "at": "2026-12-28"
+    },
+    "eduwxyz/tucano": {
+      "status": "added",
+      "slug": "tucano",
+      "at": "2026-12-28"
+    },
+    "nyosegawa/speech.cpp": {
+      "status": "added",
+      "slug": "speech-cpp",
+      "at": "2026-12-28"
     }
   },
   "lastRun": {
-    "at": "2026-12-27T07:47:48.429Z",
-    "searched": 505,
-    "candidates": 24,
+    "at": "2026-12-28T01:52:19.146Z",
+    "searched": 504,
+    "candidates": 23,
     "added": [
-      "TerpPilot (OnlyTerp/TerpPilot, ai-assistants-agents)",
-      "Local MCP (ssesweb/local-mcp, coding)",
-      "DyLoMo-DiT (OneBoxCream/DyLoMo-DiT, design)",
-      "Moltskin-Browser (yushui2022/Moltskin-Browser, coding)",
-      "Crosspet (lokicorvus/crosspet, coding)",
-      "Givemotion (givemotion/givemotion, video)"
+      "Paperbat (TargetZero1/paperbat, coding)",
+      "Maiyulao Cad (daugf2527/maiyulao-cad, coding)",
+      "DeftHand (Joker-x-dev/DeftHand, ai-assistants-agents)",
+      "Duskbot (DuskBotAI/duskbot, coding)",
+      "Tucano (eduwxyz/tucano, ai-assistants-agents)",
+      "Speech.cpp (nyosegawa/speech.cpp, voice-music)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
