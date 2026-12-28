@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T01:52:19.146Z",
+  "updated": "2026-12-28T08:53:12.147Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -1335,19 +1335,64 @@
       "status": "added",
       "slug": "speech-cpp",
       "at": "2026-12-28"
+    },
+    "vangong1999/fde": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-28"
+    },
+    "liyupi/awesome-vibe-coding-websites": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-28"
+    },
+    "modelscope/ms-cookbook": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-28"
+    },
+    "albert-weasker/niubigeo": {
+      "status": "added",
+      "slug": "niubigeo",
+      "at": "2026-12-28"
+    },
+    "loperdev/wingsuit": {
+      "status": "added",
+      "slug": "wingsuit",
+      "at": "2026-12-28"
+    },
+    "mainplane-ai/mainplane": {
+      "status": "added",
+      "slug": "mainplane",
+      "at": "2026-12-28"
+    },
+    "pi-in-go/pig": {
+      "status": "added",
+      "slug": "pig",
+      "at": "2026-12-28"
+    },
+    "ghorbelhamdi/buddy-android": {
+      "status": "added",
+      "slug": "buddy-android",
+      "at": "2026-12-28"
+    },
+    "frigadehq/hob": {
+      "status": "added",
+      "slug": "hob",
+      "at": "2026-12-28"
     }
   },
   "lastRun": {
-    "at": "2026-12-28T01:52:19.146Z",
+    "at": "2026-12-28T08:53:12.147Z",
     "searched": 504,
-    "candidates": 23,
+    "candidates": 24,
     "added": [
-      "Paperbat (TargetZero1/paperbat, coding)",
-      "Maiyulao Cad (daugf2527/maiyulao-cad, coding)",
-      "DeftHand (Joker-x-dev/DeftHand, ai-assistants-agents)",
-      "Duskbot (DuskBotAI/duskbot, coding)",
-      "Tucano (eduwxyz/tucano, ai-assistants-agents)",
-      "Speech.cpp (nyosegawa/speech.cpp, voice-music)"
+      "Niubigeo (Albert-Weasker/niubigeo, coding)",
+      "Wingsuit (loperdev/wingsuit, ai-assistants-agents)",
+      "Mainplane (mainplane-ai/mainplane, ai-assistants-agents)",
+      "PiG (Pi-in-Go/PiG, ai-assistants-agents)",
+      "Buddy Android (ghorbelhamdi/buddy-android, coding)",
+      "Hob (FrigadeHQ/hob, ai-assistants-agents)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
