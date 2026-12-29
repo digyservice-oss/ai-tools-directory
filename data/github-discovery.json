@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T08:53:12.147Z",
+  "updated": "2026-12-29T01:52:43.793Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -1380,19 +1380,69 @@
       "status": "added",
       "slug": "hob",
       "at": "2026-12-28"
+    },
+    "oy-ai/konyok": {
+      "status": "skipped",
+      "reason": "too few forks for its stars",
+      "at": "2026-12-29"
+    },
+    "laoma528/gptplussub": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-29"
+    },
+    "niyongsheng/audioscript": {
+      "status": "skipped",
+      "reason": "no clear English description",
+      "at": "2026-12-29"
+    },
+    "localmaxxer/localmaxxer": {
+      "status": "skipped",
+      "reason": "owner account too new",
+      "at": "2026-12-29"
+    },
+    "alibabaresearch/sparkdiffusion": {
+      "status": "added",
+      "slug": "sparkdiffusion",
+      "at": "2026-12-29"
+    },
+    "igoraherne/spellcast3d": {
+      "status": "added",
+      "slug": "spellcast3d",
+      "at": "2026-12-29"
+    },
+    "yzsind/wodenbase": {
+      "status": "added",
+      "slug": "wodenbase",
+      "at": "2026-12-29"
+    },
+    "mirli-ai/soundbox": {
+      "status": "added",
+      "slug": "soundbox",
+      "at": "2026-12-29"
+    },
+    "prabanta-dev/janas": {
+      "status": "added",
+      "slug": "janas",
+      "at": "2026-12-29"
+    },
+    "zickrian/isle": {
+      "status": "added",
+      "slug": "isle",
+      "at": "2026-12-29"
     }
   },
   "lastRun": {
-    "at": "2026-12-28T08:53:12.147Z",
-    "searched": 504,
-    "candidates": 24,
+    "at": "2026-12-29T01:52:43.793Z",
+    "searched": 502,
+    "candidates": 23,
     "added": [
-      "Niubigeo (Albert-Weasker/niubigeo, coding)",
-      "Wingsuit (loperdev/wingsuit, ai-assistants-agents)",
-      "Mainplane (mainplane-ai/mainplane, ai-assistants-agents)",
-      "PiG (Pi-in-Go/PiG, ai-assistants-agents)",
-      "Buddy Android (ghorbelhamdi/buddy-android, coding)",
-      "Hob (FrigadeHQ/hob, ai-assistants-agents)"
+      "SparkDiffusion (AlibabaResearch/SparkDiffusion, video)",
+      "Spellcast3d (IgorAherne/Spellcast3d, design)",
+      "Wodenbase (yzsind/wodenbase, ai-assistants-agents)",
+      "Soundbox (mirli-ai/soundbox, coding)",
+      "Janas (prabanta-dev/janas, other)",
+      "Isle (zickrian/isle, ai-assistants-agents)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
