@@ -531,6 +531,12 @@ https://tools.zapplink.in/tool/wodenbase/
 https://tools.zapplink.in/tool/soundbox/
 https://tools.zapplink.in/tool/janas/
 https://tools.zapplink.in/tool/isle/
+https://tools.zapplink.in/tool/capricore/
+https://tools.zapplink.in/tool/zonos3-mini/
+https://tools.zapplink.in/tool/price-comparison/
+https://tools.zapplink.in/tool/movo/
+https://tools.zapplink.in/tool/gugu/
+https://tools.zapplink.in/tool/voxcpm2-turkce-ses-tasarimi/
 https://tools.zapplink.in/agents/
 https://tools.zapplink.in/agents/research/
 https://tools.zapplink.in/agents/leads-sales/
