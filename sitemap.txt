@@ -525,6 +525,12 @@ https://tools.zapplink.in/tool/mainplane/
 https://tools.zapplink.in/tool/pig/
 https://tools.zapplink.in/tool/buddy-android/
 https://tools.zapplink.in/tool/hob/
+https://tools.zapplink.in/tool/sparkdiffusion/
+https://tools.zapplink.in/tool/spellcast3d/
+https://tools.zapplink.in/tool/wodenbase/
+https://tools.zapplink.in/tool/soundbox/
+https://tools.zapplink.in/tool/janas/
+https://tools.zapplink.in/tool/isle/
 https://tools.zapplink.in/agents/
 https://tools.zapplink.in/agents/research/
 https://tools.zapplink.in/agents/leads-sales/
