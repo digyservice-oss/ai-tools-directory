@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T01:52:43.793Z",
+  "updated": "2026-12-29T08:51:15.562Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -1430,19 +1430,69 @@
       "status": "added",
       "slug": "isle",
       "at": "2026-12-29"
+    },
+    "sonicloudtech/mouse-mcp": {
+      "status": "skipped",
+      "reason": "too few forks for its stars",
+      "at": "2026-12-29"
+    },
+    "romeroc751700/chatgpt-plus-pro-codex-cn-guide": {
+      "status": "skipped",
+      "reason": "no clear English description",
+      "at": "2026-12-29"
+    },
+    "crngo/mcp-cli": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-29"
+    },
+    "laoma528/prodclub": {
+      "status": "skipped",
+      "reason": "no clear English description",
+      "at": "2026-12-29"
+    },
+    "caprichooms/capricore": {
+      "status": "added",
+      "slug": "capricore",
+      "at": "2026-12-29"
+    },
+    "zyphra/zonos3-mini": {
+      "status": "added",
+      "slug": "zonos3-mini",
+      "at": "2026-12-29"
+    },
+    "hhtower/price-comparison": {
+      "status": "added",
+      "slug": "price-comparison",
+      "at": "2026-12-29"
+    },
+    "himovo/movo": {
+      "status": "added",
+      "slug": "movo",
+      "at": "2026-12-29"
+    },
+    "guyi-ai/gugu": {
+      "status": "added",
+      "slug": "gugu",
+      "at": "2026-12-29"
+    },
+    "alexturkey/voxcpm2-turkce-ses-tasarimi": {
+      "status": "added",
+      "slug": "voxcpm2-turkce-ses-tasarimi",
+      "at": "2026-12-29"
     }
   },
   "lastRun": {
-    "at": "2026-12-29T01:52:43.793Z",
-    "searched": 502,
-    "candidates": 23,
+    "at": "2026-12-29T08:51:15.562Z",
+    "searched": 505,
+    "candidates": 24,
     "added": [
-      "SparkDiffusion (AlibabaResearch/SparkDiffusion, video)",
-      "Spellcast3d (IgorAherne/Spellcast3d, design)",
-      "Wodenbase (yzsind/wodenbase, ai-assistants-agents)",
-      "Soundbox (mirli-ai/soundbox, coding)",
-      "Janas (prabanta-dev/janas, other)",
-      "Isle (zickrian/isle, ai-assistants-agents)"
+      "CapriCore (CapriChooms/CapriCore, voice-music)",
+      "ZONOS3-Mini (Zyphra/ZONOS3-Mini, voice-music)",
+      "Price Comparison (hhtower/price-comparison, other)",
+      "Movo (himovo/movo, ai-assistants-agents)",
+      "Gugu (GUYI-AI/gugu, ai-assistants-agents)",
+      "Voxcpm2 Turkce Ses Tasarimi (alexturkey/voxcpm2-turkce-ses-tasarimi, voice-music)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
