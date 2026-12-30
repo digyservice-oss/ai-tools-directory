@@ -543,6 +543,12 @@ https://tools.zapplink.in/tool/open-artifacts/
 https://tools.zapplink.in/tool/craft-flow/
 https://tools.zapplink.in/tool/botark/
 https://tools.zapplink.in/tool/take-one/
+https://tools.zapplink.in/tool/tensorfold-iphone/
+https://tools.zapplink.in/tool/flyx/
+https://tools.zapplink.in/tool/bodylang/
+https://tools.zapplink.in/tool/huiyi/
+https://tools.zapplink.in/tool/autointernshipclaude/
+https://tools.zapplink.in/tool/frametell/
 https://tools.zapplink.in/agents/
 https://tools.zapplink.in/agents/research/
 https://tools.zapplink.in/agents/leads-sales/
