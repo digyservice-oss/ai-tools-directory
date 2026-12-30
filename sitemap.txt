@@ -537,6 +537,12 @@ https://tools.zapplink.in/tool/price-comparison/
 https://tools.zapplink.in/tool/movo/
 https://tools.zapplink.in/tool/gugu/
 https://tools.zapplink.in/tool/voxcpm2-turkce-ses-tasarimi/
+https://tools.zapplink.in/tool/buadive/
+https://tools.zapplink.in/tool/piratecontextprotocol/
+https://tools.zapplink.in/tool/open-artifacts/
+https://tools.zapplink.in/tool/craft-flow/
+https://tools.zapplink.in/tool/botark/
+https://tools.zapplink.in/tool/take-one/
 https://tools.zapplink.in/agents/
 https://tools.zapplink.in/agents/research/
 https://tools.zapplink.in/agents/leads-sales/
