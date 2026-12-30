@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T01:52:28.122Z",
+  "updated": "2026-12-30T08:40:50.196Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -1745,19 +1745,84 @@
       "status": "added",
       "slug": "take-one",
       "at": "2026-12-30"
+    },
+    "polatmelissa81/synapse-audio-the-legend-hz": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "zhbozkurt/toon-boom-harmony-24-advanced": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "high-old-link/clip-studio-tabmate": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "jiandev271/on1-portrait-ai-2025": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "zhi-studio/toon-boom-storyboard-pro-24": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "hungevans90/toon-boom-harmony-24-premium": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "nyosegawa/muse-talk": {
+      "status": "skipped",
+      "reason": "no clear English description",
+      "at": "2026-12-30"
+    },
+    "thinkoffapp/tensorfold-iphone": {
+      "status": "added",
+      "slug": "tensorfold-iphone",
+      "at": "2026-12-30"
+    },
+    "enwove/flyx": {
+      "status": "added",
+      "slug": "flyx",
+      "at": "2026-12-30"
+    },
+    "yahorbarkouski/bodylang": {
+      "status": "added",
+      "slug": "bodylang",
+      "at": "2026-12-30"
+    },
+    "lingyichen-ai/huiyi": {
+      "status": "added",
+      "slug": "huiyi",
+      "at": "2026-12-30"
+    },
+    "pqthangv/autointernshipclaude": {
+      "status": "added",
+      "slug": "autointernshipclaude",
+      "at": "2026-12-30"
+    },
+    "sitor-ai/frametell": {
+      "status": "added",
+      "slug": "frametell",
+      "at": "2026-12-30"
     }
   },
   "lastRun": {
-    "at": "2026-12-30T01:52:28.122Z",
-    "searched": 504,
+    "at": "2026-12-30T08:40:50.196Z",
+    "searched": 503,
     "candidates": 24,
     "added": [
-      "BUADive (AliSharjeell/BUADive, ai-assistants-agents)",
-      "Piratecontextprotocol (thom-heinrich/piratecontextprotocol, ai-assistants-agents)",
-      "Open Artifacts (openartifactsai/open-artifacts, coding)",
-      "Craft Flow (ZSeven-W/craft-flow, video)",
-      "Botark (qybaihe/botark, ai-assistants-agents)",
-      "Take One (talsiach/take-one, video)"
+      "Tensorfold Iphone (ThinkOffApp/tensorfold-iphone, voice-music)",
+      "Flyx (enwove/flyx, other)",
+      "Bodylang (yahorbarkouski/bodylang, health)",
+      "Huiyi (LingyiChen-AI/huiyi, voice-music)",
+      "AutoInternshipClaude (pqthangv/AutoInternshipClaude, business)",
+      "Frametell (sitor-ai/frametell, video)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
