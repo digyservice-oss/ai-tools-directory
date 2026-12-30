@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T08:51:15.562Z",
+  "updated": "2026-12-30T01:52:28.122Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -1480,19 +1480,284 @@
       "status": "added",
       "slug": "voxcpm2-turkce-ses-tasarimi",
       "at": "2026-12-29"
+    },
+    "andrew-babo/gflow4ai": {
+      "status": "skipped",
+      "reason": "too few forks for its stars",
+      "at": "2026-12-30"
+    },
+    "superdesk-one/superdesk": {
+      "status": "skipped",
+      "reason": "too few forks for its stars",
+      "at": "2026-12-30"
+    },
+    "daniel-ngo82/qdrant": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "malhotradarya/chatdev": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "celiknaledi1987/phidata": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "opencacheslow1987/anythingllm": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "jtarasov78/baml-boundary": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "kofingo6701/trulens": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "jyotisidorov/haystack-ai": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "hemantdong9179/weaviate": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "akchopra65/gpt-engineer": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "querycomm1tdeploy/weave-wandb": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "deploynet552/privategpt": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "cli-red/autogen": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "krishnaghosh502/refact-ai": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "mergedataold/synapse-audio-dune-4": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "arkady7173/google-genkit": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "kadirfeng58/llamafile": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "pixeldev52/redis-vector": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "ramonw18/llama-stack": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "jacquelineflores1998/cherry-audio-synth-stack-4": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "forgta/guidance-ai": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "rawilliams486/langfuse-evals": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "labsdigital95/cherry-audio-voltage-modular-ignite": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "andrea-ellis1991/llamaindex": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "gunesmonica86/milvus": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "kozlov-monica-10/vespa-ai": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "georgesimsek23/synapse-audio-dune-3": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "abhisheklabs6585/supabase-vector": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "mervew2003/langgraph": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "douglasiyer32/unsloth": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "lukmandelgado/promptfoo": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "malhotrawesley/smolagents": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "chroy66/pgvector": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "pillai35/valhalla-space-modulator": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "johngoel2000/ragas": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "caxue1987/cherry-audio-voltage-modular-core": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "paul-wallac3470/dspy": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "sallyn0225/eidolon-sc": {
+      "status": "skipped",
+      "reason": "no clear English description",
+      "at": "2026-12-30"
+    },
+    "ilhamyildiz62/make-mcp": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "deshmukhsheng74/koboldcpp": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "owllogiclong07/deepeval": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "hucollins48/localai": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "priyankavergadia/fde-cookbook": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "sameerpowell/ecamm-live-windows": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "guptaaminata/cartoon-animator-5-pipeline": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "hightech04/toon-boom-harmony-24-essentials": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-30"
+    },
+    "alisharjeell/buadive": {
+      "status": "added",
+      "slug": "buadive",
+      "at": "2026-12-30"
+    },
+    "thom-heinrich/piratecontextprotocol": {
+      "status": "added",
+      "slug": "piratecontextprotocol",
+      "at": "2026-12-30"
+    },
+    "openartifactsai/open-artifacts": {
+      "status": "added",
+      "slug": "open-artifacts",
+      "at": "2026-12-30"
+    },
+    "zseven-w/craft-flow": {
+      "status": "added",
+      "slug": "craft-flow",
+      "at": "2026-12-30"
+    },
+    "qybaihe/botark": {
+      "status": "added",
+      "slug": "botark",
+      "at": "2026-12-30"
+    },
+    "talsiach/take-one": {
+      "status": "added",
+      "slug": "take-one",
+      "at": "2026-12-30"
     }
   },
   "lastRun": {
-    "at": "2026-12-29T08:51:15.562Z",
-    "searched": 505,
+    "at": "2026-12-30T01:52:28.122Z",
+    "searched": 504,
     "candidates": 24,
     "added": [
-      "CapriCore (CapriChooms/CapriCore, voice-music)",
-      "ZONOS3-Mini (Zyphra/ZONOS3-Mini, voice-music)",
-      "Price Comparison (hhtower/price-comparison, other)",
-      "Movo (himovo/movo, ai-assistants-agents)",
-      "Gugu (GUYI-AI/gugu, ai-assistants-agents)",
-      "Voxcpm2 Turkce Ses Tasarimi (alexturkey/voxcpm2-turkce-ses-tasarimi, voice-music)"
+      "BUADive (AliSharjeell/BUADive, ai-assistants-agents)",
+      "Piratecontextprotocol (thom-heinrich/piratecontextprotocol, ai-assistants-agents)",
+      "Open Artifacts (openartifactsai/open-artifacts, coding)",
+      "Craft Flow (ZSeven-W/craft-flow, video)",
+      "Botark (qybaihe/botark, ai-assistants-agents)",
+      "Take One (talsiach/take-one, video)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
