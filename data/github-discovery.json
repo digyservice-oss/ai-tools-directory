@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T01:52:16.976Z",
+  "updated": "2026-12-31T08:37:27.620Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -1860,19 +1860,64 @@
       "status": "added",
       "slug": "macaq",
       "at": "2026-12-31"
+    },
+    "algorover/algorover-hub": {
+      "status": "skipped",
+      "reason": "too few forks for its stars",
+      "at": "2026-12-31"
+    },
+    "offgrid-research/awesome-abliterated-models": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-31"
+    },
+    "hawerjamon/claude-prompts": {
+      "status": "skipped",
+      "reason": "too few forks for its stars",
+      "at": "2026-12-31"
+    },
+    "deadinternetstudios/wet-pixels": {
+      "status": "added",
+      "slug": "wet-pixels",
+      "at": "2026-12-31"
+    },
+    "nassim-arifette/mobile-runner": {
+      "status": "added",
+      "slug": "mobile-runner",
+      "at": "2026-12-31"
+    },
+    "inginnng/edithere": {
+      "status": "added",
+      "slug": "edithere",
+      "at": "2026-12-31"
+    },
+    "bpx03/qengine": {
+      "status": "added",
+      "slug": "qengine",
+      "at": "2026-12-31"
+    },
+    "gabrielelozupone/kokon": {
+      "status": "added",
+      "slug": "kokon",
+      "at": "2026-12-31"
+    },
+    "sobranie2406/modureader": {
+      "status": "added",
+      "slug": "modureader",
+      "at": "2026-12-31"
     }
   },
   "lastRun": {
-    "at": "2026-12-31T01:52:16.976Z",
-    "searched": 491,
+    "at": "2026-12-31T08:37:27.620Z",
+    "searched": 494,
     "candidates": 24,
     "added": [
-      "Agent Hud Open (jazzenchen/agent-hud-open, coding)",
-      "Irodori Cpu (nyosegawa/irodori-cpu, voice-music)",
-      "Reelmimic (edenfunf/reelmimic, video)",
-      "Agy Byom (minhdevtry/agy-byom, other)",
-      "Subcast (joeseesun/subcast, voice-music)",
-      "MACaQ (huawei-csl/MACaQ, video)"
+      "Wet Pixels (DeadInternetStudios/wet-pixels, ai-assistants-agents)",
+      "Mobile Runner (nassim-arifette/mobile-runner, ai-assistants-agents)",
+      "EditHere (Inginnng/EditHere, coding)",
+      "QEngine (bpx03/QEngine, other)",
+      "Kokon (GabrieleLozupone/kokon, coding)",
+      "Modureader (sobranie2406/modureader, voice-music)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
