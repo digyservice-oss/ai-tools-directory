@@ -549,6 +549,12 @@ https://tools.zapplink.in/tool/bodylang/
 https://tools.zapplink.in/tool/huiyi/
 https://tools.zapplink.in/tool/autointernshipclaude/
 https://tools.zapplink.in/tool/frametell/
+https://tools.zapplink.in/tool/agent-hud-open/
+https://tools.zapplink.in/tool/irodori-cpu/
+https://tools.zapplink.in/tool/reelmimic/
+https://tools.zapplink.in/tool/agy-byom/
+https://tools.zapplink.in/tool/subcast/
+https://tools.zapplink.in/tool/macaq/
 https://tools.zapplink.in/agents/
 https://tools.zapplink.in/agents/research/
 https://tools.zapplink.in/agents/leads-sales/
