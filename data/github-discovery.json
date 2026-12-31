@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T08:40:50.196Z",
+  "updated": "2026-12-31T01:52:16.976Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -1810,19 +1810,69 @@
       "status": "added",
       "slug": "frametell",
       "at": "2026-12-30"
+    },
+    "lukaizj/prompt-gallery": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-31"
+    },
+    "voltagent/official-mcp-servers": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2026-12-31"
+    },
+    "hajimi0721owo/hachimic": {
+      "status": "skipped",
+      "reason": "no clear English description",
+      "at": "2026-12-31"
+    },
+    "bai-cute/big-blue-fish-desktop-pet": {
+      "status": "skipped",
+      "reason": "no clear English description",
+      "at": "2026-12-31"
+    },
+    "jazzenchen/agent-hud-open": {
+      "status": "added",
+      "slug": "agent-hud-open",
+      "at": "2026-12-31"
+    },
+    "nyosegawa/irodori-cpu": {
+      "status": "added",
+      "slug": "irodori-cpu",
+      "at": "2026-12-31"
+    },
+    "edenfunf/reelmimic": {
+      "status": "added",
+      "slug": "reelmimic",
+      "at": "2026-12-31"
+    },
+    "minhdevtry/agy-byom": {
+      "status": "added",
+      "slug": "agy-byom",
+      "at": "2026-12-31"
+    },
+    "joeseesun/subcast": {
+      "status": "added",
+      "slug": "subcast",
+      "at": "2026-12-31"
+    },
+    "huawei-csl/macaq": {
+      "status": "added",
+      "slug": "macaq",
+      "at": "2026-12-31"
     }
   },
   "lastRun": {
-    "at": "2026-12-30T08:40:50.196Z",
-    "searched": 503,
+    "at": "2026-12-31T01:52:16.976Z",
+    "searched": 491,
     "candidates": 24,
     "added": [
-      "Tensorfold Iphone (ThinkOffApp/tensorfold-iphone, voice-music)",
-      "Flyx (enwove/flyx, other)",
-      "Bodylang (yahorbarkouski/bodylang, health)",
-      "Huiyi (LingyiChen-AI/huiyi, voice-music)",
-      "AutoInternshipClaude (pqthangv/AutoInternshipClaude, business)",
-      "Frametell (sitor-ai/frametell, video)"
+      "Agent Hud Open (jazzenchen/agent-hud-open, coding)",
+      "Irodori Cpu (nyosegawa/irodori-cpu, voice-music)",
+      "Reelmimic (edenfunf/reelmimic, video)",
+      "Agy Byom (minhdevtry/agy-byom, other)",
+      "Subcast (joeseesun/subcast, voice-music)",
+      "MACaQ (huawei-csl/MACaQ, video)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
