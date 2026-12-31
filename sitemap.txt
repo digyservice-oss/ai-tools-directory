@@ -555,6 +555,12 @@ https://tools.zapplink.in/tool/reelmimic/
 https://tools.zapplink.in/tool/agy-byom/
 https://tools.zapplink.in/tool/subcast/
 https://tools.zapplink.in/tool/macaq/
+https://tools.zapplink.in/tool/wet-pixels/
+https://tools.zapplink.in/tool/mobile-runner/
+https://tools.zapplink.in/tool/edithere/
+https://tools.zapplink.in/tool/qengine/
+https://tools.zapplink.in/tool/kokon/
+https://tools.zapplink.in/tool/modureader/
 https://tools.zapplink.in/agents/
 https://tools.zapplink.in/agents/research/
 https://tools.zapplink.in/agents/leads-sales/
