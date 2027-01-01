@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T00:42:28.471Z",
+  "updated": "2027-01-01T01:53:10.160Z",
   "rules": {
     "topics": [
       "ai",
@@ -41,8 +41,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 48290,
-      "stars_per_day": 2836.1,
+      "stars": 48305,
+      "stars_per_day": 2828.8,
       "created_at": "2026-12-15T00:03:35Z",
       "viral": true,
       "qr": "walidboulanouar__freefall.svg"
@@ -72,8 +72,8 @@
         "video-generation",
         "windows"
       ],
-      "stars": 2158,
-      "stars_per_day": 823.2,
+      "stars": 2159,
+      "stars_per_day": 808.4,
       "created_at": "2026-12-29T09:47:29Z",
       "viral": true,
       "qr": "andrew-babo__gflow4ai.svg"
@@ -108,8 +108,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 10147,
-      "stars_per_day": 593.5,
+      "stars": 10155,
+      "stars_per_day": 592.3,
       "created_at": "2026-12-14T22:23:08Z",
       "viral": true,
       "qr": "saadkamal__opensky.svg"
@@ -137,8 +137,8 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 9991,
-      "stars_per_day": 468.1,
+      "stars": 9998,
+      "stars_per_day": 467.3,
       "created_at": "2026-12-10T16:25:28Z",
       "viral": true,
       "qr": "51bodila__all-uncensored-ai.svg"
@@ -163,8 +163,8 @@
         "render",
         "rendering"
       ],
-      "stars": 5430,
-      "stars_per_day": 412.7,
+      "stars": 5433,
+      "stars_per_day": 411.4,
       "created_at": "2026-12-18T20:56:48Z",
       "viral": true,
       "qr": "Bndrwe__bob.svg"
@@ -189,8 +189,8 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 10199,
-      "stars_per_day": 395.1,
+      "stars": 10202,
+      "stars_per_day": 394.5,
       "created_at": "2026-12-06T05:12:35Z",
       "viral": true,
       "qr": "HKUDS__Game-Anything.svg"
@@ -216,7 +216,7 @@
         "voice-control"
       ],
       "stars": 3443,
-      "stars_per_day": 285,
+      "stars_per_day": 283.8,
       "created_at": "2026-12-19T22:45:06Z",
       "viral": true,
       "qr": "PycKamil__skyfall.svg"
@@ -244,7 +244,7 @@
         "self-hosted"
       ],
       "stars": 2170,
-      "stars_per_day": 188.5,
+      "stars_per_day": 187.7,
       "created_at": "2026-12-20T12:23:43Z",
       "viral": true,
       "qr": "thom-heinrich__piratecontextprotocol.svg"
@@ -268,8 +268,8 @@
         "mcp",
         "token-efficiency"
       ],
-      "stars": 4743,
-      "stars_per_day": 173.4,
+      "stars": 4746,
+      "stars_per_day": 173.2,
       "created_at": "2026-12-04T16:03:58Z",
       "viral": true,
       "qr": "NVlabs__nanolize.svg"
@@ -304,8 +304,8 @@
         "workspace",
         "xlsx"
       ],
-      "stars": 4996,
-      "stars_per_day": 169.4,
+      "stars": 4997,
+      "stars_per_day": 169.1,
       "created_at": "2026-12-02T12:46:30Z",
       "viral": true,
       "qr": "mrnote-ai__MRNote.svg"
@@ -331,7 +331,7 @@
         "pretraining"
       ],
       "stars": 1844,
-      "stars_per_day": 151.8,
+      "stars_per_day": 151.2,
       "created_at": "2026-12-19T21:14:14Z",
       "viral": true,
       "qr": "Sudhendra__pretrain-index.svg"
@@ -367,7 +367,7 @@
         "unlock"
       ],
       "stars": 2047,
-      "stars_per_day": 130.3,
+      "stars_per_day": 129.9,
       "created_at": "2026-12-16T07:40:07Z",
       "viral": true,
       "qr": "yushu-ing__MacOverseas.svg"
@@ -396,8 +396,8 @@
         "rust",
         "tokens"
       ],
-      "stars": 3028,
-      "stars_per_day": 128.5,
+      "stars": 3029,
+      "stars_per_day": 128.3,
       "created_at": "2026-12-08T11:07:44Z",
       "viral": true,
       "qr": "erkamyaman__sleepytoken.svg"
@@ -423,8 +423,8 @@
         "safetensors",
         "speculative-decoding"
       ],
-      "stars": 1157,
-      "stars_per_day": 127.7,
+      "stars": 1160,
+      "stars_per_day": 127.4,
       "created_at": "2026-12-22T23:17:36Z",
       "viral": true,
       "qr": "erfanzar__inferrax.svg"
@@ -455,7 +455,7 @@
         "webrtc"
       ],
       "stars": 1396,
-      "stars_per_day": 123.1,
+      "stars_per_day": 122.6,
       "created_at": "2026-12-20T16:38:28Z",
       "viral": true,
       "qr": "qybaihe__skyphone.svg"
@@ -478,7 +478,7 @@
         "prompt"
       ],
       "stars": 970,
-      "stars_per_day": 119.7,
+      "stars_per_day": 119,
       "created_at": "2026-12-23T22:15:33Z",
       "viral": true,
       "qr": "zeeekh35k__deepseek-pojia.svg"
@@ -500,7 +500,7 @@
         "remotion"
       ],
       "stars": 230,
-      "stars_per_day": 113.3,
+      "stars_per_day": 110.6,
       "created_at": "2026-12-29T23:59:13Z",
       "viral": true,
       "qr": "Callout-Studio__meet-callout-studio-video.svg"
@@ -536,7 +536,7 @@
         "vite"
       ],
       "stars": 1520,
-      "stars_per_day": 98.6,
+      "stars_per_day": 98.3,
       "created_at": "2026-12-16T14:46:24Z",
       "viral": true,
       "qr": "xuliang2024__lowb.svg"
@@ -572,7 +572,7 @@
         "voice-control"
       ],
       "stars": 855,
-      "stars_per_day": 96.5,
+      "stars_per_day": 96,
       "created_at": "2026-12-23T04:07:08Z",
       "viral": true,
       "qr": "sherwinvishesh__bungee.svg"
@@ -607,7 +607,7 @@
         "self-hosted",
         "versioning"
       ],
-      "stars": 2216,
+      "stars": 2220,
       "stars_per_day": 90,
       "created_at": "2026-12-07T09:34:39Z",
       "viral": true,
@@ -641,7 +641,7 @@
         "vector-search"
       ],
       "stars": 1948,
-      "stars_per_day": 88.6,
+      "stars_per_day": 88.4,
       "created_at": "2026-12-10T00:58:14Z",
       "viral": true,
       "qr": "KrisWuli006__k-graph-saas.svg"
@@ -677,7 +677,7 @@
         "speculative-decoding"
       ],
       "stars": 817,
-      "stars_per_day": 85.5,
+      "stars_per_day": 85,
       "created_at": "2026-12-22T11:17:45Z",
       "viral": true,
       "qr": "oy-ai__konyok.svg"
@@ -702,8 +702,8 @@
         "rtx-3090",
         "vlm"
       ],
-      "stars": 472,
-      "stars_per_day": 82.9,
+      "stars": 475,
+      "stars_per_day": 82.7,
       "created_at": "2026-12-26T08:00:49Z",
       "viral": true,
       "qr": "alesha-pro__Tundra.svg"
@@ -725,8 +725,8 @@
         "proxy",
         "red-teaming"
       ],
-      "stars": 515,
-      "stars_per_day": 77.4,
+      "stars": 516,
+      "stars_per_day": 77,
       "created_at": "2026-12-25T09:04:29Z",
       "viral": true,
       "qr": "wellmade-play__deepseek-jailbreak-proxy.svg"
@@ -755,7 +755,7 @@
         "yuniverse"
       ],
       "stars": 1989,
-      "stars_per_day": 76.9,
+      "stars_per_day": 76.7,
       "created_at": "2026-12-06T03:33:08Z",
       "viral": true,
       "qr": "gogoymh__ontology-anything.svg"
@@ -783,7 +783,7 @@
         "windows"
       ],
       "stars": 694,
-      "stars_per_day": 76.2,
+      "stars_per_day": 75.8,
       "created_at": "2026-12-22T22:08:04Z",
       "viral": true,
       "qr": "OnlyTerp__TerpPilot.svg"
@@ -804,8 +804,8 @@
         "prompt",
         "prompt-engineering"
       ],
-      "stars": 585,
-      "stars_per_day": 72.2,
+      "stars": 586,
+      "stars_per_day": 71.9,
       "created_at": "2026-12-23T22:16:27Z",
       "viral": true,
       "qr": "hawerjamon__gpt-pojia.svg"
@@ -831,10 +831,70 @@
         "video-generation"
       ],
       "stars": 171,
-      "stars_per_day": 70.2,
+      "stars_per_day": 68.8,
       "created_at": "2026-12-29T14:13:39Z",
       "viral": true,
       "qr": "zhengxinlan1995-code__Atelier-Canvas.svg"
+    },
+    {
+      "full_name": "unicodef1wn/aiskilltree",
+      "name": "aiskilltree",
+      "owner": "unicodef1wn",
+      "avatar": "https://avatars.githubusercontent.com/u/257170713?v=4",
+      "url": "https://github.com/unicodef1wn/aiskilltree",
+      "description": "AI learning roadmap with 53,584 resources across 76 skills. Explore AI agents, local LLMs, machine learning and generative AI.",
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "ai-resources",
+        "artificial-intelligence",
+        "generative-ai",
+        "learning-roadmap",
+        "llm",
+        "machine-learning",
+        "prompt-engineering"
+      ],
+      "stars": 84,
+      "stars_per_day": 66.7,
+      "created_at": "2026-12-30T19:40:55Z",
+      "viral": true,
+      "qr": "unicodef1wn__aiskilltree.svg"
+    },
+    {
+      "full_name": "Cli-red/autogen",
+      "name": "autogen",
+      "owner": "Cli-red",
+      "avatar": "https://avatars.githubusercontent.com/u/372029506?v=4",
+      "url": "https://github.com/Cli-red/autogen",
+      "description": "Autogen is a code generation tool for multi-agent LLM workflows on Windows. Supports agent conversation frameworks, customizable workflow graphs, and automated code execution.",
+      "language": "Rust",
+      "topics": [
+        "a2a",
+        "agents",
+        "autogen",
+        "autogen-alternative",
+        "autogen-complete",
+        "autogen-desktop",
+        "autogen-features",
+        "autogen-portable",
+        "autogen-premium",
+        "autogen-review",
+        "autogen-tutorial",
+        "autogen-ultimate",
+        "crewai",
+        "ffmpeg",
+        "foundry",
+        "langchain",
+        "llms",
+        "rag",
+        "swagger-autogen",
+        "ui"
+      ],
+      "stars": 603,
+      "stars_per_day": 66.1,
+      "created_at": "2026-12-22T22:49:19Z",
+      "viral": true,
+      "qr": "Cli-red__autogen.svg"
     },
     {
       "full_name": "cscsearching/ai-api-price-calculator",
@@ -867,101 +927,10 @@
         "token-cost"
       ],
       "stars": 616,
-      "stars_per_day": 66.2,
+      "stars_per_day": 65.9,
       "created_at": "2026-12-22T17:31:02Z",
       "viral": true,
       "qr": "cscsearching__ai-api-price-calculator.svg"
-    },
-    {
-      "full_name": "unicodef1wn/aiskilltree",
-      "name": "aiskilltree",
-      "owner": "unicodef1wn",
-      "avatar": "https://avatars.githubusercontent.com/u/257170713?v=4",
-      "url": "https://github.com/unicodef1wn/aiskilltree",
-      "description": "AI learning roadmap with 53,584 resources across 76 skills. Explore AI agents, local LLMs, machine learning and generative AI.",
-      "language": "Python",
-      "topics": [
-        "ai-agents",
-        "ai-resources",
-        "artificial-intelligence",
-        "generative-ai",
-        "learning-roadmap",
-        "llm",
-        "machine-learning",
-        "prompt-engineering"
-      ],
-      "stars": 80,
-      "stars_per_day": 66.1,
-      "created_at": "2026-12-30T19:40:55Z",
-      "viral": true,
-      "qr": "unicodef1wn__aiskilltree.svg"
-    },
-    {
-      "full_name": "EL4CTEO/rust-blender-mcp",
-      "name": "rust-blender-mcp",
-      "owner": "EL4CTEO",
-      "avatar": "https://avatars.githubusercontent.com/u/215285446?v=4",
-      "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-      "description": "Your blender workflows now faster",
-      "language": "Rust",
-      "topics": [
-        "3d",
-        "3d-modeling",
-        "ai-agents",
-        "blender",
-        "blender-addon",
-        "claude",
-        "claude-code",
-        "gamedev",
-        "llm",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "pyo3",
-        "rendering",
-        "rust"
-      ],
-      "stars": 1858,
-      "stars_per_day": 65.9,
-      "created_at": "2026-12-03T19:33:16Z",
-      "viral": true,
-      "qr": "EL4CTEO__rust-blender-mcp.svg"
-    },
-    {
-      "full_name": "Mariowatson09/marvin-ai",
-      "name": "marvin-ai",
-      "owner": "Mariowatson09",
-      "avatar": "https://avatars.githubusercontent.com/u/371988282?v=4",
-      "url": "https://github.com/Mariowatson09/marvin-ai",
-      "description": "For developers and IT teams automating desktop workflows, Marvin AI is the Windows assistant that answers questions and runs tasks from plain-language prompts.",
-      "language": "Rust",
-      "topics": [
-        "agents",
-        "amazing-marvin",
-        "chatbots",
-        "cursor",
-        "gpt",
-        "image-processing",
-        "marvin",
-        "marvin-ai",
-        "marvin-ai-desktop",
-        "marvin-ai-pc",
-        "marvin-ai-pro",
-        "marvin-ai-review",
-        "marvin-ai-tutorial",
-        "marvin-ai-windows",
-        "marvin-ai-windows-11",
-        "nli",
-        "platform",
-        "productivity",
-        "speech-recognition",
-        "todo"
-      ],
-      "stars": 595,
-      "stars_per_day": 65.8,
-      "created_at": "2026-12-22T23:41:04Z",
-      "viral": true,
-      "qr": "Mariowatson09__marvin-ai.svg"
     },
     {
       "full_name": "obinnaalmeida/fly-machines",
@@ -993,83 +962,47 @@
         "vpn",
         "windows"
       ],
-      "stars": 596,
-      "stars_per_day": 65.7,
+      "stars": 601,
+      "stars_per_day": 65.9,
       "created_at": "2026-12-22T22:56:48Z",
       "viral": true,
       "qr": "obinnaalmeida__fly-machines.svg"
     },
     {
-      "full_name": "polat-yasir/vercel-ai-sdk",
-      "name": "vercel-ai-sdk",
-      "owner": "polat-yasir",
-      "avatar": "https://avatars.githubusercontent.com/u/372024823?v=4",
-      "url": "https://github.com/polat-yasir/vercel-ai-sdk",
-      "description": "Vercel's AI SDK is a TypeScript toolkit for building AI applications, with streaming model responses and provider-agnostic APIs that deploy naturally to Windows-based workflows.",
+      "full_name": "Mariowatson09/marvin-ai",
+      "name": "marvin-ai",
+      "owner": "Mariowatson09",
+      "avatar": "https://avatars.githubusercontent.com/u/371988282?v=4",
+      "url": "https://github.com/Mariowatson09/marvin-ai",
+      "description": "For developers and IT teams automating desktop workflows, Marvin AI is the Windows assistant that answers questions and runs tasks from plain-language prompts.",
       "language": "Rust",
       "topics": [
         "agents",
-        "beginner-vercel-ai-sdk",
-        "gemini",
-        "generative-ui",
-        "sdk",
-        "vercel",
-        "vercel-ai-sdk",
-        "vercel-ai-sdk-basics",
-        "vercel-ai-sdk-course",
-        "vercel-ai-sdk-desktop",
-        "vercel-ai-sdk-guide",
-        "vercel-ai-sdk-install",
-        "vercel-ai-sdk-pc",
-        "vercel-ai-sdk-plugin",
-        "vercel-ai-sdk-pro",
-        "vercel-ai-sdk-review",
-        "vercel-ai-sdk-setup",
-        "vercel-ai-sdk-tutorial",
-        "vercel-ai-sdk-windows",
-        "vercel-ai-sdk-windows-11"
+        "amazing-marvin",
+        "chatbots",
+        "cursor",
+        "gpt",
+        "image-processing",
+        "marvin",
+        "marvin-ai",
+        "marvin-ai-desktop",
+        "marvin-ai-pc",
+        "marvin-ai-pro",
+        "marvin-ai-review",
+        "marvin-ai-tutorial",
+        "marvin-ai-windows",
+        "marvin-ai-windows-11",
+        "nli",
+        "platform",
+        "productivity",
+        "speech-recognition",
+        "todo"
       ],
-      "stars": 595,
-      "stars_per_day": 65.7,
-      "created_at": "2026-12-22T23:30:26Z",
+      "stars": 599,
+      "stars_per_day": 65.9,
+      "created_at": "2026-12-22T23:41:04Z",
       "viral": true,
-      "qr": "polat-yasir__vercel-ai-sdk.svg"
-    },
-    {
-      "full_name": "Cli-red/autogen",
-      "name": "autogen",
-      "owner": "Cli-red",
-      "avatar": "https://avatars.githubusercontent.com/u/372029506?v=4",
-      "url": "https://github.com/Cli-red/autogen",
-      "description": "Autogen is a code generation tool for multi-agent LLM workflows on Windows. Supports agent conversation frameworks, customizable workflow graphs, and automated code execution.",
-      "language": "Rust",
-      "topics": [
-        "a2a",
-        "agents",
-        "autogen",
-        "autogen-alternative",
-        "autogen-complete",
-        "autogen-desktop",
-        "autogen-features",
-        "autogen-portable",
-        "autogen-premium",
-        "autogen-review",
-        "autogen-tutorial",
-        "autogen-ultimate",
-        "crewai",
-        "ffmpeg",
-        "foundry",
-        "langchain",
-        "llms",
-        "rag",
-        "swagger-autogen",
-        "ui"
-      ],
-      "stars": 596,
-      "stars_per_day": 65.6,
-      "created_at": "2026-12-22T22:49:19Z",
-      "viral": true,
-      "qr": "Cli-red__autogen.svg"
+      "qr": "Mariowatson09__marvin-ai.svg"
     },
     {
       "full_name": "Ilhamyildiz62/make-mcp",
@@ -1101,11 +1034,150 @@
         "rag",
         "video-generation"
       ],
-      "stars": 594,
-      "stars_per_day": 65.6,
+      "stars": 599,
+      "stars_per_day": 65.8,
       "created_at": "2026-12-22T23:28:00Z",
       "viral": true,
       "qr": "Ilhamyildiz62__make-mcp.svg"
+    },
+    {
+      "full_name": "EL4CTEO/rust-blender-mcp",
+      "name": "rust-blender-mcp",
+      "owner": "EL4CTEO",
+      "avatar": "https://avatars.githubusercontent.com/u/215285446?v=4",
+      "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+      "description": "Your blender workflows now faster",
+      "language": "Rust",
+      "topics": [
+        "3d",
+        "3d-modeling",
+        "ai-agents",
+        "blender",
+        "blender-addon",
+        "claude",
+        "claude-code",
+        "gamedev",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "pyo3",
+        "rendering",
+        "rust"
+      ],
+      "stars": 1858,
+      "stars_per_day": 65.7,
+      "created_at": "2026-12-03T19:33:16Z",
+      "viral": true,
+      "qr": "EL4CTEO__rust-blender-mcp.svg"
+    },
+    {
+      "full_name": "polat-yasir/vercel-ai-sdk",
+      "name": "vercel-ai-sdk",
+      "owner": "polat-yasir",
+      "avatar": "https://avatars.githubusercontent.com/u/372024823?v=4",
+      "url": "https://github.com/polat-yasir/vercel-ai-sdk",
+      "description": "Vercel's AI SDK is a TypeScript toolkit for building AI applications, with streaming model responses and provider-agnostic APIs that deploy naturally to Windows-based workflows.",
+      "language": "Rust",
+      "topics": [
+        "agents",
+        "beginner-vercel-ai-sdk",
+        "gemini",
+        "generative-ui",
+        "sdk",
+        "vercel",
+        "vercel-ai-sdk",
+        "vercel-ai-sdk-basics",
+        "vercel-ai-sdk-course",
+        "vercel-ai-sdk-desktop",
+        "vercel-ai-sdk-guide",
+        "vercel-ai-sdk-install",
+        "vercel-ai-sdk-pc",
+        "vercel-ai-sdk-plugin",
+        "vercel-ai-sdk-pro",
+        "vercel-ai-sdk-review",
+        "vercel-ai-sdk-setup",
+        "vercel-ai-sdk-tutorial",
+        "vercel-ai-sdk-windows",
+        "vercel-ai-sdk-windows-11"
+      ],
+      "stars": 598,
+      "stars_per_day": 65.7,
+      "created_at": "2026-12-22T23:30:26Z",
+      "viral": true,
+      "qr": "polat-yasir__vercel-ai-sdk.svg"
+    },
+    {
+      "full_name": "Celiknaledi1987/phidata",
+      "name": "phidata",
+      "owner": "Celiknaledi1987",
+      "avatar": "https://avatars.githubusercontent.com/u/372018970?v=4",
+      "url": "https://github.com/Celiknaledi1987/phidata",
+      "description": "Phidata is a Python framework for building AI agents with memory and knowledge, used by developers to wire tools and models together and run agent teams locally, including on Windows.",
+      "language": "Rust",
+      "topics": [
+        "agents",
+        "agno",
+        "autogen",
+        "chromadb",
+        "crewai",
+        "finance",
+        "firecrawl",
+        "groq",
+        "huggingface",
+        "langchain",
+        "phidata",
+        "phidata-complete",
+        "phidata-desktop",
+        "phidata-features",
+        "phidata-portable",
+        "phidata-premium",
+        "phidata-tutorial",
+        "phidata-ultimate",
+        "rag",
+        "streamlit"
+      ],
+      "stars": 597,
+      "stars_per_day": 65.6,
+      "created_at": "2026-12-22T23:31:33Z",
+      "viral": true,
+      "qr": "Celiknaledi1987__phidata.svg"
+    },
+    {
+      "full_name": "HamiltonBongani35/qodo-gen",
+      "name": "qodo-gen",
+      "owner": "HamiltonBongani35",
+      "avatar": "https://avatars.githubusercontent.com/u/372004131?v=4",
+      "url": "https://github.com/HamiltonBongani35/qodo-gen",
+      "description": "For software teams using AI coding assistants, Qodo Gen is the IDE extension that generates tests and reviews pull requests against your codebase.",
+      "language": "Rust",
+      "topics": [
+        "agents",
+        "code-review",
+        "coding-assistant",
+        "copilot",
+        "developer-tools",
+        "gemini-cli",
+        "ollama",
+        "pull-requests",
+        "qodo",
+        "qodo-gen",
+        "qodo-gen-advanced-tutorial",
+        "qodo-gen-basics",
+        "qodo-gen-for-beginners",
+        "qodo-gen-review",
+        "qodo-gen-setup-guide",
+        "qodo-gen-tutorial",
+        "qodo-gen-workflow-tips",
+        "testing",
+        "v0",
+        "windsurf"
+      ],
+      "stars": 594,
+      "stars_per_day": 65.3,
+      "created_at": "2026-12-22T23:25:10Z",
+      "viral": true,
+      "qr": "HamiltonBongani35__qodo-gen.svg"
     },
     {
       "full_name": "krishnaghosh502/refact-ai",
@@ -1138,46 +1210,10 @@
         "unreal-engine-5"
       ],
       "stars": 594,
-      "stars_per_day": 65.6,
+      "stars_per_day": 65.2,
       "created_at": "2026-12-22T23:21:02Z",
       "viral": true,
       "qr": "krishnaghosh502__refact-ai.svg"
-    },
-    {
-      "full_name": "Celiknaledi1987/phidata",
-      "name": "phidata",
-      "owner": "Celiknaledi1987",
-      "avatar": "https://avatars.githubusercontent.com/u/372018970?v=4",
-      "url": "https://github.com/Celiknaledi1987/phidata",
-      "description": "Phidata is a Python framework for building AI agents with memory and knowledge, used by developers to wire tools and models together and run agent teams locally, including on Windows.",
-      "language": "Rust",
-      "topics": [
-        "agents",
-        "agno",
-        "autogen",
-        "chromadb",
-        "crewai",
-        "finance",
-        "firecrawl",
-        "groq",
-        "huggingface",
-        "langchain",
-        "phidata",
-        "phidata-complete",
-        "phidata-desktop",
-        "phidata-features",
-        "phidata-portable",
-        "phidata-premium",
-        "phidata-tutorial",
-        "phidata-ultimate",
-        "rag",
-        "streamlit"
-      ],
-      "stars": 591,
-      "stars_per_day": 65.3,
-      "created_at": "2026-12-22T23:31:33Z",
-      "viral": true,
-      "qr": "Celiknaledi1987__phidata.svg"
     },
     {
       "full_name": "oldfast1998/superagi",
@@ -1209,83 +1245,11 @@
         "superagi-tutorial",
         "superagi-ultimate"
       ],
-      "stars": 589,
+      "stars": 592,
       "stars_per_day": 65.2,
       "created_at": "2026-12-22T23:48:18Z",
       "viral": true,
       "qr": "oldfast1998__superagi.svg"
-    },
-    {
-      "full_name": "HamiltonBongani35/qodo-gen",
-      "name": "qodo-gen",
-      "owner": "HamiltonBongani35",
-      "avatar": "https://avatars.githubusercontent.com/u/372004131?v=4",
-      "url": "https://github.com/HamiltonBongani35/qodo-gen",
-      "description": "For software teams using AI coding assistants, Qodo Gen is the IDE extension that generates tests and reviews pull requests against your codebase.",
-      "language": "Rust",
-      "topics": [
-        "agents",
-        "code-review",
-        "coding-assistant",
-        "copilot",
-        "developer-tools",
-        "gemini-cli",
-        "ollama",
-        "pull-requests",
-        "qodo",
-        "qodo-gen",
-        "qodo-gen-advanced-tutorial",
-        "qodo-gen-basics",
-        "qodo-gen-for-beginners",
-        "qodo-gen-review",
-        "qodo-gen-setup-guide",
-        "qodo-gen-tutorial",
-        "qodo-gen-workflow-tips",
-        "testing",
-        "v0",
-        "windsurf"
-      ],
-      "stars": 588,
-      "stars_per_day": 64.9,
-      "created_at": "2026-12-22T23:25:10Z",
-      "viral": true,
-      "qr": "HamiltonBongani35__qodo-gen.svg"
-    },
-    {
-      "full_name": "arkady7173/google-genkit",
-      "name": "google-genkit",
-      "owner": "arkady7173",
-      "avatar": "https://avatars.githubusercontent.com/u/371999244?v=4",
-      "url": "https://github.com/arkady7173/google-genkit",
-      "description": "Google Genkit is an open source AI framework for building generative app flows. Supports TypeScript and Go SDKs, plugin model providers and local dev UI on Windows.",
-      "language": "Rust",
-      "topics": [
-        "agents",
-        "alternative-to-google-genkit",
-        "beginner-google-genkit",
-        "embedders",
-        "genkit",
-        "genkit-plugin",
-        "go",
-        "google",
-        "google-cloud",
-        "google-colab-tutorial",
-        "google-genkit",
-        "google-genkit-basics",
-        "google-genkit-installation-guide",
-        "google-genkit-review",
-        "google-genkit-system-requirements",
-        "google-genkit-tutorial",
-        "google-images",
-        "google-photos",
-        "multimodal",
-        "rag"
-      ],
-      "stars": 583,
-      "stars_per_day": 64.3,
-      "created_at": "2026-12-22T22:58:12Z",
-      "viral": true,
-      "qr": "arkady7173__google-genkit.svg"
     },
     {
       "full_name": "paul-wallac3470/dspy",
@@ -1317,7 +1281,7 @@
         "ollama",
         "rag"
       ],
-      "stars": 583,
+      "stars": 586,
       "stars_per_day": 64.2,
       "created_at": "2026-12-22T22:43:50Z",
       "viral": true,
@@ -1353,47 +1317,47 @@
         "together-ai-sdk-windows",
         "together-ai-sdk-windows-11"
       ],
-      "stars": 578,
-      "stars_per_day": 63.9,
+      "stars": 584,
+      "stars_per_day": 64.2,
       "created_at": "2026-12-22T23:36:11Z",
       "viral": true,
       "qr": "Chenghenderson__together-ai-sdk.svg"
     },
     {
-      "full_name": "krivera44/portkey-ai",
-      "name": "portkey-ai",
-      "owner": "krivera44",
-      "avatar": "https://avatars.githubusercontent.com/u/372007977?v=4",
-      "url": "https://github.com/krivera44/portkey-ai",
-      "description": "Portkey AI provides an open-source gateway for developers routing LLM requests across providers, with fallbacks and caching built in. Runs on Windows and Linux for multi-model app backends.",
+      "full_name": "arkady7173/google-genkit",
+      "name": "google-genkit",
+      "owner": "arkady7173",
+      "avatar": "https://avatars.githubusercontent.com/u/371999244?v=4",
+      "url": "https://github.com/arkady7173/google-genkit",
+      "description": "Google Genkit is an open source AI framework for building generative app flows. Supports TypeScript and Go SDKs, plugin model providers and local dev UI on Windows.",
       "language": "Rust",
       "topics": [
         "agents",
-        "api-aggregator",
-        "api-pricing",
-        "developer-tools",
-        "litellm-vs-portkey",
-        "llmops",
-        "llms",
-        "mlops",
-        "openrouter",
-        "portkey",
-        "portkey-ai",
-        "portkey-ai-desktop",
-        "portkey-ai-pc",
-        "portkey-ai-plugin",
-        "portkey-ai-pro",
-        "portkey-ai-review",
-        "portkey-ai-tutorial",
-        "portkey-ai-windows",
-        "portkey-ai-windows-11",
-        "self-hosted"
+        "alternative-to-google-genkit",
+        "beginner-google-genkit",
+        "embedders",
+        "genkit",
+        "genkit-plugin",
+        "go",
+        "google",
+        "google-cloud",
+        "google-colab-tutorial",
+        "google-genkit",
+        "google-genkit-basics",
+        "google-genkit-installation-guide",
+        "google-genkit-review",
+        "google-genkit-system-requirements",
+        "google-genkit-tutorial",
+        "google-images",
+        "google-photos",
+        "multimodal",
+        "rag"
       ],
-      "stars": 575,
-      "stars_per_day": 63.6,
-      "created_at": "2026-12-22T23:44:20Z",
+      "stars": 585,
+      "stars_per_day": 64.1,
+      "created_at": "2026-12-22T22:58:12Z",
       "viral": true,
-      "qr": "krivera44__portkey-ai.svg"
+      "qr": "arkady7173__google-genkit.svg"
     },
     {
       "full_name": "Hub-app85/baseten",
@@ -1425,11 +1389,47 @@
         "stable-diffusion",
         "web-scraping"
       ],
-      "stars": 576,
-      "stars_per_day": 63.4,
+      "stars": 583,
+      "stars_per_day": 63.9,
       "created_at": "2026-12-22T22:50:03Z",
       "viral": true,
       "qr": "Hub-app85__baseten.svg"
+    },
+    {
+      "full_name": "krivera44/portkey-ai",
+      "name": "portkey-ai",
+      "owner": "krivera44",
+      "avatar": "https://avatars.githubusercontent.com/u/372007977?v=4",
+      "url": "https://github.com/krivera44/portkey-ai",
+      "description": "Portkey AI provides an open-source gateway for developers routing LLM requests across providers, with fallbacks and caching built in. Runs on Windows and Linux for multi-model app backends.",
+      "language": "Rust",
+      "topics": [
+        "agents",
+        "api-aggregator",
+        "api-pricing",
+        "developer-tools",
+        "litellm-vs-portkey",
+        "llmops",
+        "llms",
+        "mlops",
+        "openrouter",
+        "portkey",
+        "portkey-ai",
+        "portkey-ai-desktop",
+        "portkey-ai-pc",
+        "portkey-ai-plugin",
+        "portkey-ai-pro",
+        "portkey-ai-review",
+        "portkey-ai-tutorial",
+        "portkey-ai-windows",
+        "portkey-ai-windows-11",
+        "self-hosted"
+      ],
+      "stars": 578,
+      "stars_per_day": 63.6,
+      "created_at": "2026-12-22T23:44:20Z",
+      "viral": true,
+      "qr": "krivera44__portkey-ai.svg"
     },
     {
       "full_name": "nunesrodrigo572/instructor-ai",
@@ -1461,7 +1461,7 @@
         "ntu",
         "pydantic-v2"
       ],
-      "stars": 574,
+      "stars": 577,
       "stars_per_day": 63.3,
       "created_at": "2026-12-22T23:01:14Z",
       "viral": true,
@@ -1494,7 +1494,7 @@
         "trading-bot"
       ],
       "stars": 1259,
-      "stars_per_day": 62.5,
+      "stars_per_day": 62.4,
       "created_at": "2026-12-11T21:31:11Z",
       "viral": true,
       "qr": "51bodila__awesome-chatgpt-trading.svg"
@@ -1520,7 +1520,7 @@
         "rule-engine"
       ],
       "stars": 1231,
-      "stars_per_day": 61.9,
+      "stars_per_day": 61.8,
       "created_at": "2026-12-12T03:41:07Z",
       "viral": true,
       "qr": "Joker-x-dev__DeftHand.svg"
@@ -1541,7 +1541,7 @@
         "sandbox"
       ],
       "stars": 162,
-      "stars_per_day": 61.9,
+      "stars_per_day": 60.8,
       "created_at": "2026-12-29T09:53:16Z",
       "viral": true,
       "qr": "elsyegvirre__claw-shield.svg"
@@ -1561,8 +1561,8 @@
         "looped-transformers",
         "pytorch"
       ],
-      "stars": 451,
-      "stars_per_day": 60.4,
+      "stars": 453,
+      "stars_per_day": 60.3,
       "created_at": "2026-12-24T13:38:43Z",
       "viral": true,
       "qr": "simeronAI__marlin.svg"
@@ -1595,8 +1595,8 @@
         "voice-assistant",
         "windows"
       ],
-      "stars": 907,
-      "stars_per_day": 53.9,
+      "stars": 908,
+      "stars_per_day": 53.8,
       "created_at": "2026-12-15T05:01:15Z",
       "viral": true,
       "qr": "Valen-Team__Valen-Skydive.svg"
@@ -1618,8 +1618,8 @@
         "threejs",
         "video-editing"
       ],
-      "stars": 746,
-      "stars_per_day": 52.8,
+      "stars": 748,
+      "stars_per_day": 52.7,
       "created_at": "2026-12-17T21:32:42Z",
       "viral": true,
       "qr": "gmidave__ai-motion-studio.svg"
@@ -1641,7 +1641,7 @@
         "prompt"
       ],
       "stars": 425,
-      "stars_per_day": 52.5,
+      "stars_per_day": 52.1,
       "created_at": "2026-12-23T22:16:38Z",
       "viral": true,
       "qr": "casoukmilert__codex-pojia.svg"
@@ -1665,7 +1665,7 @@
         "reasoning"
       ],
       "stars": 440,
-      "stars_per_day": 48.2,
+      "stars_per_day": 48,
       "created_at": "2026-12-22T21:48:18Z",
       "viral": true,
       "qr": "CyberTofue__Superintelligence-1.svg"
@@ -1696,7 +1696,7 @@
         "openai"
       ],
       "stars": 312,
-      "stars_per_day": 47.8,
+      "stars_per_day": 47.5,
       "created_at": "2026-12-25T12:11:51Z",
       "viral": true,
       "qr": "Heman10x-NGU__llama.blood.svg"
@@ -1732,7 +1732,7 @@
         "youtube-transcript"
       ],
       "stars": 1216,
-      "stars_per_day": 47.4,
+      "stars_per_day": 47.3,
       "created_at": "2026-12-06T09:09:07Z",
       "viral": true,
       "qr": "clipy-recorder__video-to-markdown.svg"
@@ -1760,7 +1760,7 @@
         "swift"
       ],
       "stars": 830,
-      "stars_per_day": 46.6,
+      "stars_per_day": 46.5,
       "created_at": "2026-12-14T05:09:41Z",
       "viral": true,
       "qr": "ds-kimi__keytremor.svg"
@@ -1784,7 +1784,7 @@
         "vision-language-model",
         "world-model"
       ],
-      "stars": 1090,
+      "stars": 1092,
       "stars_per_day": 45.8,
       "created_at": "2026-12-08T05:36:00Z",
       "viral": true,
@@ -1820,7 +1820,7 @@
         "speculative-decoding",
         "vlm"
       ],
-      "stars": 1358,
+      "stars": 1360,
       "stars_per_day": 45.8,
       "created_at": "2026-12-02T09:00:23Z",
       "viral": true,
@@ -1857,7 +1857,7 @@
         "youtube-transcript"
       ],
       "stars": 1156,
-      "stars_per_day": 45.1,
+      "stars_per_day": 45,
       "created_at": "2026-12-06T09:08:40Z",
       "viral": true,
       "qr": "clipy-recorder__claude-watch-video.svg"
@@ -1882,7 +1882,7 @@
         "web-audio"
       ],
       "stars": 1063,
-      "stars_per_day": 44.2,
+      "stars_per_day": 44.1,
       "created_at": "2026-12-07T22:52:50Z",
       "viral": true,
       "qr": "DominikScholz__walzer.svg"
@@ -1903,7 +1903,7 @@
         "strix"
       ],
       "stars": 573,
-      "stars_per_day": 43.4,
+      "stars_per_day": 43.3,
       "created_at": "2026-12-18T20:07:48Z",
       "viral": true,
       "qr": "binkljinokef__strix.svg"
@@ -1928,7 +1928,7 @@
         "prompt"
       ],
       "stars": 352,
-      "stars_per_day": 43.4,
+      "stars_per_day": 43.2,
       "created_at": "2026-12-23T22:15:44Z",
       "viral": true,
       "qr": "bharinosha__deepseek-harness-pojia.svg"
@@ -1951,7 +1951,7 @@
         "typst"
       ],
       "stars": 1193,
-      "stars_per_day": 42.9,
+      "stars_per_day": 42.8,
       "created_at": "2026-12-04T04:57:01Z",
       "viral": true,
       "qr": "aporiafox__AI-Xue.svg"
@@ -1984,7 +1984,7 @@
         "retry-policy",
         "system-prompt"
       ],
-      "stars": 926,
+      "stars": 927,
       "stars_per_day": 42.7,
       "created_at": "2026-12-10T08:32:12Z",
       "viral": true,
@@ -2006,7 +2006,7 @@
         "python"
       ],
       "stars": 538,
-      "stars_per_day": 40.8,
+      "stars_per_day": 40.6,
       "created_at": "2026-12-18T20:07:16Z",
       "viral": true,
       "qr": "zeeekh35k__firecrawl.svg"
@@ -2027,7 +2027,7 @@
         "python"
       ],
       "stars": 731,
-      "stars_per_day": 40.5,
+      "stars_per_day": 40.4,
       "created_at": "2026-12-13T23:27:31Z",
       "viral": true,
       "qr": "bharinosha__espectre.svg"
@@ -2048,7 +2048,7 @@
         "reverse-api-engineer"
       ],
       "stars": 688,
-      "stars_per_day": 40.3,
+      "stars_per_day": 40.2,
       "created_at": "2026-12-14T23:03:52Z",
       "viral": true,
       "qr": "joranemla__reverse-api-engineer.svg"
@@ -2070,7 +2070,7 @@
         "python"
       ],
       "stars": 208,
-      "stars_per_day": 40.1,
+      "stars_per_day": 39.8,
       "created_at": "2026-12-26T20:20:47Z",
       "viral": true,
       "qr": "hawerjamon__graphify.svg"
@@ -2092,7 +2092,7 @@
         "skills"
       ],
       "stars": 206,
-      "stars_per_day": 39.8,
+      "stars_per_day": 39.4,
       "created_at": "2026-12-26T20:20:26Z",
       "viral": true,
       "qr": "binkljinokef__anthropics-skills.svg"
@@ -2114,7 +2114,7 @@
         "security"
       ],
       "stars": 206,
-      "stars_per_day": 39.7,
+      "stars_per_day": 39.4,
       "created_at": "2026-12-26T20:18:58Z",
       "viral": true,
       "qr": "yyexee__pyrit.svg"
@@ -2136,7 +2136,7 @@
         "llm"
       ],
       "stars": 206,
-      "stars_per_day": 39.7,
+      "stars_per_day": 39.4,
       "created_at": "2026-12-26T20:19:17Z",
       "viral": true,
       "qr": "zeeekh35k__agent-browser.svg"
@@ -2158,7 +2158,7 @@
         "system-prompts"
       ],
       "stars": 204,
-      "stars_per_day": 39.4,
+      "stars_per_day": 39,
       "created_at": "2026-12-26T20:20:05Z",
       "viral": true,
       "qr": "joranemla__system-prompts-ai-tools.svg"
@@ -2184,10 +2184,34 @@
         "tools"
       ],
       "stars": 435,
-      "stars_per_day": 39,
+      "stars_per_day": 38.8,
       "created_at": "2026-12-20T20:59:37Z",
       "viral": true,
       "qr": "hawerjamon__claude-prompts.svg"
+    },
+    {
+      "full_name": "ken-0819/GVoice-Air",
+      "name": "GVoice-Air",
+      "owner": "ken-0819",
+      "avatar": "https://avatars.githubusercontent.com/u/354120839?v=4",
+      "url": "https://github.com/ken-0819/GVoice-Air",
+      "description": "GVoice Air｜全品牌 Android（Android 8–17）免 Root / Root 多 AI 语音快捷唤起、官方助手拦截与无障碍保活工具",
+      "language": "Java",
+      "topics": [
+        "accessibility",
+        "android",
+        "chatgpt",
+        "circle-to-search",
+        "gemini",
+        "google-assistant",
+        "root",
+        "shizuku"
+      ],
+      "stars": 330,
+      "stars_per_day": 38.7,
+      "created_at": "2026-12-23T13:21:48Z",
+      "viral": true,
+      "qr": "ken-0819__GVoice-Air.svg"
     },
     {
       "full_name": "khang99kl/antigravity-pojia",
@@ -2208,34 +2232,10 @@
         "prompt-engineering"
       ],
       "stars": 314,
-      "stars_per_day": 38.8,
+      "stars_per_day": 38.5,
       "created_at": "2026-12-23T22:15:10Z",
       "viral": true,
       "qr": "khang99kl__antigravity-pojia.svg"
-    },
-    {
-      "full_name": "ken-0819/GVoice-Air",
-      "name": "GVoice-Air",
-      "owner": "ken-0819",
-      "avatar": "https://avatars.githubusercontent.com/u/354120839?v=4",
-      "url": "https://github.com/ken-0819/GVoice-Air",
-      "description": "GVoice Air｜全品牌 Android（Android 8–17）免 Root / Root 多 AI 语音快捷唤起、官方助手拦截与无障碍保活工具",
-      "language": "Java",
-      "topics": [
-        "accessibility",
-        "android",
-        "chatgpt",
-        "circle-to-search",
-        "gemini",
-        "google-assistant",
-        "root",
-        "shizuku"
-      ],
-      "stars": 329,
-      "stars_per_day": 38.8,
-      "created_at": "2026-12-23T13:21:48Z",
-      "viral": true,
-      "qr": "ken-0819__GVoice-Air.svg"
     },
     {
       "full_name": "quanliew28/baremetal.llm",
@@ -2260,7 +2260,7 @@
         "rust"
       ],
       "stars": 380,
-      "stars_per_day": 38.5,
+      "stars_per_day": 38.3,
       "created_at": "2026-12-22T03:59:04Z",
       "viral": true,
       "qr": "quanliew28__baremetal.llm.svg"
@@ -2291,7 +2291,7 @@
         "weight-space-programming"
       ],
       "stars": 105,
-      "stars_per_day": 38.1,
+      "stars_per_day": 37.5,
       "created_at": "2026-12-29T06:37:25Z",
       "viral": true,
       "qr": "Aero-by-AI__demiurge.svg"
@@ -2314,7 +2314,7 @@
         "prompt-injection"
       ],
       "stars": 303,
-      "stars_per_day": 37.4,
+      "stars_per_day": 37.2,
       "created_at": "2026-12-23T22:15:21Z",
       "viral": true,
       "qr": "yyexee__fanzhongli-pojia.svg"
@@ -2350,68 +2350,10 @@
         "windows"
       ],
       "stars": 624,
-      "stars_per_day": 37.3,
+      "stars_per_day": 37.2,
       "created_at": "2026-12-15T07:17:07Z",
       "viral": true,
       "qr": "icodehq__icode-dive.svg"
-    },
-    {
-      "full_name": "inclusionAI/GroovaMusic",
-      "name": "GroovaMusic",
-      "owner": "inclusionAI",
-      "avatar": "https://avatars.githubusercontent.com/u/199075982?v=4",
-      "url": "https://github.com/inclusionAI/GroovaMusic",
-      "description": "GroovaMusic: An End-to-End Music Generation Agent Built Around a Stable Autoregressive Text-to-Music Model with Continuous Representations",
-      "language": "Python",
-      "topics": [
-        "ai",
-        "audio-generation",
-        "huggingface",
-        "llms",
-        "music-generation",
-        "text-to-music"
-      ],
-      "stars": 131,
-      "stars_per_day": 35.3,
-      "created_at": "2026-12-28T07:33:12Z",
-      "viral": true,
-      "qr": "inclusionAI__GroovaMusic.svg"
-    },
-    {
-      "full_name": "messaoud-pgr/ai-voice-changer-latest",
-      "name": "ai-voice-changer-latest",
-      "owner": "messaoud-pgr",
-      "avatar": "https://avatars.githubusercontent.com/u/347058162?v=4",
-      "url": "https://github.com/messaoud-pgr/ai-voice-changer-latest",
-      "description": "AI Voice Changer portable audio toolkit for Windows. Local profiles, realtime voice pipelines and a minimal x64 dependency footprint.",
-      "language": null,
-      "topics": [
-        "ai",
-        "ai-voice-changer-portable",
-        "ai-voice-changer-setup",
-        "audio-pipeline",
-        "cuda",
-        "developer-tools",
-        "gpu",
-        "install-ai-voice-changer",
-        "open-source",
-        "portable",
-        "realtime-voice",
-        "setup-ai-voice-changer",
-        "streaming",
-        "utility",
-        "videocall",
-        "voice-changer",
-        "voice-tools-2026",
-        "windows",
-        "windows-x64",
-        "x64"
-      ],
-      "stars": 54,
-      "stars_per_day": 35.3,
-      "created_at": "2026-12-30T12:01:42Z",
-      "viral": true,
-      "qr": "messaoud-pgr__ai-voice-changer-latest.svg"
     },
     {
       "full_name": "Mukicheung/SymHost",
@@ -2444,10 +2386,32 @@
         "token-tracker"
       ],
       "stars": 343,
-      "stars_per_day": 35,
+      "stars_per_day": 34.9,
       "created_at": "2026-12-22T05:47:35Z",
       "viral": true,
       "qr": "Mukicheung__SymHost.svg"
+    },
+    {
+      "full_name": "inclusionAI/GroovaMusic",
+      "name": "GroovaMusic",
+      "owner": "inclusionAI",
+      "avatar": "https://avatars.githubusercontent.com/u/199075982?v=4",
+      "url": "https://github.com/inclusionAI/GroovaMusic",
+      "description": "GroovaMusic: An End-to-End Music Generation Agent Built Around a Stable Autoregressive Text-to-Music Model with Continuous Representations",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "audio-generation",
+        "huggingface",
+        "llms",
+        "music-generation",
+        "text-to-music"
+      ],
+      "stars": 131,
+      "stars_per_day": 34.8,
+      "created_at": "2026-12-28T07:33:12Z",
+      "viral": true,
+      "qr": "inclusionAI__GroovaMusic.svg"
     },
     {
       "full_name": "anycua/kalino",
@@ -2479,11 +2443,47 @@
         "voice-assistant",
         "voice-control"
       ],
-      "stars": 375,
-      "stars_per_day": 34.6,
+      "stars": 374,
+      "stars_per_day": 34.4,
       "created_at": "2026-12-21T04:56:46Z",
       "viral": true,
       "qr": "anycua__kalino.svg"
+    },
+    {
+      "full_name": "messaoud-pgr/ai-voice-changer-latest",
+      "name": "ai-voice-changer-latest",
+      "owner": "messaoud-pgr",
+      "avatar": "https://avatars.githubusercontent.com/u/347058162?v=4",
+      "url": "https://github.com/messaoud-pgr/ai-voice-changer-latest",
+      "description": "AI Voice Changer portable audio toolkit for Windows. Local profiles, realtime voice pipelines and a minimal x64 dependency footprint.",
+      "language": null,
+      "topics": [
+        "ai",
+        "ai-voice-changer-portable",
+        "ai-voice-changer-setup",
+        "audio-pipeline",
+        "cuda",
+        "developer-tools",
+        "gpu",
+        "install-ai-voice-changer",
+        "open-source",
+        "portable",
+        "realtime-voice",
+        "setup-ai-voice-changer",
+        "streaming",
+        "utility",
+        "videocall",
+        "voice-changer",
+        "voice-tools-2026",
+        "windows",
+        "windows-x64",
+        "x64"
+      ],
+      "stars": 54,
+      "stars_per_day": 34.2,
+      "created_at": "2026-12-30T12:01:42Z",
+      "viral": true,
+      "qr": "messaoud-pgr__ai-voice-changer-latest.svg"
     },
     {
       "full_name": "PRoX2011/PRoX-AI",
@@ -2501,7 +2501,7 @@
         "pytorch"
       ],
       "stars": 197,
-      "stars_per_day": 34.4,
+      "stars_per_day": 34.1,
       "created_at": "2026-12-26T07:15:29Z",
       "viral": true,
       "qr": "PRoX2011__PRoX-AI.svg"
@@ -2522,7 +2522,7 @@
         "python"
       ],
       "stars": 569,
-      "stars_per_day": 33.9,
+      "stars_per_day": 33.8,
       "created_at": "2026-12-15T06:10:06Z",
       "viral": true,
       "qr": "bharinosha__gnm.svg"
@@ -2547,7 +2547,7 @@
         "security"
       ],
       "stars": 240,
-      "stars_per_day": 33.8,
+      "stars_per_day": 33.6,
       "created_at": "2026-12-24T22:15:15Z",
       "viral": true,
       "qr": "EynaExp__reva.svg"
@@ -2573,8 +2573,8 @@
         "tensorflow",
         "tensors"
       ],
-      "stars": 560,
-      "stars_per_day": 33.3,
+      "stars": 565,
+      "stars_per_day": 33.5,
       "created_at": "2026-12-15T04:44:22Z",
       "viral": true,
       "qr": "kyegomez__Open-Neon.svg"
@@ -2609,7 +2609,7 @@
         "weight-space-programming"
       ],
       "stars": 328,
-      "stars_per_day": 32.1,
+      "stars_per_day": 31.9,
       "created_at": "2026-12-21T19:23:29Z",
       "viral": true,
       "qr": "Aero-by-AI__live-weights.svg"
@@ -2634,8 +2634,8 @@
         "swiftui",
         "ui"
       ],
-      "stars": 417,
-      "stars_per_day": 31.6,
+      "stars": 419,
+      "stars_per_day": 31.7,
       "created_at": "2026-12-18T20:22:18Z",
       "viral": true,
       "qr": "OskarGroth__ZeroKit.svg"
@@ -2657,7 +2657,7 @@
         "moe"
       ],
       "stars": 338,
-      "stars_per_day": 30.4,
+      "stars_per_day": 30.3,
       "created_at": "2026-12-20T22:17:08Z",
       "viral": true,
       "qr": "RNA4219__NemoSand.svg"
@@ -2678,7 +2678,7 @@
         "python"
       ],
       "stars": 334,
-      "stars_per_day": 29.9,
+      "stars_per_day": 29.8,
       "created_at": "2026-12-20T20:58:24Z",
       "viral": true,
       "qr": "khang99kl__claude-skills-zh.svg"
@@ -2699,46 +2699,10 @@
         "python"
       ],
       "stars": 333,
-      "stars_per_day": 29.9,
+      "stars_per_day": 29.7,
       "created_at": "2026-12-20T20:59:47Z",
       "viral": true,
       "qr": "casoukmilert__chatgpt-prompts.svg"
-    },
-    {
-      "full_name": "vibheksoni/skydive-sdk",
-      "name": "skydive-sdk",
-      "owner": "vibheksoni",
-      "avatar": "https://avatars.githubusercontent.com/u/102437829?v=4",
-      "url": "https://github.com/vibheksoni/skydive-sdk",
-      "description": "Run ChatGPT's Skydive computer-use client against your own local server: proof of concept with Python SDK, MCP server, screen and voice capture, and any vision model. No ChatGPT login.",
-      "language": "Python",
-      "topics": [
-        "ai-agents",
-        "ai-tools",
-        "audio-capture",
-        "chatgpt",
-        "computer-use",
-        "computer-use-agent",
-        "desktop-automation",
-        "gui-automation",
-        "llm",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "openai",
-        "python",
-        "screen-capture",
-        "sdk",
-        "skydive",
-        "vision-agent",
-        "webrtc",
-        "windows-automation"
-      ],
-      "stars": 61,
-      "stars_per_day": 29.9,
-      "created_at": "2026-12-29T23:48:47Z",
-      "viral": true,
-      "qr": "vibheksoni__skydive-sdk.svg"
     },
     {
       "full_name": "bharinosha/voice-clone",
@@ -2756,7 +2720,7 @@
         "voice-clone"
       ],
       "stars": 331,
-      "stars_per_day": 29.7,
+      "stars_per_day": 29.5,
       "created_at": "2026-12-20T20:58:55Z",
       "viral": true,
       "qr": "bharinosha__voice-clone.svg"
@@ -2777,7 +2741,7 @@
         "python"
       ],
       "stars": 330,
-      "stars_per_day": 29.6,
+      "stars_per_day": 29.5,
       "created_at": "2026-12-20T20:59:16Z",
       "viral": true,
       "qr": "binkljinokef__claude-code-skills.svg"
@@ -2818,6 +2782,42 @@
       "qr": "onuncapca1973__patchmind-free-api-for-blender.svg"
     },
     {
+      "full_name": "vibheksoni/skydive-sdk",
+      "name": "skydive-sdk",
+      "owner": "vibheksoni",
+      "avatar": "https://avatars.githubusercontent.com/u/102437829?v=4",
+      "url": "https://github.com/vibheksoni/skydive-sdk",
+      "description": "Run ChatGPT's Skydive computer-use client against your own local server: proof of concept with Python SDK, MCP server, screen and voice capture, and any vision model. No ChatGPT login.",
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "ai-tools",
+        "audio-capture",
+        "chatgpt",
+        "computer-use",
+        "computer-use-agent",
+        "desktop-automation",
+        "gui-automation",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "openai",
+        "python",
+        "screen-capture",
+        "sdk",
+        "skydive",
+        "vision-agent",
+        "webrtc",
+        "windows-automation"
+      ],
+      "stars": 61,
+      "stars_per_day": 29.2,
+      "created_at": "2026-12-29T23:48:47Z",
+      "viral": true,
+      "qr": "vibheksoni__skydive-sdk.svg"
+    },
+    {
       "full_name": "iGerman00/spillover",
       "name": "spillover",
       "owner": "iGerman00",
@@ -2840,7 +2840,7 @@
         "wgpu"
       ],
       "stars": 82,
-      "stars_per_day": 29,
+      "stars_per_day": 28.5,
       "created_at": "2026-12-29T04:43:49Z",
       "viral": true,
       "qr": "iGerman00__spillover.svg"
@@ -2863,7 +2863,7 @@
         "prompt"
       ],
       "stars": 219,
-      "stars_per_day": 27,
+      "stars_per_day": 26.9,
       "created_at": "2026-12-23T22:16:06Z",
       "viral": true,
       "qr": "binkljinokef__codex-prompts.svg"
