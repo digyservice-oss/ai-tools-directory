@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T01:52:34.542Z",
+  "updated": "2027-01-01T08:56:20.752Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -1955,26 +1955,51 @@
       "status": "added",
       "slug": "abacusai-bot",
       "at": "2027-01-01"
+    },
+    "kantiai/kanti-tts": {
+      "status": "added",
+      "slug": "kanti-tts",
+      "at": "2027-01-01"
+    },
+    "hindsightai/flywheel": {
+      "status": "added",
+      "slug": "flywheel",
+      "at": "2027-01-01"
+    },
+    "ethanplusai/designtaste": {
+      "status": "added",
+      "slug": "designtaste",
+      "at": "2027-01-01"
+    },
+    "timoncool/speech-studio": {
+      "status": "added",
+      "slug": "speech-studio",
+      "at": "2027-01-01"
+    },
+    "andretripol/openghost": {
+      "status": "added",
+      "slug": "openghost",
+      "at": "2027-01-01"
+    },
+    "jakeatx/llamampere": {
+      "status": "added",
+      "slug": "llamampere",
+      "at": "2027-01-01"
     }
   },
   "lastRun": {
-    "at": "2027-01-01T01:52:34.542Z",
-    "searched": 493,
+    "at": "2027-01-01T08:56:20.752Z",
+    "searched": 497,
     "candidates": 24,
     "added": [
-      "MayaEngine (mw00/MayaEngine, other)",
-      "Lookatmyquant (ShinMegamiBoson/lookatmyquant, other)",
-      "Extensa (dialectmaterial/extensa, coding)",
-      "Rokbot (hongfaqiu/rokbot, ai-assistants-agents)",
-      "Betterwispr (opennookorg/betterwispr, voice-music)",
-      "Abacusai Bot (abacusai/abacusai-bot, coding)"
+      "Kanti TTS (kantiai/kanti-tts, voice-music)",
+      "Flywheel (hindsightai/flywheel, coding)",
+      "Designtaste (ethanplusai/designtaste, coding)",
+      "Speech Studio (timoncool/speech-studio, voice-music)",
+      "OpenGhost (ANDRETRIPOL/OpenGhost, ai-assistants-agents)",
+      "llamAmpere (JakeATX/llamAmpere, finance)"
     ],
-    "removed": [
-      {
-        "slug": "crucible",
-        "why": "archived"
-      }
-    ],
+    "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
   }
 }
