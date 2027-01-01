@@ -566,6 +566,12 @@ https://tools.zapplink.in/tool/extensa/
 https://tools.zapplink.in/tool/rokbot/
 https://tools.zapplink.in/tool/betterwispr/
 https://tools.zapplink.in/tool/abacusai-bot/
+https://tools.zapplink.in/tool/kanti-tts/
+https://tools.zapplink.in/tool/flywheel/
+https://tools.zapplink.in/tool/designtaste/
+https://tools.zapplink.in/tool/speech-studio/
+https://tools.zapplink.in/tool/openghost/
+https://tools.zapplink.in/tool/llamampere/
 https://tools.zapplink.in/agents/
 https://tools.zapplink.in/agents/research/
 https://tools.zapplink.in/agents/leads-sales/
