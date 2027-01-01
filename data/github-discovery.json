@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T08:37:27.620Z",
+  "updated": "2027-01-01T01:52:34.542Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -1905,21 +1905,76 @@
       "status": "added",
       "slug": "modureader",
       "at": "2026-12-31"
+    },
+    "maiyulao-collective/maiyulao-cad": {
+      "status": "skipped",
+      "reason": "name copies a listed tool",
+      "at": "2027-01-01"
+    },
+    "indahcajames65/wan-video-cost-comparison": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2027-01-01"
+    },
+    "destacalestari56/wan-motion-review": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2027-01-01"
+    },
+    "lynnreal-ai/lynnreal": {
+      "status": "skipped",
+      "reason": "too few forks for its stars",
+      "at": "2027-01-01"
+    },
+    "mw00/mayaengine": {
+      "status": "added",
+      "slug": "mayaengine",
+      "at": "2027-01-01"
+    },
+    "shinmegamiboson/lookatmyquant": {
+      "status": "added",
+      "slug": "lookatmyquant",
+      "at": "2027-01-01"
+    },
+    "dialectmaterial/extensa": {
+      "status": "added",
+      "slug": "extensa",
+      "at": "2027-01-01"
+    },
+    "hongfaqiu/rokbot": {
+      "status": "added",
+      "slug": "rokbot",
+      "at": "2027-01-01"
+    },
+    "opennookorg/betterwispr": {
+      "status": "added",
+      "slug": "betterwispr",
+      "at": "2027-01-01"
+    },
+    "abacusai/abacusai-bot": {
+      "status": "added",
+      "slug": "abacusai-bot",
+      "at": "2027-01-01"
     }
   },
   "lastRun": {
-    "at": "2026-12-31T08:37:27.620Z",
-    "searched": 494,
+    "at": "2027-01-01T01:52:34.542Z",
+    "searched": 493,
     "candidates": 24,
     "added": [
-      "Wet Pixels (DeadInternetStudios/wet-pixels, ai-assistants-agents)",
-      "Mobile Runner (nassim-arifette/mobile-runner, ai-assistants-agents)",
-      "EditHere (Inginnng/EditHere, coding)",
-      "QEngine (bpx03/QEngine, other)",
-      "Kokon (GabrieleLozupone/kokon, coding)",
-      "Modureader (sobranie2406/modureader, voice-music)"
+      "MayaEngine (mw00/MayaEngine, other)",
+      "Lookatmyquant (ShinMegamiBoson/lookatmyquant, other)",
+      "Extensa (dialectmaterial/extensa, coding)",
+      "Rokbot (hongfaqiu/rokbot, ai-assistants-agents)",
+      "Betterwispr (opennookorg/betterwispr, voice-music)",
+      "Abacusai Bot (abacusai/abacusai-bot, coding)"
     ],
-    "removed": [],
+    "removed": [
+      {
+        "slug": "crucible",
+        "why": "archived"
+      }
+    ],
     "text": "template text (no ANTHROPIC_API_KEY)"
   }
 }
