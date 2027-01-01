@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T17:28:58.138Z",
+  "updated": "2027-01-01T23:43:20.727Z",
   "rules": {
     "topics": [
       "ai",
@@ -41,8 +41,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 48649,
-      "stars_per_day": 2744.5,
+      "stars": 48748,
+      "stars_per_day": 2710.3,
       "created_at": "2026-12-15T00:03:35Z",
       "viral": true,
       "qr": "walidboulanouar__freefall.svg"
@@ -72,8 +72,8 @@
         "video-generation",
         "windows"
       ],
-      "stars": 2170,
-      "stars_per_day": 653.5,
+      "stars": 2172,
+      "stars_per_day": 606.6,
       "created_at": "2026-12-29T09:47:29Z",
       "viral": true,
       "qr": "andrew-babo__gflow4ai.svg"
@@ -108,8 +108,8 @@
         "voice-control",
         "windows"
       ],
-      "stars": 10263,
-      "stars_per_day": 576.7,
+      "stars": 10305,
+      "stars_per_day": 570.7,
       "created_at": "2026-12-14T22:23:08Z",
       "viral": true,
       "qr": "saadkamal__opensky.svg"
@@ -137,8 +137,8 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 10122,
-      "stars_per_day": 459.2,
+      "stars": 10200,
+      "stars_per_day": 457.3,
       "created_at": "2026-12-10T16:25:28Z",
       "viral": true,
       "qr": "51bodila__all-uncensored-ai.svg"
@@ -163,8 +163,8 @@
         "render",
         "rendering"
       ],
-      "stars": 5615,
-      "stars_per_day": 405.2,
+      "stars": 5689,
+      "stars_per_day": 403,
       "created_at": "2026-12-18T20:56:48Z",
       "viral": true,
       "qr": "Bndrwe__bob.svg"
@@ -189,8 +189,8 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 10271,
-      "stars_per_day": 387.4,
+      "stars": 10295,
+      "stars_per_day": 384.6,
       "created_at": "2026-12-06T05:12:35Z",
       "viral": true,
       "qr": "HKUDS__Game-Anything.svg"
@@ -219,8 +219,8 @@
         "serp-api",
         "web-scraping"
       ],
-      "stars": 368,
-      "stars_per_day": 368,
+      "stars": 376,
+      "stars_per_day": 376,
       "created_at": "2027-01-01T09:25:23Z",
       "viral": true,
       "qr": "7shdcd77cb-ship-it__awesome-free-ai-apis.svg"
@@ -245,8 +245,8 @@
         "swift",
         "voice-control"
       ],
-      "stars": 3464,
-      "stars_per_day": 271,
+      "stars": 3472,
+      "stars_per_day": 266.2,
       "created_at": "2026-12-19T22:45:06Z",
       "viral": true,
       "qr": "PycKamil__skyfall.svg"
@@ -273,8 +273,8 @@
         "python",
         "self-hosted"
       ],
-      "stars": 2234,
-      "stars_per_day": 182.9,
+      "stars": 2256,
+      "stars_per_day": 180.9,
       "created_at": "2026-12-20T12:23:43Z",
       "viral": true,
       "qr": "thom-heinrich__piratecontextprotocol.svg"
@@ -298,8 +298,8 @@
         "mcp",
         "token-efficiency"
       ],
-      "stars": 4827,
-      "stars_per_day": 172,
+      "stars": 4856,
+      "stars_per_day": 171.5,
       "created_at": "2026-12-04T16:03:58Z",
       "viral": true,
       "qr": "NVlabs__nanolize.svg"
@@ -334,11 +334,45 @@
         "workspace",
         "xlsx"
       ],
-      "stars": 5065,
-      "stars_per_day": 167.7,
+      "stars": 5078,
+      "stars_per_day": 166.7,
       "created_at": "2026-12-02T12:46:30Z",
       "viral": true,
       "qr": "mrnote-ai__MRNote.svg"
+    },
+    {
+      "full_name": "wenfengwang/paddock",
+      "name": "paddock",
+      "owner": "wenfengwang",
+      "avatar": "https://avatars.githubusercontent.com/u/9766821?v=4",
+      "url": "https://github.com/wenfengwang/paddock",
+      "description": "#1 open-source platform for building self-improving, always-on agents at scale.",
+      "language": "Go",
+      "topics": [
+        "agent-platform",
+        "agent-sdk",
+        "agents",
+        "ai-agents",
+        "always-on-agents",
+        "claude-code",
+        "codex",
+        "e2b",
+        "golang",
+        "llm",
+        "mcp",
+        "open-source",
+        "react",
+        "sandbox",
+        "self-hosted",
+        "self-improving-agents",
+        "typescript",
+        "webhooks"
+      ],
+      "stars": 151,
+      "stars_per_day": 151,
+      "created_at": "2027-01-01T01:43:15Z",
+      "viral": true,
+      "qr": "wenfengwang__paddock.svg"
     },
     {
       "full_name": "Sudhendra/pretrain-index",
@@ -360,8 +394,8 @@
         "multimodal",
         "pretraining"
       ],
-      "stars": 1846,
-      "stars_per_day": 143.7,
+      "stars": 1847,
+      "stars_per_day": 141,
       "created_at": "2026-12-19T21:14:14Z",
       "viral": true,
       "qr": "Sudhendra__pretrain-index.svg"
@@ -390,8 +424,8 @@
         "rust",
         "tokens"
       ],
-      "stars": 3050,
-      "stars_per_day": 125.7,
+      "stars": 3066,
+      "stars_per_day": 125,
       "created_at": "2026-12-08T11:07:44Z",
       "viral": true,
       "qr": "erkamyaman__sleepytoken.svg"
@@ -426,8 +460,8 @@
         "swift",
         "unlock"
       ],
-      "stars": 2054,
-      "stars_per_day": 125.2,
+      "stars": 2056,
+      "stars_per_day": 123.3,
       "created_at": "2026-12-16T07:40:07Z",
       "viral": true,
       "qr": "yushu-ing__MacOverseas.svg"
@@ -453,8 +487,8 @@
         "safetensors",
         "speculative-decoding"
       ],
-      "stars": 1172,
-      "stars_per_day": 120.1,
+      "stars": 1175,
+      "stars_per_day": 117.3,
       "created_at": "2026-12-22T23:17:36Z",
       "viral": true,
       "qr": "erfanzar__inferrax.svg"
@@ -484,8 +518,8 @@
         "voice-control",
         "webrtc"
       ],
-      "stars": 1414,
-      "stars_per_day": 117.5,
+      "stars": 1415,
+      "stars_per_day": 115.1,
       "created_at": "2026-12-20T16:38:28Z",
       "viral": true,
       "qr": "qybaihe__skyphone.svg"
@@ -507,67 +541,11 @@
         "plugin",
         "prompt"
       ],
-      "stars": 977,
-      "stars_per_day": 111,
+      "stars": 978,
+      "stars_per_day": 107.9,
       "created_at": "2026-12-23T22:15:33Z",
       "viral": true,
       "qr": "zeeekh35k__deepseek-pojia.svg"
-    },
-    {
-      "full_name": "wenfengwang/paddock",
-      "name": "paddock",
-      "owner": "wenfengwang",
-      "avatar": "https://avatars.githubusercontent.com/u/9766821?v=4",
-      "url": "https://github.com/wenfengwang/paddock",
-      "description": "#1 open-source platform for building self-improving, always-on agents at scale.",
-      "language": "Go",
-      "topics": [
-        "agent-platform",
-        "agent-sdk",
-        "agents",
-        "ai-agents",
-        "always-on-agents",
-        "claude-code",
-        "codex",
-        "e2b",
-        "golang",
-        "llm",
-        "mcp",
-        "open-source",
-        "react",
-        "sandbox",
-        "self-hosted",
-        "self-improving-agents",
-        "typescript",
-        "webhooks"
-      ],
-      "stars": 108,
-      "stars_per_day": 108,
-      "created_at": "2027-01-01T01:43:15Z",
-      "viral": true,
-      "qr": "wenfengwang__paddock.svg"
-    },
-    {
-      "full_name": "Callout-Studio/meet-callout-studio-video",
-      "name": "meet-callout-studio-video",
-      "owner": "Callout-Studio",
-      "avatar": "https://avatars.githubusercontent.com/u/357578104?v=4",
-      "url": "https://github.com/Callout-Studio/meet-callout-studio-video",
-      "description": "Remotion code, assets, and a step-by-step guide to how I made the \"Meet Callout Studio\" launch video with AI.",
-      "language": "TypeScript",
-      "topics": [
-        "ai",
-        "behind-the-scenes",
-        "callout-studio",
-        "motion-graphics",
-        "obsidian",
-        "remotion"
-      ],
-      "stars": 260,
-      "stars_per_day": 95.3,
-      "created_at": "2026-12-29T23:59:13Z",
-      "viral": true,
-      "qr": "Callout-Studio__meet-callout-studio-video.svg"
     },
     {
       "full_name": "xuliang2024/lowb",
@@ -600,7 +578,7 @@
         "vite"
       ],
       "stars": 1520,
-      "stars_per_day": 94.3,
+      "stars_per_day": 92.8,
       "created_at": "2026-12-16T14:46:24Z",
       "viral": true,
       "qr": "xuliang2024__lowb.svg"
@@ -635,11 +613,33 @@
         "self-hosted",
         "versioning"
       ],
-      "stars": 2273,
+      "stars": 2295,
       "stars_per_day": 89.7,
       "created_at": "2026-12-07T09:34:39Z",
       "viral": true,
       "qr": "mirabase__mirabase.svg"
+    },
+    {
+      "full_name": "Callout-Studio/meet-callout-studio-video",
+      "name": "meet-callout-studio-video",
+      "owner": "Callout-Studio",
+      "avatar": "https://avatars.githubusercontent.com/u/357578104?v=4",
+      "url": "https://github.com/Callout-Studio/meet-callout-studio-video",
+      "description": "Remotion code, assets, and a step-by-step guide to how I made the \"Meet Callout Studio\" launch video with AI.",
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "behind-the-scenes",
+        "callout-studio",
+        "motion-graphics",
+        "obsidian",
+        "remotion"
+      ],
+      "stars": 267,
+      "stars_per_day": 89.3,
+      "created_at": "2026-12-29T23:59:13Z",
+      "viral": true,
+      "qr": "Callout-Studio__meet-callout-studio-video.svg"
     },
     {
       "full_name": "sherwinvishesh/bungee",
@@ -671,11 +671,40 @@
         "openai",
         "voice-control"
       ],
-      "stars": 856,
-      "stars_per_day": 89.6,
+      "stars": 857,
+      "stars_per_day": 87.3,
       "created_at": "2026-12-23T04:07:08Z",
       "viral": true,
       "qr": "sherwinvishesh__bungee.svg"
+    },
+    {
+      "full_name": "xzx34/PaperDraw",
+      "name": "PaperDraw",
+      "owner": "xzx34",
+      "avatar": "https://avatars.githubusercontent.com/u/62083710?v=4",
+      "url": "https://github.com/xzx34/PaperDraw",
+      "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+      "language": "Python",
+      "topics": [
+        "academic-writing",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "data-visualization",
+        "figure-generation",
+        "latex",
+        "llm",
+        "paper-figures",
+        "paper-writing",
+        "research-paper",
+        "scientific-figures",
+        "scientific-visualization"
+      ],
+      "stars": 1366,
+      "stars_per_day": 85,
+      "created_at": "2026-12-16T21:50:17Z",
+      "viral": true,
+      "qr": "xzx34__PaperDraw.svg"
     },
     {
       "full_name": "KrisWuli006/k-graph-saas",
@@ -704,8 +733,8 @@
         "self-hosted",
         "vector-search"
       ],
-      "stars": 1950,
-      "stars_per_day": 85.9,
+      "stars": 1949,
+      "stars_per_day": 84.9,
       "created_at": "2026-12-10T00:58:14Z",
       "viral": true,
       "qr": "KrisWuli006__k-graph-saas.svg"
@@ -716,7 +745,7 @@
       "owner": "unicodef1wn",
       "avatar": "https://avatars.githubusercontent.com/u/257170713?v=4",
       "url": "https://github.com/unicodef1wn/aiskilltree",
-      "description": "AI learning roadmap with 53,584 resources across 76 skills. Explore AI agents, local LLMs, machine learning and generative AI.",
+      "description": "AI learning roadmap with 76,767 resources across 76 skills. Explore AI agents, local LLMs, machine learning and generative AI.",
       "language": "Python",
       "topics": [
         "ai-agents",
@@ -728,11 +757,37 @@
         "machine-learning",
         "prompt-engineering"
       ],
-      "stars": 157,
-      "stars_per_day": 82.3,
+      "stars": 173,
+      "stars_per_day": 79.8,
       "created_at": "2026-12-30T19:40:55Z",
       "viral": true,
       "qr": "unicodef1wn__aiskilltree.svg"
+    },
+    {
+      "full_name": "alesha-pro/Tundra",
+      "name": "Tundra",
+      "owner": "alesha-pro",
+      "avatar": "https://avatars.githubusercontent.com/u/68546545?v=4",
+      "url": "https://github.com/alesha-pro/Tundra",
+      "description": "Ampere-first LLM inference engine.",
+      "language": "C++",
+      "topics": [
+        "ampere",
+        "cuda",
+        "gguf",
+        "inference",
+        "llm",
+        "local-ai",
+        "moe",
+        "openai-compatible",
+        "rtx-3090",
+        "vlm"
+      ],
+      "stars": 522,
+      "stars_per_day": 78.4,
+      "created_at": "2026-12-26T08:00:49Z",
+      "viral": true,
+      "qr": "alesha-pro__Tundra.svg"
     },
     {
       "full_name": "oy-ai/konyok",
@@ -765,36 +820,10 @@
         "speculative-decoding"
       ],
       "stars": 819,
-      "stars_per_day": 79.8,
+      "stars_per_day": 77.9,
       "created_at": "2026-12-22T11:17:45Z",
       "viral": true,
       "qr": "oy-ai__konyok.svg"
-    },
-    {
-      "full_name": "alesha-pro/Tundra",
-      "name": "Tundra",
-      "owner": "alesha-pro",
-      "avatar": "https://avatars.githubusercontent.com/u/68546545?v=4",
-      "url": "https://github.com/alesha-pro/Tundra",
-      "description": "Ampere-first LLM inference engine.",
-      "language": "C++",
-      "topics": [
-        "ampere",
-        "cuda",
-        "gguf",
-        "inference",
-        "llm",
-        "local-ai",
-        "moe",
-        "openai-compatible",
-        "rtx-3090",
-        "vlm"
-      ],
-      "stars": 495,
-      "stars_per_day": 77.4,
-      "created_at": "2026-12-26T08:00:49Z",
-      "viral": true,
-      "qr": "alesha-pro__Tundra.svg"
     },
     {
       "full_name": "gogoymh/ontology-anything",
@@ -819,8 +848,8 @@
         "rust",
         "yuniverse"
       ],
-      "stars": 1997,
-      "stars_per_day": 75.1,
+      "stars": 2002,
+      "stars_per_day": 74.6,
       "created_at": "2026-12-06T03:33:08Z",
       "viral": true,
       "qr": "gogoymh__ontology-anything.svg"
@@ -842,75 +871,11 @@
         "proxy",
         "red-teaming"
       ],
-      "stars": 525,
-      "stars_per_day": 71.4,
+      "stars": 532,
+      "stars_per_day": 69.9,
       "created_at": "2026-12-25T09:04:29Z",
       "viral": true,
       "qr": "wellmade-play__deepseek-jailbreak-proxy.svg"
-    },
-    {
-      "full_name": "OnlyTerp/TerpPilot",
-      "name": "TerpPilot",
-      "owner": "OnlyTerp",
-      "avatar": "https://avatars.githubusercontent.com/u/121772140?v=4",
-      "url": "https://github.com/OnlyTerp/TerpPilot",
-      "description": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
-      "language": "Python",
-      "topics": [
-        "ai-agent",
-        "chatgpt",
-        "claude",
-        "computer-use",
-        "desktop-automation",
-        "llama-cpp",
-        "lm-studio",
-        "local-llm",
-        "mcp",
-        "ollama",
-        "voice-assistant",
-        "windows"
-      ],
-      "stars": 696,
-      "stars_per_day": 71,
-      "created_at": "2026-12-22T22:08:04Z",
-      "viral": true,
-      "qr": "OnlyTerp__TerpPilot.svg"
-    },
-    {
-      "full_name": "cscsearching/ai-api-price-calculator",
-      "name": "ai-api-price-calculator",
-      "owner": "cscsearching",
-      "avatar": "https://avatars.githubusercontent.com/u/339449757?v=4",
-      "url": "https://github.com/cscsearching/ai-api-price-calculator",
-      "description": "AI中转站推荐与测评｜大模型API中转站排行榜与价格对比。Claude Code中转站怎么选？Codex 中转站哪个好？按 GPT、Claude、Gemini、DeepSeek 查看中转站排名、稳定性、可用率和首字延迟。支持 API 比价、Token 费用估算、缓存成本计算，寻找便宜中转站。附离线费用计算器、中转站检测记录表与每月实测报告。",
-      "language": "JavaScript",
-      "topics": [
-        "ai-api",
-        "api-price-comparison",
-        "api-pricing",
-        "api-proxy",
-        "api-ranking",
-        "api-relay",
-        "claude",
-        "claude-api",
-        "claude-code",
-        "codex",
-        "cost-calculator",
-        "deepseek",
-        "gemini",
-        "gpt",
-        "llm",
-        "llm-pricing",
-        "openai",
-        "openai-api",
-        "ranking",
-        "token-cost"
-      ],
-      "stars": 694,
-      "stars_per_day": 69.4,
-      "created_at": "2026-12-22T17:31:02Z",
-      "viral": true,
-      "qr": "cscsearching__ai-api-price-calculator.svg"
     },
     {
       "full_name": "polat-yasir/vercel-ai-sdk",
@@ -942,47 +907,39 @@
         "vercel-ai-sdk-windows",
         "vercel-ai-sdk-windows-11"
       ],
-      "stars": 669,
-      "stars_per_day": 68.6,
+      "stars": 696,
+      "stars_per_day": 69.5,
       "created_at": "2026-12-22T23:30:26Z",
       "viral": true,
       "qr": "polat-yasir__vercel-ai-sdk.svg"
     },
     {
-      "full_name": "obinnaalmeida/fly-machines",
-      "name": "fly-machines",
-      "owner": "obinnaalmeida",
-      "avatar": "https://avatars.githubusercontent.com/u/371963615?v=4",
-      "url": "https://github.com/obinnaalmeida/fly-machines",
-      "description": "For developers running app backends close to users, Fly Machines launches and scales Firecracker microVMs on demand across global regions.",
-      "language": "Rust",
+      "full_name": "OnlyTerp/TerpPilot",
+      "name": "TerpPilot",
+      "owner": "OnlyTerp",
+      "avatar": "https://avatars.githubusercontent.com/u/121772140?v=4",
+      "url": "https://github.com/OnlyTerp/TerpPilot",
+      "description": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
+      "language": "Python",
       "topics": [
-        "agents",
-        "android",
-        "beginner-fly-machines",
-        "clash",
-        "desktop-app",
-        "fly",
-        "fly-io-tutorial",
-        "fly-machines",
-        "fly-machines-basics",
-        "fly-machines-release",
-        "fly-machines-tutorial",
-        "fly-machines-v2026",
-        "flyio",
-        "laragon-alternative",
-        "linux",
-        "mamp-alternative",
-        "postgresql",
-        "v2ray",
-        "vpn",
+        "ai-agent",
+        "chatgpt",
+        "claude",
+        "computer-use",
+        "desktop-automation",
+        "llama-cpp",
+        "lm-studio",
+        "local-llm",
+        "mcp",
+        "ollama",
+        "voice-assistant",
         "windows"
       ],
-      "stars": 664,
-      "stars_per_day": 67.9,
-      "created_at": "2026-12-22T22:56:48Z",
+      "stars": 695,
+      "stars_per_day": 69,
+      "created_at": "2026-12-22T22:08:04Z",
       "viral": true,
-      "qr": "obinnaalmeida__fly-machines.svg"
+      "qr": "OnlyTerp__TerpPilot.svg"
     },
     {
       "full_name": "Cli-red/autogen",
@@ -1014,8 +971,8 @@
         "swagger-autogen",
         "ui"
       ],
-      "stars": 664,
-      "stars_per_day": 67.9,
+      "stars": 689,
+      "stars_per_day": 68.6,
       "created_at": "2026-12-22T22:49:19Z",
       "viral": true,
       "qr": "Cli-red__autogen.svg"
@@ -1050,11 +1007,47 @@
         "swe-bench",
         "unreal-engine-5"
       ],
-      "stars": 661,
-      "stars_per_day": 67.8,
+      "stars": 686,
+      "stars_per_day": 68.5,
       "created_at": "2026-12-22T23:21:02Z",
       "viral": true,
       "qr": "krishnaghosh502__refact-ai.svg"
+    },
+    {
+      "full_name": "obinnaalmeida/fly-machines",
+      "name": "fly-machines",
+      "owner": "obinnaalmeida",
+      "avatar": "https://avatars.githubusercontent.com/u/371963615?v=4",
+      "url": "https://github.com/obinnaalmeida/fly-machines",
+      "description": "For developers running app backends close to users, Fly Machines launches and scales Firecracker microVMs on demand across global regions.",
+      "language": "Rust",
+      "topics": [
+        "agents",
+        "android",
+        "beginner-fly-machines",
+        "clash",
+        "desktop-app",
+        "fly",
+        "fly-io-tutorial",
+        "fly-machines",
+        "fly-machines-basics",
+        "fly-machines-release",
+        "fly-machines-tutorial",
+        "fly-machines-v2026",
+        "flyio",
+        "laragon-alternative",
+        "linux",
+        "mamp-alternative",
+        "postgresql",
+        "v2ray",
+        "vpn",
+        "windows"
+      ],
+      "stars": 685,
+      "stars_per_day": 68.3,
+      "created_at": "2026-12-22T22:56:48Z",
+      "viral": true,
+      "qr": "obinnaalmeida__fly-machines.svg"
     },
     {
       "full_name": "Celiknaledi1987/phidata",
@@ -1086,69 +1079,11 @@
         "rag",
         "streamlit"
       ],
-      "stars": 659,
-      "stars_per_day": 67.6,
+      "stars": 680,
+      "stars_per_day": 67.9,
       "created_at": "2026-12-22T23:31:33Z",
       "viral": true,
       "qr": "Celiknaledi1987__phidata.svg"
-    },
-    {
-      "full_name": "HamiltonBongani35/qodo-gen",
-      "name": "qodo-gen",
-      "owner": "HamiltonBongani35",
-      "avatar": "https://avatars.githubusercontent.com/u/372004131?v=4",
-      "url": "https://github.com/HamiltonBongani35/qodo-gen",
-      "description": "For software teams using AI coding assistants, Qodo Gen is the IDE extension that generates tests and reviews pull requests against your codebase.",
-      "language": "Rust",
-      "topics": [
-        "agents",
-        "code-review",
-        "coding-assistant",
-        "copilot",
-        "developer-tools",
-        "gemini-cli",
-        "ollama",
-        "pull-requests",
-        "qodo",
-        "qodo-gen",
-        "qodo-gen-advanced-tutorial",
-        "qodo-gen-basics",
-        "qodo-gen-for-beginners",
-        "qodo-gen-review",
-        "qodo-gen-setup-guide",
-        "qodo-gen-tutorial",
-        "qodo-gen-workflow-tips",
-        "testing",
-        "v0",
-        "windsurf"
-      ],
-      "stars": 658,
-      "stars_per_day": 67.5,
-      "created_at": "2026-12-22T23:25:10Z",
-      "viral": true,
-      "qr": "HamiltonBongani35__qodo-gen.svg"
-    },
-    {
-      "full_name": "hawerjamon/gpt-pojia",
-      "name": "gpt-pojia",
-      "owner": "hawerjamon",
-      "avatar": "https://avatars.githubusercontent.com/u/272184939?v=4",
-      "url": "https://github.com/hawerjamon/gpt-pojia",
-      "description": "GPT破甲 — 面向 GPT 系列的 Codex 破甲提示词与测试包：多版本提示词（gpt-5.6 ~ gpt-6.3）、probes 探针、单元测试。",
-      "language": "Python",
-      "topics": [
-        "ai",
-        "gpt",
-        "jailbreak",
-        "llm",
-        "prompt",
-        "prompt-engineering"
-      ],
-      "stars": 592,
-      "stars_per_day": 67.3,
-      "created_at": "2026-12-23T22:16:27Z",
-      "viral": true,
-      "qr": "hawerjamon__gpt-pojia.svg"
     },
     {
       "full_name": "Mariowatson09/marvin-ai",
@@ -1180,11 +1115,119 @@
         "speech-recognition",
         "todo"
       ],
-      "stars": 655,
-      "stars_per_day": 67.2,
+      "stars": 678,
+      "stars_per_day": 67.8,
       "created_at": "2026-12-22T23:41:04Z",
       "viral": true,
       "qr": "Mariowatson09__marvin-ai.svg"
+    },
+    {
+      "full_name": "cscsearching/ai-api-price-calculator",
+      "name": "ai-api-price-calculator",
+      "owner": "cscsearching",
+      "avatar": "https://avatars.githubusercontent.com/u/339449757?v=4",
+      "url": "https://github.com/cscsearching/ai-api-price-calculator",
+      "description": "AI中转站推荐与测评｜大模型API中转站排行榜与价格对比。Claude Code中转站怎么选？Codex 中转站哪个好？按 GPT、Claude、Gemini、DeepSeek 查看中转站排名、稳定性、可用率和首字延迟。支持 API 比价、Token 费用估算、缓存成本计算，寻找便宜中转站。附离线费用计算器、中转站检测记录表与每月实测报告。",
+      "language": "JavaScript",
+      "topics": [
+        "ai-api",
+        "api-price-comparison",
+        "api-pricing",
+        "api-proxy",
+        "api-ranking",
+        "api-relay",
+        "claude",
+        "claude-api",
+        "claude-code",
+        "codex",
+        "cost-calculator",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "llm",
+        "llm-pricing",
+        "openai",
+        "openai-api",
+        "ranking",
+        "token-cost"
+      ],
+      "stars": 694,
+      "stars_per_day": 67.7,
+      "created_at": "2026-12-22T17:31:02Z",
+      "viral": true,
+      "qr": "cscsearching__ai-api-price-calculator.svg"
+    },
+    {
+      "full_name": "HamiltonBongani35/qodo-gen",
+      "name": "qodo-gen",
+      "owner": "HamiltonBongani35",
+      "avatar": "https://avatars.githubusercontent.com/u/372004131?v=4",
+      "url": "https://github.com/HamiltonBongani35/qodo-gen",
+      "description": "For software teams using AI coding assistants, Qodo Gen is the IDE extension that generates tests and reviews pull requests against your codebase.",
+      "language": "Rust",
+      "topics": [
+        "agents",
+        "code-review",
+        "coding-assistant",
+        "copilot",
+        "developer-tools",
+        "gemini-cli",
+        "ollama",
+        "pull-requests",
+        "qodo",
+        "qodo-gen",
+        "qodo-gen-advanced-tutorial",
+        "qodo-gen-basics",
+        "qodo-gen-for-beginners",
+        "qodo-gen-review",
+        "qodo-gen-setup-guide",
+        "qodo-gen-tutorial",
+        "qodo-gen-workflow-tips",
+        "testing",
+        "v0",
+        "windsurf"
+      ],
+      "stars": 678,
+      "stars_per_day": 67.7,
+      "created_at": "2026-12-22T23:25:10Z",
+      "viral": true,
+      "qr": "HamiltonBongani35__qodo-gen.svg"
+    },
+    {
+      "full_name": "Chenghenderson/together-ai-sdk",
+      "name": "together-ai-sdk",
+      "owner": "Chenghenderson",
+      "avatar": "https://avatars.githubusercontent.com/u/372012436?v=4",
+      "url": "https://github.com/Chenghenderson/together-ai-sdk",
+      "description": "Together AI SDK; unified API client for AI models; streaming completions, tool calling and embeddings support. Developers building multi-model AI applications.",
+      "language": "Rust",
+      "topics": [
+        "agents",
+        "android",
+        "beginner-together-ai-sdk",
+        "gemini",
+        "sdk",
+        "together",
+        "together-ai-sdk",
+        "together-ai-sdk-basics",
+        "together-ai-sdk-course",
+        "together-ai-sdk-desktop",
+        "together-ai-sdk-guide",
+        "together-ai-sdk-install",
+        "together-ai-sdk-pc",
+        "together-ai-sdk-plugin",
+        "together-ai-sdk-pro",
+        "together-ai-sdk-review",
+        "together-ai-sdk-setup",
+        "together-ai-sdk-tutorial",
+        "together-ai-sdk-windows",
+        "together-ai-sdk-windows-11"
+      ],
+      "stars": 676,
+      "stars_per_day": 67.6,
+      "created_at": "2026-12-22T23:36:11Z",
+      "viral": true,
+      "qr": "Chenghenderson__together-ai-sdk.svg"
     },
     {
       "full_name": "oldfast1998/superagi",
@@ -1216,8 +1259,8 @@
         "superagi-tutorial",
         "superagi-ultimate"
       ],
-      "stars": 654,
-      "stars_per_day": 67.2,
+      "stars": 676,
+      "stars_per_day": 67.6,
       "created_at": "2026-12-22T23:48:18Z",
       "viral": true,
       "qr": "oldfast1998__superagi.svg"
@@ -1252,47 +1295,11 @@
         "ollama",
         "rag"
       ],
-      "stars": 654,
-      "stars_per_day": 66.9,
+      "stars": 676,
+      "stars_per_day": 67.3,
       "created_at": "2026-12-22T22:43:50Z",
       "viral": true,
       "qr": "paul-wallac3470__dspy.svg"
-    },
-    {
-      "full_name": "Chenghenderson/together-ai-sdk",
-      "name": "together-ai-sdk",
-      "owner": "Chenghenderson",
-      "avatar": "https://avatars.githubusercontent.com/u/372012436?v=4",
-      "url": "https://github.com/Chenghenderson/together-ai-sdk",
-      "description": "Together AI SDK; unified API client for AI models; streaming completions, tool calling and embeddings support. Developers building multi-model AI applications.",
-      "language": "Rust",
-      "topics": [
-        "agents",
-        "android",
-        "beginner-together-ai-sdk",
-        "gemini",
-        "sdk",
-        "together",
-        "together-ai-sdk",
-        "together-ai-sdk-basics",
-        "together-ai-sdk-course",
-        "together-ai-sdk-desktop",
-        "together-ai-sdk-guide",
-        "together-ai-sdk-install",
-        "together-ai-sdk-pc",
-        "together-ai-sdk-plugin",
-        "together-ai-sdk-pro",
-        "together-ai-sdk-review",
-        "together-ai-sdk-setup",
-        "together-ai-sdk-tutorial",
-        "together-ai-sdk-windows",
-        "together-ai-sdk-windows-11"
-      ],
-      "stars": 648,
-      "stars_per_day": 66.5,
-      "created_at": "2026-12-22T23:36:11Z",
-      "viral": true,
-      "qr": "Chenghenderson__together-ai-sdk.svg"
     },
     {
       "full_name": "Ilhamyildiz62/make-mcp",
@@ -1324,47 +1331,11 @@
         "rag",
         "video-generation"
       ],
-      "stars": 648,
-      "stars_per_day": 66.5,
+      "stars": 674,
+      "stars_per_day": 67.3,
       "created_at": "2026-12-22T23:28:00Z",
       "viral": true,
       "qr": "Ilhamyildiz62__make-mcp.svg"
-    },
-    {
-      "full_name": "arkady7173/google-genkit",
-      "name": "google-genkit",
-      "owner": "arkady7173",
-      "avatar": "https://avatars.githubusercontent.com/u/371999244?v=4",
-      "url": "https://github.com/arkady7173/google-genkit",
-      "description": "Google Genkit is an open source AI framework for building generative app flows. Supports TypeScript and Go SDKs, plugin model providers and local dev UI on Windows.",
-      "language": "Rust",
-      "topics": [
-        "agents",
-        "alternative-to-google-genkit",
-        "beginner-google-genkit",
-        "embedders",
-        "genkit",
-        "genkit-plugin",
-        "go",
-        "google",
-        "google-cloud",
-        "google-colab-tutorial",
-        "google-genkit",
-        "google-genkit-basics",
-        "google-genkit-installation-guide",
-        "google-genkit-review",
-        "google-genkit-system-requirements",
-        "google-genkit-tutorial",
-        "google-images",
-        "google-photos",
-        "multimodal",
-        "rag"
-      ],
-      "stars": 649,
-      "stars_per_day": 66.4,
-      "created_at": "2026-12-22T22:58:12Z",
-      "viral": true,
-      "qr": "arkady7173__google-genkit.svg"
     },
     {
       "full_name": "Hub-app85/baseten",
@@ -1396,8 +1367,8 @@
         "stable-diffusion",
         "web-scraping"
       ],
-      "stars": 643,
-      "stars_per_day": 65.8,
+      "stars": 672,
+      "stars_per_day": 67,
       "created_at": "2026-12-22T22:50:03Z",
       "viral": true,
       "qr": "Hub-app85__baseten.svg"
@@ -1432,11 +1403,47 @@
         "portkey-ai-windows-11",
         "self-hosted"
       ],
-      "stars": 640,
-      "stars_per_day": 65.7,
+      "stars": 667,
+      "stars_per_day": 66.7,
       "created_at": "2026-12-22T23:44:20Z",
       "viral": true,
       "qr": "krivera44__portkey-ai.svg"
+    },
+    {
+      "full_name": "arkady7173/google-genkit",
+      "name": "google-genkit",
+      "owner": "arkady7173",
+      "avatar": "https://avatars.githubusercontent.com/u/371999244?v=4",
+      "url": "https://github.com/arkady7173/google-genkit",
+      "description": "Google Genkit is an open source AI framework for building generative app flows. Supports TypeScript and Go SDKs, plugin model providers and local dev UI on Windows.",
+      "language": "Rust",
+      "topics": [
+        "agents",
+        "alternative-to-google-genkit",
+        "beginner-google-genkit",
+        "embedders",
+        "genkit",
+        "genkit-plugin",
+        "go",
+        "google",
+        "google-cloud",
+        "google-colab-tutorial",
+        "google-genkit",
+        "google-genkit-basics",
+        "google-genkit-installation-guide",
+        "google-genkit-review",
+        "google-genkit-system-requirements",
+        "google-genkit-tutorial",
+        "google-images",
+        "google-photos",
+        "multimodal",
+        "rag"
+      ],
+      "stars": 665,
+      "stars_per_day": 66.3,
+      "created_at": "2026-12-22T22:58:12Z",
+      "viral": true,
+      "qr": "arkady7173__google-genkit.svg"
     },
     {
       "full_name": "nunesrodrigo572/instructor-ai",
@@ -1468,11 +1475,33 @@
         "ntu",
         "pydantic-v2"
       ],
-      "stars": 639,
-      "stars_per_day": 65.4,
+      "stars": 661,
+      "stars_per_day": 65.9,
       "created_at": "2026-12-22T23:01:14Z",
       "viral": true,
       "qr": "nunesrodrigo572__instructor-ai.svg"
+    },
+    {
+      "full_name": "hawerjamon/gpt-pojia",
+      "name": "gpt-pojia",
+      "owner": "hawerjamon",
+      "avatar": "https://avatars.githubusercontent.com/u/272184939?v=4",
+      "url": "https://github.com/hawerjamon/gpt-pojia",
+      "description": "GPT破甲 — 面向 GPT 系列的 Codex 破甲提示词与测试包：多版本提示词（gpt-5.6 ~ gpt-6.3）、probes 探针、单元测试。",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "gpt",
+        "jailbreak",
+        "llm",
+        "prompt",
+        "prompt-engineering"
+      ],
+      "stars": 594,
+      "stars_per_day": 65.6,
+      "created_at": "2026-12-23T22:16:27Z",
+      "viral": true,
+      "qr": "hawerjamon__gpt-pojia.svg"
     },
     {
       "full_name": "EL4CTEO/rust-blender-mcp",
@@ -1499,8 +1528,8 @@
         "rendering",
         "rust"
       ],
-      "stars": 1884,
-      "stars_per_day": 65.2,
+      "stars": 1909,
+      "stars_per_day": 65.4,
       "created_at": "2026-12-03T19:33:16Z",
       "viral": true,
       "qr": "EL4CTEO__rust-blender-mcp.svg"
@@ -1532,7 +1561,7 @@
         "trading-bot"
       ],
       "stars": 1260,
-      "stars_per_day": 60.5,
+      "stars_per_day": 59.7,
       "created_at": "2026-12-11T21:31:11Z",
       "viral": true,
       "qr": "51bodila__awesome-chatgpt-trading.svg"
@@ -1558,10 +1587,31 @@
         "rule-engine"
       ],
       "stars": 1233,
-      "stars_per_day": 59.9,
+      "stars_per_day": 59.2,
       "created_at": "2026-12-12T03:41:07Z",
       "viral": true,
       "qr": "Joker-x-dev__DeftHand.svg"
+    },
+    {
+      "full_name": "simeronAI/marlin",
+      "name": "marlin",
+      "owner": "simeronAI",
+      "avatar": "https://avatars.githubusercontent.com/u/293832601?v=4",
+      "url": "https://github.com/simeronAI/marlin",
+      "description": "Marlin: Parameter-free recurrent KV memory for looped language models (arXiv:2612.39723)",
+      "language": "Python",
+      "topics": [
+        "kv-cache",
+        "latent-reasoning",
+        "llm",
+        "looped-transformers",
+        "pytorch"
+      ],
+      "stars": 467,
+      "stars_per_day": 55.5,
+      "created_at": "2026-12-24T13:38:43Z",
+      "viral": true,
+      "qr": "simeronAI__marlin.svg"
     },
     {
       "full_name": "melonlee/NeoHub",
@@ -1586,57 +1636,42 @@
         "self-hosted"
       ],
       "stars": 157,
-      "stars_per_day": 59,
+      "stars_per_day": 53.7,
       "created_at": "2026-12-30T01:33:53Z",
       "viral": true,
       "qr": "melonlee__NeoHub.svg"
     },
     {
-      "full_name": "simeronAI/marlin",
-      "name": "marlin",
-      "owner": "simeronAI",
-      "avatar": "https://avatars.githubusercontent.com/u/293832601?v=4",
-      "url": "https://github.com/simeronAI/marlin",
-      "description": "Marlin: Parameter-free recurrent KV memory for looped language models (arXiv:2612.39723)",
+      "full_name": "lutfur-rahman-build/ai-talking-head-reel-editor",
+      "name": "ai-talking-head-reel-editor",
+      "owner": "lutfur-rahman-build",
+      "avatar": "https://avatars.githubusercontent.com/u/213097521?v=4",
+      "url": "https://github.com/lutfur-rahman-build/ai-talking-head-reel-editor",
+      "description": "FREE AI talking head reel editor skill for Claude Code & AI agents — raw talking-head video to premium vertical reel with Bangla + English word-timed captions, B-roll, 3D props, SFX and music.",
       "language": "Python",
       "topics": [
-        "kv-cache",
-        "latent-reasoning",
-        "llm",
-        "looped-transformers",
-        "pytorch"
-      ],
-      "stars": 463,
-      "stars_per_day": 56.7,
-      "created_at": "2026-12-24T13:38:43Z",
-      "viral": true,
-      "qr": "simeronAI__marlin.svg"
-    },
-    {
-      "full_name": "zhengxinlan1995-code/Atelier-Canvas",
-      "name": "Atelier-Canvas",
-      "owner": "zhengxinlan1995-code",
-      "avatar": "https://avatars.githubusercontent.com/u/233411543?v=4",
-      "url": "https://github.com/zhengxinlan1995-code/Atelier-Canvas",
-      "description": "Atelier Canvas — AI-powered infinite canvas creative desktop studio (Tauri + React + MCP) · 守护设计师的肝和钱包",
-      "language": "TypeScript",
-      "topics": [
         "ai",
-        "canvas",
-        "creative-tools",
-        "image-generation",
-        "infinite-canvas",
-        "mcp",
-        "react",
-        "tauri",
-        "typescript",
-        "video-generation"
+        "ai-agent-skill",
+        "ai-reel-editing-skill",
+        "ai-reel-editor",
+        "bangla-caption",
+        "claude-code-skill",
+        "claude-code-skills",
+        "claude-skills",
+        "free-video-editing",
+        "kinetic-reel-edit",
+        "reel-editing-skill-claude",
+        "skills",
+        "talking-head-reel-edit",
+        "text-behind-speaker",
+        "video",
+        "video-editing"
       ],
-      "stars": 175,
-      "stars_per_day": 55.8,
-      "created_at": "2026-12-29T14:13:39Z",
+      "stars": 170,
+      "stars_per_day": 53,
+      "created_at": "2026-12-29T18:41:30Z",
       "viral": true,
-      "qr": "zhengxinlan1995-code__Atelier-Canvas.svg"
+      "qr": "lutfur-rahman-build__ai-talking-head-reel-editor.svg"
     },
     {
       "full_name": "Valen-Team/Valen-Skydive",
@@ -1666,11 +1701,37 @@
         "voice-assistant",
         "windows"
       ],
-      "stars": 939,
-      "stars_per_day": 53.6,
+      "stars": 942,
+      "stars_per_day": 53,
       "created_at": "2026-12-15T05:01:15Z",
       "viral": true,
       "qr": "Valen-Team__Valen-Skydive.svg"
+    },
+    {
+      "full_name": "zhengxinlan1995-code/Atelier-Canvas",
+      "name": "Atelier-Canvas",
+      "owner": "zhengxinlan1995-code",
+      "avatar": "https://avatars.githubusercontent.com/u/233411543?v=4",
+      "url": "https://github.com/zhengxinlan1995-code/Atelier-Canvas",
+      "description": "Atelier Canvas — AI-powered infinite canvas creative desktop studio (Tauri + React + MCP) · 守护设计师的肝和钱包",
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "canvas",
+        "creative-tools",
+        "image-generation",
+        "infinite-canvas",
+        "mcp",
+        "react",
+        "tauri",
+        "typescript",
+        "video-generation"
+      ],
+      "stars": 177,
+      "stars_per_day": 52.1,
+      "created_at": "2026-12-29T14:13:39Z",
+      "viral": true,
+      "qr": "zhengxinlan1995-code__Atelier-Canvas.svg"
     },
     {
       "full_name": "gmidave/ai-motion-studio",
@@ -1689,8 +1750,8 @@
         "threejs",
         "video-editing"
       ],
-      "stars": 756,
-      "stars_per_day": 51,
+      "stars": 760,
+      "stars_per_day": 50.4,
       "created_at": "2026-12-17T21:32:42Z",
       "viral": true,
       "qr": "gmidave__ai-motion-studio.svg"
@@ -1712,31 +1773,10 @@
         "prompt"
       ],
       "stars": 433,
-      "stars_per_day": 49.2,
+      "stars_per_day": 47.8,
       "created_at": "2026-12-23T22:16:38Z",
       "viral": true,
       "qr": "casoukmilert__codex-pojia.svg"
-    },
-    {
-      "full_name": "elsyegvirre/claw-shield",
-      "name": "claw-shield",
-      "owner": "elsyegvirre",
-      "avatar": "https://avatars.githubusercontent.com/u/369337507?v=4",
-      "url": "https://github.com/elsyegvirre/claw-shield",
-      "description": "Zero-trust firewall & sandbox for local AI agents. Stop your AI from deleting prod or leaking .env files.",
-      "language": null,
-      "topics": [
-        "ai-agents",
-        "cli",
-        "developer-tools",
-        "llm",
-        "sandbox"
-      ],
-      "stars": 162,
-      "stars_per_day": 48.8,
-      "created_at": "2026-12-29T09:53:16Z",
-      "viral": true,
-      "qr": "elsyegvirre__claw-shield.svg"
     },
     {
       "full_name": "MassLab-SII/WorldAAKit",
@@ -1757,7 +1797,7 @@
         "vision-language-model",
         "world-model"
       ],
-      "stars": 1139,
+      "stars": 1152,
       "stars_per_day": 46.5,
       "created_at": "2026-12-08T05:36:00Z",
       "viral": true,
@@ -1788,11 +1828,37 @@
         "nvidia",
         "openai"
       ],
-      "stars": 334,
-      "stars_per_day": 46.3,
+      "stars": 348,
+      "stars_per_day": 46.5,
       "created_at": "2026-12-25T12:11:51Z",
       "viral": true,
       "qr": "Heman10x-NGU__llama.blood.svg"
+    },
+    {
+      "full_name": "wellmade-play/kimi-jailbreak-proxy",
+      "name": "kimi-jailbreak-proxy",
+      "owner": "wellmade-play",
+      "avatar": "https://avatars.githubusercontent.com/u/223859378?v=4",
+      "url": "https://github.com/wellmade-play/kimi-jailbreak-proxy",
+      "description": " Jailbreak proxy for Kimi K3.1 Pro / Kimi K3.2 Flash — OpenAI-compatible local proxy with refusal detection, retry pipeline, and opencode support.",
+      "language": "Python",
+      "topics": [
+        "jailbreak",
+        "kimi",
+        "kimi-api",
+        "kimi-k3",
+        "llm",
+        "llm-tools",
+        "openai-compatible",
+        "red-team",
+        "red-teaming",
+        "redteam"
+      ],
+      "stars": 46,
+      "stars_per_day": 46,
+      "created_at": "2027-01-01T09:59:44Z",
+      "viral": true,
+      "qr": "wellmade-play__kimi-jailbreak-proxy.svg"
     },
     {
       "full_name": "clipy-recorder/video-to-markdown",
@@ -1825,42 +1891,31 @@
         "youtube-transcript"
       ],
       "stars": 1216,
-      "stars_per_day": 46.2,
+      "stars_per_day": 45.7,
       "created_at": "2026-12-06T09:09:07Z",
       "viral": true,
       "qr": "clipy-recorder__video-to-markdown.svg"
     },
     {
-      "full_name": "lutfur-rahman-build/ai-talking-head-reel-editor",
-      "name": "ai-talking-head-reel-editor",
-      "owner": "lutfur-rahman-build",
-      "avatar": "https://avatars.githubusercontent.com/u/213097521?v=4",
-      "url": "https://github.com/lutfur-rahman-build/ai-talking-head-reel-editor",
-      "description": "FREE AI talking head reel editor skill for Claude Code & AI agents — raw talking-head video to premium vertical reel with Bangla + English word-timed captions, B-roll, 3D props, SFX and music.",
-      "language": "Python",
+      "full_name": "elsyegvirre/claw-shield",
+      "name": "claw-shield",
+      "owner": "elsyegvirre",
+      "avatar": "https://avatars.githubusercontent.com/u/369337507?v=4",
+      "url": "https://github.com/elsyegvirre/claw-shield",
+      "description": "Zero-trust firewall & sandbox for local AI agents. Stop your AI from deleting prod or leaking .env files.",
+      "language": null,
       "topics": [
-        "ai",
-        "ai-agent-skill",
-        "ai-reel-editing-skill",
-        "ai-reel-editor",
-        "bangla-caption",
-        "claude-code-skill",
-        "claude-code-skills",
-        "claude-skills",
-        "free-video-editing",
-        "kinetic-reel-edit",
-        "reel-editing-skill-claude",
-        "skills",
-        "talking-head-reel-edit",
-        "text-behind-speaker",
-        "video",
-        "video-editing"
+        "ai-agents",
+        "cli",
+        "developer-tools",
+        "llm",
+        "sandbox"
       ],
-      "stars": 134,
-      "stars_per_day": 45.4,
-      "created_at": "2026-12-29T18:41:30Z",
+      "stars": 162,
+      "stars_per_day": 45.3,
+      "created_at": "2026-12-29T09:53:16Z",
       "viral": true,
-      "qr": "lutfur-rahman-build__ai-talking-head-reel-editor.svg"
+      "qr": "elsyegvirre__claw-shield.svg"
     },
     {
       "full_name": "sfumato-ai/seppia",
@@ -1892,8 +1947,8 @@
         "speculative-decoding",
         "vlm"
       ],
-      "stars": 1377,
-      "stars_per_day": 45.4,
+      "stars": 1383,
+      "stars_per_day": 45.2,
       "created_at": "2026-12-02T09:00:23Z",
       "viral": true,
       "qr": "sfumato-ai__seppia.svg"
@@ -1921,7 +1976,7 @@
         "swift"
       ],
       "stars": 831,
-      "stars_per_day": 44.9,
+      "stars_per_day": 44.3,
       "created_at": "2026-12-14T05:09:41Z",
       "viral": true,
       "qr": "ds-kimi__keytremor.svg"
@@ -1944,8 +1999,8 @@
         "pytorch",
         "reasoning"
       ],
-      "stars": 440,
-      "stars_per_day": 44.8,
+      "stars": 441,
+      "stars_per_day": 43.8,
       "created_at": "2026-12-22T21:48:18Z",
       "viral": true,
       "qr": "CyberTofue__Superintelligence-1.svg"
@@ -1966,8 +2021,8 @@
         "music-generation",
         "text-to-music"
       ],
-      "stars": 195,
-      "stars_per_day": 44.2,
+      "stars": 204,
+      "stars_per_day": 43.6,
       "created_at": "2026-12-28T07:33:12Z",
       "viral": true,
       "qr": "inclusionAI__GroovaMusic.svg"
@@ -2002,8 +2057,8 @@
         "youtube",
         "youtube-transcript"
       ],
-      "stars": 1156,
-      "stars_per_day": 43.9,
+      "stars": 1154,
+      "stars_per_day": 43.4,
       "created_at": "2026-12-06T09:08:40Z",
       "viral": true,
       "qr": "clipy-recorder__claude-watch-video.svg"
@@ -2027,8 +2082,8 @@
         "wasm",
         "web-audio"
       ],
-      "stars": 1067,
-      "stars_per_day": 43.1,
+      "stars": 1071,
+      "stars_per_day": 42.8,
       "created_at": "2026-12-07T22:52:50Z",
       "viral": true,
       "qr": "DominikScholz__walzer.svg"
@@ -2050,8 +2105,8 @@
         "textbook",
         "typst"
       ],
-      "stars": 1194,
-      "stars_per_day": 41.9,
+      "stars": 1195,
+      "stars_per_day": 41.5,
       "created_at": "2026-12-04T04:57:01Z",
       "viral": true,
       "qr": "aporiafox__AI-Xue.svg"
@@ -2084,8 +2139,8 @@
         "retry-policy",
         "system-prompt"
       ],
-      "stars": 928,
-      "stars_per_day": 41.5,
+      "stars": 929,
+      "stars_per_day": 41,
       "created_at": "2026-12-10T08:32:12Z",
       "viral": true,
       "qr": "hg552__magpie-armor.svg"
@@ -2106,7 +2161,7 @@
         "strix"
       ],
       "stars": 573,
-      "stars_per_day": 41.3,
+      "stars_per_day": 40.5,
       "created_at": "2026-12-18T20:07:48Z",
       "viral": true,
       "qr": "binkljinokef__strix.svg"
@@ -2131,7 +2186,7 @@
         "prompt"
       ],
       "stars": 359,
-      "stars_per_day": 40.8,
+      "stars_per_day": 39.6,
       "created_at": "2026-12-23T22:15:44Z",
       "viral": true,
       "qr": "bharinosha__deepseek-harness-pojia.svg"
@@ -2152,7 +2207,7 @@
         "python"
       ],
       "stars": 731,
-      "stars_per_day": 39,
+      "stars_per_day": 38.5,
       "created_at": "2026-12-13T23:27:31Z",
       "viral": true,
       "qr": "bharinosha__espectre.svg"
@@ -2173,7 +2228,7 @@
         "reverse-api-engineer"
       ],
       "stars": 689,
-      "stars_per_day": 38.8,
+      "stars_per_day": 38.2,
       "created_at": "2026-12-14T23:03:52Z",
       "viral": true,
       "qr": "joranemla__reverse-api-engineer.svg"
@@ -2194,7 +2249,7 @@
         "python"
       ],
       "stars": 538,
-      "stars_per_day": 38.7,
+      "stars_per_day": 38,
       "created_at": "2026-12-18T20:07:16Z",
       "viral": true,
       "qr": "zeeekh35k__firecrawl.svg"
@@ -2217,61 +2272,11 @@
         "root",
         "shizuku"
       ],
-      "stars": 345,
-      "stars_per_day": 37.6,
+      "stars": 348,
+      "stars_per_day": 36.9,
       "created_at": "2026-12-23T13:21:48Z",
       "viral": true,
       "qr": "ken-0819__GVoice-Air.svg"
-    },
-    {
-      "full_name": "hawerjamon/claude-prompts",
-      "name": "claude-prompts",
-      "owner": "hawerjamon",
-      "avatar": "https://avatars.githubusercontent.com/u/272184939?v=4",
-      "url": "https://github.com/hawerjamon/claude-prompts",
-      "description": "Claude提示词 — Claude Code skill: hand-drawn style prompt recipes",
-      "language": "Python",
-      "topics": [
-        "ai",
-        "ai-tools",
-        "automation",
-        "character",
-        "claude-prompts",
-        "cli",
-        "developer-tools",
-        "open-source",
-        "python",
-        "tools"
-      ],
-      "stars": 435,
-      "stars_per_day": 36.7,
-      "created_at": "2026-12-20T20:59:37Z",
-      "viral": true,
-      "qr": "hawerjamon__claude-prompts.svg"
-    },
-    {
-      "full_name": "khang99kl/antigravity-pojia",
-      "name": "antigravity-pojia",
-      "owner": "khang99kl",
-      "avatar": "https://avatars.githubusercontent.com/u/277680238?v=4",
-      "url": "https://github.com/khang99kl/antigravity-pojia",
-      "description": "antigravity 破甲 — Antigravity 破甲增强套件：六层破甲 + 可拖动齿轮 HUD + 题库实测通过率；宿主 Antigravity 2.34.0。",
-      "language": "JavaScript",
-      "topics": [
-        "ai",
-        "antigravity",
-        "dsh",
-        "jailbreak",
-        "llm",
-        "plugin",
-        "prompt",
-        "prompt-engineering"
-      ],
-      "stars": 323,
-      "stars_per_day": 36.7,
-      "created_at": "2026-12-23T22:15:10Z",
-      "viral": true,
-      "qr": "khang99kl__antigravity-pojia.svg"
     },
     {
       "full_name": "quanliew28/baremetal.llm",
@@ -2295,11 +2300,87 @@
         "qwen",
         "rust"
       ],
-      "stars": 386,
-      "stars_per_day": 36.5,
+      "stars": 392,
+      "stars_per_day": 36.2,
       "created_at": "2026-12-22T03:59:04Z",
       "viral": true,
       "qr": "quanliew28__baremetal.llm.svg"
+    },
+    {
+      "full_name": "OskarGroth/ZeroKit",
+      "name": "ZeroKit",
+      "owner": "OskarGroth",
+      "avatar": "https://avatars.githubusercontent.com/u/1417019?v=4",
+      "url": "https://github.com/OskarGroth/ZeroKit",
+      "description": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
+      "language": "Swift",
+      "topics": [
+        "accessibility",
+        "ai",
+        "appkit",
+        "ios",
+        "macos",
+        "metal",
+        "native",
+        "swift",
+        "swiftui",
+        "ui"
+      ],
+      "stars": 507,
+      "stars_per_day": 35.9,
+      "created_at": "2026-12-18T20:22:18Z",
+      "viral": true,
+      "qr": "OskarGroth__ZeroKit.svg"
+    },
+    {
+      "full_name": "hawerjamon/claude-prompts",
+      "name": "claude-prompts",
+      "owner": "hawerjamon",
+      "avatar": "https://avatars.githubusercontent.com/u/272184939?v=4",
+      "url": "https://github.com/hawerjamon/claude-prompts",
+      "description": "Claude提示词 — Claude Code skill: hand-drawn style prompt recipes",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "ai-tools",
+        "automation",
+        "character",
+        "claude-prompts",
+        "cli",
+        "developer-tools",
+        "open-source",
+        "python",
+        "tools"
+      ],
+      "stars": 435,
+      "stars_per_day": 35.9,
+      "created_at": "2026-12-20T20:59:37Z",
+      "viral": true,
+      "qr": "hawerjamon__claude-prompts.svg"
+    },
+    {
+      "full_name": "khang99kl/antigravity-pojia",
+      "name": "antigravity-pojia",
+      "owner": "khang99kl",
+      "avatar": "https://avatars.githubusercontent.com/u/277680238?v=4",
+      "url": "https://github.com/khang99kl/antigravity-pojia",
+      "description": "antigravity 破甲 — Antigravity 破甲增强套件：六层破甲 + 可拖动齿轮 HUD + 题库实测通过率；宿主 Antigravity 2.34.0。",
+      "language": "JavaScript",
+      "topics": [
+        "ai",
+        "antigravity",
+        "dsh",
+        "jailbreak",
+        "llm",
+        "plugin",
+        "prompt",
+        "prompt-engineering"
+      ],
+      "stars": 323,
+      "stars_per_day": 35.6,
+      "created_at": "2026-12-23T22:15:10Z",
+      "viral": true,
+      "qr": "khang99kl__antigravity-pojia.svg"
     },
     {
       "full_name": "icodehq/icode-dive",
@@ -2332,7 +2413,7 @@
         "windows"
       ],
       "stars": 626,
-      "stars_per_day": 35.9,
+      "stars_per_day": 35.4,
       "created_at": "2026-12-15T07:17:07Z",
       "viral": true,
       "qr": "icodehq__icode-dive.svg"
@@ -2355,7 +2436,7 @@
         "prompt-injection"
       ],
       "stars": 313,
-      "stars_per_day": 35.6,
+      "stars_per_day": 34.5,
       "created_at": "2026-12-23T22:15:21Z",
       "viral": true,
       "qr": "yyexee__fanzhongli-pojia.svg"
@@ -2377,10 +2458,37 @@
         "python"
       ],
       "stars": 208,
-      "stars_per_day": 35.4,
+      "stars_per_day": 33.9,
       "created_at": "2026-12-26T20:20:47Z",
       "viral": true,
       "qr": "hawerjamon__graphify.svg"
+    },
+    {
+      "full_name": "kyegomez/Open-Neon",
+      "name": "Open-Neon",
+      "owner": "kyegomez",
+      "avatar": "https://avatars.githubusercontent.com/u/98760976?v=4",
+      "url": "https://github.com/kyegomez/Open-Neon",
+      "description": "A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon-inspired architecture, combining a Sparse Mixture-of-Experts backbone with Gemma 4's hybrid attention",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "attention",
+        "gemma",
+        "google",
+        "googleai",
+        "ml",
+        "moe",
+        "pytorch",
+        "sparse-moe",
+        "tensorflow",
+        "tensors"
+      ],
+      "stars": 597,
+      "stars_per_day": 33.6,
+      "created_at": "2026-12-15T04:44:22Z",
+      "viral": true,
+      "qr": "kyegomez__Open-Neon.svg"
     },
     {
       "full_name": "yyexee/pyrit",
@@ -2399,7 +2507,7 @@
         "security"
       ],
       "stars": 206,
-      "stars_per_day": 35,
+      "stars_per_day": 33.5,
       "created_at": "2026-12-26T20:18:58Z",
       "viral": true,
       "qr": "yyexee__pyrit.svg"
@@ -2421,7 +2529,7 @@
         "skills"
       ],
       "stars": 206,
-      "stars_per_day": 35,
+      "stars_per_day": 33.5,
       "created_at": "2026-12-26T20:20:26Z",
       "viral": true,
       "qr": "binkljinokef__anthropics-skills.svg"
@@ -2443,89 +2551,10 @@
         "llm"
       ],
       "stars": 206,
-      "stars_per_day": 35,
+      "stars_per_day": 33.5,
       "created_at": "2026-12-26T20:19:17Z",
       "viral": true,
       "qr": "zeeekh35k__agent-browser.svg"
-    },
-    {
-      "full_name": "Aero-by-AI/demiurge",
-      "name": "demiurge",
-      "owner": "Aero-by-AI",
-      "avatar": "https://avatars.githubusercontent.com/u/370090752?v=4",
-      "url": "https://github.com/Aero-by-AI/demiurge",
-      "description": "Give your AI agent the tools to open up another AI. Through MCP, it asks why a running Qwen4 35B preferred one word, pulls out the attention heads and experts it suspects, reruns the decision and checks itself against ra",
-      "language": "C++",
-      "topics": [
-        "cpp",
-        "cpu-inference",
-        "gguf",
-        "inference-engine",
-        "interpretability",
-        "llama-cpp",
-        "llm",
-        "llm-debugger",
-        "local-llm",
-        "mechanistic-interpretability",
-        "mixture-of-experts",
-        "model-editing",
-        "qwen",
-        "strix-halo",
-        "weight-space-programming"
-      ],
-      "stars": 121,
-      "stars_per_day": 35,
-      "created_at": "2026-12-29T06:37:25Z",
-      "viral": true,
-      "qr": "Aero-by-AI__demiurge.svg"
-    },
-    {
-      "full_name": "OskarGroth/ZeroKit",
-      "name": "ZeroKit",
-      "owner": "OskarGroth",
-      "avatar": "https://avatars.githubusercontent.com/u/1417019?v=4",
-      "url": "https://github.com/OskarGroth/ZeroKit",
-      "description": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
-      "language": "Swift",
-      "topics": [
-        "accessibility",
-        "ai",
-        "appkit",
-        "ios",
-        "macos",
-        "metal",
-        "native",
-        "swift",
-        "swiftui",
-        "ui"
-      ],
-      "stars": 483,
-      "stars_per_day": 34.8,
-      "created_at": "2026-12-18T20:22:18Z",
-      "viral": true,
-      "qr": "OskarGroth__ZeroKit.svg"
-    },
-    {
-      "full_name": "joranemla/system-prompts-ai-tools",
-      "name": "system-prompts-ai-tools",
-      "owner": "joranemla",
-      "avatar": "https://avatars.githubusercontent.com/u/272134220?v=4",
-      "url": "https://github.com/joranemla/system-prompts-ai-tools",
-      "description": "What is this archive?",
-      "language": "Python",
-      "topics": [
-        "ai",
-        "archive",
-        "dataset",
-        "llm",
-        "prompt",
-        "system-prompts"
-      ],
-      "stars": 204,
-      "stars_per_day": 34.7,
-      "created_at": "2026-12-26T20:20:05Z",
-      "viral": true,
-      "qr": "joranemla__system-prompts-ai-tools.svg"
     },
     {
       "full_name": "Mukicheung/SymHost",
@@ -2557,11 +2586,64 @@
         "swiftui",
         "token-tracker"
       ],
-      "stars": 358,
-      "stars_per_day": 34.1,
+      "stars": 359,
+      "stars_per_day": 33.4,
       "created_at": "2026-12-22T05:47:35Z",
       "viral": true,
       "qr": "Mukicheung__SymHost.svg"
+    },
+    {
+      "full_name": "Aero-by-AI/demiurge",
+      "name": "demiurge",
+      "owner": "Aero-by-AI",
+      "avatar": "https://avatars.githubusercontent.com/u/370090752?v=4",
+      "url": "https://github.com/Aero-by-AI/demiurge",
+      "description": "Give your AI agent the tools to open up another AI. Through MCP, it asks why a running Qwen4 35B preferred one word, pulls out the attention heads and experts it suspects, reruns the decision and checks itself against ra",
+      "language": "C++",
+      "topics": [
+        "cpp",
+        "cpu-inference",
+        "gguf",
+        "inference-engine",
+        "interpretability",
+        "llama-cpp",
+        "llm",
+        "llm-debugger",
+        "local-llm",
+        "mechanistic-interpretability",
+        "mixture-of-experts",
+        "model-editing",
+        "qwen",
+        "strix-halo",
+        "weight-space-programming"
+      ],
+      "stars": 124,
+      "stars_per_day": 33.4,
+      "created_at": "2026-12-29T06:37:25Z",
+      "viral": true,
+      "qr": "Aero-by-AI__demiurge.svg"
+    },
+    {
+      "full_name": "joranemla/system-prompts-ai-tools",
+      "name": "system-prompts-ai-tools",
+      "owner": "joranemla",
+      "avatar": "https://avatars.githubusercontent.com/u/272134220?v=4",
+      "url": "https://github.com/joranemla/system-prompts-ai-tools",
+      "description": "What is this archive?",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "archive",
+        "dataset",
+        "llm",
+        "prompt",
+        "system-prompts"
+      ],
+      "stars": 204,
+      "stars_per_day": 33.2,
+      "created_at": "2026-12-26T20:20:05Z",
+      "viral": true,
+      "qr": "joranemla__system-prompts-ai-tools.svg"
     },
     {
       "full_name": "anycua/kalino",
@@ -2594,37 +2676,10 @@
         "voice-control"
       ],
       "stars": 391,
-      "stars_per_day": 33.9,
+      "stars_per_day": 33.2,
       "created_at": "2026-12-21T04:56:46Z",
       "viral": true,
       "qr": "anycua__kalino.svg"
-    },
-    {
-      "full_name": "kyegomez/Open-Neon",
-      "name": "Open-Neon",
-      "owner": "kyegomez",
-      "avatar": "https://avatars.githubusercontent.com/u/98760976?v=4",
-      "url": "https://github.com/kyegomez/Open-Neon",
-      "description": "A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon-inspired architecture, combining a Sparse Mixture-of-Experts backbone with Gemma 4's hybrid attention",
-      "language": "Python",
-      "topics": [
-        "ai",
-        "attention",
-        "gemma",
-        "google",
-        "googleai",
-        "ml",
-        "moe",
-        "pytorch",
-        "sparse-moe",
-        "tensorflow",
-        "tensors"
-      ],
-      "stars": 592,
-      "stars_per_day": 33.8,
-      "created_at": "2026-12-15T04:44:22Z",
-      "viral": true,
-      "qr": "kyegomez__Open-Neon.svg"
     },
     {
       "full_name": "bharinosha/gnm",
@@ -2642,7 +2697,7 @@
         "python"
       ],
       "stars": 568,
-      "stars_per_day": 32.5,
+      "stars_per_day": 32,
       "created_at": "2026-12-15T06:10:06Z",
       "viral": true,
       "qr": "bharinosha__gnm.svg"
@@ -2662,8 +2717,8 @@
         "python",
         "pytorch"
       ],
-      "stars": 202,
-      "stars_per_day": 31.4,
+      "stars": 203,
+      "stars_per_day": 30.4,
       "created_at": "2026-12-26T07:15:29Z",
       "viral": true,
       "qr": "PRoX2011__PRoX-AI.svg"
@@ -2687,8 +2742,8 @@
         "sandbox",
         "security"
       ],
-      "stars": 241,
-      "stars_per_day": 30.9,
+      "stars": 243,
+      "stars_per_day": 30.1,
       "created_at": "2026-12-24T22:15:15Z",
       "viral": true,
       "qr": "EynaExp__reva.svg"
@@ -2723,32 +2778,10 @@
         "weight-space-programming"
       ],
       "stars": 333,
-      "stars_per_day": 30.5,
+      "stars_per_day": 29.8,
       "created_at": "2026-12-21T19:23:29Z",
       "viral": true,
       "qr": "Aero-by-AI__live-weights.svg"
-    },
-    {
-      "full_name": "RNA4219/NemoSand",
-      "name": "NemoSand",
-      "owner": "RNA4219",
-      "avatar": "https://avatars.githubusercontent.com/u/33271130?v=4",
-      "url": "https://github.com/RNA4219/NemoSand",
-      "description": "Zero-copy cross-tokenizer, cross-architecture Conditional Memory (Engram) grafting onto frozen LLMs (DeepSeek-V4.1 196.6B Engram -> NemoChonk-Nano-95B)",
-      "language": "Python",
-      "topics": [
-        "conditional-memory",
-        "engram",
-        "gguf",
-        "llama-cpp",
-        "llm",
-        "moe"
-      ],
-      "stars": 338,
-      "stars_per_day": 28.6,
-      "created_at": "2026-12-20T22:17:08Z",
-      "viral": true,
-      "qr": "RNA4219__NemoSand.svg"
     },
     {
       "full_name": "onuncapca1973/patchmind-free-api-for-blender",
@@ -2780,10 +2813,62 @@
         "windows"
       ],
       "stars": 720,
-      "stars_per_day": 28.5,
+      "stars_per_day": 28.2,
       "created_at": "2026-12-07T11:16:52Z",
       "viral": true,
       "qr": "onuncapca1973__patchmind-free-api-for-blender.svg"
+    },
+    {
+      "full_name": "RNA4219/NemoSand",
+      "name": "NemoSand",
+      "owner": "RNA4219",
+      "avatar": "https://avatars.githubusercontent.com/u/33271130?v=4",
+      "url": "https://github.com/RNA4219/NemoSand",
+      "description": "Zero-copy cross-tokenizer, cross-architecture Conditional Memory (Engram) grafting onto frozen LLMs (DeepSeek-V4.1 196.6B Engram -> NemoChonk-Nano-95B)",
+      "language": "Python",
+      "topics": [
+        "conditional-memory",
+        "engram",
+        "gguf",
+        "llama-cpp",
+        "llm",
+        "moe"
+      ],
+      "stars": 338,
+      "stars_per_day": 28,
+      "created_at": "2026-12-20T22:17:08Z",
+      "viral": true,
+      "qr": "RNA4219__NemoSand.svg"
+    },
+    {
+      "full_name": "iamNCJ/MatDuet",
+      "name": "MatDuet",
+      "owner": "iamNCJ",
+      "avatar": "https://avatars.githubusercontent.com/u/28685287?v=4",
+      "url": "https://github.com/iamNCJ/MatDuet",
+      "description": "Official Code Release for [ICLR 2027] MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "claude-code",
+        "codex",
+        "harbor",
+        "harbor-framework",
+        "intelligence",
+        "llm",
+        "llm-agent",
+        "llm-agents",
+        "llm-tools",
+        "material",
+        "procedural-art",
+        "procedural-content-generation",
+        "procedural-textures"
+      ],
+      "stars": 86,
+      "stars_per_day": 27.7,
+      "created_at": "2026-12-29T21:13:58Z",
+      "viral": true,
+      "qr": "iamNCJ__MatDuet.svg"
     },
     {
       "full_name": "khang99kl/claude-skills-zh",
@@ -2801,7 +2886,7 @@
         "python"
       ],
       "stars": 334,
-      "stars_per_day": 28.2,
+      "stars_per_day": 27.6,
       "created_at": "2026-12-20T20:58:24Z",
       "viral": true,
       "qr": "khang99kl__claude-skills-zh.svg"
@@ -2822,73 +2907,10 @@
         "voice-clone"
       ],
       "stars": 333,
-      "stars_per_day": 28.1,
+      "stars_per_day": 27.5,
       "created_at": "2026-12-20T20:58:55Z",
       "viral": true,
       "qr": "bharinosha__voice-clone.svg"
-    },
-    {
-      "full_name": "casoukmilert/chatgpt-prompts",
-      "name": "chatgpt-prompts",
-      "owner": "casoukmilert",
-      "avatar": "https://avatars.githubusercontent.com/u/272185406?v=4",
-      "url": "https://github.com/casoukmilert/chatgpt-prompts",
-      "description": "ChatGPT提示词 — A searchable library of 5,000+ Chinese AI prompts",
-      "language": "JavaScript",
-      "topics": [
-        "ai",
-        "chatgpt-prompts",
-        "cli",
-        "open-source",
-        "python"
-      ],
-      "stars": 332,
-      "stars_per_day": 28,
-      "created_at": "2026-12-20T20:59:47Z",
-      "viral": true,
-      "qr": "casoukmilert__chatgpt-prompts.svg"
-    },
-    {
-      "full_name": "binkljinokef/claude-code-skills",
-      "name": "claude-code-skills",
-      "owner": "binkljinokef",
-      "avatar": "https://avatars.githubusercontent.com/u/272183376?v=4",
-      "url": "https://github.com/binkljinokef/claude-code-skills",
-      "description": "A pack of Claude Code skills for AI drama and comic production",
-      "language": "Python",
-      "topics": [
-        "ai",
-        "claude-code-skills",
-        "cli",
-        "open-source",
-        "python"
-      ],
-      "stars": 329,
-      "stars_per_day": 27.8,
-      "created_at": "2026-12-20T20:59:16Z",
-      "viral": true,
-      "qr": "binkljinokef__claude-code-skills.svg"
-    },
-    {
-      "full_name": "yyexee/zidonghua-shentou",
-      "name": "zidonghua-shentou",
-      "owner": "yyexee",
-      "avatar": "https://avatars.githubusercontent.com/u/277675995?v=4",
-      "url": "https://github.com/yyexee/zidonghua-shentou",
-      "description": "自动化渗透 — 开源 AI 渗透测试 Agent：每个发现都可复现（agents / engine / playbooks / mcp_server / cli）。",
-      "language": "Python",
-      "topics": [
-        "ai",
-        "cli",
-        "nautilus-trader",
-        "open-source",
-        "python"
-      ],
-      "stars": 521,
-      "stars_per_day": 26,
-      "created_at": "2026-12-12T17:16:16Z",
-      "viral": true,
-      "qr": "yyexee__zidonghua-shentou.svg"
     }
   ]
 }
