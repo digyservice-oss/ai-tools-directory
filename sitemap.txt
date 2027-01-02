@@ -578,6 +578,12 @@ https://tools.zapplink.in/tool/valen-skydive/
 https://tools.zapplink.in/tool/chonk-cpp/
 https://tools.zapplink.in/tool/oxil/
 https://tools.zapplink.in/tool/playwright-mcp/
+https://tools.zapplink.in/tool/kalino/
+https://tools.zapplink.in/tool/ai-boot-animations/
+https://tools.zapplink.in/tool/lxask/
+https://tools.zapplink.in/tool/snapgent-connector/
+https://tools.zapplink.in/tool/blurt/
+https://tools.zapplink.in/tool/openfill/
 https://tools.zapplink.in/agents/
 https://tools.zapplink.in/agents/research/
 https://tools.zapplink.in/agents/leads-sales/
