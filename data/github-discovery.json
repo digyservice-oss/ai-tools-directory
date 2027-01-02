@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T08:56:20.752Z",
+  "updated": "2027-01-02T01:52:31.278Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -1985,19 +1985,69 @@
       "status": "added",
       "slug": "llamampere",
       "at": "2027-01-01"
+    },
+    "realmatthewhsu/folkbench-mcp": {
+      "status": "skipped",
+      "reason": "no clear English description",
+      "at": "2027-01-02"
+    },
+    "lhz56/bento": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2027-01-02"
+    },
+    "zarockfat/zhanggungun-ai-course": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2027-01-02"
+    },
+    "phil-haderer/pxc": {
+      "status": "skipped",
+      "reason": "owner account too new",
+      "at": "2027-01-02"
+    },
+    "colombo-77/trapman": {
+      "status": "added",
+      "slug": "trapman",
+      "at": "2027-01-02"
+    },
+    "pingdotgg/t3os": {
+      "status": "added",
+      "slug": "t3os",
+      "at": "2027-01-02"
+    },
+    "valen-team/valen-skydive": {
+      "status": "added",
+      "slug": "valen-skydive",
+      "at": "2027-01-02"
+    },
+    "v3sr/chonk.cpp": {
+      "status": "added",
+      "slug": "chonk-cpp",
+      "at": "2027-01-02"
+    },
+    "zach0028/oxil": {
+      "status": "added",
+      "slug": "oxil",
+      "at": "2027-01-02"
+    },
+    "oss-invisible/playwright_mcp": {
+      "status": "added",
+      "slug": "playwright-mcp",
+      "at": "2027-01-02"
     }
   },
   "lastRun": {
-    "at": "2027-01-01T08:56:20.752Z",
+    "at": "2027-01-02T01:52:31.278Z",
     "searched": 497,
-    "candidates": 24,
+    "candidates": 23,
     "added": [
-      "Kanti TTS (kantiai/kanti-tts, voice-music)",
-      "Flywheel (hindsightai/flywheel, coding)",
-      "Designtaste (ethanplusai/designtaste, coding)",
-      "Speech Studio (timoncool/speech-studio, voice-music)",
-      "OpenGhost (ANDRETRIPOL/OpenGhost, ai-assistants-agents)",
-      "llamAmpere (JakeATX/llamAmpere, finance)"
+      "Trapman (colombo-77/Trapman, ai-assistants-agents)",
+      "T3os (pingdotgg/t3os, ai-assistants-agents)",
+      "Valen-Skydive (Valen-Team/Valen-Skydive, ai-assistants-agents)",
+      "Chonk.cpp (V3sr/chonk.cpp, other)",
+      "Oxil (zach0028/oxil, coding)",
+      "Playwright MCP (oss-invisible/playwright_mcp, coding)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
