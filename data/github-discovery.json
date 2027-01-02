@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T01:52:31.278Z",
+  "updated": "2027-01-02T08:31:25.320Z",
   "checked": {
     "ebony-vinyl/dsh-our-free-model": {
       "status": "skipped",
@@ -2035,19 +2035,54 @@
       "status": "added",
       "slug": "playwright-mcp",
       "at": "2027-01-02"
+    },
+    "fujc683/awesome-seedance-2-5-flash-prompts": {
+      "status": "skipped",
+      "reason": "block word",
+      "at": "2027-01-02"
+    },
+    "anycua/kalino": {
+      "status": "added",
+      "slug": "kalino",
+      "at": "2027-01-02"
+    },
+    "wynneceles/ai-boot-animations": {
+      "status": "added",
+      "slug": "ai-boot-animations",
+      "at": "2027-01-02"
+    },
+    "arxhr007/lxask": {
+      "status": "added",
+      "slug": "lxask",
+      "at": "2027-01-02"
+    },
+    "herdodp/snapgent-connector": {
+      "status": "added",
+      "slug": "snapgent-connector",
+      "at": "2027-01-02"
+    },
+    "agihunt/blurt": {
+      "status": "added",
+      "slug": "blurt",
+      "at": "2027-01-02"
+    },
+    "beckettharriman/openfill": {
+      "status": "added",
+      "slug": "openfill",
+      "at": "2027-01-02"
     }
   },
   "lastRun": {
-    "at": "2027-01-02T01:52:31.278Z",
-    "searched": 497,
-    "candidates": 23,
+    "at": "2027-01-02T08:31:25.320Z",
+    "searched": 498,
+    "candidates": 24,
     "added": [
-      "Trapman (colombo-77/Trapman, ai-assistants-agents)",
-      "T3os (pingdotgg/t3os, ai-assistants-agents)",
-      "Valen-Skydive (Valen-Team/Valen-Skydive, ai-assistants-agents)",
-      "Chonk.cpp (V3sr/chonk.cpp, other)",
-      "Oxil (zach0028/oxil, coding)",
-      "Playwright MCP (oss-invisible/playwright_mcp, coding)"
+      "Kalino (anycua/kalino, ai-assistants-agents)",
+      "AI Boot Animations (wynneceles/ai-boot-animations, other)",
+      "Lxask (arxhr007/lxask, coding)",
+      "Snapgent Connector (herdodp/snapgent-connector, coding)",
+      "Blurt (AGIHunt/blurt, voice-music)",
+      "Openfill (beckettharriman/openfill, design)"
     ],
     "removed": [],
     "text": "template text (no ANTHROPIC_API_KEY)"
