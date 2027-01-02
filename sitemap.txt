@@ -572,6 +572,12 @@ https://tools.zapplink.in/tool/designtaste/
 https://tools.zapplink.in/tool/speech-studio/
 https://tools.zapplink.in/tool/openghost/
 https://tools.zapplink.in/tool/llamampere/
+https://tools.zapplink.in/tool/trapman/
+https://tools.zapplink.in/tool/t3os/
+https://tools.zapplink.in/tool/valen-skydive/
+https://tools.zapplink.in/tool/chonk-cpp/
+https://tools.zapplink.in/tool/oxil/
+https://tools.zapplink.in/tool/playwright-mcp/
 https://tools.zapplink.in/agents/
 https://tools.zapplink.in/agents/research/
 https://tools.zapplink.in/agents/leads-sales/
